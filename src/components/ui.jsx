@@ -82,10 +82,10 @@ export function Difficulty({ level, label = true }) {
 }
 
 // Compatibilidade em anel: o traço cobre a porcentagem
-export function MatchRing({ value, size = 76 }) {
+export function MatchRing({ value, size = 76, label }) {
   const r = 15.5, c = 2 * Math.PI * r;
   return (
-    <span className="match-ring" style={{ width: size, height: size }} role="img" aria-label={`${value}% compatível`}>
+    <span className="match-ring" style={{ width: size, height: size }} role="img" aria-label={label || `${value}% compatível`}>
       <svg viewBox="0 0 36 36" aria-hidden="true">
         <circle cx="18" cy="18" r={r} className="match-track" />
         <circle cx="18" cy="18" r={r} className="match-value" strokeDasharray={`${(c * value) / 100} ${c}`} />

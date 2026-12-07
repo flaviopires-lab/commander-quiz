@@ -1,0 +1,951 @@
+[
+ {
+  "id": "simic-landfall",
+  "descricao": "Azul e verde, terrenos com efeito, criaturas grandes",
+  "respostas": {
+   "estilo": "equilibrado",
+   "vitoria": "stompy",
+   "ferramentas": [
+    "U",
+    "G"
+   ],
+   "cores": "23",
+   "motor": "landfall",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Tatyova, Benthic Druid",
+   "Aesi, Tyrant of Gyre Strait"
+  ],
+  "respostas3": {
+   "cores": [
+    "U",
+    "G"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 4,
+    "interacao": 2
+   },
+   "gosta": [
+    "A7",
+    "E14",
+    "E3",
+    "A1"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A8"
+   ]
+  }
+ },
+ {
+  "id": "dimir-mill",
+  "descricao": "Azul e preto, esvaziar o grimório dos outros",
+  "respostas": {
+   "estilo": "controle",
+   "vitoria": "mill",
+   "ferramentas": [
+    "U",
+    "B"
+   ],
+   "cores": "23",
+   "motor": "draw",
+   "mesa": "reactive",
+   "familia": "nenhuma",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Phenax, God of Deception",
+   "Captain N'ghathrod",
+   "Umbris, Fear Manifest"
+  ],
+  "respostas3": {
+   "cores": [
+    "U",
+    "B"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 3,
+    "ritmo": 4,
+    "interacao": 4
+   },
+   "gosta": [
+    "A5",
+    "E9",
+    "A7",
+    "A3"
+   ],
+   "nao_gosta": [
+    "A1",
+    "E12"
+   ]
+  }
+ },
+ {
+  "id": "orzhov-aristocratas",
+  "descricao": "Branco e preto, sacrificar criaturas e drenar vida",
+  "respostas": {
+   "estilo": "equilibrado",
+   "vitoria": "aristocrats",
+   "ferramentas": [
+    "W",
+    "B"
+   ],
+   "cores": "23",
+   "motor": "lifegain",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "intermediario"
+  },
+  "esperados": [
+   "Teysa Karlov",
+   "Elas il-Kor, Sadistic Pilgrim"
+  ],
+  "respostas3": {
+   "cores": [
+    "W",
+    "B"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 3,
+    "interacao": 3
+   },
+   "gosta": [
+    "A2",
+    "A8",
+    "E6",
+    "E18",
+    "E1"
+   ],
+   "nao_gosta": [
+    "E2",
+    "A3"
+   ]
+  }
+ },
+ {
+  "id": "golgari-cemiterio",
+  "descricao": "Preto e verde, trazer criaturas do cemitério",
+  "respostas": {
+   "estilo": "equilibrado",
+   "vitoria": "reanimator",
+   "ferramentas": [
+    "B",
+    "G"
+   ],
+   "cores": "23",
+   "motor": "draw",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Meren of Clan Nel Toth",
+   "Muldrotha, the Gravetide",
+   "Teval, the Balanced Scale"
+  ],
+  "respostas3": {
+   "cores": [
+    "B",
+    "G"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 3,
+    "ritmo": 4,
+    "interacao": 3
+   },
+   "gosta": [
+    "A2",
+    "E7",
+    "A7"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A6"
+   ]
+  }
+ },
+ {
+  "id": "goblins",
+  "descricao": "Mono-vermelho, deck de goblins, barato",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "tokens",
+   "ferramentas": [
+    "R"
+   ],
+   "cores": "1",
+   "motor": "tanto",
+   "mesa": "aggro",
+   "familia": "povos",
+   "tribo": "goblins",
+   "complexidade": "2",
+   "orcamento": "economico"
+  },
+  "esperados": [
+   "Krenko, Mob Boss",
+   "Krenko, Tin Street Kingpin",
+   "Muxus, Goblin Grandee"
+  ],
+  "respostas3": {
+   "cores": [
+    "R"
+   ],
+   "ncores": "1",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 1,
+    "interacao": 2
+   },
+   "gosta": [
+    "A1",
+    "E1",
+    "A8"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A5"
+   ],
+   "tribo": "goblins"
+  }
+ },
+ {
+  "id": "boros-voltron",
+  "descricao": "Branco e vermelho, uma criatura equipada",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "voltron",
+   "ferramentas": [
+    "W",
+    "R"
+   ],
+   "cores": "23",
+   "motor": "counters",
+   "mesa": "aggro",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Lightning, Army of One",
+   "Mabel, Heir to Cragflame",
+   "Nahiri, Forged in Fury",
+   "Wyleth, Soul of Steel"
+  ],
+  "respostas3": {
+   "cores": [
+    "W",
+    "R"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 2,
+    "interacao": 2
+   },
+   "gosta": [
+    "A1",
+    "E2",
+    "E16"
+   ],
+   "nao_gosta": [
+    "E1",
+    "A2"
+   ]
+  }
+ },
+ {
+  "id": "selesnya-fichas",
+  "descricao": "Branco e verde, exército de fichas, barato",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "tokens",
+   "ferramentas": [
+    "W",
+    "G"
+   ],
+   "cores": "23",
+   "motor": "counters",
+   "mesa": "aggro",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "economico"
+  },
+  "esperados": [
+   "Rhys the Redeemed",
+   "Trostani, Selesnya's Voice"
+  ],
+  "respostas3": {
+   "cores": [
+    "W",
+    "G"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 2,
+    "interacao": 1
+   },
+   "gosta": [
+    "A1",
+    "E1",
+    "E16"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A2"
+   ]
+  }
+ },
+ {
+  "id": "izzet-magicas",
+  "descricao": "Azul e vermelho, muitas mágicas por turno",
+  "respostas": {
+   "estilo": "combo",
+   "vitoria": "spells",
+   "ferramentas": [
+    "U",
+    "R"
+   ],
+   "cores": "23",
+   "motor": "draw",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Veyran, Voice of Duality",
+   "Kalamax, the Stormsire",
+   "Niv-Mizzet, Parun"
+  ],
+  "respostas3": {
+   "cores": [
+    "U",
+    "R"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 4,
+    "ritmo": 4,
+    "interacao": 3
+   },
+   "gosta": [
+    "A4",
+    "E11",
+    "A7"
+   ],
+   "nao_gosta": [
+    "A1"
+   ]
+  }
+ },
+ {
+  "id": "mono-azul-controle",
+  "descricao": "Só azul, anular e controlar",
+  "respostas": {
+   "estilo": "controle",
+   "vitoria": "control",
+   "ferramentas": [
+    "U"
+   ],
+   "cores": "1",
+   "motor": "draw",
+   "mesa": "reactive",
+   "familia": "nenhuma",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Baral, Chief of Compliance",
+   "Eluge, the Shoreless Sea",
+   "Talrand, Sky Summoner"
+  ],
+  "respostas3": {
+   "cores": [
+    "U"
+   ],
+   "ncores": "1",
+   "escalas": {
+    "complexidade": 3,
+    "ritmo": 5,
+    "interacao": 5
+   },
+   "gosta": [
+    "A3",
+    "E10",
+    "A7"
+   ],
+   "nao_gosta": [
+    "A1",
+    "E12"
+   ]
+  }
+ },
+ {
+  "id": "mono-verde-grandes",
+  "descricao": "Só verde, criaturas enormes, simples e barato",
+  "respostas": {
+   "estilo": "equilibrado",
+   "vitoria": "stompy",
+   "ferramentas": [
+    "G"
+   ],
+   "cores": "1",
+   "motor": "counters",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "1",
+   "orcamento": "economico"
+  },
+  "esperados": [
+   "Ghalta, Primal Hunger",
+   "Kona, Rescue Beastie",
+   "Goreclaw, Terror of Qal Sisma"
+  ],
+  "respostas3": {
+   "cores": [
+    "G"
+   ],
+   "ncores": "1",
+   "escalas": {
+    "complexidade": 1,
+    "ritmo": 2,
+    "interacao": 1
+   },
+   "gosta": [
+    "A1",
+    "E3",
+    "E16"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A4"
+   ]
+  }
+ },
+ {
+  "id": "dragoes",
+  "descricao": "Deck de dragões, qualquer cor",
+  "respostas": {
+   "estilo": "equilibrado",
+   "vitoria": "stompy",
+   "ferramentas": [
+    "R"
+   ],
+   "cores": "tanto",
+   "motor": "tanto",
+   "mesa": "aggro",
+   "familia": "feras",
+   "tribo": "dragons",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "The Ur-Dragon",
+   "Miirym, Sentinel Wyrm",
+   "Tiamat"
+  ],
+  "respostas3": {
+   "cores": [
+    "R"
+   ],
+   "ncores": "tanto",
+   "escalas": {
+    "complexidade": 3,
+    "ritmo": 3,
+    "interacao": 2
+   },
+   "gosta": [
+    "A1",
+    "E3"
+   ],
+   "nao_gosta": [
+    "A3"
+   ],
+   "tribo": "dragons"
+  }
+ },
+ {
+  "id": "caos",
+  "descricao": "Moedas, dados e efeitos aleatórios",
+  "respostas": {
+   "estilo": "fora",
+   "vitoria": "chaos",
+   "ferramentas": [
+    "R"
+   ],
+   "cores": "tanto",
+   "motor": "tanto",
+   "mesa": "politics",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Norin the Wary",
+   "Yusri, Fortune's Flame",
+   "Zedruu the Greathearted",
+   "Neera, Wild Mage"
+  ],
+  "respostas3": {
+   "cores": [
+    "R"
+   ],
+   "ncores": "tanto",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 3,
+    "interacao": 2
+   },
+   "gosta": [
+    "A5",
+    "E12",
+    "A6"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A4"
+   ]
+  }
+ },
+ {
+  "id": "veneno",
+  "descricao": "Preto e verde, vencer com veneno",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "poison",
+   "ferramentas": [
+    "G",
+    "B"
+   ],
+   "cores": "23",
+   "motor": "counters",
+   "mesa": "aggro",
+   "familia": "nenhuma",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Ixhel, Scion of Atraxa",
+   "Vishgraz, the Doomhive"
+  ],
+  "respostas3": {
+   "cores": [
+    "G",
+    "B"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 3,
+    "ritmo": 2,
+    "interacao": 3
+   },
+   "gosta": [
+    "A1",
+    "A5",
+    "E5",
+    "E16"
+   ],
+   "nao_gosta": [
+    "A3"
+   ]
+  }
+ },
+ {
+  "id": "azorius-blink",
+  "descricao": "Branco e azul, repetir efeitos de entrada",
+  "respostas": {
+   "estilo": "controle",
+   "vitoria": "control",
+   "ferramentas": [
+    "W",
+    "U"
+   ],
+   "cores": "23",
+   "motor": "blink",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Brago, King Eternal",
+   "Niko, Light of Hope",
+   "Derevi, Empyrial Tactician"
+  ],
+  "respostas3": {
+   "cores": [
+    "W",
+    "U"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 4,
+    "interacao": 4
+   },
+   "gosta": [
+    "A3",
+    "E15",
+    "A7"
+   ],
+   "nao_gosta": [
+    "A1",
+    "E12"
+   ]
+  }
+ },
+ {
+  "id": "branco-vida",
+  "descricao": "Só branco, ganhar vida",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "tokens",
+   "ferramentas": [
+    "W"
+   ],
+   "cores": "1",
+   "motor": "lifegain",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Giada, Font of Hope",
+   "Heliod, Sun-Crowned",
+   "Darien, King of Kjeldor"
+  ],
+  "respostas3": {
+   "cores": [
+    "W"
+   ],
+   "ncores": "1",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 3,
+    "interacao": 2
+   },
+   "gosta": [
+    "E18",
+    "A1",
+    "E1"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A8"
+   ]
+  }
+ },
+ {
+  "id": "iniciante-sem-cor",
+  "descricao": "Não sabe as cores, quer atacar com muitas criaturas, simples e barato",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "tokens",
+   "ferramentas": [],
+   "cores": "tanto",
+   "motor": "counters",
+   "mesa": "aggro",
+   "familia": "nenhuma",
+   "complexidade": "1",
+   "orcamento": "economico"
+  },
+  "esperados": [
+   "Chatterfang, Squirrel General",
+   "Krenko, Mob Boss",
+   "Rhys the Redeemed",
+   "Edgar Markov",
+   "Ygra, Eater of All"
+  ],
+  "respostas3": {
+   "cores": "nao-sei",
+   "ncores": "tanto",
+   "escalas": {
+    "complexidade": 1,
+    "ritmo": 1,
+    "interacao": 2
+   },
+   "gosta": [
+    "A1",
+    "E1",
+    "E16"
+   ],
+   "nao_gosta": [
+    "A4",
+    "A3"
+   ]
+  }
+ },
+ {
+  "id": "politica",
+  "descricao": "Branco e azul, negociar e ajudar a mesa",
+  "respostas": {
+   "estilo": "fora",
+   "vitoria": "chaos",
+   "ferramentas": [
+    "W",
+    "U"
+   ],
+   "cores": "23",
+   "motor": "draw",
+   "mesa": "politics",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Ms. Bumbleflower",
+   "Zedruu the Greathearted",
+   "Phelddagrif"
+  ],
+  "respostas3": {
+   "cores": [
+    "W",
+    "U"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 4,
+    "interacao": 2
+   },
+   "gosta": [
+    "A6",
+    "A7",
+    "E8"
+   ],
+   "nao_gosta": [
+    "A1",
+    "A8"
+   ]
+  }
+ },
+ {
+  "id": "mono-preto-sacrificio",
+  "descricao": "Só preto, sacrificar e drenar",
+  "respostas": {
+   "estilo": "equilibrado",
+   "vitoria": "aristocrats",
+   "ferramentas": [
+    "B"
+   ],
+   "cores": "1",
+   "motor": "tanto",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Braids, Arisen Nightmare",
+   "Yawgmoth, Thran Physician",
+   "Syr Konrad, the Grim",
+   "Shirei, Shizo's Caretaker"
+  ],
+  "respostas3": {
+   "cores": [
+    "B"
+   ],
+   "ncores": "1",
+   "escalas": {
+    "complexidade": 3,
+    "ritmo": 3,
+    "interacao": 3
+   },
+   "gosta": [
+    "A2",
+    "A8",
+    "E6",
+    "E7"
+   ],
+   "nao_gosta": [
+    "A6"
+   ]
+  }
+ },
+ {
+  "id": "rakdos-dano",
+  "descricao": "Preto e vermelho, dano em toda a mesa",
+  "respostas": {
+   "estilo": "controle",
+   "vitoria": "burn",
+   "ferramentas": [
+    "B",
+    "R"
+   ],
+   "cores": "23",
+   "motor": "tanto",
+   "mesa": "aggro",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Valgavoth, Harrower of Souls",
+   "Judith, Carnage Connoisseur",
+   "Rakdos, Lord of Riots"
+  ],
+  "respostas3": {
+   "cores": [
+    "B",
+    "R"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 2,
+    "interacao": 3
+   },
+   "gosta": [
+    "A8",
+    "E6",
+    "A1"
+   ],
+   "nao_gosta": [
+    "A3",
+    "A7"
+   ]
+  }
+ },
+ {
+  "id": "incolor-artefatos",
+  "descricao": "Incolor, artefatos",
+  "respostas": {
+   "estilo": "combo",
+   "vitoria": "combo",
+   "ferramentas": [
+    "C"
+   ],
+   "cores": "1",
+   "motor": "permanents",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "3",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Karn, Legacy Reforged",
+   "Liberator, Urza's Battlethopter",
+   "Kozilek, the Great Distortion"
+  ],
+  "respostas3": {
+   "cores": [
+    "C"
+   ],
+   "ncores": "1",
+   "escalas": {
+    "complexidade": 3,
+    "ritmo": 4,
+    "interacao": 3
+   },
+   "gosta": [
+    "A4",
+    "E17"
+   ],
+   "nao_gosta": [
+    "A6"
+   ]
+  }
+ },
+ {
+  "id": "golgari-fichas",
+  "descricao": "Preto e verde, fichas e sacrifício",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "tokens",
+   "ferramentas": [
+    "B",
+    "G"
+   ],
+   "cores": "23",
+   "motor": "counters",
+   "mesa": "engine",
+   "familia": "nenhuma",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Chatterfang, Squirrel General",
+   "Ygra, Eater of All",
+   "Witherbloom, the Balancer"
+  ],
+  "respostas3": {
+   "cores": [
+    "B",
+    "G"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 3,
+    "interacao": 2
+   },
+   "gosta": [
+    "A1",
+    "A2",
+    "E1",
+    "E6"
+   ],
+   "nao_gosta": [
+    "A3"
+   ]
+  }
+ },
+ {
+  "id": "vampiros",
+  "descricao": "Deck de vampiros",
+  "respostas": {
+   "estilo": "agressivo",
+   "vitoria": "tokens",
+   "ferramentas": [
+    "W",
+    "B"
+   ],
+   "cores": "23",
+   "motor": "lifegain",
+   "mesa": "aggro",
+   "familia": "sombrios",
+   "tribo": "vampires",
+   "complexidade": "2",
+   "orcamento": "livre"
+  },
+  "esperados": [
+   "Edgar Markov"
+  ],
+  "respostas3": {
+   "cores": [
+    "W",
+    "B"
+   ],
+   "ncores": "23",
+   "escalas": {
+    "complexidade": 2,
+    "ritmo": 2,
+    "interacao": 2
+   },
+   "gosta": [
+    "A1",
+    "E18",
+    "E1"
+   ],
+   "nao_gosta": [
+    "A3"
+   ],
+   "tribo": "vampires"
+  }
+ }
+]

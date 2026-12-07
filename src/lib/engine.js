@@ -1,155 +1,321 @@
-// Motor de recomendação: transforma respostas em perfil e pontua cada comandante.
-import { QUESTIONS, optionsFor, STRATEGY_LABEL, MOTOR_LABEL, TRIBES, COLORS } from './questions.js';
+// Motor de recomendação (v2). O v1 fica em ./v1/engine.js, para links antigos e para comparar.
+//
+// Caminho: respostas → perfil (P) → filtros (cores, complexidade, preço, tipo) → nota de gosto → 5 com papéis.
+// O perfil P tem valores de −1 (não curto) a +1 (adoro) em três grupos:
+//   s: estratégias   m: motores   t: ritmo de mesa
+// e as restrições: colors (cores escolhidas ou null = "não sei"), colorCount [mín, máx], complexity (1–4, 5 = sem limite),
+// budget [mín, máx] em reais, tribe (tipo de criatura ou null), exclude (slugs fora do resultado).
+import { STRATEGY_LABEL, MOTOR_LABEL, TABLE_LABEL, TRIBES, COLORS, COLOR_HINT } from './questions.js';
 
-const add = (target, src, f = 1) => { for (const [k, v] of Object.entries(src || {})) target[k] = (target[k] || 0) + v * f; };
-const norm = (o) => { const m = Math.max(0, ...Object.values(o)); if (!m) return {}; return Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v / m])); };
-const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0);
+export const CONFIG = {
+  profile: 'prof',          // campo do índice com o perfil do comandante
+  fit: 'focus',             // 'coverage' (só cobertura) ou 'focus' (cobertura + foco − rejeição)
+  weights: { s: 0.5, m: 0.2, t: 0.15, color: 0.15 },
+  minDecks: 150,            // comandantes com menos decks no EDHREC ficam só na busca
+  minPool: 15,              // abaixo disso, as restrições são relaxadas
+  power: 1,                 // expoente do peso de cada gosto na atração
+  roles: true,              // resultado com papéis (melhor escolha, também combina, outras cores, aposta)
+};
 
-export function tribeOptionsFactory(index) {
-  const counts = {}, best = {};
-  for (const c of index) for (const [t, w] of Object.entries(c.tribes)) {
-    if (w < 0.5) continue;
-    counts[t] = (counts[t] || 0) + 1;
-    if (!best[t] || c.popularity > best[t].popularity) best[t] = c;
-  }
-  return (family) => Object.entries(TRIBES)
-    .filter(([t, [f]]) => f === family && counts[t] >= 3)
-    .sort((a, b) => counts[b[0]] - counts[a[0]])
-    .map(([t, [, label]]) => ({ id: t, label, sub: `${counts[t]} comandantes`, set: { tribe: t }, artOf: best[t] }));
-}
-
-export function buildProfile(answers, extra) {
-  const P = { colors: {}, strategies: {}, motors: {}, table: {}, family: null, tribe: null, complexity: 2, colorCount: null, budget: [0, Infinity] };
-  for (const q of QUESTIONS) {
-    const chosen = answers[q.id];
-    if (!chosen?.length || (q.when && !q.when(answers))) continue;
-    const opts = optionsFor(q, answers, extra);
-    for (const id of chosen) {
-      const o = opts.find((x) => x.id === id || x.alias?.includes(id));
-      if (!o) continue;
-      for (const dim of ['colors', 'strategies', 'motors', 'table']) add(P[dim], o.w?.[dim]);
-      Object.assign(P, o.set || {});
-    }
-  }
-  return P;
-}
-
-// Faixa de cores: incolor e mono contam como 1; 4 e 5 cores ficam juntos
+const GROUPS = ['s', 'm', 't'];
+const clamp = (x, a = -1, b = 1) => Math.max(a, Math.min(b, x));
+const sum = (a) => a.reduce((x, y) => x + y, 0);
 const colorLevel = (n) => Math.min(4, Math.max(1, n));
-// O pedido de cores é uma faixa [mín, máx]; aceita também o formato antigo (um número só)
-const colorRange = (cc) => (cc == null ? null : Array.isArray(cc) ? cc : [cc, cc]);
-const colorGap = (n, cc) => { const r = colorRange(cc); if (!r) return 0; const l = colorLevel(n); return l < r[0] ? r[0] - l : l > r[1] ? l - r[1] : 0; };
-// Aceita o formato antigo (teto em número) e o novo ([mín, máx])
-const budgetRange = (b) => Array.isArray(b) ? [b[0] || 0, b[1] ?? Infinity] : [0, b ?? Infinity];
 
-function colorFit(cColors, pc, colorCount) {
-  if (!cColors.length) return 0.15 + (pc.C || 0) * 0.85;
-  const strong = Object.entries(pc).filter(([k, v]) => k !== 'C' && v >= 0.6).map(([k]) => k);
-  const cover = strong.length ? strong.filter((c) => cColors.includes(c)).length / strong.length : 0.5;
-  // quem pediu 3+ cores escolheu no máximo 2 ferramentas: as cores que faltam para chegar lá não são penalizadas
-  const top = colorRange(colorCount)?.[1];
-  const allowed = top ? Math.max(0, (top >= 4 ? 5 : top) - strong.length) : 0;
-  // a média também ignora essas cores extras: conta só as melhores cores do comandante
-  const vals = cColors.map((c) => pc[c] || 0).sort((x, y) => y - x).slice(0, Math.max(1, cColors.length - allowed));
-  const avg = vals.reduce((x, y) => x + y, 0) / vals.length;
-  const missing = Math.max(0, cColors.filter((c) => (pc[c] || 0) < 0.2).length - allowed);
-  return 0.55 * avg + 0.45 * cover - 0.22 * missing;
+// ── Perfil ────────────────────────────────────────────────────────────────
+
+export const emptyProfile = () => ({ v: 2, s: {}, m: {}, t: {}, colors: null, colorCount: null, complexity: 5, budget: [0, Infinity], tribe: null, exclude: [] });
+
+// Palpite de cores a partir do gosto (só vale quando a pessoa disse "não sei")
+export function colorHint(P) {
+  const h = {};
+  for (const g of ['s', 'm']) for (const [k, v] of Object.entries(P[g])) if (v > 0) for (const [c, w] of Object.entries(COLOR_HINT[k] || {})) h[c] = (h[c] || 0) + v * w;
+  return h;
 }
-const dimFit = (pv, cv) => { const s = sum(pv); if (!s) return null; let d = 0; for (const [k, v] of Object.entries(pv)) d += v * (cv[k] || 0); return d / s; };
 
-export function scoreOne(c, P, rate) {
-  const pc = norm(P.colors);
+// ── Filtros ───────────────────────────────────────────────────────────────
+
+function colorOK(cc, P, widen) {
+  const want = (P.colors || []).filter((c) => c !== 'C');
+  let range = P.colorCount ? [...P.colorCount] : null;
+  if (range && widen) range = [Math.max(1, range[0] - 1), Math.min(4, range[1] + 1)];
+  const lvl = colorLevel(cc.length);
+  const inRange = !range || (lvl >= range[0] && lvl <= range[1]);
+  if (!P.colors) return inRange;
+  if (!want.length) return cc.length === 0 || (widen && cc.length <= 1); // só incolor
+  if (range && want.length > range[1]) return inRange && cc.every((c) => want.includes(c)); // pediu mais cores do que o número permite
+  return inRange && want.every((c) => cc.includes(c)) && (range || cc.length >= want.length);
+}
+
+export const priceOf = (c, rate) => (c.budgetUSD ?? 0) * rate;
+
+const RELAX = [
+  {},
+  { price: true },
+  { price: true, cx: true },
+  { price: true, cx: true, colors: true },
+];
+
+export function candidates(index, P, rate, cfg = CONFIG) {
+  const base = index.filter((c) => (c.decks ?? c.popularity ?? 0) >= cfg.minDecks && !P.exclude?.includes(c.slug)
+    && (!P.tribe || (c.tr?.[P.tribe] || 0) >= 0.5) && !P.avoidColors?.includes(ident(c)));
+  const min = P.tribe ? 5 : cfg.minPool;
+  let pool = [], step = RELAX[0];
+  for (step of RELAX) {
+    const cap = Number.isFinite(P.budget?.[1]) ? P.budget[1] * (step.price ? 1.5 : 1.15) : Infinity;
+    pool = base.filter((c) => colorOK(c.colors, P, step.colors) && c.complexity <= Math.min(5, P.complexity + (step.cx ? 1 : 0)) && priceOf(c, rate) <= cap);
+    if (pool.length >= min) break;
+  }
+  return { pool, relaxed: Object.keys(step), base };
+}
+
+// ── Nota de gosto ─────────────────────────────────────────────────────────
+
+// atração: quanto o comandante tem do que a pessoa quer; foco: quanto dele é sobre isso; rejeição: o que ela não quer
+export function fitGroup(p, c, mode) {
+  const pos = Object.entries(p).filter(([, v]) => v > 0), neg = Object.entries(p).filter(([, v]) => v < 0);
+  if (!pos.length && !neg.length) return null;
+  // no modo novo, o que a pessoa mais quer pesa mais (p²): um perfil com muitos 'gosto um pouco' não dilui o 'adoro'
+  const pw = (v) => (mode === 'coverage' ? v : v ** (CONFIG.power ?? 2));
+  const attr = pos.length ? sum(pos.map(([k, v]) => pw(v) * (c[k] || 0))) / sum(pos.map(([, v]) => pw(v))) : 0;
+  if (mode === 'coverage') return pos.length ? attr : null;
+  if (mode === 'table') return attr - 0.5 * (neg.length ? sum(neg.map(([k, v]) => -v * (c[k] || 0))) / sum(neg.map(([, v]) => -v)) : 0);
+  const total = sum(Object.values(c));
+  const focus = total ? sum(pos.map(([k]) => c[k] || 0)) / total : 0;
+  const rej = neg.length ? sum(neg.map(([k, v]) => -v * (c[k] || 0))) / sum(neg.map(([, v]) => -v)) : 0;
+  return (pos.length ? 0.7 * attr + 0.3 * focus : 0) - 0.5 * rej;
+}
+
+function colorFit(cc, hint) {
+  const max = Math.max(0, ...Object.values(hint));
+  if (!max) return null;
+  if (!cc.length) return (hint.C || 0) / max;
+  return sum(cc.map((c) => (hint[c] || 0) / max)) / cc.length;
+}
+
+export function scoreOne(c, P, cfg = CONFIG) {
+  const prof = c[cfg.profile] || { s: {}, m: {}, t: {} };
   const parts = {
-    color: colorFit(c.colors, pc, P.colorCount),
-    strategy: dimFit(norm(P.strategies), c.strategies),
-    motor: dimFit(norm(P.motors), c.motors),
-    table: dimFit(norm(P.table), c.table),
-    tribe: P.tribe ? c.tribes[P.tribe] || 0 : P.family ? Math.max(0, ...Object.entries(c.tribes).filter(([t]) => TRIBES[t]?.[0] === P.family).map(([, w]) => w)) : null,
+    s: fitGroup(P.s, prof.s || {}, cfg.fit),
+    m: fitGroup(P.m, prof.m || {}, cfg.fit),
+    // ritmo de mesa: só atração e rejeição (o foco não faz sentido com 4 dimensões que se misturam)
+    t: fitGroup(P.t, prof.t || {}, cfg.fit === 'focus' ? 'table' : 'coverage'),
+    color: P.colors ? null : colorFit(c.colors, colorHint(P)),
   };
-  const W = { color: 0.32, strategy: 0.3, motor: 0.1, table: 0.08, tribe: P.tribe ? 0.24 : 0.1 };
-  let s = 0, wsum = 0;
-  for (const [k, w] of Object.entries(W)) if (parts[k] != null) { s += w * parts[k]; wsum += w; }
-  let score = s / wsum;
-  // número de cores é uma escolha explícita: pesa mais que as preferências de estilo
-  score -= 0.35 * colorGap(c.colors.length, P.colorCount);
-  const over = c.complexity - P.complexity;
-  if (over > 0) score -= 0.2 * over;
-  const price = c.budgetUSD * rate;
-  const [bMin, bMax] = budgetRange(P.budget);
-  if (Number.isFinite(bMax) && price > bMax) score -= Math.min(0.45, (price / bMax - 1) * 0.6);
-  // bem abaixo da faixa pesa pouco: um deck barato ainda serve, só não é o que a pessoa procurava
-  if (bMin > 0 && price < bMin) score -= Math.min(0.2, (1 - price / bMin) * 0.35);
-  score += 0.04 * Math.log10((c.popularity || 0) + 10) / 5;
-  return { score, parts, price };
+  let s = 0, w = 0;
+  for (const [k, v] of Object.entries(parts)) if (v != null) { s += cfg.weights[k] * v; w += cfg.weights[k]; }
+  const taste = w ? s / w : 0;
+  const pop = 0.04 * Math.log10((c.decks ?? c.popularity ?? 0) + 10) / 5;
+  return { score: taste + pop, taste, parts, pop };
 }
 
-export function recommend(index, P, rate, n = 5) {
-  const scored = index.map((c) => ({ c, ...scoreOne(c, P, rate) })).sort((a, b) => b.score - a.score);
-  const pool = scored.slice(0, 80);
-  const picks = [];
+// ── Rótulo honesto ────────────────────────────────────────────────────────
+
+// Posição entre todos os comandantes (com decks suficientes), só pelo gosto, sem filtros
+export function percentiles(index, P, cfg = CONFIG) {
+  const all = index.filter((c) => (c.decks ?? c.popularity ?? 0) >= cfg.minDecks).map((c) => scoreOne(c, P, cfg).score).sort((a, b) => a - b);
+  return (score) => {
+    let lo = 0, hi = all.length;
+    while (lo < hi) { const mid = (lo + hi) >> 1; if (all[mid] < score) lo = mid + 1; else hi = mid; }
+    return lo / Math.max(1, all.length - 1);
+  };
+}
+export function matchLabel(pct) {
+  if (pct >= 0.99) return 'Encaixe excelente';
+  if (pct >= 0.95) return 'Encaixe muito bom';
+  if (pct >= 0.85) return 'Bom encaixe';
+  return 'Vale conhecer';
+}
+
+// ── Os 5 ──────────────────────────────────────────────────────────────────
+
+const topKey = (o = {}) => Object.entries(o).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+const ident = (c) => c.colors.join('');
+
+export function rank(index, P, rate, cfg = CONFIG) {
+  const { pool, relaxed } = candidates(index, P, rate, cfg);
+  const scored = pool.map((c) => ({ c, ...scoreOne(c, P, cfg), price: priceOf(c, rate) })).sort((a, b) => b.score - a.score);
+  return { scored, relaxed };
+}
+
+export function recommend(index, P, rate, cfg = CONFIG, n = 5) {
+  const { scored, relaxed } = rank(index, P, rate, cfg);
+  const picks = cfg.roles ? withRoles(scored, P, cfg) : diverse(scored, n, cfg);
+  const pctOf = percentiles(index, P, cfg);
+  const out = picks.slice(0, n).map((p) => {
+    const pct = pctOf(p.score);
+    return { ...p, pct, label: matchLabel(pct) };
+  });
+  return { picks: out, relaxed, ranked: scored };
+}
+
+function diverse(scored, n, cfg) {
+  const pool = scored.slice(0, 80), picks = [];
   while (picks.length < n && pool.length) {
     let bi = 0, bv = -Infinity;
     pool.forEach((x, i) => {
-      const sameId = picks.filter((p) => p.c.colors.join('') === x.c.colors.join('')).length;
-      const topS = Object.entries(x.c.strategies).sort((a, b) => b[1] - a[1])[0]?.[0];
-      const sameS = picks.filter((p) => Object.entries(p.c.strategies).sort((a, b) => b[1] - a[1])[0]?.[0] === topS).length;
+      const sameId = picks.filter((p) => ident(p.c) === ident(x.c)).length;
+      const ts = topKey(x.c[cfg.profile]?.s);
+      const sameS = picks.filter((p) => topKey(p.c[cfg.profile]?.s) === ts).length;
       const v = x.score - 0.09 * sameId - 0.04 * sameS;
       if (v > bv) { bv = v; bi = i; }
     });
     picks.push(pool.splice(bi, 1)[0]);
   }
-  // quem escolheu um tipo de criatura recebe pelo menos 3 comandantes desse tipo (quando existem)
-  if (P.tribe) {
-    const isTribe = (x) => (x.c.tribes[P.tribe] || 0) >= 0.5;
-    const cands = scored.filter((x) => isTribe(x) && !picks.includes(x));
-    while (picks.filter(isTribe).length < 3 && cands.length) {
-      const victim = [...picks].reverse().find((p) => !isTribe(p));
-      if (!victim) break;
-      picks.splice(picks.indexOf(victim), 1, cands.shift());
-    }
-  }
-  return picks.sort((a, b) => b.score - a.score).map((p) => ({ ...p, match: matchPct(p.score) }));
+  return picks.map((p) => ({ ...p, role: null }));
 }
 
-// Pontuação → porcentagem de compatibilidade para mostrar.
-// Acima de 0.3 a reta é suave (cada 0.1 de pontuação vale ~5 pontos), pra as opções do topo não empatarem
-// todas no teto; o máximo é 97%, que só um encaixe quase perfeito alcança. Abaixo de 0.3 cai mais rápido.
-export const matchPct = (score) => {
-  const pct = score >= 0.3 ? 60 + 50 * (score - 0.3) : 60 + 100 * (score - 0.3);
-  return Math.round(Math.min(97, Math.max(15, pct)));
+export const ROLES = {
+  best: 'Sua melhor escolha',
+  also: 'Também combina',
+  colors: 'Mesma ideia, outras cores',
+  bet: 'Aposta',
 };
 
-const listPT = (arr) => arr.length <= 1 ? arr.join('') : `${arr.slice(0, -1).join(', ')} e ${arr.at(-1)}`;
-export function reasons(c, P, price) {
+function withRoles(scored, P, cfg) {
+  if (!scored.length) return [];
+  const S = (x) => topKey(x.c[cfg.profile]?.s);
+  const M = (x) => topKey(x.c[cfg.profile]?.m);
+  const first = scored[0];
+  const picks = [{ ...first, role: 'best' }];
+  const used = new Set([first.c.slug]);
+  const take = (pred, role) => {
+    const x = scored.find((y) => !used.has(y.c.slug) && pred(y)) || scored.find((y) => !used.has(y.c.slug));
+    if (x) { used.add(x.c.slug); picks.push({ ...x, role }); }
+  };
+  // 2 e 3: também combinam, mas com cor ou estratégia principal diferente da 1ª
+  const differs = (y) => ident(y.c) !== ident(first.c) || S(y) !== S(first);
+  take(differs, 'also');
+  take((y) => differs(y) && (ident(y.c) !== ident(picks[1]?.c) || S(y) !== S(picks[1])), 'also');
+  // 4: a mesma ideia em outras cores
+  take((y) => S(y) === S(first) && ident(y.c) !== ident(first.c) && !picks.some((p) => ident(p.c) === ident(y.c)), 'colors');
+  // 5: aposta — boa nota na estratégia, mas motor diferente ou menos conhecido
+  const medianDecks = [...scored.slice(0, 30)].map((x) => x.c.decks ?? 0).sort((a, b) => a - b)[15] ?? 0;
+  const sBest = first.parts.s ?? 0;
+  take((y) => (y.parts.s ?? 0) >= 0.8 * sBest && (M(y) !== M(first) || (y.c.decks ?? 0) < medianDecks), 'bet');
+  return picks;
+}
+
+// ── Motivos e ponto de atenção ────────────────────────────────────────────
+
+const listPT = (arr) => (arr.length <= 1 ? arr.join('') : `${arr.slice(0, -1).join(', ')} e ${arr.at(-1)}`);
+const lower = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+
+export function reasons(c, P, price, cfg = CONFIG) {
+  const prof = c[cfg.profile] || {};
   const out = [];
-  const pc = norm(P.colors);
-  const shared = c.colors.filter((x) => (pc[x] || 0) >= 0.4).map((x) => COLORS[x].name.toLowerCase());
-  if (!c.colors.length && (pc.C || 0) > 0.5) out.push({ w: 1, text: 'É incolor, como você pediu' });
-  else if (shared.length) out.push({ w: 0.9, text: `Joga com ${listPT(shared)}, ${shared.length > 1 ? 'as cores' : 'a cor'} das suas respostas` });
-  const ps = norm(P.strategies);
-  const st = Object.entries(c.strategies).map(([k, v]) => [k, v * (ps[k] || 0)]).sort((a, b) => b[1] - a[1])[0];
-  if (st && st[1] >= 0.3) out.push({ w: st[1], text: `Vence com ${STRATEGY_LABEL[st[0]].toLowerCase()}` });
-  if (P.tribe && (c.tribes[P.tribe] || 0) >= 0.5) out.push({ w: 1.1, text: `Deck de ${TRIBES[P.tribe][1]}` });
-  const pm = norm(P.motors);
-  const mo = Object.entries(c.motors).map(([k, v]) => [k, v * (pm[k] || 0)]).sort((a, b) => b[1] - a[1])[0];
-  if (mo && mo[1] >= 0.35) out.push({ w: mo[1] * 0.8, text: `Motor: ${MOTOR_LABEL[mo[0]].toLowerCase()}` });
-  if (P.colorCount && !colorGap(c.colors.length, P.colorCount)) { const n = c.colors.length; out.push({ w: 0.6, text: n ? `Joga com ${n} ${n > 1 ? 'cores' : 'cor'}, como você pediu` : 'Incolor: sem dor de cabeça com cores' }); }
-  if (c.universe === 'avatar') out.push({ w: 0.4, text: 'Do universo de Avatar' });
-  if (c.universe === 'final-fantasy') out.push({ w: 0.4, text: 'Do universo de Final Fantasy' });
-  const [bMin, bMax] = budgetRange(P.budget);
-  if (Number.isFinite(bMax) && price <= bMax && price >= bMin * 0.85) out.push({ w: 0.5, text: 'Cabe na sua faixa de investimento' });
-  if (c.complexity < P.complexity) out.push({ w: 0.3, text: 'Mais simples do que o limite que você deu' });
-  return out.sort((a, b) => b.w - a.w).slice(0, 4).map((r) => r.text);
+  const best = (g, labels, min) => {
+    const e = Object.entries(prof[g] || {}).map(([k, v]) => [k, v * Math.max(0, P[g][k] || 0)]).sort((a, b) => b[1] - a[1])[0];
+    return e && e[1] >= min ? labels[e[0]] : null;
+  };
+  const st = best('s', STRATEGY_LABEL, 0.15);
+  if (st) out.push(`Vence com ${lower(st)}`);
+  const mo = best('m', MOTOR_LABEL, 0.15);
+  if (mo) out.push(`Ganha força com ${lower(mo)}`);
+  const tb = best('t', TABLE_LABEL, 0.2);
+  if (tb && out.length < 2) out.push(`Estilo de mesa: ${lower(tb)}`);
+  const want = (P.colors || []).filter((x) => x !== 'C');
+  if (!c.colors.length && P.colors?.includes('C')) out.push('É incolor, como você pediu');
+  else if (want.length) out.push(`Joga com ${listPT(want.map((x) => COLORS[x].name.toLowerCase()))}, como você pediu`);
+  else if (!P.colors && c.colors.length) out.push(`Cores sugeridas pelo seu estilo: ${listPT(c.colors.map((x) => COLORS[x].name.toLowerCase()))}`);
+  if (P.tribe && (c.tr?.[P.tribe] || 0) >= 0.5) out.push(`Deck de ${TRIBES[P.tribe][1]}`);
+  if (Number.isFinite(P.budget?.[1]) && price <= P.budget[1]) out.push('Cabe no seu orçamento');
+  if (c.universe === 'avatar') out.push('Do universo de Avatar');
+  if (c.universe === 'final-fantasy') out.push('Do universo de Final Fantasy');
+  return out.slice(0, 4);
 }
 
-// Perfil de cores em % para mostrar na tela
+export function attention(c, P, price, cfg = CONFIG) {
+  if (Number.isFinite(P.budget?.[1]) && price > P.budget[1]) return 'Ficou um pouco acima do orçamento';
+  if (c.complexity > P.complexity) return 'Mais complexo do que o limite que você deu';
+  if ((c[cfg.profile]?.s?.combo || 0) >= 0.6) return 'Precisa de muitas peças juntas para funcionar';
+  if (c.complexity >= 4) return 'Exige bastante decisão por turno';
+  if ((c[cfg.profile]?.s?.control || 0) >= 0.7) return 'Trava a mesa: nem todo grupo gosta';
+  return null;
+}
+
+// ── Perfil em linguagem de jogador ────────────────────────────────────────
+
+const TABLE_PERSONA = { aggro: 'Agressivo', engine: 'Construtor de motor', reactive: 'Jogador reativo', politics: 'Político da mesa' };
+export function profileSentence(P) {
+  const parts = [];
+  const tk = topKey(Object.fromEntries(Object.entries(P.t).filter(([, v]) => v > 0)));
+  parts.push(tk ? TABLE_PERSONA[tk] : 'Jogador versátil');
+  const sk = Object.entries(P.s).filter(([, v]) => v > 0.15).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([k]) => lower(STRATEGY_LABEL[k]));
+  if (sk.length) parts.push(`gosta de vencer com ${listPT(sk)}`);
+  const no = Object.entries(P.s).filter(([, v]) => v < -0.2).sort((a, b) => a[1] - b[1]).slice(0, 1).map(([k]) => lower(STRATEGY_LABEL[k]));
+  if (no.length) parts.push(`foge de ${no[0]}`);
+  const want = (P.colors || []).filter((x) => x !== 'C').map((x) => COLORS[x].name.toLowerCase());
+  if (want.length) parts.push(`prefere ${listPT(want)}`);
+  else if (P.colors?.includes('C')) parts.push('prefere incolor');
+  return parts.join(', ');
+}
+
+// Cores para a barra de cores: as escolhidas, ou o palpite
 export function colorShare(P) {
-  const t = sum(P.colors) || 1;
-  return Object.fromEntries(Object.keys(COLORS).map((k) => [k, (P.colors[k] || 0) / t]));
+  const src = P.colors ? Object.fromEntries(P.colors.map((c) => [c, 1])) : colorHint(P);
+  const t = sum(Object.values(src)) || 1;
+  return Object.fromEntries(Object.keys(COLORS).map((k) => [k, (src[k] || 0) / t]));
 }
 
-// Link compartilhável: respostas codificadas
+// ── Atualizações (isso ou aquilo, 👍/👎, refino) ──────────────────────────
+
+const avgProfile = (list, cfg) => {
+  const o = { s: {}, m: {}, t: {} };
+  for (const c of list) for (const g of GROUPS) for (const [k, v] of Object.entries(c[cfg.profile]?.[g] || {})) o[g][k] = (o[g][k] || 0) + v / list.length;
+  return o;
+};
+
+// Escolheu A em vez de B: p += 0.3 × (A − B)
+export function preferOver(P, a, b, cfg = CONFIG, rate = 0.3) {
+  const A = a[cfg.profile] || {}, B = (b?.[cfg.profile] ? b[cfg.profile] : b) || {};
+  const out = { ...P };
+  for (const g of GROUPS) {
+    out[g] = { ...P[g] };
+    for (const k of new Set([...Object.keys(A[g] || {}), ...Object.keys(B[g] || {})])) {
+      const v = clamp((out[g][k] || 0) + rate * ((A[g]?.[k] || 0) - (B[g]?.[k] || 0)));
+      if (Math.abs(v) >= 0.01) out[g][k] = Math.round(v * 100) / 100; else delete out[g][k];
+    }
+  }
+  return out;
+}
+// "Nenhum dos dois": nas dimensões em que os dois são fortes, p −= 0.2 × média
+export function rejectBoth(P, a, b, cfg = CONFIG) {
+  const A = a[cfg.profile] || {}, B = b[cfg.profile] || {};
+  const out = { ...P };
+  for (const g of GROUPS) {
+    out[g] = { ...P[g] };
+    for (const k of Object.keys(A[g] || {})) if ((A[g][k] || 0) >= 0.5 && (B[g]?.[k] || 0) >= 0.5) out[g][k] = clamp((out[g][k] || 0) - 0.2 * (A[g][k] + B[g][k]) / 2);
+  }
+  return out;
+}
+// 👍 / 👎 num comandante do resultado: a mesma atualização, em relação à média dos outros
+export function thumb(P, c, others, up, cfg = CONFIG) {
+  const avg = avgProfile(others, cfg);
+  const next = up ? preferOver(P, c, avg, cfg) : preferOver(P, { [cfg.profile]: avg }, c[cfg.profile], cfg);
+  return up ? next : { ...next, exclude: [...(P.exclude || []), c.slug] };
+}
+
+export const REFINE = {
+  aggro: { label: 'Mais agressivo', apply: (P) => ({ ...P, t: { ...P.t, aggro: clamp((P.t.aggro || 0) + 0.4), engine: clamp((P.t.engine || 0) - 0.2) } }) },
+  simple: { label: 'Mais simples', apply: (P) => ({ ...P, complexity: Math.max(1, Math.min(P.complexity, 4) - 1) }) },
+  cheap: { label: 'Mais barato', apply: (P, ctx) => ({ ...P, budget: [0, Math.max(80, Math.round(((Number.isFinite(P.budget[1]) ? P.budget[1] : ctx.avgPrice) * 0.6) / 10) * 10)] }) },
+  colors: { label: 'Outras cores', apply: (P, ctx) => ({ ...P, colors: null, colorCount: P.colorCount, exclude: [...(P.exclude || []), ...ctx.picks.map((p) => p.c.slug)], avoidColors: [...new Set([...(P.avoidColors || []), ...ctx.picks.map((p) => ident(p.c))])] }) },
+};
+
+// Tipos de criatura com comandantes suficientes para virar filtro
+export function tribeChoices(index, min = 8) {
+  const counts = {};
+  for (const c of index) for (const [t, w] of Object.entries(c.tr || {})) if (w >= 0.5 && (c.decks ?? 0) >= CONFIG.minDecks) counts[t] = (counts[t] || 0) + 1;
+  return Object.entries(counts).filter(([t, n]) => n >= min && TRIBES[t]).sort((a, b) => b[1] - a[1]).map(([t, n]) => ({ id: t, label: TRIBES[t][1], n }));
+}
+
+// ── Links compartilháveis ─────────────────────────────────────────────────
+
 export const encodeAnswers = (a) => btoa(unescape(encodeURIComponent(JSON.stringify(a)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 export function decodeAnswers(s) {
   try { return JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/'))))); } catch { return null; }
 }
+// Infinity não passa pelo JSON
+export const packProfile = (P) => ({ ...P, budget: [P.budget[0], Number.isFinite(P.budget[1]) ? P.budget[1] : null] });
+export const unpackProfile = (P) => ({ ...emptyProfile(), ...P, budget: [P.budget?.[0] || 0, P.budget?.[1] ?? Infinity] });

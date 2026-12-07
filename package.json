@@ -10,23 +10,25 @@
     "data:describe": "node scripts/05-describe.mjs",
     "data:traits": "node scripts/06-traits.mjs",
     "data:abilities": "node scripts/07-abilities.mjs",
-    "data": "npm run data:curate && npm run data:fetch && npm run data:build && npm run data:arts && npm run data:describe && npm run data:traits && npm run data:abilities",
+    "data": "npm run data:curate && npm run data:fetch && npm run data:build && npm run data:arts && npm run data:describe && npm run data:traits && npm run data:abilities && npm run data:profile",
     "predev": "node scripts/copy-data.mjs",
     "dev": "vite",
     "prebuild": "node scripts/copy-data.mjs",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "data:profile": "node scripts/08-profile.mjs"
   },
   "engines": {
     "node": ">=22"
   },
   "dependencies": {
+    "lucide-react": "^1.88.0",
+    "motion": "^12.23.0",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "motion": "^12.23.0"
+    "react-dom": "^19.1.0"
   },
   "devDependencies": {
-    "vite": "^7.1.0",
-    "@vitejs/plugin-react": "^5.0.0"
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.1.0"
   }
 }

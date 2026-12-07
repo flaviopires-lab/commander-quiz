@@ -50,12 +50,27 @@ npm run data     # roda todas as etapas
 | `data:describe` | Escreve o resumo de cada comandante em português |
 | `data:traits` | Calcula os pontos fortes e fracos a partir das cartas da lista |
 | `data:abilities` | Aplica as explicações das habilidades, que ficam em `content/abilities/` |
+| `data:profile` | Calcula o perfil que o quiz novo usa: quanto de cada estratégia o comandante tem, os tipos de criatura e as 3 cartas típicas |
 
 Algumas coisas que dá para mexer:
 
 - **As explicações das habilidades** estão em `content/abilities/*.json`, no formato `"slug": ["o que faz", "como aproveitar"]`. Se encontrar alguma imprecisa, é só editar e rodar `npm run data:abilities`.
 - **O que conta como cada estilo de jogo** (por exemplo, "exército de fichas") fica em `scripts/taxonomy.mjs`, que traduz as tags do EDHREC para as perguntas do quiz.
 - **A curadoria** fica em `scripts/01-curate.mjs`: quantos comandantes entram por grupo de cor, quais tribos ganham vaga garantida e quais coleções ficam de fora (os pares de *partner* e a maioria dos universos expandidos, menos Final Fantasy e Avatar).
+
+## Como medir se o resultado melhorou
+
+Antes de mexer em pesos, rode a avaliação. Ela usa as personas de `scripts/eval/personas.json` (respostas e os comandantes que cada uma espera ver) e compara o motor antigo com o novo:
+
+```bash
+npm run data:profile                        # gera .cache/profile-base.json, que a avaliação usa
+node scripts/eval/run.mjs                   # tabela com acerto, diversidade, popularidade…
+node scripts/eval/run.mjs f3 --detalhe      # o top 5 de cada persona
+node scripts/eval/run.mjs f3 --sensibilidade  # quais afirmações mudam o resultado
+node scripts/eval/explain.mjs dimir-mill "Phenax, God of Deception"  # por que um comandante entrou ou saiu
+```
+
+O quiz antigo continua no ar para comparar: é só abrir o site com `?engine=v1` antes do `#`.
 
 ## Créditos
 

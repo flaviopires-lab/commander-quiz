@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Home from './pages/Home.jsx';
 import Quiz from './pages/Quiz.jsx';
+import QuizV1 from './pages/QuizV1.jsx';
 import Results from './pages/Results.jsx';
 import Commander from './pages/Commander.jsx';
 import History from './pages/History.jsx';
@@ -20,7 +21,8 @@ export default function App() {
   }, []);
   const [page, a, b] = route;
   let view;
-  if (page === 'quiz') view = <Quiz />;
+  // ?engine=v1 abre o quiz antigo, para comparar com o novo
+  if (page === 'quiz') view = new URLSearchParams(location.search).get('engine') === 'v1' ? <QuizV1 /> : <Quiz />;
   else if (page === 'resultado') view = <Results runId={a} />;
   else if (page === 'r') view = <Results code={a} />;
   else if (page === 'c') view = <Commander slug={a} runId={b} />;
