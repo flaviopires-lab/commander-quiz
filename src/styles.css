@@ -25,6 +25,7 @@
   --w-regular: 400;
   --w-medium: 500;
   --font: 'Google Sans Flex', 'Google Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'New Rocker', Georgia, serif;   /* marca e título da home */
   --r-card: 4.6%;
   --ease: cubic-bezier(.2, .8, .2, 1);
   color-scheme: dark;
@@ -53,7 +54,7 @@ p { margin: 0 0 1em; }
 /* Estrutura */
 .topbar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding: 14px max(5vw, 16px);
   background: rgba(10,10,10,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
-.brand { font-weight: var(--w-medium); font-size: var(--fs-md); letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+.brand { font-family: var(--font-display); font-weight: 400; font-size: var(--fs-xl); letter-spacing: 0.01em; color: var(--ink); text-decoration: none; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 2px; }
 .topbar nav a { color: var(--muted); text-decoration: none; padding: 7px 14px; border-radius: 999px; font-weight: var(--w-medium); font-size: var(--fs-md); transition: color .15s, background .15s; }
 .topbar nav a:hover { color: var(--ink); background: var(--surface-2); }
@@ -112,7 +113,7 @@ main { padding: 32px max(5vw, 16px) 72px; max-width: 1240px; margin: 0 auto; }
 
 /* Início */
 .home-hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 32px; align-items: center; min-height: 64vh; }
-.home-copy h1 { font-size: var(--fs-3xl); line-height: .95; letter-spacing: -0.045em; margin-bottom: 22px; font-weight: var(--w-medium); }
+.home-copy h1 { font-family: var(--font-display); font-size: var(--fs-3xl); line-height: 1.02; letter-spacing: 0; margin-bottom: 22px; font-weight: 400; }
 .lede { font-size: var(--fs-lg); max-width: 36ch; color: var(--ink-2); }
 .home-hand { position: relative; height: 460px; display: grid; place-items: center; }
 .hand-card { position: absolute; width: min(230px, 40vw); border-radius: var(--r-card); box-shadow: 0 24px 60px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.06); transform-origin: 50% 120%; }
