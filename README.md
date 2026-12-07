@@ -1,10 +1,27 @@
 # Commanderly
 
-Quiz que recomenda 5 comandantes de Magic: The Gathering (formato Commander) para quem está começando.
+**Qual comandante de Magic combina com você?** Fiz o Commanderly para responder essa pergunta.
 
-## Rodar o site
+👉 **[commanderquiz.netlify.app](https://commanderquiz.netlify.app)**
 
-Precisa de Node 22 ou mais novo.
+Commander é o formato de Magic mais jogado entre amigos, mas a primeira escolha assusta: são milhares de comandantes, e a maioria dos guias parte do princípio de que você já sabe o que quer. Eu queria algo que perguntasse do jeito que a gente conversa numa mesa: você gosta de atacar cedo ou de controlar o jogo? Prefere um exército de criaturas ou um combo esperto? Quanto quer gastar?
+
+Você responde umas dez perguntas e o site sugere cinco comandantes. Cada sugestão vem com o motivo de ter combinado com você e a versão mais barata do deck, já com a curva de mana e as cartas que valem a pena comprar depois.
+
+## O que tem no site
+
+- **O quiz**, com cerca de 1.500 comandantes no banco, das 5 cores e de todas as combinações entre elas.
+- **Uma página para cada comandante**, com:
+  - uma explicação em português do que a habilidade faz e de como montar o deck em volta dela, no lugar do texto da carta em inglês;
+  - pontos fortes e fracos do deck (se compra muitas cartas, se sofre com limpezas de mesa, se depende demais do comandante…);
+  - a lista barata completa, com preços em reais pela cotação do dia;
+  - as versões alternativas da carta (sem borda, showcase, arte estendida), cada uma com seu preço.
+- **Busca de cartas** e um **histórico** das suas rodadas, que fica guardado só no seu navegador.
+- **Link para compartilhar o resultado** com os amigos.
+
+## Rodando na sua máquina
+
+Você precisa do Node 22 ou mais novo.
 
 ```bash
 npm install
@@ -12,52 +29,42 @@ npm run dev      # abre em http://localhost:5173
 npm run build    # gera a versão final em dist/
 ```
 
-Pra publicar na Vercel ou na Netlify, importe o repositório: o comando de build é `npm run build` e a pasta de saída é `dist`. O site usa endereços com `#` (como `#/quiz`), então não precisa de nenhuma configuração extra de rotas.
+O site é estático (Vite + React). Os dados dos comandantes já vêm prontos na pasta `data/`, então dá para rodar sem baixar nada. Só três coisas são buscadas ao vivo no navegador: imagens e preços das cartas no Scryfall e a cotação do dólar na AwesomeAPI.
 
-O que roda ao vivo no navegador: busca de cartas, imagens e preços (Scryfall) e cotação do dólar (AwesomeAPI). O histórico de rodadas fica guardado no próprio navegador de cada pessoa.
+Uso endereços com `#` (como `#/quiz`), então dá para publicar em qualquer hospedagem de arquivos sem configurar rotas. Aqui ele roda no Netlify: o `netlify.toml` já diz como fazer o build, e cada push na `main` atualiza o site.
 
-## Dados
+## Como os dados são feitos
 
-Os dados já gerados ficam em `data/`, então o site funciona sem rodar nada.
-
-| Arquivo | Conteúdo |
-|---|---|
-| `data/curation.json` | Os comandantes escolhidos, por grupo de cor |
-| `data/commanders.json` | Índice leve usado pelo quiz: cores, universo, perfil de estratégias/motor/mesa/tribos, complexidade (1–3), preço da versão barata |
-| `data/commanders/<slug>.json` | Detalhe de cada comandante: lista barata completa, curva de mana, tipos de carta, melhorias, combos |
-
-### Regerar os dados
-
-Precisa de Node 22 ou mais novo. Leva cerca de 1 hora na primeira vez (são uns 1.500 comandantes), porque as consultas vão devagar pra respeitar os sites. Depois disso, tudo fica guardado em `.cache/` e as próximas rodadas são rápidas.
+Tudo sai de um pipeline em Node, na pasta `scripts/`. A primeira rodada leva cerca de uma hora, porque as consultas vão devagar para não sobrecarregar os sites de origem. Depois fica tudo em cache na pasta `.cache/` e as próximas rodadas são rápidas.
 
 ```bash
-npm run data
+npm run data     # roda todas as etapas
 ```
 
-Ou passo a passo:
+| Etapa | O que faz |
+|---|---|
+| `data:curate` | Escolhe os comandantes, equilibrando cores e popularidade no EDHREC |
+| `data:fetch` | Baixa o perfil de cada um no EDHREC, a lista média barata e os combos do Commander Spellbook |
+| `data:build` | Monta os arquivos de `data/` e o perfil que o quiz usa para comparar |
+| `data:arts` | Encontra as versões alternativas de cada carta |
+| `data:describe` | Escreve o resumo de cada comandante em português |
+| `data:traits` | Calcula os pontos fortes e fracos a partir das cartas da lista |
+| `data:abilities` | Aplica as explicações das habilidades, que ficam em `content/abilities/` |
 
-1. `npm run data:curate`: escolhe os comandantes (Scryfall + popularidade no EDHREC).
-2. `npm run data:fetch`: baixa a página de cada comandante no EDHREC, a lista média barata e os combos do Commander Spellbook.
-3. `npm run data:build`: gera os arquivos de `data/`.
-4. `npm run data:arts`: acha as versões sem borda, full art, showcase e de arte estendida de cada comandante.
-5. `npm run data:describe`: escreve o resumo e o plano de jogo em português de cada comandante.
+Algumas coisas que dá para mexer:
 
-### Regras da curadoria (em `scripts/01-curate.mjs`)
+- **As explicações das habilidades** estão em `content/abilities/*.json`, no formato `"slug": ["o que faz", "como aproveitar"]`. Se encontrar alguma imprecisa, é só editar e rodar `npm run data:abilities`.
+- **O que conta como cada estilo de jogo** (por exemplo, "exército de fichas") fica em `scripts/taxonomy.mjs`, que traduz as tags do EDHREC para as perguntas do quiz.
+- **A curadoria** fica em `scripts/01-curate.mjs`: quantos comandantes entram por grupo de cor, quais tribos ganham vaga garantida e quais coleções ficam de fora (os pares de *partner* e a maioria dos universos expandidos, menos Final Fantasy e Avatar).
 
-- 80 comandantes por grupo mono, 70 por grupo de 2 cores, 60 por grupo de 3 cores (ou todos os que existirem), 40 de 4–5 cores e 40 incolores (`PER_MONO`, `PER_TWO` etc.).
-- Tipos de criatura com poucas opções (`TRIBE_FILL`) ganham uma cota de até 8 comandantes, vindos da tag da tribo no EDHREC ou de comandantes que citam o tipo no texto.
-- Dos universos expandidos, só entram Final Fantasy e Avatar, com até 8 de cada 30 vagas de cada grupo (`UB_SHARE`).
-- Os outros universos expandidos e o Secret Lair ficam de fora (`BLOCKED_SETS`).
-- Pares de "partner" ficam de fora.
+## Créditos
 
-### Ajustar o perfil dos comandantes
+Nada disso existiria sem estes projetos, que eu recomendo muito:
 
-`scripts/taxonomy.mjs` traduz as tags do EDHREC para as dimensões do quiz. Pra mudar o que conta como "Exército de fichas", por exemplo, edite as tags dessa entrada e rode `npm run data:build`.
-
-## Fontes e créditos
-
-- [Scryfall](https://scryfall.com): cartas, imagens, preços (USD)
+- [Scryfall](https://scryfall.com): cartas, imagens e preços
 - [EDHREC](https://edhrec.com): popularidade, temas, listas médias e sinergia
 - [Commander Spellbook](https://commanderspellbook.com): combos
 
-Magic: The Gathering é marca da Wizards of the Coast. Este é um projeto de fã, sem fins lucrativos, conforme a Fan Content Policy da Wizards.
+Magic: The Gathering é marca da Wizards of the Coast. O Commanderly é um projeto de fã, sem fins lucrativos, feito dentro da [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy) da Wizards. Não é produzido nem endossado pela Wizards of the Coast.
+
+Achou um erro ou tem uma ideia? Abra uma *issue*, vou adorar saber.
