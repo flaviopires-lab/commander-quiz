@@ -31,7 +31,7 @@ export default function App() {
   return (
     <>
       <header className="topbar">
-        <a className="brand" href="#/">Qual comandante é você?</a>
+        <a className="brand" href="#/">Commanderly</a>
         <nav>
           <a href="#/quiz" aria-current={page === 'quiz' ? 'page' : undefined}>Fazer o teste</a>
           <a href="#/historico" aria-current={['historico', 'comparar'].includes(page) ? 'page' : undefined}>Minhas rodadas</a>

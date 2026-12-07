@@ -1,4 +1,4 @@
-# Quiz de Comandantes
+# Commanderly
 
 Quiz que recomenda 5 comandantes de Magic: The Gathering (formato Commander) para quem está começando.
 
