@@ -2,7 +2,7 @@
 
 **Qual comandante de Magic combina com você?** Fiz o Commanderly para responder essa pergunta.
 
-👉 **[commanderquiz.netlify.app](https://commanderquiz.netlify.app)**
+👉 **[commanderly.netlify.app](https://commanderly.netlify.app)**
 
 Commander é o formato de Magic mais jogado entre amigos, mas a primeira escolha assusta: são milhares de comandantes, e a maioria dos guias parte do princípio de que você já sabe o que quer. Eu queria algo que perguntasse do jeito que a gente conversa numa mesa: você gosta de atacar cedo ou de controlar o jogo? Prefere um exército de criaturas ou um combo esperto? Quanto quer gastar?
 
