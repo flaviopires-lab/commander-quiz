@@ -4,6 +4,14 @@ import { loadIndex } from '../lib/data.js';
 import { loadRuns } from '../lib/runs.js';
 import { commanderCard } from '../components/ui.jsx';
 import { L } from '../lib/i18n.js';
+import { Crown, Layers, Users } from 'lucide-react';
+
+// Ícone de cada bloco do resumo
+const PRIMER_ICONS = [Crown, Layers, Users];
+function PrimerIcon({ i }) {
+  const Icon = PRIMER_ICONS[i];
+  return <span className="primer-icon" aria-hidden="true"><Icon size={22} strokeWidth={1.8} /></span>;
+}
 
 export default function Home() {
   const [hand, setHand] = useState([]);
@@ -41,9 +49,9 @@ export default function Home() {
       <section className="primer" aria-labelledby="primer-title">
         <h2 id="primer-title">{L('Commander em trinta segundos', 'Commander in thirty seconds')}</h2>
         <dl>
-          <div><dt>{L('Um líder lendário', 'A legendary leader')}</dt><dd>{L('Seu deck gira em torno de uma criatura lendária, o comandante. Ele fica fora do baralho e pode ser conjurado de novo sempre que morrer.', 'Your deck is built around a legendary creature, the commander. It starts outside the deck and can be cast again every time it dies.')}</dd></div>
-          <div><dt>{L('100 cartas, nenhuma repetida', '100 cards, no duplicates')}</dt><dd>{L('Fora os terrenos básicos, cada carta aparece uma vez só. As cores do comandante definem as cartas que você pode usar.', "Apart from basic lands, every card appears only once. Your commander's colors decide which cards you can play.")}</dd></div>
-          <div><dt>{L('Quatro pessoas, 40 de vida', 'Four players, 40 life')}</dt><dd>{L('Todo mundo joga contra todo mundo. Partidas longas, cheias de alianças e reviravoltas.', 'Everyone plays against everyone. Long games full of alliances and comebacks.')}</dd></div>
+          <div><PrimerIcon i={0} /><dt>{L('Um líder lendário', 'A legendary leader')}</dt><dd>{L('Seu deck gira em torno de uma criatura lendária, o comandante. Ele fica fora do baralho e pode ser conjurado de novo sempre que morrer.', 'Your deck is built around a legendary creature, the commander. It starts outside the deck and can be cast again every time it dies.')}</dd></div>
+          <div><PrimerIcon i={1} /><dt>{L('100 cartas, nenhuma repetida', '100 cards, no duplicates')}</dt><dd>{L('Fora os terrenos básicos, cada carta aparece uma vez só. As cores do comandante definem as cartas que você pode usar.', "Apart from basic lands, every card appears only once. Your commander's colors decide which cards you can play.")}</dd></div>
+          <div><PrimerIcon i={2} /><dt>{L('Quatro pessoas, 40 de vida', 'Four players, 40 life')}</dt><dd>{L('Todo mundo joga contra todo mundo. Partidas longas, cheias de alianças e reviravoltas.', 'Everyone plays against everyone. Long games full of alliances and comebacks.')}</dd></div>
         </dl>
       </section>
     </div>
