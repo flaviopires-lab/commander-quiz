@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
-import { loadDetail, loadRate, livePrices, brl, cardImg, ligaMagic, storeName } from '../lib/data.js';
+import { loadIndex, loadDetail, loadRate, livePrices, brl, cardImg, ligaMagic, storeName } from '../lib/data.js';
 import { getRun } from '../lib/runs.js';
+import { reasons as reasonsFor, unpackProfile, priceOf } from '../lib/engine.js';
 import { L, EN } from '../lib/i18n.js';
 import { ManaCost, Identity, UniverseBadge, Loading, Difficulty, CardImg, useImgLoaded, FavButton } from '../components/ui.jsx';
 
@@ -21,7 +22,10 @@ export default function Commander({ slug, runId }) {
   const [openList, setOpenList] = useState(false);
   const reduce = useReducedMotion();
   const run = runId ? getRun(runId) : null;
-  const reasons = run?.top.find((t) => t.slug === slug)?.reasons;
+  // rodadas novas: recalcula os motivos no idioma atual (os salvos ficam no idioma da rodada)
+  const [entry, setEntry] = useState(null);
+  useEffect(() => { if (run?.v === 2) loadIndex().then((i) => setEntry(i.find((c) => c.slug === slug) || null)); }, [slug, run?.v]);
+  const reasons = run?.v === 2 && entry ? reasonsFor(entry, unpackProfile(run.P), priceOf(entry, rate.value)) : run?.top.find((t) => t.slug === slug)?.reasons;
 
   useEffect(() => {
     setD(undefined); setPrices(null); setPrinting(0); setFace(0);
