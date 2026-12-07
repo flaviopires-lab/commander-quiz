@@ -845,6 +845,41 @@
   "ability": {
    "does": "No combate, uma ficha ganha +1/+1 e não pode ser bloqueada. Pode voltar do cemitério como ficha.",
    "use": "Use fichas com efeitos ao causar dano."
+  },
+  "en": {
+   "summary": "Temmet leads a white and blue (Azorius) Zombie deck that wins with an army of creatures, piling up artifacts and enchantments. It can also turn its commander into an unstoppable champion.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 12 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 16
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "13 cards create creature tokens, so the board fills up fast.",
+     "n": 13
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

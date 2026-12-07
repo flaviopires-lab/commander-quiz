@@ -915,6 +915,42 @@
   "ability": {
    "does": "Voa. Toda mágica conjurada de fora da mão (cemitério, exílio, topo) compra uma carta.",
    "use": "Use cartas com retrospectiva, preparo e exílio."
+  },
+  "en": {
+   "summary": "Vega leads a white and blue (Azorius) deck that controls the table and leaves everyone else stuck, drawing lots of cards. It can also cast a storm of spells.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "15 cards bring back what was already used or destroyed.",
+     "n": 15
+    },
+    {
+     "id": "counter",
+     "title": "Counters spells",
+     "text": "4 cards stop opponents' spells from working.",
+     "n": 4
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 13 more cards in the list. Your hand rarely runs dry.",
+     "n": 17
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

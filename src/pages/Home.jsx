@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from 'motion/react';
 import { loadIndex } from '../lib/data.js';
 import { loadRuns } from '../lib/runs.js';
 import { commanderCard } from '../components/ui.jsx';
+import { L } from '../lib/i18n.js';
 
 export default function Home() {
   const [hand, setHand] = useState([]);
@@ -20,11 +21,11 @@ export default function Home() {
     <div className="home">
       <section className="home-hero">
         <div className="home-copy">
-          <h1>Qual comandante é você?</h1>
-          <p className="lede">Responda umas dez perguntas sobre seu estilo de jogo e jeitos de vencer. No fim, você recebe cinco comandantes de Magic com o deck mais barato, a curva de mana e as cartas pra melhorar depois.</p>
+          <h1>{L('Qual comandante é você?', 'Which commander are you?')}</h1>
+          <p className="lede">{L('Responda umas dez perguntas sobre seu estilo de jogo e jeitos de vencer. No fim, você recebe cinco comandantes de Magic com o deck mais barato, a curva de mana e as cartas pra melhorar depois.', 'Answer a few questions about how you like to play and win. At the end you get five Magic commanders, each with a budget deck, its mana curve and the cards to upgrade later.')}</p>
           <div className="actions">
-            <a className="btn btn-primary" href="#/quiz">Começar o teste</a>
-            {last && <a className="btn" href={`#/resultado/${last.id}`}>Ver minha última rodada</a>}
+            <a className="btn btn-primary" href="#/quiz">{L('Começar o teste', 'Start the quiz')}</a>
+            {last && <a className="btn" href={`#/resultado/${last.id}`}>{L('Ver minha última rodada', 'See my last run')}</a>}
           </div>
         </div>
         <div className="home-hand" aria-hidden="true">
@@ -38,11 +39,11 @@ export default function Home() {
       </section>
 
       <section className="primer" aria-labelledby="primer-title">
-        <h2 id="primer-title">Commander em trinta segundos</h2>
+        <h2 id="primer-title">{L('Commander em trinta segundos', 'Commander in thirty seconds')}</h2>
         <dl>
-          <div><dt>Um líder lendário</dt><dd>Seu deck gira em torno de uma criatura lendária, o comandante. Ele fica fora do baralho e pode ser conjurado de novo sempre que morrer.</dd></div>
-          <div><dt>100 cartas, nenhuma repetida</dt><dd>Fora os terrenos básicos, cada carta aparece uma vez só. As cores do comandante definem as cartas que você pode usar.</dd></div>
-          <div><dt>Quatro pessoas, 40 de vida</dt><dd>Todo mundo joga contra todo mundo. Partidas longas, cheias de alianças e reviravoltas.</dd></div>
+          <div><dt>{L('Um líder lendário', 'A legendary leader')}</dt><dd>{L('Seu deck gira em torno de uma criatura lendária, o comandante. Ele fica fora do baralho e pode ser conjurado de novo sempre que morrer.', 'Your deck is built around a legendary creature, the commander. It starts outside the deck and can be cast again every time it dies.')}</dd></div>
+          <div><dt>{L('100 cartas, nenhuma repetida', '100 cards, no duplicates')}</dt><dd>{L('Fora os terrenos básicos, cada carta aparece uma vez só. As cores do comandante definem as cartas que você pode usar.', "Apart from basic lands, every card appears only once. Your commander's colors decide which cards you can play.")}</dd></div>
+          <div><dt>{L('Quatro pessoas, 40 de vida', 'Four players, 40 life')}</dt><dd>{L('Todo mundo joga contra todo mundo. Partidas longas, cheias de alianças e reviravoltas.', 'Everyone plays against everyone. Long games full of alliances and comebacks.')}</dd></div>
         </dl>
       </section>
     </div>

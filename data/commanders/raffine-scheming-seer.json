@@ -1022,6 +1022,42 @@
   "ability": {
    "does": "Quando você ataca, uma criatura atacante compra e descarta cartas igual ao número de atacantes, e ganha um marcador +1/+1 por carta não terreno descartada.",
    "use": "Ataque com várias criaturas pequenas. Você escolhe as melhores cartas, e a criatura escolhida cresce."
+  },
+  "en": {
+   "summary": "Raffine leads a white, blue and black (Esper) deck that brings powerful creatures back from the graveyard, growing its creatures every turn. It can also control the table.",
+   "strengths": [
+    {
+     "id": "counter",
+     "title": "Counters spells",
+     "text": "6 cards stop opponents' spells from working.",
+     "n": 6
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "7 cards bring back what was already used or destroyed.",
+     "n": 7
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 16 more cards in the list. Your hand rarely runs dry.",
+     "n": 20
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

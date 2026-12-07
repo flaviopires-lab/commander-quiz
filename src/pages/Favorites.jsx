@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { loadIndex, loadRate, brl } from '../lib/data.js';
 import { useFavs } from '../lib/favorites.js';
+import { L } from '../lib/i18n.js';
 import { commanderArt, Identity, Difficulty, Loading, FavButton } from '../components/ui.jsx';
 
 export default function Favorites() {
@@ -15,16 +16,16 @@ export default function Favorites() {
   const list = favs.map((f) => index.get(f.slug)).filter(Boolean);
   if (!list.length) return (
     <div className="empty">
-      <h1>Nenhum favorito ainda</h1>
-      <p>Toque em Favoritar no resultado do teste ou na página de um comandante para guardar ele aqui. Os favoritos ficam salvos só neste navegador.</p>
-      <a className="btn btn-primary" href="#/quiz">Fazer o teste</a>
+      <h1>{L('Nenhum favorito ainda', 'No favorites yet')}</h1>
+      <p>{L('Toque em Favoritar no resultado do teste ou na página de um comandante para guardar ele aqui. Os favoritos ficam salvos só neste navegador.', 'Tap Favorite on your quiz result or on a commander page to keep it here. Favorites are saved only in this browser.')}</p>
+      <a className="btn btn-primary" href="#/quiz">{L('Fazer o teste', 'Take the quiz')}</a>
     </div>
   );
   return (
     <div className="favs">
       <div className="favs-head">
-        <h1>Favoritos</h1>
-        <p className="muted">{list.length} {list.length === 1 ? 'comandante guardado' : 'comandantes guardados'} neste navegador.</p>
+        <h1>{L('Favoritos', 'Favorites')}</h1>
+        <p className="muted">{list.length} {list.length === 1 ? L('comandante guardado neste navegador.', 'commander saved in this browser.') : L('comandantes guardados neste navegador.', 'commanders saved in this browser.')}</p>
       </div>
       <ul className="fav-grid">
         {list.map((c) => (
@@ -36,7 +37,7 @@ export default function Favorites() {
                 <span className="fav-summary">{c.summary}</span>
                 <span className="fav-meta">
                   <Difficulty level={c.complexity} />
-                  {c.budgetUSD ? <span className="muted">Versão barata {brl(c.budgetUSD, rate)}</span> : null}
+                  {c.budgetUSD ? <span className="muted">{L('Versão barata', 'Budget deck')} {brl(c.budgetUSD, rate)}</span> : null}
                 </span>
               </span>
             </a>

@@ -934,6 +934,48 @@
   "ability": {
    "does": "Toda vez que você prevê ou vigia, compra uma carta.",
    "use": "Use cartas que preveem e vigiam. Cada uma compra carta."
+  },
+  "en": {
+   "summary": "Matoya leads a mono-blue deck that casts a storm of spells, drawing lots of cards. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "counter",
+     "title": "Counters spells",
+     "text": "5 cards stop opponents' spells from working.",
+     "n": 5
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 20 more cards in the list. Your hand rarely runs dry.",
+     "n": 24
+    },
+    {
+     "id": "extraTurn",
+     "title": "Extra turns",
+     "text": "One card give you extra turns.",
+     "n": 1
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 3
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

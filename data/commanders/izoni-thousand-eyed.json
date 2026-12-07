@@ -898,6 +898,47 @@
   "ability": {
    "does": "Ao entrar, cria insetos por criatura no cemitério. Sacrificando, ganha vida e compra.",
    "use": "Encha o cemitério de criaturas."
+  },
+  "en": {
+   "summary": "Izoni leads a black and green (Golgari) deck that sacrifices its own creatures to drain everyone else, growing its creatures every turn. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "12 cards bring back what was already used or destroyed.",
+     "n": 12
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "4 cards clear the battlefield when someone pulls ahead.",
+     "n": 4
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "9 cards destroy, exile or get rid of what opponents play.",
+     "n": 9
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "12 cards give extra mana, so you play big things before everyone else.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

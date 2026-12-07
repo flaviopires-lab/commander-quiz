@@ -891,6 +891,48 @@
   "ability": {
    "does": "Lumra é do tamanho do número de terrenos que você tem. Ao entrar, coloca 4 cartas do topo no cemitério e traz de volta todos os terrenos do cemitério.",
    "use": "Use cartas que mandam terrenos para o cemitério antes. Lumra traz todos de volta de uma vez e vira uma criatura enorme."
+  },
+  "en": {
+   "summary": "Lumra leads a mono-green deck that assembles a card combination that wins on the spot, playing lands that trigger effects. It can also overrun the table with huge monsters.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 4 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 8
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "18 cards give extra mana, so you play big things before everyone else.",
+     "n": 18
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 5
+    },
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 2
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

@@ -878,6 +878,41 @@
   "ability": {
    "does": "Pagando 1, virando Gisa e sacrificando outra criatura, você cria zumbis 2/2 igual ao poder dela.",
    "use": "Sacrifique criaturas grandes ou fichas fortalecidas. Uma criatura vira um exército de zumbis."
+  },
+  "en": {
+   "summary": "Ghoulcaller Gisa leads a mono-black Zombie deck that wins with an army of creatures, growing its creatures every turn. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "7 cards bring back what was already used or destroyed.",
+     "n": 7
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "The commander itself does this, and so do 10 more cards in the list. The board fills up fast.",
+     "n": 14
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 3
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

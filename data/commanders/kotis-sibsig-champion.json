@@ -937,6 +937,36 @@
   "ability": {
    "does": "Uma vez por turno, conjura uma criatura do cemitério exilando três cartas. Criaturas vindas do cemitério dão marcadores a Kotis.",
    "use": "Encha o cemitério e reanime todo turno."
+  },
+  "en": {
+   "summary": "Kotis leads a blue, black and green (Sultai) deck that brings powerful creatures back from the graveyard, growing its creatures every turn. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 10 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 14
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "17 cards give extra mana, so you play big things before everyone else.",
+     "n": 17
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 6
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

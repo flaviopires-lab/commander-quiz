@@ -1048,6 +1048,41 @@
   "ability": {
    "does": "Ao entrar, você descarta quantas cartas quiser e compra o mesmo número mais uma. Quando criaturas suas entram vindas do cemitério, todas as suas criaturas ganham um marcador +1/+1.",
    "use": "Descarte criaturas grandes ao trocar a mão e depois traga-as de volta. Cada volta do cemitério deixa o time inteiro maior."
+  },
+  "en": {
+   "summary": "Celes leads a white, black and red (Mardu) deck that brings powerful creatures back from the graveyard, growing its creatures every turn. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "12 cards bring back what was already used or destroyed.",
+     "n": 12
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "10 cards destroy, exile or get rid of what opponents play.",
+     "n": 10
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 12 more cards in the list. Your hand rarely runs dry.",
+     "n": 16
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

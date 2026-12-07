@@ -1067,6 +1067,42 @@
   "ability": {
    "does": "Pagando 3, você busca qualquer fractius no deck. Pagando 3, você rouba um fractius de qualquer jogador.",
    "use": "Monte o deck só com fractius (criaturas que compartilham habilidades). Você sempre acha a peça que falta para o combo ou a defesa."
+  },
+  "en": {
+   "summary": "Sliver Overlord leads a five-color deck that assembles a card combination that wins on the spot. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "tutor",
+     "title": "Finds the right card",
+     "text": "The commander itself does this, and so does 1 more card in the list. You find the right card at the right time.",
+     "n": 5
+    },
+    {
+     "id": "theft",
+     "title": "Uses opponents' cards",
+     "text": "The commander itself does this. Your opponents become a source of resources.",
+     "n": 4
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 2
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "mana",
+     "title": "Shakier mana",
+     "text": "With so many colors, you sometimes miss the right color at the right time."
+    }
+   ]
   }
  }
 }

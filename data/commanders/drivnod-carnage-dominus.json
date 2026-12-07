@@ -924,6 +924,36 @@
   "ability": {
    "does": "Habilidades que disparam quando criaturas morrem disparam duas vezes. Pode ganhar marcador indestrutível.",
    "use": "Use cartas que reagem a mortes. Tudo vale em dobro."
+  },
+  "en": {
+   "summary": "Drivnod leads a mono-black deck that sacrifices its own creatures to drain everyone else, gaining life every turn. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "lifegain",
+     "title": "Gains lots of life",
+     "text": "10 cards gain you life, which buys time against aggressive decks.",
+     "n": 10
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "12 cards create creature tokens, so the board fills up fast.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    }
+   ]
   }
  }
 }

@@ -879,6 +879,52 @@
   "ability": {
    "does": "Pagando 3 e virando, cria uma cópia temporária de uma criatura do seu cemitério com ímpeto.",
    "use": "Use criaturas com efeitos ao entrar. Repita os efeitos todo turno."
+  },
+  "en": {
+   "summary": "Feldon of the Third Path leads a mono-red deck that brings powerful creatures back from the graveyard, piling up artifacts and enchantments. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "The commander itself does this, and so do 8 more cards in the list. The board fills up fast.",
+     "n": 12
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "17 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 17
+    },
+    {
+     "id": "extraCombat",
+     "title": "Extra combats",
+     "text": "One card give you extra combat phases in the same turn.",
+     "n": 1
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    },
+    {
+     "id": "noFlyers",
+     "title": "Struggles against flyers",
+     "text": "Green and red have few ways to block creatures with flying."
+    }
+   ]
   }
  }
 }

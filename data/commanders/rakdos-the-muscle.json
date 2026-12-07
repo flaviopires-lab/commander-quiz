@@ -929,6 +929,35 @@
   "ability": {
    "does": "Toda vez que você sacrifica outra criatura, exila cartas do topo do deck de um jogador igual ao custo dela e pode jogá-las. Sacrificando, Rakdos fica indestrutível.",
    "use": "Sacrifique criaturas caras e use as cartas dos oponentes."
+  },
+  "en": {
+   "summary": "Rakdos leads a black and red (Rakdos) deck that sacrifices its own creatures to drain everyone else, piling up artifacts and enchantments. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "theft",
+     "title": "Uses opponents' cards",
+     "text": "5 cards steal or copy what others play.",
+     "n": 5
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "12 cards give extra mana, so you play big things before everyone else.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "combo",
+     "title": "Fragile plan if the combo gets answered",
+     "text": "If the pieces are removed or countered, winning takes much longer."
+    }
+   ]
   }
  }
 }

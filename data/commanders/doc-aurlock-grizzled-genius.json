@@ -878,6 +878,47 @@
   "ability": {
    "does": "Mágicas do cemitério ou do exílio custam 2 a menos. Tramar cartas também fica mais barato.",
    "use": "Use cartas com retrospectiva e tramar. Tudo fica barato."
+  },
+  "en": {
+   "summary": "Doc Aurlock leads a blue and green (Simic) deck that brings powerful creatures back from the graveyard, growing its creatures every turn. It can also cast a storm of spells.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "8 cards bring back what was already used or destroyed.",
+     "n": 8
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "11 cards give extra mana, so you play big things before everyone else.",
+     "n": 11
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "15 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

@@ -7,10 +7,11 @@ import { loadIndex, loadRate, store, cardImg } from '../lib/data.js';
 import { saveRun } from '../lib/runs.js';
 import { commanderArt, Loading, CardImg, Identity } from '../components/ui.jsx';
 import { DimIcon, dimStyle } from '../components/dims.jsx';
+import { L } from '../lib/i18n.js';
 import { go } from '../App.jsx';
 
-const BLOCKS = ['Básico', 'Escalas', 'O que é divertido', 'Afinando', 'Isso ou aquilo', 'Revisão'];
-const ANSWERS = [[-1, 'Não curto'], [0, 'Tanto faz'], [1, 'Curto']];
+const BLOCKS = L(['Básico', 'Escalas', 'O que é divertido', 'Afinando', 'Isso ou aquilo', 'Revisão'], ['Basics', 'Scales', "What's fun", 'Fine-tuning', 'This or that', 'Review']);
+const ANSWERS = [[-1, L('Não curto', 'Dislike')], [0, L('Tanto faz', 'Neutral')], [1, L('Curto', 'Like')]];
 
 // Metade das pessoas vê o palpite já marcado na última rodada do "isso ou aquilo", metade não (teste A/B)
 function abGroup() {
@@ -154,7 +155,7 @@ export default function Quiz() {
   };
   const nextBar = ['ncores', 'scale', 'stmt'].includes(cur.type) && (
     <div className={`actions ${cur.type === 'stmt' ? 'center' : ''}`}>
-      <button className="btn btn-primary" disabled={!answered} onClick={next}>Continuar</button>
+      <button className="btn btn-primary" disabled={!answered} onClick={next}>{L('Continuar', 'Continue')}</button>
     </div>
   );
 
@@ -174,9 +175,9 @@ export default function Quiz() {
   return (
     <div className="quiz">
       <div className="quiz-progress">
-        <button className="btn-ghost" onClick={back} disabled={step === 0} aria-label="Voltar para a pergunta anterior">Voltar</button>
-        <span className="counter">{BLOCKS[cur.block]}{blockSteps.length > 1 ? ` · ${posInBlock + 1} de ${blockSteps.length}` : ''}</span>
-        <div className="blocks" aria-label={`Bloco ${cur.block + 1} de ${BLOCKS.length}`}>
+        <button className="btn-ghost" onClick={back} disabled={step === 0} aria-label={L('Voltar para a pergunta anterior', 'Back to the previous question')}>{L('Voltar', 'Back')}</button>
+        <span className="counter">{BLOCKS[cur.block]}{blockSteps.length > 1 ? ` · ${posInBlock + 1} ${L('de', 'of')} ${blockSteps.length}` : ''}</span>
+        <div className="blocks" aria-label={L(`Bloco ${cur.block + 1} de ${BLOCKS.length}`, `Section ${cur.block + 1} of ${BLOCKS.length}`)}>
           {BLOCKS.map((b, i) => (
             <span key={b} className={`block-seg ${i < cur.block ? 'is-done' : i === cur.block ? 'is-on' : ''}`} title={b}>
               <span style={{ width: i < cur.block ? '100%' : i === cur.block ? `${((posInBlock + 1) / blockSteps.length) * 100}%` : 0 }} />
@@ -204,8 +205,8 @@ function StepColors({ ans, onChange, onNext }) {
   const toggle = (id) => onChange(list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
   return (
     <>
-      <h1>Quais cores você quer no deck?</h1>
-      <p className="hint">Escolha quantas quiser. Cada cor de Magic é boa em coisas diferentes.</p>
+      <h1>{L('Quais cores você quer no deck?', 'Which colors do you want in your deck?')}</h1>
+      <p className="hint">{L('Escolha quantas quiser. Cada cor de Magic é boa em coisas diferentes.', 'Pick as many as you like. Each Magic color is good at different things.')}</p>
       <div className="options" role="group" aria-label="Cores">
         {COLOR_OPTIONS.map((o) => {
           const sel = list.includes(o.id);
@@ -218,13 +219,13 @@ function StepColors({ ans, onChange, onNext }) {
           );
         })}
         <button type="button" className={`option ${dunno ? 'is-selected' : ''}`} role="checkbox" aria-checked={dunno} onClick={() => onChange(dunno ? [] : 'nao-sei')}>
-          <span className="option-label">Não sei, me sugira</span>
-          <span className="option-sub">As cores saem do seu jeito de jogar</span>
+          <span className="option-label">{L('Não sei, me sugira', "I don't know, suggest some")}</span>
+          <span className="option-sub">{L('As cores saem do seu jeito de jogar', 'Colors will come from how you like to play')}</span>
         </button>
       </div>
       <div className="actions">
-        <button className="btn btn-primary" disabled={!list.length && !dunno} onClick={onNext}>Continuar</button>
-        <span className="muted">{dunno ? 'Vamos sugerir as cores' : `${list.length} ${list.length === 1 ? 'cor escolhida' : 'cores escolhidas'}`}</span>
+        <button className="btn btn-primary" disabled={!list.length && !dunno} onClick={onNext}>{L('Continuar', 'Continue')}</button>
+        <span className="muted">{dunno ? L('Vamos sugerir as cores', "We'll suggest colors") : `${list.length} ${list.length === 1 ? L('cor escolhida', 'color picked') : L('cores escolhidas', 'colors picked')}`}</span>
       </div>
     </>
   );
@@ -233,9 +234,9 @@ function StepColors({ ans, onChange, onNext }) {
 function StepCount({ ans, onPick }) {
   return (
     <>
-      <h1>Quantas cores no deck?</h1>
-      <p className="hint">O comandante define as cores que o deck pode usar.</p>
-      <div className="options" role="radiogroup" aria-label="Número de cores">
+      <h1>{L('Quantas cores no deck?', 'How many colors in your deck?')}</h1>
+      <p className="hint">{L('O comandante define as cores que o deck pode usar.', 'Your commander decides which colors the deck can use.')}</p>
+      <div className="options" role="radiogroup" aria-label={L('Número de cores', 'Number of colors')}>
         {COUNT_OPTIONS.map((o, i) => (
           <button key={o.id} type="button" className={`option ${ans.ncores === o.id ? 'is-selected' : ''}`} role="radio" aria-checked={ans.ncores === o.id} onClick={() => onPick(o.id)}>
             <span className="option-key" aria-hidden="true">{i + 1}</span>
@@ -277,11 +278,11 @@ function StepStatement({ s, value, onPick, reduce, specific }) {
   const nopeO = useTransform(x, [-110, -20], [1, 0]);
   return (
     <>
-      <p className="eyebrow">{specific ? 'Afinando o seu gosto' : 'Concorda?'}</p>
+      <p className="eyebrow">{specific ? L('Afinando o seu gosto', 'Fine-tuning your taste') : L('Concorda?', 'Agree?')}</p>
       <motion.div className="stmt-card" style={{ x, rotate }} drag={reduce ? false : 'x'} dragSnapToOrigin dragElastic={0.6}
         onDragEnd={(e, info) => { if (info.offset.x > 110) onPick(1); else if (info.offset.x < -110) onPick(-1); }}>
-        <motion.span className="stmt-stamp is-like" style={{ opacity: likeO }} aria-hidden="true">Curto</motion.span>
-        <motion.span className="stmt-stamp is-nope" style={{ opacity: nopeO }} aria-hidden="true">Não curto</motion.span>
+        <motion.span className="stmt-stamp is-like" style={{ opacity: likeO }} aria-hidden="true">{L('Curto', 'Like')}</motion.span>
+        <motion.span className="stmt-stamp is-nope" style={{ opacity: nopeO }} aria-hidden="true">{L('Não curto', 'Dislike')}</motion.span>
         <h1>{s.text}</h1>
       </motion.div>
       <div className="stmt-actions" role="radiogroup" aria-label={s.text}>
@@ -301,11 +302,11 @@ function PairCard({ c, on, onPick, guess }) {
   return (
     <button type="button" className={`pair-card ${on ? 'is-on' : ''}`} onClick={onPick} aria-pressed={on}>
       <span className="pair-art" style={{ backgroundImage: `url(${commanderArt(c)})` }} aria-hidden="true" />
-      {guess && <span className="chip pair-guess">Nosso palpite</span>}
+      {guess && <span className="chip pair-guess">{L('Nosso palpite', 'Our guess')}</span>}
       <span className="pair-name">{c.name.split(' // ')[0]} <Identity colors={c.colors} size={16} /></span>
       <span className="pair-summary">{c.summary}</span>
       {c.sig?.length > 0 && (
-        <span className="pair-cards" aria-label={`Cartas típicas: ${c.sig.map((s) => s.name).join(', ')}`}>
+        <span className="pair-cards" aria-label={`${L('Cartas típicas', 'Signature cards')}: ${c.sig.map((s) => s.name).join(', ')}`}>
           {c.sig.map((s) => <CardImg key={s.id} src={cardImg(s.id, 'small')} alt={s.name} loading="lazy" />)}
         </span>
       )}
@@ -319,17 +320,17 @@ function StepPair({ pair, round, onPick }) {
   const [sel, setSel] = useState(pair.choice || pre);
   return (
     <>
-      <p className="eyebrow">Rodada {round + 1} de {PAIR_ROUNDS}</p>
-      <h1>Qual destes você jogaria?</h1>
-      <p className="hint">{pre ? 'Marcamos o que achamos que você vai escolher. É só um palpite: troque se não for.' : 'Escolha pelo jeito de jogar, não pela arte.'}</p>
+      <p className="eyebrow">{L(`Rodada ${round + 1} de ${PAIR_ROUNDS}`, `Round ${round + 1} of ${PAIR_ROUNDS}`)}</p>
+      <h1>{L('Qual destes você jogaria?', 'Which of these would you play?')}</h1>
+      <p className="hint">{pre ? L('Marcamos o que achamos que você vai escolher. É só um palpite: troque se não for.', "We marked the one we think you'll pick. It's just a guess: switch if it's wrong.") : L('Escolha pelo jeito de jogar, não pela arte.', 'Pick by how it plays, not by the art.')}</p>
       <div className="pair">
         {[left, right].map(([k, c]) => (
           <PairCard key={k} c={c} on={sel === k} guess={pre === k} onPick={() => setSel(k)} />
         ))}
       </div>
       <div className="actions center">
-        <button className={`btn ${sel === 'none' ? 'btn-primary' : ''}`} aria-pressed={sel === 'none'} onClick={() => setSel('none')}>Nenhum dos dois</button>
-        <button className="btn btn-primary" disabled={!sel} onClick={() => onPick(sel)}>Continuar</button>
+        <button className={`btn ${sel === 'none' ? 'btn-primary' : ''}`} aria-pressed={sel === 'none'} onClick={() => setSel('none')}>{L('Nenhum dos dois', 'Neither')}</button>
+        <button className="btn btn-primary" disabled={!sel} onClick={() => onPick(sel)}>{L('Continuar', 'Continue')}</button>
       </div>
     </>
   );
@@ -340,7 +341,7 @@ function StepPair({ pair, round, onPick }) {
 const strongest = (P, n) => ['s', 'm', 't'].flatMap((g) => Object.entries(P[g]).map(([k, v]) => [`${g}.${k}`, v]))
   .sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, n);
 const dimLabel = (key) => { const [g, k] = key.split('.'); return DIM_LABEL[g][k]; };
-const sliderText = (v) => (v <= -0.6 ? 'Não curto' : v < -0.15 ? 'Pouco' : v <= 0.15 ? 'Tanto faz' : v < 0.6 ? 'Curto' : 'Adoro');
+const sliderText = (v) => (v <= -0.6 ? L('Não curto', 'Dislike') : v < -0.15 ? L('Pouco', 'Not much') : v <= 0.15 ? L('Tanto faz', 'Neutral') : v < 0.6 ? L('Curto', 'Like') : L('Adoro', 'Love'));
 
 // Slider com ícone e cor da dimensão. center: a barra pinta do meio até o valor (−1 a +1); sem center, do começo.
 function DimSlider({ k, label, text, value, min, max, step, center, ends, onChange }) {
@@ -366,7 +367,7 @@ export function ProfileSliders({ P, edits, setEdits, keys }) {
     <div className="sliders">
       {keys.map((key) => (
         <DimSlider key={key} k={key} label={dimLabel(key)} text={sliderText(value(key))} value={value(key)} min={-1} max={1} step={0.1} center
-          ends={['Não curto', 'Adoro']} onChange={(v) => setEdits({ ...edits, [key]: v })} />
+          ends={[L('Não curto', 'Dislike'), L('Adoro', 'Love')]} onChange={(v) => setEdits({ ...edits, [key]: v })} />
       ))}
     </div>
   );
@@ -380,22 +381,22 @@ function StepReview({ P, edits, setEdits, onFinish }) {
   const suggested = suggestedIds.map((k) => COLORS[k].name.toLowerCase());
   return (
     <>
-      <h1>Esse é o seu perfil?</h1>
-      <p className="hint">Calculamos a partir das suas respostas. Ajuste o que não parecer com você, ou siga direto.</p>
+      <h1>{L('Esse é o seu perfil?', 'Is this your profile?')}</h1>
+      <p className="hint">{L('Calculamos a partir das suas respostas. Ajuste o que não parecer com você, ou siga direto.', "We worked it out from your answers. Adjust anything that doesn't sound like you, or go straight on.")}</p>
       <ProfileSliders P={P} edits={edits} setEdits={setEdits} keys={keys} />
       <div className="review-extra">
         <div className="review-colors">
-          <span className="dim-name"><DimIcon k="colors" />Cores</span>
+          <span className="dim-name"><DimIcon k="colors" />{L('Cores', 'Colors')}</span>
           <p>
             {(P.colors || suggestedIds).map((c) => <span key={c} className="color-pip" style={{ background: COLORS[c].hex }} aria-hidden="true" />)}
-            {P.colors ? P.colors.map((c) => COLORS[c].name).join(', ') : suggested.length ? `Sugestão: ${suggested.join(' e ')}` : 'Qualquer uma'}
+            {P.colors ? P.colors.map((c) => COLORS[c].name).join(', ') : suggested.length ? `${L('Sugestão', 'Suggestion')}: ${suggested.join(L(' e ', ' and '))}` : L('Qualquer uma', 'Any')}
           </p>
         </div>
-        <DimSlider k="complexity" label="Complexidade máxima" text={cx >= 5 ? 'Sem limite' : `${cx} de 4`} value={cx} min={1} max={5} step={1}
-          ends={['Simples', 'Sem limite']} onChange={(v) => setEdits({ ...edits, complexity: v })} />
+        <DimSlider k="complexity" label={L('Complexidade máxima', 'Maximum complexity')} text={cx >= 5 ? L('Sem limite', 'No limit') : `${cx} ${L('de', 'of')} 4`} value={cx} min={1} max={5} step={1}
+          ends={[L('Simples', 'Simple'), L('Sem limite', 'No limit')]} onChange={(v) => setEdits({ ...edits, complexity: v })} />
       </div>
       <div className="actions">
-        <button className="btn btn-primary" onClick={onFinish}>Ver meus comandantes</button>
+        <button className="btn btn-primary" onClick={onFinish}>{L('Ver meus comandantes', 'See my commanders')}</button>
       </div>
     </>
   );

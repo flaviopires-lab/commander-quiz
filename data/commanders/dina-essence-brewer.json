@@ -961,6 +961,42 @@
   "ability": {
    "does": "Uma vez por turno, sacrificar uma criatura compra uma carta. Pagando 2 e sacrificando outra criatura, você ganha vida e coloca marcadores +1/+1 iguais ao poder dela numa criatura sua.",
    "use": "Use criaturas descartáveis e outras que fazem algo ao morrer. Cada sacrifício vira carta, vida e uma criatura maior."
+  },
+  "en": {
+   "summary": "Dina leads a black and green (Golgari) deck that sacrifices its own creatures to drain everyone else, gaining life every turn. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "lifegain",
+     "title": "Gains lots of life",
+     "text": "The commander itself does this, and so do 16 more cards in the list. It buys time against aggressive decks.",
+     "n": 20
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "8 cards bring back what was already used or destroyed.",
+     "n": 8
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "15 cards create creature tokens, so the board fills up fast.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    }
+   ]
   }
  }
 }

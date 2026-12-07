@@ -861,6 +861,58 @@
   "ability": {
    "does": "Planeswalker que pode ser comandante. Cria gatos que dão lealdade, busca planeswalkers e, no fim, cria dez fadas.",
    "use": "Use planeswalkers. Os gatos de Worzel aumentam a lealdade de todos."
+  },
+  "en": {
+   "summary": "Worzel leads a mono-white Cat deck that wins with an army of creatures, gaining life every turn. It can also control the table.",
+   "strengths": [
+    {
+     "id": "stax",
+     "title": "Locks down opponents",
+     "text": "9 cards limit what others can do on their turns.",
+     "n": 9
+    },
+    {
+     "id": "tutor",
+     "title": "Finds the right card",
+     "text": "6 cards search your deck for exactly what you need.",
+     "n": 6
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "protection",
+     "title": "Protects its creatures",
+     "text": "3 cards make your team hard to destroy.",
+     "n": 3
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 1
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    },
+    {
+     "id": "target",
+     "title": "Draws attention",
+     "text": "Locking down or stealing from others annoys the table: expect to be the favorite target."
+    }
+   ]
   }
  }
 }

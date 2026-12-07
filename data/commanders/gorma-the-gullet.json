@@ -949,6 +949,41 @@
   "ability": {
    "does": "Toda criatura sua que morre dá marcador a Gorma. Criaturas não ficha entram com marcadores extras por cada criatura sua que morreu no turno.",
    "use": "Sacrifique criaturas antes de jogar as grandes."
+  },
+  "en": {
+   "summary": "Gorma leads a black and green (Golgari) deck that sacrifices its own creatures to drain everyone else, growing its creatures every turn. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "lifegain",
+     "title": "Gains lots of life",
+     "text": "The commander itself does this, and so do 15 more cards in the list. It buys time against aggressive decks.",
+     "n": 19
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "9 cards bring back what was already used or destroyed.",
+     "n": 9
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "14 cards create creature tokens, so the board fills up fast.",
+     "n": 14
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "combo",
+     "title": "Fragile plan if the combo gets answered",
+     "text": "If the pieces are removed or countered, winning takes much longer."
+    }
+   ]
   }
  }
 }

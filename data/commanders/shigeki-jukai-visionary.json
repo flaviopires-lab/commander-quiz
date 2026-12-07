@@ -885,6 +885,47 @@
   "ability": {
    "does": "Pagando 2, virando e voltando à mão, revela quatro cartas e pode baixar um terreno; o resto vai ao cemitério. Descartando, devolve cartas do cemitério.",
    "use": "Use para acelerar terrenos e encher o cemitério."
+  },
+  "en": {
+   "summary": "Shigeki leads a mono-green deck that drops monsters nobody can stop, playing lands that trigger effects. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 17 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 21
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "The commander itself does this, and so do 14 more cards in the list. You play big things before everyone else.",
+     "n": 18
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 2
+    },
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 1
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "combo",
+     "title": "Fragile plan if the combo gets answered",
+     "text": "If the pieces are removed or countered, winning takes much longer."
+    }
+   ]
   }
  }
 }

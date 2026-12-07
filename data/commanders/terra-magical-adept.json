@@ -1046,6 +1046,47 @@
   "ability": {
    "does": "Ao entrar, mói cinco e pega um encantamento. Pagando 6, vira saga que copia encantamentos e gera muita mana.",
    "use": "Use encantamentos e transforme Terra."
+  },
+  "en": {
+   "summary": "Terra leads a five-color deck that assembles a card combination that wins on the spot, piling up artifacts and enchantments. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "9 cards bring back what was already used or destroyed.",
+     "n": 9
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "12 cards destroy, exile or get rid of what opponents play.",
+     "n": 12
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "The commander itself does this, and so do 12 more cards in the list. You play big things before everyone else.",
+     "n": 16
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "mana",
+     "title": "Shakier mana",
+     "text": "With so many colors, you sometimes miss the right color at the right time."
+    }
+   ]
   }
  }
 }

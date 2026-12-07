@@ -846,6 +846,36 @@
   "ability": {
    "does": "Todo turno, cada jogador exila até achar uma carta não terreno. Você conjura duas de graça, exceto a escolhida por um oponente.",
    "use": "Use Plargg e Nassari para jogar cartas de graça todo turno."
+  },
+  "en": {
+   "summary": "Plargg and Nassari lead a mono-red deck that lets chaos and luck decide the game, drawing lots of cards. It can also use its opponents' cards against them.",
+   "strengths": [
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "15 cards give extra mana, so you play big things before everyone else.",
+     "n": 15
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "15 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "noFlyers",
+     "title": "Struggles against flyers",
+     "text": "Green and red have few ways to block creatures with flying."
+    }
+   ]
   }
  }
 }

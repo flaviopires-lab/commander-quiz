@@ -854,6 +854,35 @@
   "ability": {
    "does": "Planeswalker que pode ser comandante. O deck pode ter auras de qualquer cor. Gera mana, cria gremlins e troca a mão por cartas.",
    "use": "Use muitas auras. Cada uma vira gremlin e cartas."
+  },
+  "en": {
+   "summary": "The Unluckiest Planeswalker leads a mono-red deck that turns its commander into an unstoppable champion, piling up artifacts and enchantments. It can also attack more than once a turn.",
+   "strengths": [
+    {
+     "id": "stax",
+     "title": "Locks down opponents",
+     "text": "5 cards limit what others can do on their turns.",
+     "n": 5
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 1
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "noFlyers",
+     "title": "Struggles against flyers",
+     "text": "Green and red have few ways to block creatures with flying."
+    }
+   ]
   }
  }
 }

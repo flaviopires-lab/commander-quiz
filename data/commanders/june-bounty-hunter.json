@@ -881,6 +881,41 @@
   "ability": {
    "does": "Imbloqueável se você comprou duas cartas no turno. Sacrificando criatura, cria uma pista.",
    "use": "Compre cartas e sacrifique criaturas para gerar pistas. June ataca livre."
+  },
+  "en": {
+   "summary": "June leads a mono-black deck that sacrifices its own creatures to drain everyone else, drawing lots of cards. It can also turn its commander into an unstoppable champion.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "7 cards bring back what was already used or destroyed.",
+     "n": 7
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "18 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 18
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 4
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    }
+   ]
   }
  }
 }

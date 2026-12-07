@@ -843,6 +843,29 @@
   "ability": {
    "does": "Ao entrar, exila uma criatura. Criaturas que morrem podem ser exiladas. Pagando 1 de vida, Koh ganha as habilidades de uma delas.",
    "use": "Colecione criaturas com habilidades fortes."
+  },
+  "en": {
+   "summary": "Koh leads a mono-black deck that sacrifices its own creatures to drain everyone else, gaining life every turn. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "8 cards bring back what was already used or destroyed.",
+     "n": 8
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

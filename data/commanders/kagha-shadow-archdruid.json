@@ -882,6 +882,35 @@
   "ability": {
    "does": "Quando ataca, ganha toque mortífero e mói duas cartas. Uma vez por turno, joga uma carta moída no turno.",
    "use": "Ataque para encher o cemitério e jogue as cartas."
+  },
+  "en": {
+   "summary": "Kagha leads a black and green (Golgari) deck that brings powerful creatures back from the graveyard, playing lands that trigger effects. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "13 cards bring back what was already used or destroyed.",
+     "n": 13
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 2
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

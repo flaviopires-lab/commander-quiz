@@ -862,6 +862,41 @@
   "ability": {
    "does": "Ameaça. Assassinos ganham ameaça. Atacando com lendárias, volta do cemitério atacando.",
    "use": "Use lendárias e assassinos para trazer Interceptor de volta."
+  },
+  "en": {
+   "summary": "Interceptor leads a mono-black deck that turns its commander into an unstoppable champion. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 3 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 7
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "15 cards destroy, exile or get rid of what opponents play.",
+     "n": 15
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "17 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 17
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

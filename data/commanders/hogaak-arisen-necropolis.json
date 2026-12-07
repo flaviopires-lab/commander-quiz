@@ -916,6 +916,42 @@
   "ability": {
    "does": "Não pode ser pago com mana: só virando criaturas e exilando cartas do cemitério. Pode ser conjurado do cemitério.",
    "use": "Encha a mesa de criaturas pequenas e o cemitério. Hogaak sai de graça e volta sempre."
+  },
+  "en": {
+   "summary": "Hogaak leads a black and green (Golgari) deck that brings powerful creatures back from the graveyard. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 11 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 15
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "12 cards create creature tokens, so the board fills up fast.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 3
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

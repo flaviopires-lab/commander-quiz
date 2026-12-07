@@ -9,6 +9,7 @@ import Compare from './pages/Compare.jsx';
 import Search from './pages/Search.jsx';
 import Favorites from './pages/Favorites.jsx';
 import { useFavs } from './lib/favorites.js';
+import { L, LANG, setLang } from './lib/i18n.js';
 
 const parse = () => (location.hash.replace(/^#\/?/, '') || '').split('/').map(decodeURIComponent);
 
@@ -39,16 +40,21 @@ export default function App() {
       <header className="topbar">
         <a className="brand" href="#/">Commanderly</a>
         <nav>
-          <a href="#/quiz" aria-current={page === 'quiz' ? 'page' : undefined}>Fazer o teste</a>
-          <a href="#/historico" aria-current={['historico', 'comparar'].includes(page) ? 'page' : undefined}>Minhas rodadas</a>
-          <a href="#/favoritos" aria-current={page === 'favoritos' ? 'page' : undefined}>Favoritos{favCount > 0 && <span className="nav-count">{favCount}</span>}</a>
-          <a href="#/buscar" aria-current={page === 'buscar' ? 'page' : undefined}>Buscar cartas</a>
+          <a href="#/quiz" aria-current={page === 'quiz' ? 'page' : undefined}>{L('Fazer o teste', 'Take the quiz')}</a>
+          <a href="#/historico" aria-current={['historico', 'comparar'].includes(page) ? 'page' : undefined}>{L('Minhas rodadas', 'My runs')}</a>
+          <a href="#/favoritos" aria-current={page === 'favoritos' ? 'page' : undefined}>{L('Favoritos', 'Favorites')}{favCount > 0 && <span className="nav-count">{favCount}</span>}</a>
+          <a href="#/buscar" aria-current={page === 'buscar' ? 'page' : undefined}>{L('Buscar cartas', 'Card search')}</a>
         </nav>
+        <div className="lang-switch" role="radiogroup" aria-label={L('Idioma', 'Language')}>
+          {[['pt', 'PT', 'Português'], ['en', 'EN', 'English']].map(([id, short, name]) => (
+            <button key={id} type="button" role="radio" aria-checked={LANG === id} aria-label={name} className={LANG === id ? 'is-on' : ''} onClick={() => setLang(id)}>{short}</button>
+          ))}
+        </div>
       </header>
       <main>{view}</main>
       <footer className="foot">
-        <p>Dados de cartas e imagens: <a href="https://scryfall.com">Scryfall</a>. Popularidade, listas e sinergia: <a href="https://edhrec.com">EDHREC</a>. Combos: <a href="https://commanderspellbook.com">Commander Spellbook</a>.</p>
-        <p>Projeto de fã, sem fins lucrativos. Magic: The Gathering é marca da Wizards of the Coast; este site não é afiliado nem endossado por ela.</p>
+        <p>{L('Dados de cartas e imagens', 'Card data and images')}: <a href="https://scryfall.com">Scryfall</a>. {L('Popularidade, listas e sinergia', 'Popularity, decklists and synergy')}: <a href="https://edhrec.com">EDHREC</a>. Combos: <a href="https://commanderspellbook.com">Commander Spellbook</a>.</p>
+        <p>{L('Projeto de fã, sem fins lucrativos. Magic: The Gathering é marca da Wizards of the Coast; este site não é afiliado nem endossado por ela.', 'Non-profit fan project. Magic: The Gathering is a trademark of Wizards of the Coast; this site is not affiliated with or endorsed by it.')}</p>
       </footer>
     </>
   );

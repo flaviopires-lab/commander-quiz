@@ -858,6 +858,48 @@
   "ability": {
    "does": "Não pode ser anulado. Sem limite de mão. Mágicas não criaturas dos oponentes compram cartas para você. Descartando três, some e volta.",
    "use": "Use mágicas de controle e compre muito."
+  },
+  "en": {
+   "summary": "Nezahal leads a mono-blue deck that controls the table and leaves everyone else stuck, drawing lots of cards. It can also turn its commander into an unstoppable champion.",
+   "strengths": [
+    {
+     "id": "counter",
+     "title": "Counters spells",
+     "text": "6 cards stop opponents' spells from working.",
+     "n": 6
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "16 cards give extra mana, so you play big things before everyone else.",
+     "n": 16
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 15 more cards in the list. Your hand rarely runs dry.",
+     "n": 19
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 0
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    }
+   ]
   }
  }
 }

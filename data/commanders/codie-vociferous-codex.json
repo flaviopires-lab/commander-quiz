@@ -982,6 +982,48 @@
   "ability": {
    "does": "Você não pode conjurar permanentes. Pagando 4, ganha uma mana de cada cor, e a próxima mágica do turno traz de graça uma mágica instantânea ou feitiço mais barato do deck.",
    "use": "Monte o deck só com mágicas instantâneas e feitiços, e terrenos. Cada mágica conjurada depois de ativar Codie vem com outra de graça."
+  },
+  "en": {
+   "summary": "Codie leads a five-color deck that casts a storm of spells, playing lands that trigger effects. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "stax",
+     "title": "Locks down opponents",
+     "text": "The commander itself does this. Everyone else is limited in what they can do.",
+     "n": 4
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "The commander itself does this, and so do 15 more cards in the list. You play big things before everyone else.",
+     "n": 19
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 1
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "mana",
+     "title": "Shakier mana",
+     "text": "With so many colors, you sometimes miss the right color at the right time."
+    }
+   ]
   }
  }
 }

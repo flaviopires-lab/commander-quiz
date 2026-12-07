@@ -908,6 +908,53 @@
   "ability": {
    "does": "Só ataca e bloqueia com oito permanentes no cemitério. Pagando 4, troca uma carta e um jogador coloca no cemitério cartas iguais ao custo da descartada.",
    "use": "Descarte cartas caras para esvaziar o deck dos oponentes."
+  },
+  "en": {
+   "summary": "The Ancient One leads a blue and black (Dimir) deck that empties its opponents' libraries. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "10 cards bring back what was already used or destroyed.",
+     "n": 10
+    },
+    {
+     "id": "stax",
+     "title": "Locks down opponents",
+     "text": "The commander itself does this. Everyone else is limited in what they can do.",
+     "n": 4
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 15 more cards in the list. Your hand rarely runs dry.",
+     "n": 19
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 3
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

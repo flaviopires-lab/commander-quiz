@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
-import { scry, loadRate, loadIndex, brl, ligaMagic } from '../lib/data.js';
+import { scry, loadRate, loadIndex, brl, ligaMagic, storeName } from '../lib/data.js';
+import { L, EN, LOCALE } from '../lib/i18n.js';
 import { COLORS } from '../lib/questions.js';
 import { CardImg, Select } from '../components/ui.jsx';
 
-const CMCS = [['', 'Qualquer custo'], ...[0, 1, 2, 3, 4, 5, 6].map((n) => [String(n), `Custo ${n}`]), ['7', 'Custo 7 ou mais']];
-const TYPES = [['', 'Todos os tipos'], ['creature', 'Criatura'], ['instant', 'Mágica instantânea'], ['sorcery', 'Feitiço'], ['artifact', 'Artefato'], ['enchantment', 'Encantamento'], ['planeswalker', 'Planeswalker'], ['land', 'Terreno'], ['legendary', 'Lendária']];
+const CMCS = [['', L('Qualquer custo', 'Any mana value')], ...[0, 1, 2, 3, 4, 5, 6].map((n) => [String(n), L(`Custo ${n}`, `Mana value ${n}`)]), ['7', L('Custo 7 ou mais', 'Mana value 7+')]];
+const TYPES = [['', L('Todos os tipos', 'All types')], ['creature', L('Criatura', 'Creature')], ['instant', L('Mágica instantânea', 'Instant')], ['sorcery', L('Feitiço', 'Sorcery')], ['artifact', L('Artefato', 'Artifact')], ['enchantment', L('Encantamento', 'Enchantment')], ['planeswalker', 'Planeswalker'], ['land', L('Terreno', 'Land')], ['legendary', L('Lendária', 'Legendary')]];
 const face = (c) => c.image_uris || c.card_faces?.[0]?.image_uris || {};
 const usd = (c) => { const v = parseFloat(c.prices?.usd ?? c.prices?.usd_foil ?? ''); return Number.isFinite(v) ? v : null; };
 
@@ -44,7 +45,7 @@ export default function Search({ initial = '' }) {
         const base = 'https://api.scryfall.com/cards/search?unique=cards&order=edhrec&q=';
         const en = await scry(base + encodeURIComponent(`${query} ${t}`));
         let pt = { data: [] };
-        if (t && my === seq.current) pt = await scry(base + encodeURIComponent(`${query} lang:pt ${t}`) + '&include_multilingual=true');
+        if (t && !EN && my === seq.current) pt = await scry(base + encodeURIComponent(`${query} lang:pt ${t}`) + '&include_multilingual=true');
         if (my !== seq.current) return;
         const seen = new Set();
         const cards = [...(en.data || []), ...(pt.data || [])].filter((c) => (seen.has(c.oracle_id) ? false : seen.add(c.oracle_id)));
@@ -64,28 +65,28 @@ export default function Search({ initial = '' }) {
 
   return (
     <div className="search">
-      <h1>Buscar cartas</h1>
+      <h1>{L('Buscar cartas', 'Card search')}</h1>
       <div className="search-bar">
-        <label className="sr-only" htmlFor="q">Nome ou texto da carta</label>
-        <input id="q" type="search" autoComplete="off" placeholder="Nome em inglês ou português, ou um pedaço do texto" value={text} onChange={(e) => setText(e.target.value)} autoFocus />
+        <label className="sr-only" htmlFor="q">{L('Nome ou texto da carta', 'Card name or text')}</label>
+        <input id="q" type="search" autoComplete="off" placeholder={L('Nome em inglês ou português, ou um pedaço do texto', 'Card name or a piece of its text')} value={text} onChange={(e) => setText(e.target.value)} autoFocus />
       </div>
       <div className="filters">
-        <div className="color-filter" role="group" aria-label="Cores">
+        <div className="color-filter" role="group" aria-label={L('Cores', 'Colors')}>
           {Object.entries(COLORS).map(([k, c]) => (
             <button key={k} type="button" aria-pressed={colors.includes(k)} className="color-btn" onClick={() => toggleColor(k)} title={c.name}>
               <img src={`https://svgs.scryfall.io/card-symbols/${k}.svg`} alt={c.name} width="24" height="24" />
             </button>
           ))}
         </div>
-        <Select label="Tipo" value={type} onChange={setType} options={TYPES} />
-        <Select label="Custo de mana" value={String(cmc)} onChange={setCmc} options={CMCS} />
-        <label className="toggle"><input type="checkbox" checked={onlyCmd} onChange={(e) => setOnlyCmd(e.target.checked)} /> Só comandantes</label>
+        <Select label={L('Tipo', 'Type')} value={type} onChange={setType} options={TYPES} />
+        <Select label={L('Custo de mana', 'Mana value')} value={String(cmc)} onChange={setCmc} options={CMCS} />
+        <label className="toggle"><input type="checkbox" checked={onlyCmd} onChange={(e) => setOnlyCmd(e.target.checked)} /> {L('Só comandantes', 'Commanders only')}</label>
       </div>
       <p className="muted small" aria-live="polite">
-        {res.status === 'loading' && 'Buscando…'}
-        {res.status === 'done' && `${res.total.toLocaleString('pt-BR')} cartas legais em Commander. As mais usadas aparecem primeiro.`}
-        {res.status === 'empty' && 'Nenhuma carta encontrada. Tente outro nome, menos filtros ou o nome em inglês.'}
-        {res.status === 'error' && 'A Scryfall não respondeu. Espere alguns segundos e tente de novo.'}
+        {res.status === 'loading' && L('Buscando…', 'Searching…')}
+        {res.status === 'done' && L(`${res.total.toLocaleString(LOCALE)} cartas legais em Commander. As mais usadas aparecem primeiro.`, `${res.total.toLocaleString(LOCALE)} Commander-legal cards. Most played first.`)}
+        {res.status === 'empty' && L('Nenhuma carta encontrada. Tente outro nome, menos filtros ou o nome em inglês.', 'No cards found. Try another name or fewer filters.')}
+        {res.status === 'error' && L('A Scryfall não respondeu. Espere alguns segundos e tente de novo.', "Scryfall didn't respond. Wait a few seconds and try again.")}
       </p>
       {res.status === 'idle' && (
         <div className="search-empty">
@@ -104,8 +105,8 @@ export default function Search({ initial = '' }) {
             <path d="M103 79 a10 10 0 0 1 8 -6" fill="none" stroke="#5c5c5c" strokeWidth="2.5" strokeLinecap="round" />
             <path d="M124.5 96.5 L138 110" stroke="#9a9a9a" strokeWidth="7" strokeLinecap="round" />
           </svg>
-          <h2>Encontre qualquer carta</h2>
-          <p className="muted">Digite um nome ou um pedaço do texto, ou escolha um filtro. Cores marcadas mostram cartas que têm todas elas.</p>
+          <h2>{L('Encontre qualquer carta', 'Find any card')}</h2>
+          <p className="muted">{L('Digite um nome ou um pedaço do texto, ou escolha um filtro. Cores marcadas mostram cartas que têm todas elas.', 'Type a name or a piece of the text, or pick a filter. Selected colors show cards that have all of them.')}</p>
         </div>
       )}
       <div className="grid" aria-busy={res.status === 'loading'}>
@@ -116,7 +117,7 @@ export default function Search({ initial = '' }) {
           </button>
         ))}
       </div>
-      {res.next && <div className="actions center"><button className="btn" onClick={more}>Carregar mais</button></div>}
+      {res.next && <div className="actions center"><button className="btn" onClick={more}>{L('Carregar mais', 'Load more')}</button></div>}
 
       <AnimatePresence>
         {open && (
@@ -130,12 +131,12 @@ export default function Search({ initial = '' }) {
                 {open.printed_name && <p className="muted">{open.name}</p>}
                 <p className="muted">{open.printed_type_line || open.type_line}</p>
                 <p className="oracle-text">{open.printed_text || open.oracle_text || open.card_faces?.map((f) => f.oracle_text).join('\n\n')}</p>
-                <p><strong>{brl(usd(open), rate)}</strong> <span className="muted small">aprox., convertido do preço em dólar</span></p>
+                <p><strong>{brl(usd(open), rate)}</strong> <span className="muted small">{L('aprox., convertido do preço em dólar', 'approx.')}</span></p>
                 <div className="actions">
-                  {quiz.has(open.name) && <a className="btn btn-primary" href={`#/c/${quiz.get(open.name)}`}>Ver como comandante</a>}
-                  <a className="btn" href={open.scryfall_uri} target="_blank" rel="noreferrer">Ver na Scryfall</a>
-                  <a className="btn" href={ligaMagic(open.name)} target="_blank" rel="noreferrer">Preço na LigaMagic</a>
-                  <button className="btn-ghost" onClick={() => setOpen(null)} autoFocus>Fechar</button>
+                  {quiz.has(open.name) && <a className="btn btn-primary" href={`#/c/${quiz.get(open.name)}`}>{L('Ver como comandante', 'See as a commander')}</a>}
+                  <a className="btn" href={open.scryfall_uri} target="_blank" rel="noreferrer">{L('Ver na Scryfall', 'See on Scryfall')}</a>
+                  <a className="btn" href={ligaMagic(open.name)} target="_blank" rel="noreferrer">{L('Preço na', 'Price on')} {storeName}</a>
+                  <button className="btn-ghost" onClick={() => setOpen(null)} autoFocus>{L('Fechar', 'Close')}</button>
                 </div>
               </div>
             </motion.div>

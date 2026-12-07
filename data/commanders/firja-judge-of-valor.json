@@ -924,6 +924,48 @@
   "ability": {
    "does": "Voa e tem vínculo. Na segunda mágica do turno, olha três cartas e pega uma; o resto vai ao cemitério.",
    "use": "Jogue duas mágicas por turno para comprar e encher o cemitério."
+  },
+  "en": {
+   "summary": "Firja leads a white and black (Orzhov) deck that brings powerful creatures back from the graveyard, gaining life every turn. It can also cast a storm of spells.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "16 cards bring back what was already used or destroyed.",
+     "n": 16
+    },
+    {
+     "id": "lifegain",
+     "title": "Gains lots of life",
+     "text": "The commander itself does this, and so do 8 more cards in the list. It buys time against aggressive decks.",
+     "n": 12
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "11 cards destroy, exile or get rid of what opponents play.",
+     "n": 11
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "16 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 16
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

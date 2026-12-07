@@ -915,6 +915,42 @@
   "ability": {
    "does": "Quando entra ou ataca, vigia 2. Pagando 8 e exilando oito cartas, transforma e ganha um turno extra.",
    "use": "Encha o cemitério e transforme."
+  },
+  "en": {
+   "summary": "Ultimecia leads a blue and black (Dimir) deck that brings powerful creatures back from the graveyard, flickering creatures in and out. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "extraTurn",
+     "title": "Extra turns",
+     "text": "The commander itself does this. Extra turns are worth a lot.",
+     "n": 4
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "14 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 14
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

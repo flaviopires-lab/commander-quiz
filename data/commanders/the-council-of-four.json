@@ -897,6 +897,42 @@
   "ability": {
    "does": "Quando qualquer jogador compra a segunda carta no próprio turno, você compra uma carta. Quando conjura a segunda mágica no próprio turno, você cria um cavaleiro 2/2.",
    "use": "Use cartas que fazem todos comprarem e jogarem mais. A mesa alimenta você."
+  },
+  "en": {
+   "summary": "The Council of Four leads a white and blue (Azorius) Knight deck that wins with an army of creatures, drawing lots of cards. It can also control the table.",
+   "strengths": [
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "4 cards clear the battlefield when someone pulls ahead.",
+     "n": 4
+    },
+    {
+     "id": "protection",
+     "title": "Protects its creatures",
+     "text": "3 cards make your team hard to destroy.",
+     "n": 3
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "The commander itself does this, and so do 10 more cards in the list. The board fills up fast.",
+     "n": 14
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 19 more cards in the list. Your hand rarely runs dry.",
+     "n": 23
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    }
+   ]
   }
  }
 }

@@ -908,6 +908,42 @@
   "ability": {
    "does": "Ganha +1/+1 para cada criatura no seu cemitério. Pagando 3 e sacrificando outra criatura, cada oponente perde vida igual ao poder dela.",
    "use": "Encha o cemitério e sacrifique criaturas grandes para tirar vida de todos de uma vez."
+  },
+  "en": {
+   "summary": "Jarad leads a black and green (Golgari) deck that brings powerful creatures back from the graveyard, growing its creatures every turn. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 11 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 5
+    },
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 3
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

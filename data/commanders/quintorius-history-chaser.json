@@ -928,6 +928,41 @@
   "ability": {
    "does": "Planeswalker que pode ser comandante. Sempre que cartas saem do seu cemitério, cria um espírito 3/2. Pode trocar cartas (descarta uma e compra duas) ou dar golpe duplo aos espíritos.",
    "use": "Use cartas que exilam ou tiram cartas do cemitério. Cada uso vira um espírito, e o golpe duplo transforma o exército num ataque decisivo."
+  },
+  "en": {
+   "summary": "Quintorius leads a white and red (Boros) Spirit deck that brings powerful creatures back from the graveyard, piling up artifacts and enchantments. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "14 cards bring back what was already used or destroyed.",
+     "n": 14
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "The commander itself does this, and so do 11 more cards in the list. The board fills up fast.",
+     "n": 15
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 10 more cards in the list. Your hand rarely runs dry.",
+     "n": 14
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

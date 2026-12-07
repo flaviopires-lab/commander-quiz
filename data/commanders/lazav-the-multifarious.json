@@ -914,6 +914,41 @@
   "ability": {
    "does": "Ao entrar, vigia 1. Pagando X, vira cópia de uma criatura do seu cemitério de custo X.",
    "use": "Encha o cemitério de criaturas fortes. Lazav vira a melhor."
+  },
+  "en": {
+   "summary": "Lazav leads a blue and black (Dimir) deck that empties its opponents' libraries, drawing lots of cards. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "counter",
+     "title": "Counters spells",
+     "text": "4 cards stop opponents' spells from working.",
+     "n": 4
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "16 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 16
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 4
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "combo",
+     "title": "Fragile plan if the combo gets answered",
+     "text": "If the pieces are removed or countered, winning takes much longer."
+    }
+   ]
   }
  }
 }

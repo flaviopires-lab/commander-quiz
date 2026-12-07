@@ -899,6 +899,36 @@
   "ability": {
    "does": "Ao entrar, ganha 3 de vida. Com seis permanentes no cemitério, transforma em criatura com atropelar e poder igual a elas.",
    "use": "Encha o cemitério de permanentes para transformar."
+  },
+  "en": {
+   "summary": "Exdeath leads a black and green (Golgari) deck that brings powerful creatures back from the graveyard, growing its creatures every turn. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "8 cards bring back what was already used or destroyed.",
+     "n": 8
+    },
+    {
+     "id": "lifegain",
+     "title": "Gains lots of life",
+     "text": "The commander itself does this, and so do 8 more cards in the list. It buys time against aggressive decks.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 4
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

@@ -909,6 +909,30 @@
   "ability": {
    "does": "Virando e descartando, você compra uma carta. Se a carta descartada tiver loucura (pode ser conjurada ao ser descartada), Anje desvira.",
    "use": "Encha o deck de cartas com loucura. Você descarta, conjura barato e repete."
+  },
+  "en": {
+   "summary": "Anje Falkenrath leads a black and red (Rakdos) deck that assembles a card combination that wins on the spot, drawing lots of cards. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 2
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

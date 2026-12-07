@@ -890,6 +890,48 @@
   "ability": {
    "does": "Atacar Alpharael custa uma carta aleatória. Quando ataca, se uma permanente saiu de campo no turno, o oponente perde metade da vida.",
    "use": "Sacrifique ou remova algo antes de atacar."
+  },
+  "en": {
+   "summary": "Alpharael leads a mono-black deck that sacrifices its own creatures to drain everyone else, gaining life every turn. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "7 cards bring back what was already used or destroyed.",
+     "n": 7
+    },
+    {
+     "id": "lifegain",
+     "title": "Gains lots of life",
+     "text": "10 cards gain you life, which buys time against aggressive decks.",
+     "n": 10
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "9 cards destroy, exile or get rid of what opponents play.",
+     "n": 9
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 3
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    }
+   ]
   }
  }
 }

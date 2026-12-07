@@ -909,6 +909,30 @@
   "ability": {
    "does": "Ao entrar, ganha X marcadores +1/+1 e coloca o dobro de X cartas do topo no cemitério. Encantamentos no cemitério podem ser conjurados de novo, exilando três outras cartas.",
    "use": "Encha o deck de encantamentos. Jogue Master of Keys grande para encher o cemitério e depois reconjure os encantamentos de lá."
+  },
+  "en": {
+   "summary": "The Master of Keys leads a white, blue and black (Esper) deck that brings powerful creatures back from the graveyard, piling up artifacts and enchantments. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 7 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 11
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

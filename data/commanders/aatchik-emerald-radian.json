@@ -925,6 +925,47 @@
   "ability": {
    "does": "Ao entrar, cria um inseto 1/1 para cada artefato e criatura no cemitério. Quando outro inseto morre, Aatchik ganha marcador e cada oponente perde 1 de vida.",
    "use": "Encha o cemitério e depois jogue Aatchik. Sacrifique os insetos para drenar a mesa."
+  },
+  "en": {
+   "summary": "Aatchik leads a black and green (Golgari) deck that wins with an army of creatures, growing its creatures every turn. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "The commander itself does this, and so do 11 more cards in the list. The board fills up fast.",
+     "n": 15
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "12 cards give extra mana, so you play big things before everyone else.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 5
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

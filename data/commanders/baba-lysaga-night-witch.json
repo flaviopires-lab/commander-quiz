@@ -964,6 +964,47 @@
   "ability": {
    "does": "Virando e sacrificando até três permanentes de tipos diferentes, cada oponente perde 3 de vida, você ganha 3 e compra três cartas.",
    "use": "Use fichas variadas (tesouro, comida, criatura). Todo turno vira uma troca boa de recursos."
+  },
+  "en": {
+   "summary": "Baba Lysaga leads a black and green (Golgari) deck that sacrifices its own creatures to drain everyone else, playing lands that trigger effects. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "10 cards bring back what was already used or destroyed.",
+     "n": 10
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "12 cards create creature tokens, so the board fills up fast.",
+     "n": 12
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "13 cards give extra mana, so you play big things before everyone else.",
+     "n": 13
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

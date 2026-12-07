@@ -860,6 +860,42 @@
   "ability": {
    "does": "Voa. Cada criatura não ficha sua que morre dá marcador a Taborax; se for clérigo, você pode comprar uma carta perdendo 1 de vida. Com cinco marcadores, ganha vínculo.",
    "use": "Use clérigos e sacrifícios. Taborax cresce e compra cartas."
+  },
+  "en": {
+   "summary": "Taborax leads a mono-black Demon deck that sacrifices its own creatures to drain everyone else, growing its creatures every turn. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "13 cards bring back what was already used or destroyed.",
+     "n": 13
+    },
+    {
+     "id": "lifegain",
+     "title": "Gains lots of life",
+     "text": "The commander itself does this, and so do 12 more cards in the list. It buys time against aggressive decks.",
+     "n": 16
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 10 more cards in the list. Your hand rarely runs dry.",
+     "n": 14
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

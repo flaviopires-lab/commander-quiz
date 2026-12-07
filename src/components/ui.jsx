@@ -2,6 +2,7 @@ import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import { Heart } from 'lucide-react';
 import { COLORS } from '../lib/questions.js';
 import { useFavs, toggleFav } from '../lib/favorites.js';
+import { L } from '../lib/i18n.js';
 
 // Guarda quais endereços já carregaram; o ref cobre imagens que vêm do cache antes do onLoad
 export function useImgLoaded(src) {
@@ -38,7 +39,7 @@ export function ManaCost({ cost, size = 18 }) {
 export function Identity({ colors, size = 16 }) {
   const list = colors.length ? colors : ['C'];
   return (
-    <span className="identity" aria-label={`Cores: ${list.map((c) => COLORS[c].name).join(', ')}`}>
+    <span className="identity" aria-label={`${L('Cores', 'Colors')}: ${list.map((c) => COLORS[c].name).join(', ')}`}>
       {list.map((c) => <img key={c} src={`https://svgs.scryfall.io/card-symbols/${c}.svg`} alt="" width={size} height={size} />)}
     </span>
   );
@@ -56,10 +57,10 @@ export const commanderCard = (c) => c.featured?.img?.normal || c.img?.normal;
 // Dificuldade em 4 graus: triângulo retângulo crescente, com o ângulo reto na ponta mais difícil.
 // Os graus até o nível do deck ficam todos na cor desse nível; os de cima ficam translúcidos.
 export const LEVELS = {
-  1: { label: 'Simples', color: '#3ecf8e' },
-  2: { label: 'Moderado', color: '#f5c542' },
-  3: { label: 'Avançado', color: '#f2884b' },
-  4: { label: 'Complexo', color: '#ef4f5a' },
+  1: { label: L('Simples', 'Simple'), color: '#3ecf8e' },
+  2: { label: L('Moderado', 'Moderate'), color: '#f5c542' },
+  3: { label: L('Avançado', 'Advanced'), color: '#f2884b' },
+  4: { label: L('Complexo', 'Complex'), color: '#ef4f5a' },
 };
 export function Difficulty({ level, label = true }) {
   // pad: metade do traço que arredonda os cantos, pra nada ser cortado nas bordas do SVG
@@ -68,7 +69,7 @@ export function Difficulty({ level, label = true }) {
   const y = (x) => H - pad - (H - 2 * pad) * (0.18 + (0.82 * (x - pad)) / (W - 2 * pad));
   const lv = LEVELS[level] || LEVELS[1];
   return (
-    <span className="difficulty" role="img" aria-label={`Dificuldade: ${lv.label} (${level} de 4)`}>
+    <span className="difficulty" role="img" aria-label={L(`Dificuldade: ${lv.label} (${level} de 4)`, `Difficulty: ${lv.label} (${level} of 4)`)}>
       {label && <span className="difficulty-label" style={{ color: lv.color }}>{lv.label}</span>}
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} aria-hidden="true">
         {[0, 1, 2, 3].map((i) => {
@@ -87,7 +88,7 @@ export function Difficulty({ level, label = true }) {
 export function MatchRing({ value, size = 76, label }) {
   const r = 15.5, c = 2 * Math.PI * r;
   return (
-    <span className="match-ring" style={{ width: size, height: size }} role="img" aria-label={label || `${value}% compatível`}>
+    <span className="match-ring" style={{ width: size, height: size }} role="img" aria-label={label || L(`${value}% compatível`, `${value}% match`)}>
       <svg viewBox="0 0 36 36" aria-hidden="true">
         <circle cx="18" cy="18" r={r} className="match-track" />
         <circle cx="18" cy="18" r={r} className="match-value" strokeDasharray={`${(c * value) / 100} ${c}`} />
@@ -97,7 +98,7 @@ export function MatchRing({ value, size = 76, label }) {
   );
 }
 
-export function Loading({ text = 'Embaralhando…' }) {
+export function Loading({ text = L('Embaralhando…', 'Shuffling…') }) {
   return <div className="loading" role="status"><span className="spinner" aria-hidden="true" />{text}</div>;
 }
 
@@ -163,12 +164,12 @@ export function Select({ value, onChange, options, label }) {
 // Botão de favoritar: com texto (padrão) ou só o coração (compact)
 export function FavButton({ slug, name, compact = false, className = '' }) {
   const on = useFavs().some((f) => f.slug === slug);
-  const label = on ? `Tirar ${name} dos favoritos` : `Favoritar ${name}`;
+  const label = on ? L(`Tirar ${name} dos favoritos`, `Remove ${name} from favorites`) : L(`Favoritar ${name}`, `Add ${name} to favorites`);
   return (
     <button type="button" className={`btn ${compact ? 'btn-icon' : ''} fav-btn ${on ? 'is-on' : ''} ${className}`} aria-pressed={on}
       aria-label={label} title={label} onClick={(e) => { e.preventDefault(); e.stopPropagation(); toggleFav(slug); }}>
       <Heart size={compact ? 18 : 16} strokeWidth={2} fill={on ? 'currentColor' : 'none'} aria-hidden="true" />
-      {!compact && (on ? 'Favoritado' : 'Favoritar')}
+      {!compact && (on ? L('Favoritado', 'Favorited') : L('Favoritar', 'Favorite'))}
     </button>
   );
 }

@@ -849,6 +849,47 @@
   "ability": {
    "does": "Ao entrar, cada jogador sacrifica uma ficha, uma criatura ou um encantamento.",
    "use": "Use contra mesas com poucas cartas fortes."
+  },
+  "en": {
+   "summary": "Gaius van Baelsar leads a mono-black Zombie deck that controls the table and leaves everyone else stuck, flickering creatures in and out. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "10 cards bring back what was already used or destroyed.",
+     "n": 10
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "12 cards create creature tokens, so the board fills up fast.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 3
+    },
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 4
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "target",
+     "title": "Draws attention",
+     "text": "Locking down or stealing from others annoys the table: expect to be the favorite target."
+    }
+   ]
   }
  }
 }

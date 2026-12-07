@@ -988,6 +988,40 @@
   "ability": {
    "does": "Atropelar e indestrutível. Ao entrar, você sacrifica três criaturas, paga 3 de vida e um oponente compra três, ou ele é sacrificado. Cada criatura sacrificada compra uma carta.",
    "use": "Sacrifique fichas para pagar a entrada. Depois, cada sacrifício compra carta."
+  },
+  "en": {
+   "summary": "Tresserhorn's Lord leads a blue, black and red (Grixis) deck that sacrifices its own creatures to drain everyone else, drawing lots of cards. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "15 cards bring back what was already used or destroyed.",
+     "n": 15
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "13 cards create creature tokens, so the board fills up fast.",
+     "n": 13
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

@@ -914,6 +914,41 @@
   "ability": {
    "does": "É do tamanho do número de fungos e saprolingues que você tem. No fim do turno, cria fungos 1/1 igual ao número de permanentes que foram para o seu cemitério no turno.",
    "use": "Use cartas que enchem o cemitério de permanentes. Cada uma vira um fungo, e Mycotyrant cresce junto."
+  },
+  "en": {
+   "summary": "The Mycotyrant leads a black and green (Golgari) deck that wins with an army of creatures, growing its creatures every turn. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "The commander itself does this, and so do 21 more cards in the list. The board fills up fast.",
+     "n": 25
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "13 cards give extra mana, so you play big things before everyone else.",
+     "n": 13
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

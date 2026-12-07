@@ -932,6 +932,36 @@
   "ability": {
    "does": "Indestrutível no seu turno. No fim do turno, exila uma carta aleatória de cada cemitério de oponente e conjura de graça; o dono perde vida igual ao custo.",
    "use": "Encha os cemitérios dos oponentes. Use as cartas deles."
+  },
+  "en": {
+   "summary": "Kefka leads a black and red (Rakdos) deck that turns its opponents' own cards against them, drawing lots of cards. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "18 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 18
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "target",
+     "title": "Draws attention",
+     "text": "Locking down or stealing from others annoys the table: expect to be the favorite target."
+    }
+   ]
   }
  }
 }

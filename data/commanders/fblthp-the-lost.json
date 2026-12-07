@@ -863,6 +863,47 @@
   "ability": {
    "does": "Ao entrar, compra uma carta (duas se veio do deck). Se virar alvo de mágica, volta ao deck.",
    "use": "Use em decks que reaproveitam criaturas."
+  },
+  "en": {
+   "summary": "Fblthp leads a mono-blue deck that assembles a card combination that wins on the spot, piling up artifacts and enchantments. It can also control the table.",
+   "strengths": [
+    {
+     "id": "counter",
+     "title": "Counters spells",
+     "text": "6 cards stop opponents' spells from working.",
+     "n": 6
+    },
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "9 cards destroy, exile or get rid of what opponents play.",
+     "n": 9
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    },
+    {
+     "id": "combo",
+     "title": "Fragile plan if the combo gets answered",
+     "text": "If the pieces are removed or countered, winning takes much longer."
+    }
+   ]
   }
  }
 }

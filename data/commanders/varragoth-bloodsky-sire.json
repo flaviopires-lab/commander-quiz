@@ -796,6 +796,29 @@
   "ability": {
    "does": "Tem toque mortífero. Depois de atacar, pagando 2, você busca qualquer carta e coloca no topo.",
    "use": "Ataque e busque a carta que precisar."
+  },
+  "en": {
+   "summary": "Varragoth leads a mono-black Demon deck that assembles a card combination that wins on the spot, gaining life every turn. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "14 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 14
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "combo",
+     "title": "Fragile plan if the combo gets answered",
+     "text": "If the pieces are removed or countered, winning takes much longer."
+    }
+   ]
   }
  }
 }

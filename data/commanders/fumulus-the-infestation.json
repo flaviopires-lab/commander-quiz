@@ -834,6 +834,42 @@
   "ability": {
    "does": "Sempre que qualquer jogador sacrifica uma criatura não ficha, você cria um inseto 1/1 voador. Insetos que atacam drenam 1 de vida.",
    "use": "Use sacrifícios. Os insetos drenam vida a cada ataque."
+  },
+  "en": {
+   "summary": "Fumulus leads a mono-black deck that sacrifices its own creatures to drain everyone else, gaining life every turn. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "14 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 14
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 3
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    }
+   ]
   }
  }
 }

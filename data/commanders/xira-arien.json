@@ -884,6 +884,40 @@
   "ability": {
    "does": "Voa. Pagando 3 e virando, um jogador compra uma carta.",
    "use": "Use Xira para comprar cartas todo turno ou para esvaziar o deck de um oponente."
+  },
+  "en": {
+   "summary": "Xira Arien leads a black, red and green (Jund) deck that damages every opponent at once, drawing lots of cards. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "3 cards clear the battlefield when someone pulls ahead.",
+     "n": 3
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "10 cards destroy, exile or get rid of what opponents play.",
+     "n": 10
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "combo",
+     "title": "Fragile plan if the combo gets answered",
+     "text": "If the pieces are removed or countered, winning takes much longer."
+    }
+   ]
   }
  }
 }

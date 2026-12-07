@@ -915,6 +915,42 @@
   "ability": {
    "does": "Ao entrar e todo turno, mói uma carta: terreno vira tesouro, criatura vira inseto e outra carta vira sangue.",
    "use": "Encha o cemitério devagar enquanto gera fichas."
+  },
+  "en": {
+   "summary": "Old Rutstein leads a black and green (Golgari) deck that brings powerful creatures back from the graveyard, growing its creatures every turn. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "12 cards bring back what was already used or destroyed.",
+     "n": 12
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "11 cards destroy, exile or get rid of what opponents play.",
+     "n": 11
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "11 cards give extra mana, so you play big things before everyone else.",
+     "n": 11
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 3
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

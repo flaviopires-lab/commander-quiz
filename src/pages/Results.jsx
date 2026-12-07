@@ -3,7 +3,8 @@ import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
 import { resolveRun } from '../lib/resolve.js';
 import { encodeAnswers, recommend, reasons, attention, colorShare, profileSentence, thumb, REFINE, ROLES, tribeChoices, packProfile } from '../lib/engine.js';
 import { loadRuns, saveRun } from '../lib/runs.js';
-import { brl, ligaMagic, cardImg } from '../lib/data.js';
+import { brl, ligaMagic, cardImg, storeName } from '../lib/data.js';
+import { L, EN, LOCALE } from '../lib/i18n.js';
 import { Identity, UniverseBadge, commanderCard, Loading, Difficulty, MatchRing, CardImg, Select, FavButton } from '../components/ui.jsx';
 import { ProfileSliders } from './Quiz.jsx';
 import ColorBar from '../components/ColorBar.jsx';
@@ -12,11 +13,14 @@ import ColorBar from '../components/ColorBar.jsx';
 const fanOrder = (n) => { const o = []; for (let i = 0; i < n; i++) i % 2 ? o.unshift(i) : o.push(i); return o; };
 
 const RELAX_TEXT = {
-  price: 'Ampliamos o orçamento para achar opções que combinam com você.',
-  cx: 'Incluímos comandantes um pouco mais complexos do que o limite que você deu.',
-  colors: 'Abrimos o número de cores em uma para achar opções suficientes.',
+  price: L('Ampliamos o orçamento para achar opções que combinam com você.', 'We stretched the budget to find options that fit you.'),
+  cx: L('Incluímos comandantes um pouco mais complexos do que o limite que você deu.', 'We included commanders a bit more complex than the limit you set.'),
+  colors: L('Abrimos o número de cores em uma para achar opções suficientes.', 'We allowed one more color to find enough options.'),
 };
-const BUDGETS = [[0, 'Sem limite'], [150, 'Até R$ 150'], [300, 'Até R$ 300'], [500, 'Até R$ 500'], [1000, 'Até R$ 1.000']];
+// O orçamento fica guardado em reais; no site em inglês as faixas são em dólar
+const budgetOptions = (rate) => EN
+  ? [[0, 'No limit'], ...[30, 60, 100, 200].map((usd) => [Math.round(usd * rate), `Up to $${usd}`])]
+  : [[0, 'Sem limite'], [150, 'Até R$ 150'], [300, 'Até R$ 300'], [500, 'Até R$ 500'], [1000, 'Até R$ 1.000']];
 
 export default function Results({ runId, code }) {
   const ref = runId || (code ? `r-${code}` : null);
@@ -24,8 +28,8 @@ export default function Results({ runId, code }) {
   const [P, setP] = useState(null);
   useEffect(() => { setRun(undefined); resolveRun(ref).then((r) => { setRun(r); setP(r?.v === 2 ? r.P : null); }); }, [ref]);
 
-  if (run === undefined) return <Loading text="Distribuindo as cartas…" />;
-  if (!run) return <div className="empty"><h1>Não achamos essa rodada</h1><p>Ela pode ter sido apagada deste navegador. Faça o teste de novo pra gerar uma nova.</p><a className="btn btn-primary" href="#/quiz">Fazer o teste</a></div>;
+  if (run === undefined) return <Loading text={L('Distribuindo as cartas…', 'Dealing the cards…')} />;
+  if (!run) return <div className="empty"><h1>{L('Não achamos essa rodada', "We couldn't find this run")}</h1><p>{L('Ela pode ter sido apagada deste navegador. Faça o teste de novo pra gerar uma nova.', 'It may have been deleted from this browser. Take the quiz again to get a new one.')}</p><a className="btn btn-primary" href="#/quiz">{L('Fazer o teste', 'Take the quiz')}</a></div>;
   if (run.v !== 2) return <ResultsView run={run} picks={run.picks} colors={run.colors} shareUrl={`#/r/${encodeAnswers(run.answers)}`} />;
   return <ResultsV2 run={run} P={P} setP={setP} />;
 }
@@ -66,24 +70,24 @@ function ResultsV2({ run, P, setP }) {
 
   const panel = (
     <section className="adjust">
-      <h2>Ajustar o resultado</h2>
-      <p className="muted small">Tudo recalcula na hora.</p>
+      <h2>{L('Ajustar o resultado', 'Adjust the result')}</h2>
+      <p className="muted small">{L('Tudo recalcula na hora.', 'Everything updates instantly.')}</p>
       <div className="refine">
         {Object.entries(REFINE).map(([k, r]) => (
           <button key={k} className="btn btn-small" onClick={() => change(r.apply(P, { picks, avgPrice }), { refino: k })}>{r.label}</button>
         ))}
-        <button className={`btn btn-small ${showTribes ? 'btn-primary' : ''}`} onClick={() => { if (showTribes && P.tribe) change({ ...P, tribe: null }); setShowTribes(!showTribes); }}>Quero um tipo de criatura</button>
+        <button className={`btn btn-small ${showTribes ? 'btn-primary' : ''}`} onClick={() => { if (showTribes && P.tribe) change({ ...P, tribe: null }); setShowTribes(!showTribes); }}>{L('Quero um tipo de criatura', 'I want a creature type')}</button>
       </div>
       <div className="adjust-row">
         {showTribes && (
-          <div><h3>Tipo de criatura</h3>
-            <Select label="Tipo de criatura" value={P.tribe || ''} onChange={(t) => change({ ...P, tribe: t || null }, { tipo: t })}
-              options={[['', 'Nenhum'], ...tribes.map((t) => [t.id, `${t.label} (${t.n})`])]} />
+          <div><h3>{L('Tipo de criatura', 'Creature type')}</h3>
+            <Select label={L('Tipo de criatura', 'Creature type')} value={P.tribe || ''} onChange={(t) => change({ ...P, tribe: t || null }, { tipo: t })}
+              options={[['', L('Nenhum', 'None')], ...tribes.map((t) => [t.id, `${t.label} (${t.n})`])]} />
           </div>
         )}
-        <div><h3>Orçamento da versão barata</h3>
-          <Select label="Orçamento" value={Number.isFinite(P.budget[1]) ? P.budget[1] : 0} onChange={(v) => change({ ...P, budget: [0, v || Infinity] }, { orcamento: v })}
-            options={BUDGETS.some(([v]) => v === P.budget[1]) || !Number.isFinite(P.budget[1]) ? BUDGETS : [...BUDGETS, [P.budget[1], `Até ${brl(P.budget[1] / rate, rate)}`]]} />
+        <div><h3>{L('Orçamento da versão barata', 'Budget deck price')}</h3>
+          <Select label={L('Orçamento', 'Budget')} value={Number.isFinite(P.budget[1]) ? P.budget[1] : 0} onChange={(v) => change({ ...P, budget: [0, v || Infinity] }, { orcamento: v })}
+            options={(() => { const B = budgetOptions(rate); return B.some(([v]) => v === P.budget[1]) || !Number.isFinite(P.budget[1]) ? B : [...B, [P.budget[1], `${L('Até', 'Up to')} ${brl(P.budget[1] / rate, rate)}`]]; })()} />
         </div>
       </div>
       <ProfileSliders P={P} edits={edits} setEdits={onEdits} keys={keys} />
@@ -113,7 +117,7 @@ function ResultsView({ run, picks, colors, sentence, relaxed = [], panel, shareU
   useEffect(() => { if (sel >= picks.length) setSel(0); }, [picks.length, sel]);
 
   if (!picks.length) return (
-    <div className="results"><div className="empty"><h1>Nenhum comandante passou nos filtros</h1><p>Tente afrouxar o orçamento, as cores ou o tipo de criatura.</p></div>{panel}</div>
+    <div className="results"><div className="empty"><h1>{L('Nenhum comandante passou nos filtros', 'No commander passed the filters')}</h1><p>{L('Tente afrouxar o orçamento, as cores ou o tipo de criatura.', 'Try loosening the budget, the colors or the creature type.')}</p></div>{panel}</div>
   );
   const pick = picks[Math.min(sel, picks.length - 1)];
   const c = pick.c;
@@ -128,21 +132,21 @@ function ResultsView({ run, picks, colors, sentence, relaxed = [], panel, shareU
     <div className="results">
       <div className="results-head">
         <div>
-          <h1>{run.shared ? 'Os cinco comandantes desta rodada' : 'Seus cinco comandantes'}</h1>
+          <h1>{run.shared ? L('Os cinco comandantes desta rodada', 'The five commanders from this run') : L('Seus cinco comandantes', 'Your five commanders')}</h1>
           {sentence && <p className="profile-line">{sentence}</p>}
         </div>
         <ColorBar share={colors} />
       </div>
       {relaxed.length > 0 && <p className="notice">{relaxed.map((k) => RELAX_TEXT[k]).join(' ')}</p>}
 
-      <div className="fan" ref={fanRef} role="tablist" aria-label="Comandantes recomendados">
+      <div className="fan" ref={fanRef} role="tablist" aria-label={L('Comandantes recomendados', 'Recommended commanders')}>
         {fanOrder(picks.length).map((i, pos) => {
           const p = picks[i];
           const n = picks.length, mid = (n - 1) / 2, off = pos - mid;
           const active = i === sel;
           return (
             <div key={p.c.slug} className={`fan-slot ${active ? 'is-active' : ''}`} style={{ '--off': off, '--abs': Math.abs(off), zIndex: active ? 10 : 5 - Math.abs(off) }}>
-              <motion.button role="tab" aria-selected={active} aria-label={`${i + 1}º: ${p.c.name}${v2 ? `, ${ROLES[p.role] || ''}` : p.match ? `, ${p.match}% compatível` : ''}`} className="fan-card"
+              <motion.button role="tab" aria-selected={active} aria-label={`${L(`${i + 1}º`, `#${i + 1}`)}: ${p.c.name}${v2 ? `, ${ROLES[p.role] || ''}` : p.match ? `, ${p.match}% ${L('compatível', 'match')}` : ''}`} className="fan-card"
                 onClick={() => setSel(i)}
                 initial={reduce ? false : { y: -320, opacity: 0 }} animate={{ y: 0, opacity: 1 }}
                 transition={{ delay: reduce ? 0 : i * 0.12, type: 'spring', stiffness: 150, damping: 19 }}>
@@ -151,7 +155,7 @@ function ResultsView({ run, picks, colors, sentence, relaxed = [], panel, shareU
                   <img className="face" src={commanderCard(p.c)} alt="" />
                   <span className="back" aria-hidden="true" />
                 </motion.span>
-                <span className="fan-match" aria-hidden="true">{v2 ? `${i + 1}º` : p.match ? <>{p.match}<small>%</small></> : `${i + 1}º`}</span>
+                <span className="fan-match" aria-hidden="true">{v2 ? L(`${i + 1}º`, `#${i + 1}`) : p.match ? <>{p.match}<small>%</small></> : L(`${i + 1}º`, `#${i + 1}`)}</span>
               </motion.button>
             </div>
           );
@@ -162,46 +166,46 @@ function ResultsView({ run, picks, colors, sentence, relaxed = [], panel, shareU
         <motion.section key={c.slug} className="pick" role="tabpanel"
           initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
           <div className="pick-head">
-            {pctNum ? <MatchRing value={pctNum} label={v2 ? `Melhor que ${pctNum}% dos comandantes para você` : undefined} /> : null}
+            {pctNum ? <MatchRing value={pctNum} label={v2 ? L(`Melhor que ${pctNum}% dos comandantes para você`, `Better than ${pctNum}% of commanders for you`) : undefined} /> : null}
             <div>
-              <p className="eyebrow">{v2 ? `${ROLES[pick.role] || `${sel + 1}ª opção`} · ${pick.label}` : `${sel === 0 ? 'O mais compatível com você' : `${sel + 1}ª opção`}${pick.match ? ` · ${pick.match}% compatível` : ''}`}</p>
+              <p className="eyebrow">{v2 ? `${ROLES[pick.role] || L(`${sel + 1}ª opção`, `Option ${sel + 1}`)} · ${pick.label}` : `${sel === 0 ? L('O mais compatível com você', 'Your best match') : L(`${sel + 1}ª opção`, `Option ${sel + 1}`)}${pick.match ? ` · ${pick.match}% ${L('compatível', 'match')}` : ''}`}</p>
               <div className="pick-title">
                 <h2>{c.name}</h2>
                 <Identity colors={c.colors} size={20} />
                 <UniverseBadge u={c.universe} />
               </div>
-              {v2 && <p className="muted small">Melhor que {pctNum}% dos comandantes para o seu perfil</p>}
+              {v2 && <p className="muted small">{L(`Melhor que ${pctNum}% dos comandantes para o seu perfil`, `Better than ${pctNum}% of commanders for your profile`)}</p>}
             </div>
           </div>
           <p className="pick-summary">{c.summary}</p>
           <div className="pick-grid">
             <div>
-              <h3>Por que combina com você</h3>
+              <h3>{L('Por que combina com você', 'Why it fits you')}</h3>
               <ul className="reasons">{pick.reasons.map((r) => <li key={r}>{r}</li>)}</ul>
-              {pick.attention && <p className="attention"><strong>Atenção:</strong> {pick.attention}</p>}
+              {pick.attention && <p className="attention"><strong>{L('Atenção:', 'Heads up:')}</strong> {pick.attention}</p>}
             </div>
             <dl className="facts">
-              <div><dt>Versão barata</dt><dd>{brl(c.budgetUSD, run.rate)}<small> aprox.</small></dd></div>
-              <div className="facts-diff"><dt>Dificuldade</dt><dd><Difficulty level={c.complexity} /></dd></div>
-              <div><dt>Decks no EDHREC</dt><dd>{(c.decks || c.popularity) ? (c.decks || c.popularity).toLocaleString('pt-BR') : 'Poucos ainda'}</dd></div>
+              <div><dt>{L('Versão barata', 'Budget deck')}</dt><dd>{brl(c.budgetUSD, run.rate)}<small> {L('aprox.', 'approx.')}</small></dd></div>
+              <div className="facts-diff"><dt>{L('Dificuldade', 'Difficulty')}</dt><dd><Difficulty level={c.complexity} /></dd></div>
+              <div><dt>{L('Decks no EDHREC', 'Decks on EDHREC')}</dt><dd>{(c.decks || c.popularity) ? (c.decks || c.popularity).toLocaleString(LOCALE) : L('Poucos ainda', 'Few so far')}</dd></div>
             </dl>
           </div>
           {v2 && c.sig?.length > 0 && (
             <div className="sig">
-              <h3>Cartas típicas</h3>
+              <h3>{L('Cartas típicas', 'Signature cards')}</h3>
               <div className="sig-cards">
                 {c.sig.map((s) => <a key={s.id} href={`https://scryfall.com/search?q=${encodeURIComponent(`!"${s.name}"`)}`} target="_blank" rel="noreferrer"><CardImg src={cardImg(s.id)} alt={s.name} loading="lazy" /></a>)}
               </div>
             </div>
           )}
           <div className="actions">
-            <a className="btn btn-primary" href={`#/c/${c.slug}/${run.shared ? '' : run.id}`}>Ver o deck completo</a>
-            <a className="btn" href={ligaMagic(c.name)} target="_blank" rel="noreferrer">Preço na LigaMagic</a>
+            <a className="btn btn-primary" href={`#/c/${c.slug}/${run.shared ? '' : run.id}`}>{L('Ver o deck completo', 'See the full deck')}</a>
+            <a className="btn" href={ligaMagic(c.name)} target="_blank" rel="noreferrer">{L('Preço na', 'Price on')} {storeName}</a>
             <FavButton slug={c.slug} name={c.name} />
             {onThumb && (
               <span className="thumbs">
-                <button className="btn btn-small" onClick={() => onThumb(pick, true)} aria-label={`Gostei de ${c.name}: mostrar mais parecidos`}>👍 Mais assim</button>
-                <button className="btn btn-small" onClick={() => onThumb(pick, false)} aria-label={`Não gostei de ${c.name}: trocar por outro`}>👎 Trocar</button>
+                <button className="btn btn-small" onClick={() => onThumb(pick, true)} aria-label={L(`Gostei de ${c.name}: mostrar mais parecidos`, `I like ${c.name}: show more like it`)}>👍 {L('Mais assim', 'More like this')}</button>
+                <button className="btn btn-small" onClick={() => onThumb(pick, false)} aria-label={L(`Não gostei de ${c.name}: trocar por outro`, `I don't like ${c.name}: swap it`)}>👎 {L('Trocar', 'Swap')}</button>
               </span>
             )}
           </div>
@@ -211,9 +215,9 @@ function ResultsView({ run, picks, colors, sentence, relaxed = [], panel, shareU
       {panel}
 
       <div className="results-foot">
-        <a className="btn" href="#/quiz">Refazer o teste</a>
-        {others.length > 0 && <a className="btn" href={`#/comparar/${others[0].id}/${run.id}`}>{run.shared ? 'Comparar com a minha última rodada' : 'Comparar com a rodada anterior'}</a>}
-        <button className="btn" onClick={copy}>{copied ? 'Link copiado' : 'Copiar link desta rodada'}</button>
+        <a className="btn" href="#/quiz">{L('Refazer o teste', 'Retake the quiz')}</a>
+        {others.length > 0 && <a className="btn" href={`#/comparar/${others[0].id}/${run.id}`}>{run.shared ? L('Comparar com a minha última rodada', 'Compare with my last run') : L('Comparar com a rodada anterior', 'Compare with the previous run')}</a>}
+        <button className="btn" onClick={copy}>{copied ? L('Link copiado', 'Link copied') : L('Copiar link desta rodada', 'Copy link to this run')}</button>
       </div>
     </div>
   );

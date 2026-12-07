@@ -846,6 +846,41 @@
   "ability": {
    "does": "Quando ataca, pode sacrificar outra criatura para criar uma pedra de poder (mana para artefatos). Pagando 5 e exilando uma criatura do cemitério, cria um zumbi 3/3.",
    "use": "Sacrifique criaturas que já fizeram o trabalho e transforme o cemitério em zumbis."
+  },
+  "en": {
+   "summary": "Ashnod leads a mono-black Zombie deck that sacrifices its own creatures to drain everyone else, piling up artifacts and enchantments. It can also overrun the table with huge monsters.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "16 cards bring back what was already used or destroyed.",
+     "n": 16
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "The commander itself does this, and so do 18 more cards in the list. The board fills up fast.",
+     "n": 22
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "17 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 17
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

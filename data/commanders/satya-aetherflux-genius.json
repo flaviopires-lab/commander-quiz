@@ -1026,6 +1026,36 @@
   "ability": {
    "does": "Quando Satya ataca, cria uma cópia de outra criatura sua, já atacando, e você ganha energia. No fim do turno, a cópia some a menos que você pague energia igual ao custo dela.",
    "use": "Use criaturas com efeitos fortes ao entrar ou ao atacar. Cada ataque repete o efeito, e com energia suficiente você mantém as melhores cópias."
+  },
+  "en": {
+   "summary": "Satya leads a white, blue and red (Jeskai) deck that turns its opponents' own cards against them, piling up artifacts and enchantments. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "extraTurn",
+     "title": "Extra turns",
+     "text": "One card give you extra turns.",
+     "n": 1
+    },
+    {
+     "id": "extraCombat",
+     "title": "Extra combats",
+     "text": "One card give you extra combat phases in the same turn.",
+     "n": 1
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "15 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    }
+   ]
   }
  }
 }

@@ -929,6 +929,35 @@
   "ability": {
    "does": "Ao entrar, cada jogador exila cartas do topo igual à mana gasta nela. Quando Jeleva ataca, você conjura de graça uma mágica instantânea ou feitiço entre essas cartas.",
    "use": "Pague mais mana ao conjurar Jeleva para exilar mais cartas. Cada ataque usa uma mágica de alguém."
+  },
+  "en": {
+   "summary": "Jeleva leads a blue, black and red (Grixis) deck that casts a storm of spells, drawing lots of cards. It can also use its opponents' cards against them.",
+   "strengths": [
+    {
+     "id": "wipe",
+     "title": "Can wipe the board",
+     "text": "5 cards clear the battlefield when someone pulls ahead.",
+     "n": 5
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "7 cards bring back what was already used or destroyed.",
+     "n": 7
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

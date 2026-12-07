@@ -887,6 +887,52 @@
   "ability": {
    "does": "Quando ataca, ganha marcador. Se uma carta saiu do cemitério, causa dano igual ao poder a cada oponente.",
    "use": "Use cartas que reaproveitam o cemitério."
+  },
+  "en": {
+   "summary": "Gau leads a mono-red deck that damages every opponent at once, growing its creatures every turn. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "13 cards bring back what was already used or destroyed.",
+     "n": 13
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "14 cards create creature tokens, so the board fills up fast.",
+     "n": 14
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "15 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 3
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "noFlyers",
+     "title": "Struggles against flyers",
+     "text": "Green and red have few ways to block creatures with flying."
+    }
+   ]
   }
  }
 }

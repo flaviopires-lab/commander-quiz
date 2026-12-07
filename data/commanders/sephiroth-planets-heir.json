@@ -929,6 +929,49 @@
   "ability": {
    "does": "Ao entrar, criaturas dos oponentes ganham -2/-2 no turno. Cada criatura de oponente que morre dá marcador +1/+1 a ele.",
    "use": "Use remoções e efeitos que encolhem criaturas. Sephiroth cresce enquanto a mesa inimiga se esvazia."
+  },
+  "en": {
+   "summary": "Sephiroth leads a blue and black (Dimir) deck that controls the table and leaves everyone else stuck, flickering creatures in and out. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "9 cards bring back what was already used or destroyed.",
+     "n": 9
+    },
+    {
+     "id": "removal",
+     "title": "Removes threats easily",
+     "text": "10 cards destroy, exile or get rid of what opponents play.",
+     "n": 10
+    },
+    {
+     "id": "extraTurn",
+     "title": "Extra turns",
+     "text": "One card give you extra turns.",
+     "n": 1
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "15 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 2
+    }
+   ]
   }
  }
 }

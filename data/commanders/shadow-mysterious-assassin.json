@@ -862,6 +862,34 @@
   "ability": {
    "does": "Toque mortífero. Quando causa dano, sacrificando uma permanente, compra duas e os oponentes perdem vida igual ao custo.",
    "use": "Ataque com Shadow e sacrifique permanentes caras que já cumpriram seu papel. Você compra duas e os oponentes perdem muita vida."
+  },
+  "en": {
+   "summary": "Shadow leads a mono-black deck that brings powerful creatures back from the graveyard, piling up artifacts and enchantments. It can also damage everyone at the same time.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "10 cards bring back what was already used or destroyed.",
+     "n": 10
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

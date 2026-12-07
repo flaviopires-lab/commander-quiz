@@ -975,6 +975,53 @@
   "ability": {
    "does": "Coram ganha poder igual à maior criatura nos cemitérios. Quando ataca, cada jogador coloca a carta do topo no cemitério, e você pode jogar um terreno e uma mágica que chegaram aos cemitérios vindas do deck no turno.",
    "use": "Use cartas que mandam o topo dos decks para os cemitérios. Você joga cartas de todos os jogadores, e Coram fica forte com a maior criatura descartada."
+  },
+  "en": {
+   "summary": "Coram leads a black, red and green (Jund) deck that empties its opponents' libraries, playing lands that trigger effects. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "tutor",
+     "title": "Finds the right card",
+     "text": "3 cards search your deck for exactly what you need.",
+     "n": 3
+    },
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "6 cards bring back what was already used or destroyed.",
+     "n": 6
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "12 cards give extra mana, so you play big things before everyone else.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 2
+    },
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 3
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

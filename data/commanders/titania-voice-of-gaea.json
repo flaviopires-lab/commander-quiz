@@ -866,6 +866,54 @@
   "ability": {
    "does": "Tem alcance. Terrenos que vão ao seu cemitério dão 2 de vida. Pode se juntar com Argoth para virar outra carta.",
    "use": "Mande terrenos ao cemitério para ganhar vida."
+  },
+  "en": {
+   "summary": "Titania leads a mono-green deck that drops monsters nobody can stop, playing lands that trigger effects. It can also bring powerful creatures back from the graveyard.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "12 cards bring back what was already used or destroyed.",
+     "n": 12
+    },
+    {
+     "id": "tutor",
+     "title": "Finds the right card",
+     "text": "5 cards search your deck for exactly what you need.",
+     "n": 5
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "20 cards give extra mana, so you play big things before everyone else.",
+     "n": 20
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 3
+    },
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 2
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

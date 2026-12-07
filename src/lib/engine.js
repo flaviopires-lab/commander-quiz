@@ -6,6 +6,7 @@
 // e as restrições: colors (cores escolhidas ou null = "não sei"), colorCount [mín, máx], complexity (1–4, 5 = sem limite),
 // budget [mín, máx] em reais, tribe (tipo de criatura ou null), exclude (slugs fora do resultado).
 import { STRATEGY_LABEL, MOTOR_LABEL, TABLE_LABEL, TRIBES, COLORS, COLOR_HINT } from './questions.js';
+import { L } from './i18n.js';
 
 export const CONFIG = {
   profile: 'prof',          // campo do índice com o perfil do comandante
@@ -121,10 +122,10 @@ export function percentiles(index, P, cfg = CONFIG) {
   };
 }
 export function matchLabel(pct) {
-  if (pct >= 0.99) return 'Encaixe excelente';
-  if (pct >= 0.95) return 'Encaixe muito bom';
-  if (pct >= 0.85) return 'Bom encaixe';
-  return 'Vale conhecer';
+  if (pct >= 0.99) return L('Encaixe excelente', 'Excellent fit');
+  if (pct >= 0.95) return L('Encaixe muito bom', 'Very good fit');
+  if (pct >= 0.85) return L('Bom encaixe', 'Good fit');
+  return L('Vale conhecer', 'Worth a look');
 }
 
 // ── Os 5 ──────────────────────────────────────────────────────────────────
@@ -166,10 +167,10 @@ function diverse(scored, n, cfg) {
 }
 
 export const ROLES = {
-  best: 'Sua melhor escolha',
-  also: 'Também combina',
-  colors: 'Mesma ideia, outras cores',
-  bet: 'Aposta',
+  best: L('Sua melhor escolha', 'Your best pick'),
+  also: L('Também combina', 'Also a fit'),
+  colors: L('Mesma ideia, outras cores', 'Same idea, other colors'),
+  bet: L('Aposta', 'Wild card'),
 };
 
 function withRoles(scored, P, cfg) {
@@ -198,7 +199,7 @@ function withRoles(scored, P, cfg) {
 
 // ── Motivos e ponto de atenção ────────────────────────────────────────────
 
-const listPT = (arr) => (arr.length <= 1 ? arr.join('') : `${arr.slice(0, -1).join(', ')} e ${arr.at(-1)}`);
+const listPT = (arr) => (arr.length <= 1 ? arr.join('') : `${arr.slice(0, -1).join(', ')} ${L('e', 'and')} ${arr.at(-1)}`);
 const lower = (s) => s.charAt(0).toLowerCase() + s.slice(1);
 
 export function reasons(c, P, price, cfg = CONFIG) {
@@ -209,45 +210,45 @@ export function reasons(c, P, price, cfg = CONFIG) {
     return e && e[1] >= min ? labels[e[0]] : null;
   };
   const st = best('s', STRATEGY_LABEL, 0.15);
-  if (st) out.push(`Vence com ${lower(st)}`);
+  if (st) out.push(L(`Vence com ${lower(st)}`, `Win plan: ${lower(st)}`));
   const mo = best('m', MOTOR_LABEL, 0.15);
-  if (mo) out.push(`Ganha força com ${lower(mo)}`);
+  if (mo) out.push(L(`Ganha força com ${lower(mo)}`, `Powered by ${lower(mo)}`));
   const tb = best('t', TABLE_LABEL, 0.2);
-  if (tb && out.length < 2) out.push(`Estilo de mesa: ${lower(tb)}`);
+  if (tb && out.length < 2) out.push(L(`Estilo de mesa: ${lower(tb)}`, `Table style: ${lower(tb)}`));
   const want = (P.colors || []).filter((x) => x !== 'C');
-  if (!c.colors.length && P.colors?.includes('C')) out.push('É incolor, como você pediu');
-  else if (want.length) out.push(`Joga com ${listPT(want.map((x) => COLORS[x].name.toLowerCase()))}, como você pediu`);
-  else if (!P.colors && c.colors.length) out.push(`Cores sugeridas pelo seu estilo: ${listPT(c.colors.map((x) => COLORS[x].name.toLowerCase()))}`);
-  if (P.tribe && (c.tr?.[P.tribe] || 0) >= 0.5) out.push(`Deck de ${TRIBES[P.tribe][1]}`);
-  if (Number.isFinite(P.budget?.[1]) && price <= P.budget[1]) out.push('Cabe no seu orçamento');
-  if (c.universe === 'avatar') out.push('Do universo de Avatar');
-  if (c.universe === 'final-fantasy') out.push('Do universo de Final Fantasy');
+  if (!c.colors.length && P.colors?.includes('C')) out.push(L('É incolor, como você pediu', "It's colorless, as you asked"));
+  else if (want.length) out.push(L(`Joga com ${listPT(want.map((x) => COLORS[x].name.toLowerCase()))}, como você pediu`, `Plays ${listPT(want.map((x) => COLORS[x].name.toLowerCase()))}, as you asked`));
+  else if (!P.colors && c.colors.length) out.push(`${L('Cores sugeridas pelo seu estilo', 'Colors suggested by your style')}: ${listPT(c.colors.map((x) => COLORS[x].name.toLowerCase()))}`);
+  if (P.tribe && (c.tr?.[P.tribe] || 0) >= 0.5) out.push(L(`Deck de ${TRIBES[P.tribe][1]}`, `${TRIBES[P.tribe][1]} deck`));
+  if (Number.isFinite(P.budget?.[1]) && price <= P.budget[1]) out.push(L('Cabe no seu orçamento', 'Fits your budget'));
+  if (c.universe === 'avatar') out.push(L('Do universo de Avatar', 'From the Avatar universe'));
+  if (c.universe === 'final-fantasy') out.push(L('Do universo de Final Fantasy', 'From the Final Fantasy universe'));
   return out.slice(0, 4);
 }
 
 export function attention(c, P, price, cfg = CONFIG) {
-  if (Number.isFinite(P.budget?.[1]) && price > P.budget[1]) return 'Ficou um pouco acima do orçamento';
-  if (c.complexity > P.complexity) return 'Mais complexo do que o limite que você deu';
-  if ((c[cfg.profile]?.s?.combo || 0) >= 0.6) return 'Precisa de muitas peças juntas para funcionar';
-  if (c.complexity >= 4) return 'Exige bastante decisão por turno';
-  if ((c[cfg.profile]?.s?.control || 0) >= 0.7) return 'Trava a mesa: nem todo grupo gosta';
+  if (Number.isFinite(P.budget?.[1]) && price > P.budget[1]) return L('Ficou um pouco acima do orçamento', 'A bit over your budget');
+  if (c.complexity > P.complexity) return L('Mais complexo do que o limite que você deu', 'More complex than the limit you set');
+  if ((c[cfg.profile]?.s?.combo || 0) >= 0.6) return L('Precisa de muitas peças juntas para funcionar', 'Needs many pieces together to work');
+  if (c.complexity >= 4) return L('Exige bastante decisão por turno', 'Asks for lots of decisions each turn');
+  if ((c[cfg.profile]?.s?.control || 0) >= 0.7) return L('Trava a mesa: nem todo grupo gosta', 'Locks the table: not every group enjoys that');
   return null;
 }
 
 // ── Perfil em linguagem de jogador ────────────────────────────────────────
 
-const TABLE_PERSONA = { aggro: 'Agressivo', engine: 'Construtor de motor', reactive: 'Jogador reativo', politics: 'Político da mesa' };
+const TABLE_PERSONA = { aggro: L('Agressivo', 'Aggressive player'), engine: L('Construtor de motor', 'Engine builder'), reactive: L('Jogador reativo', 'Reactive player'), politics: L('Político da mesa', 'Table politician') };
 export function profileSentence(P) {
   const parts = [];
   const tk = topKey(Object.fromEntries(Object.entries(P.t).filter(([, v]) => v > 0)));
-  parts.push(tk ? TABLE_PERSONA[tk] : 'Jogador versátil');
+  parts.push(tk ? TABLE_PERSONA[tk] : L('Jogador versátil', 'Versatile player'));
   const sk = Object.entries(P.s).filter(([, v]) => v > 0.15).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([k]) => lower(STRATEGY_LABEL[k]));
-  if (sk.length) parts.push(`gosta de vencer com ${listPT(sk)}`);
+  if (sk.length) parts.push(L(`gosta de vencer com ${listPT(sk)}`, `likes winning with ${listPT(sk)}`));
   const no = Object.entries(P.s).filter(([, v]) => v < -0.2).sort((a, b) => a[1] - b[1]).slice(0, 1).map(([k]) => lower(STRATEGY_LABEL[k]));
-  if (no.length) parts.push(`foge de ${no[0]}`);
+  if (no.length) parts.push(L(`foge de ${no[0]}`, `avoids ${no[0]}`));
   const want = (P.colors || []).filter((x) => x !== 'C').map((x) => COLORS[x].name.toLowerCase());
-  if (want.length) parts.push(`prefere ${listPT(want)}`);
-  else if (P.colors?.includes('C')) parts.push('prefere incolor');
+  if (want.length) parts.push(L(`prefere ${listPT(want)}`, `prefers ${listPT(want)}`));
+  else if (P.colors?.includes('C')) parts.push(L('prefere incolor', 'prefers colorless'));
   return parts.join(', ');
 }
 
@@ -297,10 +298,10 @@ export function thumb(P, c, others, up, cfg = CONFIG) {
 }
 
 export const REFINE = {
-  aggro: { label: 'Mais agressivo', apply: (P) => ({ ...P, t: { ...P.t, aggro: clamp((P.t.aggro || 0) + 0.4), engine: clamp((P.t.engine || 0) - 0.2) } }) },
-  simple: { label: 'Mais simples', apply: (P) => ({ ...P, complexity: Math.max(1, Math.min(P.complexity, 4) - 1) }) },
-  cheap: { label: 'Mais barato', apply: (P, ctx) => ({ ...P, budget: [0, Math.max(80, Math.round(((Number.isFinite(P.budget[1]) ? P.budget[1] : ctx.avgPrice) * 0.6) / 10) * 10)] }) },
-  colors: { label: 'Outras cores', apply: (P, ctx) => ({ ...P, colors: null, colorCount: P.colorCount, exclude: [...(P.exclude || []), ...ctx.picks.map((p) => p.c.slug)], avoidColors: [...new Set([...(P.avoidColors || []), ...ctx.picks.map((p) => ident(p.c))])] }) },
+  aggro: { label: L('Mais agressivo', 'More aggressive'), apply: (P) => ({ ...P, t: { ...P.t, aggro: clamp((P.t.aggro || 0) + 0.4), engine: clamp((P.t.engine || 0) - 0.2) } }) },
+  simple: { label: L('Mais simples', 'Simpler'), apply: (P) => ({ ...P, complexity: Math.max(1, Math.min(P.complexity, 4) - 1) }) },
+  cheap: { label: L('Mais barato', 'Cheaper'), apply: (P, ctx) => ({ ...P, budget: [0, Math.max(80, Math.round(((Number.isFinite(P.budget[1]) ? P.budget[1] : ctx.avgPrice) * 0.6) / 10) * 10)] }) },
+  colors: { label: L('Outras cores', 'Other colors'), apply: (P, ctx) => ({ ...P, colors: null, colorCount: P.colorCount, exclude: [...(P.exclude || []), ...ctx.picks.map((p) => p.c.slug)], avoidColors: [...new Set([...(P.avoidColors || []), ...ctx.picks.map((p) => ident(p.c))])] }) },
 };
 
 // Tipos de criatura com comandantes suficientes para virar filtro

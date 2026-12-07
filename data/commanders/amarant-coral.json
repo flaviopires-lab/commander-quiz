@@ -882,6 +882,41 @@
   "ability": {
    "does": "Tem atropelar e ataca todo turno. O dano de combate num oponente é repetido em todos os outros.",
    "use": "Fortaleça Amarant. Cada golpe atinge a mesa inteira."
+  },
+  "en": {
+   "summary": "Amarant Coral leads a red and green (Gruul) deck that turns its commander into an unstoppable champion, piling up artifacts and enchantments. It can also attack more than once a turn.",
+   "strengths": [
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "15 cards give extra mana, so you play big things before everyone else.",
+     "n": 15
+    },
+    {
+     "id": "extraCombat",
+     "title": "Extra combats",
+     "text": "One card give you extra combat phases in the same turn.",
+     "n": 1
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 6
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "noFlyers",
+     "title": "Struggles against flyers",
+     "text": "Green and red have few ways to block creatures with flying."
+    }
+   ]
   }
  }
 }

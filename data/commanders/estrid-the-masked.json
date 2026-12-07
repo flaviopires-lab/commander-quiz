@@ -934,6 +934,47 @@
   "ability": {
    "does": "Planeswalker que pode ser comandante. Pode desvirar tudo que está encantado, criar uma máscara (aura que protege a permanente de ser destruída) ou trazer todos os encantamentos do cemitério.",
    "use": "Encha o deck de auras e encantamentos. Estrid protege e desvira tudo."
+  },
+  "en": {
+   "summary": "Estrid leads a white, blue and green (Bant) deck that turns its commander into an unstoppable champion, piling up artifacts and enchantments. It can also control the table.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "The commander itself does this, and so do 2 more cards in the list. What dies or gets used becomes useful again.",
+     "n": 6
+    },
+    {
+     "id": "extraCombat",
+     "title": "Extra combats",
+     "text": "One card give you extra combat phases in the same turn.",
+     "n": 1
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "15 cards in the list draw you more cards, so your hand rarely runs dry.",
+     "n": 15
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 1
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

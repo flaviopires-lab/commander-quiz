@@ -10,13 +10,14 @@
     "data:describe": "node scripts/05-describe.mjs",
     "data:traits": "node scripts/06-traits.mjs",
     "data:abilities": "node scripts/07-abilities.mjs",
-    "data": "npm run data:curate && npm run data:fetch && npm run data:build && npm run data:arts && npm run data:describe && npm run data:traits && npm run data:abilities && npm run data:profile",
+    "data": "npm run data:curate && npm run data:fetch && npm run data:build && npm run data:arts && npm run data:describe && npm run data:traits && npm run data:abilities && npm run data:profile && npm run data:english",
     "predev": "node scripts/copy-data.mjs",
     "dev": "vite",
     "prebuild": "node scripts/copy-data.mjs",
     "build": "vite build",
     "preview": "vite preview",
-    "data:profile": "node scripts/08-profile.mjs"
+    "data:profile": "node scripts/08-profile.mjs",
+    "data:english": "node scripts/09-english.mjs"
   },
   "engines": {
     "node": ">=22"

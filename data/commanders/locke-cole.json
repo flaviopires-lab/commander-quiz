@@ -955,6 +955,29 @@
   "ability": {
    "does": "Toque mortífero e vínculo. Quando causa dano, compra e descarta.",
    "use": "Ataque todo turno para filtrar a mão e ganhar vida."
+  },
+  "en": {
+   "summary": "Locke Cole leads a blue and black (Dimir) deck that brings powerful creatures back from the graveyard, drawing lots of cards. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 12 more cards in the list. Your hand rarely runs dry.",
+     "n": 16
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

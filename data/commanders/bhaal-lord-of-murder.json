@@ -948,6 +948,41 @@
   "ability": {
    "does": "Fica indestrutível com metade da vida ou menos. Criaturas não ficha suas que morrem dão marcador a uma criatura e forçam ela a atacar outro.",
    "use": "Sacrifique criaturas para forçar ataques dos oponentes entre si."
+  },
+  "en": {
+   "summary": "Bhaal leads a black, red and green (Jund) deck that gets value from every attack and attacks more than once a turn, growing its creatures every turn. It can also drain the table by sacrificing creatures.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "10 cards bring back what was already used or destroyed.",
+     "n": 10
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "removal",
+     "title": "Little removal",
+     "text": "It has few answers to a specific threat: sometimes you'll rely on the table's help.",
+     "n": 3
+    },
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

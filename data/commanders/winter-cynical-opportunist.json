@@ -960,6 +960,46 @@
   "ability": {
    "does": "Quando Winter ataca, coloca 3 cartas do topo no cemitério. No fim do turno, com quatro tipos de carta no cemitério, você pode exilá-las e colocar uma permanente delas em campo.",
    "use": "Encha o cemitério de tipos variados. Todo turno uma permanente volta."
+  },
+  "en": {
+   "summary": "Winter leads a black and green (Golgari) deck that brings powerful creatures back from the graveyard. It can also empty its opponents' libraries.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "8 cards bring back what was already used or destroyed.",
+     "n": 8
+    },
+    {
+     "id": "ramp",
+     "title": "Ramps its mana",
+     "text": "11 cards give extra mana, so you play big things before everyone else.",
+     "n": 11
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "draw",
+     "title": "Little card draw",
+     "text": "Your hand can run out early: play patiently and choose carefully what to cast.",
+     "n": 6
+    },
+    {
+     "id": "commander",
+     "title": "Depends on the commander",
+     "text": "Much of the plan goes through it: if it gets removed several times, recasting it gets expensive."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    },
+    {
+     "id": "slow",
+     "title": "Starts slowly",
+     "text": "Its cards cost a lot on average: the first turns are slower than everyone else's."
+    }
+   ]
   }
  }
 }

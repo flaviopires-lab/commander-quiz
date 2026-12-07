@@ -844,6 +844,47 @@
   "ability": {
    "does": "Não bloqueia. Quando morre, cria um esqueleto 2/1 que devolve Ozox à mão quando sai.",
    "use": "Use em decks de sacrifício. Ozox nunca acaba."
+  },
+  "en": {
+   "summary": "Ozox leads a mono-black deck that sacrifices its own creatures to drain everyone else, gaining life every turn. It can also win all at once with a combo.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "17 cards bring back what was already used or destroyed.",
+     "n": 17
+    },
+    {
+     "id": "tokens",
+     "title": "Makes lots of creatures",
+     "text": "12 cards create creature tokens, so the board fills up fast.",
+     "n": 12
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wipe",
+     "title": "Rarely wipes the board",
+     "text": "If an opponent takes over the battlefield, there are few ways to reset the game.",
+     "n": 0
+    },
+    {
+     "id": "ramp",
+     "title": "Little ramp",
+     "text": "It depends on making a land drop every turn; a hand with few lands slows everything down.",
+     "n": 3
+    },
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }

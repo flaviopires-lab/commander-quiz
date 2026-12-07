@@ -943,6 +943,35 @@
   "ability": {
    "does": "Criaturas suas que morrem criam pistas. Sacrificar fichas faz você vigiar 1.",
    "use": "Use sacrifícios. As mortes viram cartas."
+  },
+  "en": {
+   "summary": "Eloise leads a blue and black (Dimir) deck that sacrifices its own creatures to drain everyone else, piling up artifacts and enchantments. It can also win with an army of creatures.",
+   "strengths": [
+    {
+     "id": "graveyard",
+     "title": "Uses the graveyard",
+     "text": "10 cards bring back what was already used or destroyed.",
+     "n": 10
+    },
+    {
+     "id": "draw",
+     "title": "Draws lots of cards",
+     "text": "The commander itself does this, and so do 22 more cards in the list. Your hand rarely runs dry.",
+     "n": 26
+    }
+   ],
+   "weaknesses": [
+    {
+     "id": "wideWipe",
+     "title": "Suffers from board wipes",
+     "text": "Lots of creatures on the battlefield means losing a lot at once when someone wipes the board."
+    },
+    {
+     "id": "graveyardHate",
+     "title": "Vulnerable to graveyard hate",
+     "text": "Cards that exile graveyards take apart a good part of the plan."
+    }
+   ]
   }
  }
 }
