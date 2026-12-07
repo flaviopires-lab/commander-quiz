@@ -31,7 +31,15 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; min-width: 0; }
-html { -webkit-text-size-adjust: 100%; }
+/* scrollbar sempre reservada: páginas curtas e longas ficam alinhadas */
+html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
+/* barras de rolagem finas e discretas em todo o site */
+* { scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--line-2); border-radius: 8px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background-color: #555; }
+::-webkit-scrollbar-corner { background: transparent; }
 body {
   margin: 0; color: var(--ink); font: var(--w-regular) var(--fs-md)/1.55 var(--font); background: var(--bg);
   min-height: 100vh; overflow-x: clip; -webkit-font-smoothing: antialiased; font-optical-sizing: auto;
@@ -340,7 +348,7 @@ th { color: var(--muted); font-weight: var(--w-medium); font-size: var(--fs-sm);
 .select.is-open .select-btn svg { transform: rotate(180deg); color: var(--ink); }
 .select-list { position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; min-width: 100%; max-height: min(380px, 60vh); overflow-y: auto; margin: 0; padding: 6px; list-style: none;
   background: var(--surface-2); border: 1px solid var(--line-2); border-radius: 16px; box-shadow: 0 18px 44px rgba(0,0,0,.6); outline: none;
-  animation: select-in .14s var(--ease); scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+  animation: select-in .14s var(--ease); }
 .select-opt { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 9px 12px; border-radius: 10px; cursor: pointer; white-space: nowrap;
   font-size: var(--fs-sm); color: var(--ink-2); }
 .select-opt.is-active { background: var(--surface-3); color: var(--ink); }
