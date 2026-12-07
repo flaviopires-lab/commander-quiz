@@ -4,7 +4,7 @@ import { resolveRun } from '../lib/resolve.js';
 import { encodeAnswers, recommend, reasons, attention, colorShare, profileSentence, thumb, REFINE, ROLES, tribeChoices, packProfile } from '../lib/engine.js';
 import { loadRuns, saveRun } from '../lib/runs.js';
 import { brl, ligaMagic, cardImg } from '../lib/data.js';
-import { Identity, UniverseBadge, commanderCard, Loading, Difficulty, MatchRing, CardImg, Select } from '../components/ui.jsx';
+import { Identity, UniverseBadge, commanderCard, Loading, Difficulty, MatchRing, CardImg, Select, FavButton } from '../components/ui.jsx';
 import { ProfileSliders } from './Quiz.jsx';
 import ColorBar from '../components/ColorBar.jsx';
 
@@ -197,6 +197,7 @@ function ResultsView({ run, picks, colors, sentence, relaxed = [], panel, shareU
           <div className="actions">
             <a className="btn btn-primary" href={`#/c/${c.slug}/${run.shared ? '' : run.id}`}>Ver o deck completo</a>
             <a className="btn" href={ligaMagic(c.name)} target="_blank" rel="noreferrer">Preço na LigaMagic</a>
+            <FavButton slug={c.slug} name={c.name} />
             {onThumb && (
               <span className="thumbs">
                 <button className="btn btn-small" onClick={() => onThumb(pick, true)} aria-label={`Gostei de ${c.name}: mostrar mais parecidos`}>👍 Mais assim</button>

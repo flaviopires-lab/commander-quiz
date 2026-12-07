@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
 import { loadDetail, loadRate, livePrices, brl, cardImg, ligaMagic } from '../lib/data.js';
 import { getRun } from '../lib/runs.js';
-import { ManaCost, Identity, UniverseBadge, Loading, Difficulty, CardImg, useImgLoaded } from '../components/ui.jsx';
+import { ManaCost, Identity, UniverseBadge, Loading, Difficulty, CardImg, useImgLoaded, FavButton } from '../components/ui.jsx';
 
 const CAT_ORDER = ['Criaturas', 'Mágicas instantâneas', 'Feitiços', 'Artefatos', 'Encantamentos', 'Planeswalkers', 'Batalhas', 'Terrenos'];
 
@@ -82,6 +82,7 @@ export default function Commander({ slug, runId }) {
           <div className="cmd-title">
             <h1>{d.name}</h1>
             <ManaCost cost={d.manaCost} size={22} />
+            <FavButton slug={slug} name={d.name} className="btn-small cmd-fav" />
           </div>
           <p className="muted">{d.type}</p>
           <div className="chips"><Identity colors={d.colors} size={20} /><UniverseBadge u={d.universe} /><Difficulty level={d.complexity} /></div>

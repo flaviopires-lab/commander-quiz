@@ -459,3 +459,33 @@ th { color: var(--muted); font-weight: var(--w-medium); font-size: var(--fs-sm);
 .adjust-row h3 { margin-bottom: 6px; }
 @media (max-width: 600px) { .adjust { padding: 20px; } .thumbs { margin-left: 0; } }
 .hint.center { margin-left: auto; margin-right: auto; }
+
+/* Favoritos */
+.fav-btn { display: inline-flex; align-items: center; gap: 8px; }
+.fav-btn.is-on { color: #ff6b81; border-color: color-mix(in srgb, #ff6b81 45%, var(--line-2)); }
+.btn-icon { width: 40px; min-height: 40px; padding: 0; justify-content: center; border-radius: 50%; }
+.nav-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 6px; padding: 0 6px; border-radius: 999px; font-size: var(--fs-cap); background: var(--surface-3); color: var(--ink); }
+.topbar nav a[aria-current] .nav-count { background: var(--bg); color: var(--ink); }
+.favs-head { margin-bottom: 24px; }
+.favs-head p { margin: 0; }
+.fav-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.fav-card { position: relative; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); overflow: hidden; transition: border-color .15s; }
+.fav-card:hover { border-color: var(--line-2); }
+.fav-link { display: grid; color: var(--ink); text-decoration: none; height: 100%; }
+.fav-art { display: block; aspect-ratio: 2 / 1; background: var(--surface-2) center 30% / cover; }
+.fav-body { display: grid; gap: 8px; align-content: start; padding: 14px 18px 18px; }
+.fav-name { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-weight: var(--w-medium); font-size: var(--fs-lg); }
+.fav-summary { color: var(--ink-2); font-size: var(--fs-sm); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.fav-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: var(--fs-sm); }
+.fav-remove { position: absolute; top: 10px; right: 10px; background: rgba(10,10,10,.75); backdrop-filter: blur(6px); }
+.cmd-fav { margin-left: auto; }
+
+/* Rodapé sempre no fim da tela: o conteúdo ocupa a altura que sobra */
+#root { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+#root > main { flex: 1 0 auto; width: 100%; }
+#root > .foot { width: 100%; margin-top: 48px; }
+
+/* Quiz centralizado na vertical: a pergunta fica no meio do espaço entre a barra de progresso e o rodapé */
+main:has(> .quiz) { display: flex; flex-direction: column; }
+.quiz { flex: 1 0 auto; width: 100%; display: flex; flex-direction: column; }
+.quiz > .question { margin-top: auto; margin-bottom: auto; padding-bottom: 5vh; }

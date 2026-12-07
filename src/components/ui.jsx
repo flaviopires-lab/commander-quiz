@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
+import { Heart } from 'lucide-react';
 import { COLORS } from '../lib/questions.js';
+import { useFavs, toggleFav } from '../lib/favorites.js';
 
 // Guarda quais endereços já carregaram; o ref cobre imagens que vêm do cache antes do onLoad
 export function useImgLoaded(src) {
@@ -155,5 +157,18 @@ export function Select({ value, onChange, options, label }) {
         </ul>
       )}
     </div>
+  );
+}
+
+// Botão de favoritar: com texto (padrão) ou só o coração (compact)
+export function FavButton({ slug, name, compact = false, className = '' }) {
+  const on = useFavs().some((f) => f.slug === slug);
+  const label = on ? `Tirar ${name} dos favoritos` : `Favoritar ${name}`;
+  return (
+    <button type="button" className={`btn ${compact ? 'btn-icon' : ''} fav-btn ${on ? 'is-on' : ''} ${className}`} aria-pressed={on}
+      aria-label={label} title={label} onClick={(e) => { e.preventDefault(); e.stopPropagation(); toggleFav(slug); }}>
+      <Heart size={compact ? 18 : 16} strokeWidth={2} fill={on ? 'currentColor' : 'none'} aria-hidden="true" />
+      {!compact && (on ? 'Favoritado' : 'Favoritar')}
+    </button>
   );
 }
