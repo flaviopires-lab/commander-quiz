@@ -1,0 +1,863 @@
+{
+ "name": "Azor, the Lawbringer",
+ "slug": "azor-the-lawbringer",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 398,
+ "type": "Legendary Creature — Sphinx",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.jpg?1783935277",
+  "art": "https://cards.scryfall.io/art_crop/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.jpg?1783935277",
+  "small": "https://cards.scryfall.io/small/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.jpg?1783935277"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 22,
+ "strategies": {
+  "stompy": 0.06,
+  "mill": 0.06,
+  "control": 1,
+  "combo": 0.15,
+  "spells": 0.06
+ },
+ "motors": {
+  "draw": 0.15,
+  "blink": 0.52
+ },
+ "table": {
+  "engine": 0.06,
+  "reactive": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Control",
+  "Blink",
+  "Stax",
+  "Flying",
+  "Card Draw",
+  "Combo"
+ ],
+ "oracle": "Flying\nWhen Azor enters, each opponent can't cast instant or sorcery spells during that player's next turn.\nWhenever Azor attacks, you may pay {X}{W}{U}{U}. If you do, you gain X life and draw X cards.",
+ "manaCost": "{2}{W}{W}{U}{U}",
+ "scryfall": "https://scryfall.com/card/rix/154/azor-the-lawbringer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/azor-the-lawbringer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Isperia, Supreme Judge",
+  "Dragonlord Ojutai",
+  "Grand Arbiter Augustin IV",
+  "Lavinia, Azorius Renegade",
+  "Medomai the Ageless",
+  "Ojutai, Soul of Winter"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Dispeller's Capsule",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "ebecd3d1-15ed-4501-89af-4718a212332d"
+   },
+   {
+    "name": "Potion of Healing",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "d5edb608-c7d7-4fa9-b969-262c9789fc17"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Stone of Erech",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "bc02e193-df33-4eb1-adc1-b51ee931218a"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Calciform Pools",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "297a2b09-562a-46d8-905d-0b32e854e9d2"
+   },
+   {
+    "name": "Island",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Scavenger Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4412554b-73a3-4ca6-b8db-6d8466b60db5"
+   },
+   {
+    "name": "Shire Terrace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "25932483-58cd-4ae5-82bf-ab455177d117"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Dauntless Bodyguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "a3f82012-5c33-47bc-a3c8-56ae2eea1fb9"
+   },
+   {
+    "name": "Dauntless Scrapbot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "0efe5342-42b7-4f49-b4b4-d77055508c4d"
+   },
+   {
+    "name": "Deputy of Detention",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "7e362055-78a1-48fa-a4ef-6cf7e0b21b14"
+   },
+   {
+    "name": "Dream Trawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "7d3e97d8-92c7-43c4-bdaf-7b0a6ce7cb5f"
+   },
+   {
+    "name": "Frost Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.48,
+    "id": "bb9eec79-1926-46eb-b9e0-6ba12a441495"
+   },
+   {
+    "name": "Knight of Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "4efb8633-0a70-4ddc-80af-42508ec75cff"
+   },
+   {
+    "name": "Knight of the White Orchid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.32,
+    "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d"
+   },
+   {
+    "name": "Lavinia, Azorius Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.86,
+    "id": "197bf3f4-c0df-4082-97a1-902ceabbdd3f"
+   },
+   {
+    "name": "Mardu Woe-Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "0bf14a32-b97b-48c7-8395-d9c3626735c1"
+   },
+   {
+    "name": "Master of Winds",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "0caaf92a-3d9d-4c52-acff-cf960ec55e47"
+   },
+   {
+    "name": "Mistmeadow Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "c0119777-70da-4cba-8104-a7e78604d515"
+   },
+   {
+    "name": "Muse Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "78d9d317-c429-4a63-bfae-d0dd7cab4b46"
+   },
+   {
+    "name": "Omenspeaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "1b635abe-ad7e-44b8-b3fe-6e365db87c29"
+   },
+   {
+    "name": "Perimeter Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.58,
+    "id": "4e532309-5cf9-4d12-b673-f9baad30b800"
+   },
+   {
+    "name": "Redemption Choir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "981dcacb-24a3-43bb-bb64-2b227f31dc3e"
+   },
+   {
+    "name": "Scampering Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "afcb2a90-d4c0-4c83-8ee7-2ac3a23b4402"
+   },
+   {
+    "name": "Scholar of New Horizons",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.92,
+    "id": "e83e50d0-7851-4608-8cfd-63c54d1a7544"
+   },
+   {
+    "name": "Serum Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "08a587f5-5910-405e-8982-c889dbbc7f98"
+   },
+   {
+    "name": "Sphinx of Magosi",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "a2b4f70d-e922-4ecb-9d5a-6253f7a7716c"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Sunblast Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "680f7d5c-d518-4ebb-92d5-e835cd9eafe0"
+   },
+   {
+    "name": "Sunspire Griffin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "1388ce6e-8199-46c1-8ee3-71266b0929bf"
+   },
+   {
+    "name": "Topplegeist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "ec9e8653-13ae-446c-b341-85c9b3fa6ca8"
+   },
+   {
+    "name": "Venser, Shaper Savant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "61c1b191-e471-479b-96a8-6d0325965767"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Watcher for Tomorrow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "dab2899e-0a3f-48ea-b521-2b526ba63c4d"
+   },
+   {
+    "name": "Candletrap",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "32869a36-f21e-4348-a787-871daa6151df"
+   },
+   {
+    "name": "Ephara's Radiance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "e0741582-0c7b-4d5b-83a9-dd8862de1f24"
+   },
+   {
+    "name": "Mind Control",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "ec7f77af-17d7-4746-bc83-f455b9b6f9ea"
+   },
+   {
+    "name": "Avenging Arrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.04,
+    "id": "696678ff-44dc-4fe4-bf17-024e86cd0220"
+   },
+   {
+    "name": "Condemn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "0c93201b-7664-4bfd-a462-f1c684ebedf6"
+   },
+   {
+    "name": "Disorder in the Court",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "07277df0-d306-4c3a-baa7-d7a49332c7dd"
+   },
+   {
+    "name": "Dissolve",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "b4fb87ab-8595-459a-a5f2-087296d9b120"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Frost Breath",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "393fc485-d3c1-4826-933d-89f66df769d4"
+   },
+   {
+    "name": "Moment of Triumph",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "ac6094b6-d700-47e4-aed6-4d406018ec60"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Nullify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.04,
+    "id": "a940d859-3fb1-4946-8277-b7c503605b1e"
+   },
+   {
+    "name": "Ojutai's Breath",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "428c4985-95de-4703-9cda-7762d7fee04f"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Shocking Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "ab95fe13-c09b-4eed-aeae-fb1c5b6eb476"
+   },
+   {
+    "name": "Smite the Monstrous",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "9c103163-31b7-4d25-aa2c-02ca082ee1bf"
+   },
+   {
+    "name": "Sublime Epiphany",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "0f7d3839-0bc3-402b-b9ea-c903f82d39da"
+   },
+   {
+    "name": "Take Up Arms",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.04,
+    "id": "e707c745-0bb1-4a85-83c1-be97131bf488"
+   },
+   {
+    "name": "Valorous Stance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2565ab55-e89c-49bb-b03d-1e0cd3a0561e"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Devastating Mastery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "3b6be019-29b9-4c81-9899-aefeaf9cc977"
+   },
+   {
+    "name": "Gift of Estates",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.14,
+    "id": "561e1994-0b8d-436c-9934-41c486dc8ff8"
+   },
+   {
+    "name": "Lunar Insight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8eda89d-929d-45bb-a52d-f19c2cade5e5"
+   },
+   {
+    "name": "Planar Cleansing",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "5eddac86-947e-48c1-9f02-4634a7918c98"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   5,
+   11,
+   15,
+   9,
+   7,
+   3,
+   8,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 40,
+   "Criaturas": 28,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 16,
+   "Feitiços": 6
+  },
+  "usd": 22,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Render Silent",
+   "id": "e3f3d6e4-0abe-4042-a7f6-0395683e8582",
+   "usd": 1.55,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.38,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Supreme Verdict",
+   "id": "000cdcf7-fb26-4abc-970d-c39086b2eff2",
+   "usd": 0.42,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.29,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Isperia, Supreme Judge",
+   "id": "1e3b82a7-ebef-4190-9f50-40b992ba89c9",
+   "usd": 0.39,
+   "cmc": 6,
+   "type": "Legendary Creature — Sphinx",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sphinx's Revelation",
+   "id": "6350b216-4a11-4e33-89ac-ffaf6315ab7d",
+   "usd": 0.39,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.32,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Medomai the Ageless",
+   "id": "b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d",
+   "usd": 10.73,
+   "cmc": 6,
+   "type": "Legendary Creature — Sphinx",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Azorius Signet",
+   "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b",
+   "usd": 0.31,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.08,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Hallowed Fountain",
+   "id": "b7285986-7e08-4969-86ef-452dc5bfdd9f",
+   "usd": 6.98,
+   "cmc": 0,
+   "type": "Land — Plains Island",
+   "synergy": 0.09,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Approach of the Second Sun",
+   "id": "fdf59a6e-7708-45a1-884d-d12e9f7b9ed9",
+   "usd": 5.59,
+   "cmc": 7,
+   "type": "Sorcery",
+   "synergy": 0.23,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Azor, the Lawbringer",
+    "Soulherder"
+   ],
+   "results": [
+    "Opponents can't cast instant spells during their turns",
+    "Opponents can't cast sorcery spells",
+    "Lock"
+   ],
+   "id": "205-2334"
+  },
+  {
+   "cards": [
+    "Azor, the Lawbringer",
+    "Teleportation Circle"
+   ],
+   "results": [
+    "Opponents can't cast instant spells during their turns",
+    "Opponents can't cast sorcery spells",
+    "Lock"
+   ],
+   "id": "205-2963"
+  },
+  {
+   "cards": [
+    "Azor, the Lawbringer",
+    "Conjurer's Closet"
+   ],
+   "results": [
+    "Opponents can't cast instant spells during their turns",
+    "Opponents can't cast sorcery spells",
+    "Lock"
+   ],
+   "id": "205-933"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Rivals of Ixalan",
+   "setCode": "rix",
+   "released": "2018-01-19",
+   "artist": "Ryan Pancoast",
+   "illustration": "1a682428-5287-4ed3-ae2a-da6da3431a78",
+   "usd": 8.7,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/rix/154/azor-the-lawbringer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.jpg?1783935277",
+     "large": "https://cards.scryfall.io/large/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.jpg?1783935277",
+     "png": "https://cards.scryfall.io/png/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.png?1783935277",
+     "art": "https://cards.scryfall.io/art_crop/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.jpg?1783935277",
+     "border": "https://cards.scryfall.io/border_crop/front/3/0/30dc237e-b28a-4b65-9790-6b434828bf2e.jpg?1783935277"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Azor lidera um deck branco e azul (Azorius) que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Azor custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Dream Trawler, Time Wipe, Lavinia, Azorius Renegade."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Dream Trawler",
+   "Time Wipe",
+   "Lavinia, Azorius Renegade",
+   "Austere Command"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "O próprio comandante faz isso, e mais 2 cartas da lista também. Os outros ficam limitados no que podem fazer.",
+    "n": 6
+   },
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 6 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 10
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 16,
+   "removal": 10,
+   "wipe": 3,
+   "counter": 4,
+   "ramp": 6,
+   "tutor": 2,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 6,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 10
+  },
+  "ability": {
+   "does": "Voa. Ao entrar, oponentes não conjuram mágicas instantâneas ou feitiços no próximo turno. Quando ataca, pagando X, compra X e ganha X de vida.",
+   "use": "Use mana sobrando para comprar."
+  }
+ }
+}

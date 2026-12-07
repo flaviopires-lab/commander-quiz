@@ -1,0 +1,962 @@
+{
+ "name": "Zacama, Primal Calamity",
+ "slug": "zacama-primal-calamity",
+ "colors": [
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4918,
+ "type": "Legendary Creature — Elder Dinosaur",
+ "cmc": 9,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841",
+  "art": "https://cards.scryfall.io/art_crop/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841",
+  "small": "https://cards.scryfall.io/small/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 33,
+ "strategies": {
+  "tokens": 0.07,
+  "voltron": 0.08,
+  "stompy": 0.94,
+  "burn": 0.09,
+  "control": 0.19,
+  "combo": 0.7,
+  "spells": 0.06
+ },
+ "motors": {
+  "landfall": 0.32,
+  "counters": 0.07,
+  "permanents": 0.11,
+  "lifegain": 0.07
+ },
+ "table": {
+  "aggro": 0.22,
+  "engine": 0.94,
+  "reactive": 0.19
+ },
+ "tribes": {
+  "dinosaurs": 1
+ },
+ "topTags": [
+  "Dinosaurs",
+  "Ramp",
+  "Combo",
+  "Lands Matter",
+  "Aggro",
+  "Big Mana"
+ ],
+ "oracle": "Reach, vigilance, trample\nWhen Zacama enters, if you cast it, untap all lands you control.\n{2}{R}: Zacama deals 3 damage to target creature.\n{2}{G}: Destroy target artifact or enchantment.\n{2}{W}: You gain 3 life.",
+ "manaCost": "{6}{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/lcc/296/zacama-primal-calamity?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zacama-primal-calamity",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Gishath, Sun's Avatar",
+  "Pantlaza, Sun-Favored",
+  "Marath, Will of the Wild",
+  "Mayael the Anima",
+  "Atla Palani, Nest Tender",
+  "Kenrith, the Returned King"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Mountain",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Atzocan Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "985448b8-5852-4074-a4bd-1dee5192b104"
+   },
+   {
+    "name": "Burning Sun's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "146c0cab-5f6b-425d-9f50-33d8da266235"
+   },
+   {
+    "name": "Drover of the Mighty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "b8fe3040-e92c-4277-810d-1e87e5811b5a"
+   },
+   {
+    "name": "Earthshaker Dreadmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "cdcbba6f-aa54-44be-a3b0-f712fa8bd5ad"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Forerunner of the Empire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.92,
+    "id": "947644ab-02b3-4ebe-b62a-c087ab205ab0"
+   },
+   {
+    "name": "Ghalta the Immovable",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "a9f3aa55-908f-42db-8135-4201433df850"
+   },
+   {
+    "name": "Ghalta the Unstoppable",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.46,
+    "id": "1d535b5f-c916-4f16-89a7-9477578826d2"
+   },
+   {
+    "name": "Ghalta, Primal Hunger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 12,
+    "usd": 1.19,
+    "id": "6a9c39e4-a8cf-42dd-8d0e-45634b335546"
+   },
+   {
+    "name": "Goring Ceratops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.65,
+    "id": "8309f684-5912-4191-9f64-d573f1cc84c9"
+   },
+   {
+    "name": "Itzquinth, Firstborn of Gishath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7112c366-b36a-4bc8-aa64-6bad16bebc39"
+   },
+   {
+    "name": "Kinjalli's Caller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "625211d4-c89c-4aee-a0b0-4bfabd3509ad"
+   },
+   {
+    "name": "Knight of the Stampede",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "e81565a4-cbbe-4820-8473-15ceda42d553"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Needletooth Raptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "e9a90b68-d5f4-4f3c-bd4b-af59dd868919"
+   },
+   {
+    "name": "Otepec Huntmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "00a87f71-8dbe-44e1-b69b-a03f6ab62055"
+   },
+   {
+    "name": "Raging Regisaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "35e68007-ac45-40a4-91f3-4a1edf00bd0e"
+   },
+   {
+    "name": "Raging Swordtooth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "6bf82a3f-2faf-45b8-95af-32a93880b54c"
+   },
+   {
+    "name": "Ranging Raptors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.93,
+    "id": "7d4f04bc-30ee-4948-9905-774f532ac811"
+   },
+   {
+    "name": "Regisaur Alpha",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.79,
+    "id": "2a3c6780-8ac2-489c-a347-19dbe977df43"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Shifting Ceratops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "8be37115-b4aa-437a-9b72-01af0cf0a0cd"
+   },
+   {
+    "name": "Studious First-Year",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "24f888dd-785c-4089-a89c-03f9080130ed"
+   },
+   {
+    "name": "Temple Altisaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.87,
+    "id": "83c1ba83-c394-4ff1-b2ba-56907403162a"
+   },
+   {
+    "name": "Thrashing Brontodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "592364bf-68b5-4ea0-97d6-c7cadce940fd"
+   },
+   {
+    "name": "Thundering Spineback",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "51269cfb-e4a9-4dc2-a412-8fc1664f465e"
+   },
+   {
+    "name": "Topiary Stomper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.92,
+    "id": "420a077c-1660-4921-9c0c-724ca8e33916"
+   },
+   {
+    "name": "Verdant Sun's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.4,
+    "id": "e8fce06a-56f7-4d0c-b094-ff147fec8256"
+   },
+   {
+    "name": "Wakening Sun's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.53,
+    "id": "820b6327-2cbf-4054-bc33-4baf9c26dd70"
+   },
+   {
+    "name": "Zetalpa, Primal Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "78c71a23-8e73-406e-bbd0-4474c17c1d04"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Fertile Ground",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "83778d03-6196-4994-8f78-4db6cec823fb"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Gift of Paradise",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48273e83-139a-43a4-9bb8-171d3620da60"
+   },
+   {
+    "name": "New Horizons",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "86b3923c-c35c-4eb2-9dd3-b15c13778ecf"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Dinosaur Stampede",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "a31bda74-8455-45ab-8142-65fbde2f39c3"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Naturalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "390c40ba-2464-44ae-8d67-93c72ab3c425"
+   },
+   {
+    "name": "Naya Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "ce1d6f9b-2ca8-48b8-b4a6-46a61c7c3905"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Shake the Foundations",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "b5bd4bdd-3a2a-40d9-9f86-fefe0a462cd2"
+   },
+   {
+    "name": "Tail Swipe",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "003a01aa-ed73-4da9-86c2-e4ecf7633c5f"
+   },
+   {
+    "name": "Circuitous Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "a806dec2-d4f9-4f8d-a1dd-170777941131"
+   },
+   {
+    "name": "Commune with Dinosaurs",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "afdb523f-68e7-43f9-b327-e356a67a09cb"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Explosive Vegetation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "8de3fdf8-d55e-4ffc-8f8b-6314d4d467ce"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Migration Path",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "21e3dfad-69b6-416c-966b-0d9c876d22fe"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Savage Stomp",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "541dc998-abdd-42dc-8dc5-a373e500961c"
+   },
+   {
+    "name": "Thunderherd Migration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5b71c6bd-db67-46ca-9c96-119e89f8ef69"
+   }
+  ],
+  "curve": [
+   4,
+   6,
+   11,
+   14,
+   9,
+   4,
+   3,
+   8
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 40,
+   "Criaturas": 30,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 11
+  },
+  "usd": 33,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Mirari's Wake",
+   "id": "ef4fa4e8-39e8-47a6-b975-ff5d46e59edd",
+   "usd": 4.68,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Skyshroud Claim",
+   "id": "71081c50-6498-4d45-a60a-6ec6e192d89f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Temur Sabertooth",
+   "id": "c3a5a175-e963-42cc-a0ba-d8914bb93c00",
+   "usd": 1.83,
+   "cmc": 4,
+   "type": "Creature — Cat",
+   "synergy": 0.31,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Wayward Swordtooth",
+   "id": "95a5d742-187a-4eba-82e4-7a4cc5c4e6f3",
+   "usd": 4.32,
+   "cmc": 3,
+   "type": "Creature — Dinosaur",
+   "synergy": 0.27,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Gishath, Sun's Avatar",
+   "id": "bc4a65de-23b5-48f0-b8b7-94608eaced3e",
+   "usd": 5.27,
+   "cmc": 8,
+   "type": "Legendary Creature — Dinosaur Avatar",
+   "synergy": 0.27,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Farseek",
+   "id": "dde15e36-ad2d-4438-9b51-78a04bc80779",
+   "usd": 0.49,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.11,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Rishkar's Expertise",
+   "id": "efa9d2dc-b3b8-4475-bbfc-2db457ee4ffd",
+   "usd": 3.59,
+   "cmc": 6,
+   "type": "Sorcery",
+   "synergy": 0.25,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Zendikar Resurgent",
+   "id": "33f64032-1e87-4d22-a211-c37e11ffa247",
+   "usd": 2.69,
+   "cmc": 7,
+   "type": "Enchantment",
+   "synergy": 0.29,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Zacama, Primal Calamity",
+    "Temur Sabertooth"
+   ],
+   "results": [
+    "Destroy all artifacts and enchantments opponents control",
+    "Infinite damage to creatures",
+    "Infinite enchantment destruction"
+   ],
+   "id": "215-2226"
+  },
+  {
+   "cards": [
+    "Zacama, Primal Calamity",
+    "Sanctum of Eternity"
+   ],
+   "results": [
+    "Destroy all artifacts and enchantments opponents control",
+    "Infinite damage to creatures",
+    "Infinite enchantment destruction"
+   ],
+   "id": "544-2226"
+  },
+  {
+   "cards": [
+    "Monk Gyatso",
+    "Zacama, Primal Calamity"
+   ],
+   "results": [
+    "Destroy all artifacts and enchantments opponents control",
+    "Infinite damage to creatures",
+    "Infinite creature ETB"
+   ],
+   "id": "2226-7070"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495",
+   "large": "https://cards.scryfall.io/large/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495",
+   "png": "https://cards.scryfall.io/png/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.png?1783915495",
+   "art": "https://cards.scryfall.io/art_crop/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495",
+   "border": "https://cards.scryfall.io/border_crop/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495"
+  },
+  "set": "Commander Masters",
+  "artist": "Bastien Grivet"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Bastien Grivet",
+   "illustration": "370d9ecc-bb35-42ab-beea-9395ebf94661",
+   "usd": 6.88,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/691/zacama-primal-calamity?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495",
+     "large": "https://cards.scryfall.io/large/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495",
+     "png": "https://cards.scryfall.io/png/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.png?1783915495",
+     "art": "https://cards.scryfall.io/art_crop/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495",
+     "border": "https://cards.scryfall.io/border_crop/front/f/6/f6d59045-12b9-47aa-b1d5-15a07b4b931a.jpg?1783915495"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The Lost Caverns of Ixalan Commander",
+   "setCode": "lcc",
+   "released": "2023-11-17",
+   "artist": "Jaime Jones",
+   "illustration": "3b071870-40b6-4fcd-a2f7-8534a16a07d0",
+   "usd": 1.95,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lcc/296/zacama-primal-calamity?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841",
+     "large": "https://cards.scryfall.io/large/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841",
+     "png": "https://cards.scryfall.io/png/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.png?1783913841",
+     "art": "https://cards.scryfall.io/art_crop/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841",
+     "border": "https://cards.scryfall.io/border_crop/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Judge Gift Cards 2021",
+   "setCode": "pj21",
+   "released": "2021-01-01",
+   "artist": "Yigit Koroglu",
+   "illustration": "9e53117d-b9c9-42d8-8e0c-b5e9182a1ee4",
+   "usd": 31.58,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pj21/10/zacama-primal-calamity?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/5/e566f373-ba8e-4dbc-ab96-deb271979fcd.jpg?1783928420",
+     "large": "https://cards.scryfall.io/large/front/e/5/e566f373-ba8e-4dbc-ab96-deb271979fcd.jpg?1783928420",
+     "png": "https://cards.scryfall.io/png/front/e/5/e566f373-ba8e-4dbc-ab96-deb271979fcd.png?1783928420",
+     "art": "https://cards.scryfall.io/art_crop/front/e/5/e566f373-ba8e-4dbc-ab96-deb271979fcd.jpg?1783928420",
+     "border": "https://cards.scryfall.io/border_crop/front/e/5/e566f373-ba8e-4dbc-ab96-deb271979fcd.jpg?1783928420"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zacama lidera um deck branco, vermelho e verde (Naya) de Dinossauros que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zacama custa 9 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Ghalta, Primal Hunger, Etali, Primal Storm, Zetalpa, Primal Dawn."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Ghalta, Primal Hunger",
+   "Etali, Primal Storm",
+   "Zetalpa, Primal Dawn",
+   "Wakening Sun's Avatar"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "18 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 18
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 7 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 11,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 18,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Ao ser conjurado, desvira todos os seus terrenos. Pagando 3: causa 3 de dano a uma criatura, destrói um artefato ou encantamento, ou dá 3 de vida.",
+   "use": "Acelere a mana para jogá-lo. Com terrenos sobrando, ele remove tudo."
+  }
+ }
+}

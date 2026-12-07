@@ -1,0 +1,878 @@
+{
+ "name": "Yedora, Grave Gardener",
+ "slug": "yedora-grave-gardener",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 3240,
+ "type": "Legendary Creature — Treefolk Druid",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.jpg?1783909598",
+  "art": "https://cards.scryfall.io/art_crop/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.jpg?1783909598",
+  "small": "https://cards.scryfall.io/small/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.jpg?1783909598"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 29,
+ "strategies": {
+  "tokens": 0.09,
+  "voltron": 0.06,
+  "stompy": 0.49,
+  "aristocrats": 0.32,
+  "combo": 0.66,
+  "reanimator": 0.13
+ },
+ "motors": {
+  "landfall": 1,
+  "counters": 0.07
+ },
+ "table": {
+  "engine": 0.49
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Morph",
+  "Combo",
+  "Ramp",
+  "Aristocrats",
+  "Landfall"
+ ],
+ "oracle": "Whenever another nontoken creature you control dies, you may return it to the battlefield face down under its owner's control. It's a Forest land. (It has no other types or abilities.)",
+ "manaCost": "{4}{G}",
+ "scryfall": "https://scryfall.com/card/dsc/209/yedora-grave-gardener?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/yedora-grave-gardener",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ashaya, Soul of the Wild",
+  "Titania, Protector of Argoth",
+  "Kadena, Slinking Sorcerer",
+  "Meren of Clan Nel Toth",
+  "The Gitrog Monster",
+  "Azusa, Lost but Seeking"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Lifecrafter's Bestiary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "cfb90c0c-50e7-4602-a64b-eeba9ec32e17"
+   },
+   {
+    "name": "Panoptic Projektor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6e110ddb-397b-4c2c-8014-47d544de5fbf"
+   },
+   {
+    "name": "Scroll of Fate",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "476d509f-efc0-4138-8dce-23fa6321279c"
+   },
+   {
+    "name": "Seer's Sundial",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "491b8613-d5cd-4749-9c1b-d27a388c616a"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Forest",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Jungle Basin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "d4929e39-fccc-450b-bb18-f5ad56a397bd"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Tranquil Thicket",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "7aed7d9d-d796-493e-98fd-c5b1a26621ed"
+   },
+   {
+    "name": "Zoetic Cavern",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "37f10035-bf05-460d-9390-433caa2570f4"
+   },
+   {
+    "name": "Ainok Survivalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "0f4b5b18-569f-4f61-ad2f-966ba4fbabdc"
+   },
+   {
+    "name": "Ambush Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.72,
+    "id": "5ecbf790-619b-4b55-ae4c-29f1459b0031"
+   },
+   {
+    "name": "Branchsnap Lorian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "52118ff1-ad76-4b97-9fdc-6adfe80140f8"
+   },
+   {
+    "name": "Broodhatch Nantuko",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "73788eac-a95f-4492-b1aa-de57125cde8f"
+   },
+   {
+    "name": "Caustic Caterpillar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "f03d4e0d-bddd-4835-91b8-11c2f15e54c3"
+   },
+   {
+    "name": "Dawntreader Elk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "524fab2b-ff28-4e02-9f25-e038c754b2cf"
+   },
+   {
+    "name": "Deathmist Raptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "ed6e6cf5-8fb7-4ba6-943a-e5aa14a3ee92"
+   },
+   {
+    "name": "Den Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "c22d8b77-4274-48ae-a36f-5739d785b599"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Embodiment of Insight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "2f3d83f7-b087-4e9b-8e98-6b9b060d0627"
+   },
+   {
+    "name": "Experiment Twelve",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "7d76089e-b21a-4d89-9562-957c18474967"
+   },
+   {
+    "name": "Flourishing Bloom-Kin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "5ddcb31e-9301-44f1-b138-0573fbf56a47"
+   },
+   {
+    "name": "Greenbelt Radical",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "88e62346-cc62-4938-970c-b56beeb79fa6"
+   },
+   {
+    "name": "Hooded Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "828f752e-cf94-4d0e-913d-aa425a005849"
+   },
+   {
+    "name": "Kin-Tree Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.03,
+    "id": "dfddafbc-590b-4610-894a-b91335a60528"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Magus of the Order",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "a93e5fa9-cfe3-487b-af77-0dbf6c68ee04"
+   },
+   {
+    "name": "Multani, Yavimaya's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "c37a0136-1c40-4cd1-8787-a25c377c1741"
+   },
+   {
+    "name": "Nantuko Vigilante",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "ec33d7d5-08f4-4737-bc5f-0be4b595395a"
+   },
+   {
+    "name": "Nervous Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "93b747c7-b342-47f8-a190-16c393b20607"
+   },
+   {
+    "name": "Neverwinter Dryad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6f42d14c-7d6c-4219-b131-a875d368956c"
+   },
+   {
+    "name": "Oran-Rief Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 3.59,
+    "id": "ff8c4bff-d37a-44b0-958f-91f4de6745c9"
+   },
+   {
+    "name": "Printlifter Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "db7fbf69-1118-446b-b5cb-02da2de42ce3"
+   },
+   {
+    "name": "Proteus Machine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d1c8cff1-b289-41a4-9fa3-cc5e7ba70802"
+   },
+   {
+    "name": "Quirion Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.35,
+    "id": "320fdf89-e158-41c5-b0bf-fee9dec36a75"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Root Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "e8d6e393-7378-4113-a5ff-44e9518eff76"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Salt Road Ambushers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "741e7d92-1570-4eb2-8195-e48c44672648"
+   },
+   {
+    "name": "Scryb Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "885c122a-d350-420f-ba7b-4523a28e48a6"
+   },
+   {
+    "name": "Spore Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6d42fd52-34ea-4d1b-80dc-58fb0593bb5b"
+   },
+   {
+    "name": "Sporemound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "90594c9c-95a5-4d3c-9005-863fa710cdbd"
+   },
+   {
+    "name": "Temur Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "f77258fc-8683-4656-84a3-4df4ea2a8435"
+   },
+   {
+    "name": "Temur War Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "24824ccd-d470-49eb-a07d-2fc0de817766"
+   },
+   {
+    "name": "Thelonite Hermit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "4271f5b2-32ca-4349-9a09-afffbdacf636"
+   },
+   {
+    "name": "Tireless Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "b0da1ea2-6a42-4551-a6ae-5a7ddb70b56b"
+   },
+   {
+    "name": "Whisperwood Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "f522f32d-e510-4128-98ae-d3c0f684b899"
+   },
+   {
+    "name": "Yavimaya Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "27dacbde-a646-418c-b569-4a4f11c9faae"
+   },
+   {
+    "name": "Evolutionary Leap",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.77,
+    "id": "4d007d3c-3356-4394-9bcd-2b2c1031c20b"
+   },
+   {
+    "name": "Fecundity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "b979578b-a82f-4d5e-8871-9e45401038a8"
+   },
+   {
+    "name": "Life and Limb",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.91,
+    "id": "2721724d-92ae-4c0c-88dd-628888c468bf"
+   },
+   {
+    "name": "Living Lands",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": null,
+    "id": "797577e4-9635-4544-a024-88c8deb9588a"
+   },
+   {
+    "name": "Obscuring Aether",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "d8b28abe-9ff6-42aa-ade6-90b9e44d2a01"
+   },
+   {
+    "name": "Retreat to Kazandu",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6d33f025-9c5f-4437-8415-397126d1227d"
+   },
+   {
+    "name": "Threats Around Every Corner",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "7201ee12-9104-48d8-aeec-08a318c8ee10"
+   },
+   {
+    "name": "Trail of Mystery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "56271ec9-5e41-47d3-ac76-d0743fb399cc"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Kamahl's Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "51fe007f-fddf-4b3a-b336-0a88df95cb14"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rude Awakening",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.2,
+    "id": "019897e4-d3ba-43b1-9bd9-2ebba6e3b349"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   }
+  ],
+  "curve": [
+   5,
+   6,
+   16,
+   12,
+   12,
+   7,
+   5,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 38,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 5,
+   "Feitiços": 7
+  },
+  "usd": 29,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Hauntwoods Shrieker",
+   "id": "c0851a4a-b6c9-4e13-9905-31ce19e08572",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "id": "5dbc2162-238d-492b-b629-94f771230d92",
+   "usd": 3.14,
+   "cmc": 3,
+   "type": "Creature — Elf Scout",
+   "synergy": 0.38,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Zuran Orb",
+   "id": "618c8ecc-686d-41de-b9b1-1a7ee9cc7c14",
+   "usd": 1.76,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Scute Swarm",
+   "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277",
+   "usd": 3.51,
+   "cmc": 3,
+   "type": "Creature — Insect",
+   "synergy": 0.36,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Lotus Cobra",
+   "id": "b1e2b879-b697-4907-9207-fdee78c7d5f0",
+   "usd": 3.18,
+   "cmc": 2,
+   "type": "Creature — Snake",
+   "synergy": 0.34,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nature's Revolt",
+   "id": "e0c9b948-63f9-458d-82ae-69ebe2ac9fe0",
+   "usd": 5.39,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Altar of Dementia",
+   "id": "169356e0-46dc-4096-8e66-36726454f104",
+   "usd": 14.86,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Yedora, Grave Gardener",
+    "Ashnod's Altar",
+    "Den Protector"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite death triggers",
+    "Infinite landfall triggers"
+   ],
+   "id": "575-1788-2034"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804",
+   "large": "https://cards.scryfall.io/large/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804",
+   "png": "https://cards.scryfall.io/png/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.png?1783916804",
+   "art": "https://cards.scryfall.io/art_crop/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804",
+   "border": "https://cards.scryfall.io/border_crop/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Matthew G. Lewis"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Matthew G. Lewis",
+   "illustration": "b4f665f3-01e2-4cf4-8eea-1b94de7166f6",
+   "usd": 399.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/160z/yedora-grave-gardener?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804",
+     "large": "https://cards.scryfall.io/large/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804",
+     "png": "https://cards.scryfall.io/png/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.png?1783916804",
+     "art": "https://cards.scryfall.io/art_crop/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804",
+     "border": "https://cards.scryfall.io/border_crop/front/1/a/1a124f4e-b44c-4ab5-bb99-77df62b6c953.jpg?1783916804"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Svetlin Velinov",
+   "illustration": "e5b906bf-3b86-4981-94f2-08202adafdb4",
+   "usd": 1.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/397/yedora-grave-gardener?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/7/a7d8f80e-ece1-49f1-8e14-589d579a568e.jpg?1783927451",
+     "large": "https://cards.scryfall.io/large/front/a/7/a7d8f80e-ece1-49f1-8e14-589d579a568e.jpg?1783927451",
+     "png": "https://cards.scryfall.io/png/front/a/7/a7d8f80e-ece1-49f1-8e14-589d579a568e.png?1783927451",
+     "art": "https://cards.scryfall.io/art_crop/front/a/7/a7d8f80e-ece1-49f1-8e14-589d579a568e.jpg?1783927451",
+     "border": "https://cards.scryfall.io/border_crop/front/a/7/a7d8f80e-ece1-49f1-8e14-589d579a568e.jpg?1783927451"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Duskmourn: House of Horror Commander",
+   "setCode": "dsc",
+   "released": "2024-09-27",
+   "artist": "Svetlin Velinov",
+   "illustration": "e5b906bf-3b86-4981-94f2-08202adafdb4",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsc/209/yedora-grave-gardener?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.jpg?1783909598",
+     "large": "https://cards.scryfall.io/large/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.jpg?1783909598",
+     "png": "https://cards.scryfall.io/png/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.png?1783909598",
+     "art": "https://cards.scryfall.io/art_crop/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.jpg?1783909598",
+     "border": "https://cards.scryfall.io/border_crop/front/7/b/7b852b55-bee1-46fc-87e4-5c01b90bbd43.jpg?1783909598"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Yedora lidera um deck mono-verde que monta uma combinação de cartas que vence de uma vez, jogando terrenos que disparam efeitos. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Yedora custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Den Protector, Ainok Survivalist, Life and Limb."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Den Protector",
+   "Ainok Survivalist",
+   "Life and Limb",
+   "Nantuko Vigilante"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 2,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Quando outra criatura sua que não é ficha morre, volta virada para baixo como floresta.",
+   "use": "Use criaturas descartáveis. Cada morte vira um terreno a mais."
+  }
+ }
+}

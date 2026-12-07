@@ -1,0 +1,921 @@
+{
+ "name": "Hogaak, Arisen Necropolis",
+ "slug": "hogaak-arisen-necropolis",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 2886,
+ "type": "Legendary Creature — Avatar",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/0/0049e68d-0caf-474f-9523-dad343f1250a.jpg?1783933082",
+  "art": "https://cards.scryfall.io/art_crop/front/0/0/0049e68d-0caf-474f-9523-dad343f1250a.jpg?1783933082",
+  "small": "https://cards.scryfall.io/small/front/0/0/0049e68d-0caf-474f-9523-dad343f1250a.jpg?1783933082"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 39,
+ "strategies": {
+  "tokens": 0.42,
+  "voltron": 0.12,
+  "stompy": 0.07,
+  "aristocrats": 0.15,
+  "mill": 0.85,
+  "combo": 0.47,
+  "reanimator": 1
+ },
+ "motors": {},
+ "table": {
+  "aggro": 0.15,
+  "engine": 0.09
+ },
+ "tribes": {},
+ "topTags": [
+  "Dredge",
+  "Mill",
+  "Reanimator",
+  "Self-Mill",
+  "Graveyard",
+  "Combo"
+ ],
+ "oracle": "You can't spend mana to cast this spell.\nConvoke, delve (Each creature you tap while casting this spell pays for {1} or one mana of that creature's color. Each card you exile from your graveyard pays for {1}.)\nYou may cast this card from your graveyard.\nTrample",
+ "manaCost": "{5}{B/G}{B/G}",
+ "scryfall": "https://scryfall.com/card/mh1/202/hogaak-arisen-necropolis?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/hogaak-arisen-necropolis",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Karador, Ghost Chieftain",
+  "Tasigur, the Golden Fang",
+  "Polukranos, Unchained",
+  "Muldrotha, the Gravetide",
+  "Jarad, Golgari Lich Lord",
+  "Meren of Clan Nel Toth"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Altar of the Wretched",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.59,
+    "id": "e2c812bb-19f8-4a22-bda9-f2a6233cf700"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Barren Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.66,
+    "id": "380eb7fd-bc79-4cad-9c2b-9b2b10761a72"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dakmor Salvage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "72474b66-1dda-409d-8703-b026c1777081"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Khalni Garden",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.21,
+    "id": "3e0f6ae6-b303-405a-8efa-91de9692768e"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Thicket",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "7aed7d9d-d796-493e-98fd-c5b1a26621ed"
+   },
+   {
+    "name": "Aftermath Analyst",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.05,
+    "id": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259"
+   },
+   {
+    "name": "Blanchwood Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "9c6988b6-ade0-4cd5-b27c-146e5e7ae91f"
+   },
+   {
+    "name": "Caustic Caterpillar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "f03d4e0d-bddd-4835-91b8-11c2f15e54c3"
+   },
+   {
+    "name": "Circle of the Land Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "1e84fc74-5b33-423a-82c7-983320fce7a3"
+   },
+   {
+    "name": "Disciple of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "01ea8333-38a8-4b7b-9f03-c5534df28353"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Genesis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.55,
+    "id": "9b741d88-513a-4f47-a4fd-af42c5e44b6d"
+   },
+   {
+    "name": "Glowspore Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "a7978a10-795a-414a-a824-b65f7ba543bc"
+   },
+   {
+    "name": "Gnawing Vermin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "2fa2fa48-ddb7-45f0-b183-4186df98f7cc"
+   },
+   {
+    "name": "Golgari Grave-Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.11,
+    "id": "d332acbc-6224-43bc-a509-3a7edc877423"
+   },
+   {
+    "name": "Golgari Thug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "6a8c5d3b-71b4-4e99-82e9-dfc0b98698b0"
+   },
+   {
+    "name": "Izoni, Thousand-Eyed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "75955b0e-12d6-40ba-aab5-b7b7e2bde121"
+   },
+   {
+    "name": "Jarad, Golgari Lich Lord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.04,
+    "id": "6870b355-e53d-4fa2-887b-0f0445bcd9c5"
+   },
+   {
+    "name": "Korozda Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "42e19e30-3853-49e5-a3a3-5616e25df4ea"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Lluwen, Imperfect Naturalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "127a30a6-c25a-448a-a242-dc04f273a854"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Mire Triton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "a070b7af-7c85-4129-81ca-e2ec0540085e"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Old Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "625b8023-2ef1-4b7b-9e48-4f774fee14e0"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Rubblebelt Maverick",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "81c7ff67-b9e1-4d2e-b1ae-da9b946da00b"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Skull Prophet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126"
+   },
+   {
+    "name": "Splinterfright",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d4d5aafc-b1a6-4387-b9bf-59fca23fff94"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Stinkweed Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.63,
+    "id": "2ab08d69-210b-4b06-88a2-45281a1a4e1e"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Undead Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "57c485c7-bf67-444d-ac07-fbe659716dcd"
+   },
+   {
+    "name": "Crawling Infestation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "3a404d9b-02dd-45bc-b3eb-bc28452da22e"
+   },
+   {
+    "name": "Crawling Sensation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d60bde4-5418-483f-9a75-17cf61927749"
+   },
+   {
+    "name": "Feed the Pack",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "9831e3cc-659b-4408-b5d8-a27ae2738680"
+   },
+   {
+    "name": "Greater Good",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9"
+   },
+   {
+    "name": "Zombie Infestation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ef2c8aca-3ade-46b0-8366-ab3b244eca01"
+   },
+   {
+    "name": "Corpse Churn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "c151c2e9-a7d1-42ee-a68c-885df78db53e"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Overwhelming Remorse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "202cbfa4-3b3d-47fd-84a6-892692c906d6"
+   },
+   {
+    "name": "Pile On",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "570b56ff-b25a-43e4-927b-99dba542be5e"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Rise of the Deathbringer",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7a0c03dc-4347-4a11-a48d-d93fe0192160"
+   },
+   {
+    "name": "Tend the Pests",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "8f43ed93-008d-44db-8204-ef2cc3b7cf8a"
+   },
+   {
+    "name": "Commune with the Gods",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "67d95f6f-3ff0-483d-b98f-ccb4fb5715f4"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Drown in Filth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "22feacda-01e0-4f0d-a3c7-a22e3d40bf4e"
+   },
+   {
+    "name": "Far Wanderings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "db67c59e-a9fb-4580-a8cc-ac5ef6c07440"
+   },
+   {
+    "name": "Malevolent Rumble",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "a178cfe8-f9fa-4255-88d0-54a0bed079f5"
+   },
+   {
+    "name": "Morbid Curiosity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "03898f46-a26c-4765-8f1e-ea976fc53d7e"
+   },
+   {
+    "name": "Mulch",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "9f6afdab-b41f-4713-b74a-e90e8bbbaf0a"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Spider Spawning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "c229cbde-f370-4fef-8765-9773d516324a"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   },
+   {
+    "name": "Winding Way",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.55,
+    "id": "d3340062-3071-4d8e-98f8-fd3343a011ad"
+   },
+   {
+    "name": "Worm Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "36b5c006-115f-441e-84d4-fbff390a2c00"
+   }
+  ],
+  "curve": [
+   7,
+   5,
+   24,
+   13,
+   5,
+   7,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 36,
+   "Criaturas": 31,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 13
+  },
+  "usd": 39,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Eternal Witness",
+   "id": "39704000-65d3-4d39-849e-a3b617376bbc",
+   "usd": 2.31,
+   "cmc": 3,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.45,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Altar of Dementia",
+   "id": "169356e0-46dc-4096-8e66-36726454f104",
+   "usd": 14.86,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.51,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Life's Legacy",
+   "id": "bf0e70d2-5f1a-441b-99b9-d003fa15b999",
+   "usd": 5.13,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.52,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Disciple of Freyalise",
+   "id": "a8e9ea5a-5e10-4b77-baef-0352ff035483",
+   "usd": 2.99,
+   "cmc": 6,
+   "type": "Creature — Elf Druid // Land",
+   "synergy": 0.44,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Life from the Loam",
+   "id": "cdb6432f-3f56-4c92-b09a-2a5b64620c04",
+   "usd": 5.4,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Dark Matter Manipulator",
+   "id": "4ec912d5-cbe7-4d07-9ece-b03ac02d3055",
+   "usd": 3.03,
+   "cmc": 1,
+   "type": "Creature — Human Warlock",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Six",
+   "id": "f9246b68-580f-4f53-883d-7900880e4b0d",
+   "usd": 5.56,
+   "cmc": 3,
+   "type": "Legendary Creature — Treefolk",
+   "synergy": 0.41,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ripples of Undeath",
+   "id": "a201d1bc-e3fe-4f59-bd48-3683996ac308",
+   "usd": 9.11,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.39,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Hogaak, Arisen Necropolis",
+    "Infested Thrinax",
+    "Altar of Dementia"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "56-5256-5695"
+  },
+  {
+   "cards": [
+    "Hogaak, Arisen Necropolis",
+    "Greater Good",
+    "Zombie Infestation"
+   ],
+   "results": [
+    "Infinite draw triggers",
+    "Near-infinite creature ETB",
+    "Near-infinite self-discard triggers"
+   ],
+   "id": "56-3304-4550"
+  },
+  {
+   "cards": [
+    "Hogaak, Arisen Necropolis",
+    "Korozda Guildmage",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite creature tokens",
+    "Infinite death triggers"
+   ],
+   "id": "56-3391-4050"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster 2",
+   "setCode": "mb2",
+   "released": "2024-08-02",
+   "artist": "Vincent Proce",
+   "illustration": "66448607-cac0-4f25-b1f1-0023d19c03f3",
+   "usd": 4.11,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mb2/136/hogaak-arisen-necropolis?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/f/3f0c93e1-1057-42b9-8503-10ab757df2e8.jpg?1783910578",
+     "large": "https://cards.scryfall.io/large/front/3/f/3f0c93e1-1057-42b9-8503-10ab757df2e8.jpg?1783910578",
+     "png": "https://cards.scryfall.io/png/front/3/f/3f0c93e1-1057-42b9-8503-10ab757df2e8.png?1783910578",
+     "art": "https://cards.scryfall.io/art_crop/front/3/f/3f0c93e1-1057-42b9-8503-10ab757df2e8.jpg?1783910578",
+     "border": "https://cards.scryfall.io/border_crop/front/3/f/3f0c93e1-1057-42b9-8503-10ab757df2e8.jpg?1783910578"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Hogaak lidera um deck preto e verde (Golgari) que traz criaturas poderosas de volta do cemitério. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Hogaak custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Stitcher's Supplier, Satyr Wayfinder, Greater Good."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Stitcher's Supplier",
+   "Satyr Wayfinder",
+   "Greater Good",
+   "Disciple of Bolas"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 15
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "12 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 15,
+   "selfmill": 23,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 12,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Não pode ser pago com mana: só virando criaturas e exilando cartas do cemitério. Pode ser conjurado do cemitério.",
+   "use": "Encha a mesa de criaturas pequenas e o cemitério. Hogaak sai de graça e volta sempre."
+  }
+ }
+}

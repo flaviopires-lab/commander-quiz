@@ -1,0 +1,962 @@
+{
+ "name": "Carmen, Cruel Skymarcher",
+ "slug": "carmen-cruel-skymarcher",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4574,
+ "type": "Legendary Creature — Vampire Soldier",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.jpg?1783913936",
+  "art": "https://cards.scryfall.io/art_crop/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.jpg?1783913936",
+  "small": "https://cards.scryfall.io/small/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.jpg?1783913936"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "tokens": 0.22,
+  "voltron": 0.22,
+  "aristocrats": 1,
+  "control": 0.13,
+  "combo": 0.09,
+  "reanimator": 0.59
+ },
+ "motors": {
+  "counters": 0.4,
+  "lifegain": 0.48
+ },
+ "table": {
+  "aggro": 0.05,
+  "engine": 0.09,
+  "reactive": 0.13
+ },
+ "tribes": {
+  "vampires": 0.47
+ },
+ "topTags": [
+  "Aristocrats",
+  "Sacrifice",
+  "Reanimator",
+  "Lifegain",
+  "Vampires",
+  "+1/+1 Counters"
+ ],
+ "oracle": "Flying\nWhenever a player sacrifices a permanent, put a +1/+1 counter on Carmen and you gain 1 life.\nWhenever Carmen attacks, return up to one target permanent card with mana value less than or equal to Carmen's power from your graveyard to the battlefield.",
+ "manaCost": "{3}{W}{B}",
+ "scryfall": "https://scryfall.com/card/lcc/5/carmen-cruel-skymarcher?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/carmen-cruel-skymarcher",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Elenda, the Dusk Rose",
+  "Celestine, the Living Saint",
+  "Rodolf Duskbringer",
+  "Liesa, Forgotten Archangel",
+  "Teysa Karlov",
+  "Karlov of the Ghost Council"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Vibranium Strike Gauntlets",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "2b47e8b0-471c-4429-8273-d114fdf95e13"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Obscura Storefront",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d8eaf8d2-8029-49d9-a94b-a72dc31fc81f"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Alseid of Life's Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "36c8c075-9597-412e-9fc4-9d73b4405d12"
+   },
+   {
+    "name": "Baron Bertram Graywater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "e9da18b4-1efc-44b7-8001-a2cfd44c69bf"
+   },
+   {
+    "name": "Bartolomé del Presidio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "690ccdc7-6c43-4902-9d11-2f07b7a36b11"
+   },
+   {
+    "name": "Blood Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ca71a9fb-f169-4804-8275-985d941bbb97"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Butcher of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.52,
+    "id": "9d805499-0739-403e-8447-ed2707dc9eb2"
+   },
+   {
+    "name": "Cataclysmic Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "d5b8efa8-2d62-45b8-9e48-6be0a4ee944d"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Cruel Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.41,
+    "id": "b3f8be99-a398-4664-beb6-3e98d6e62a32"
+   },
+   {
+    "name": "Demon's Disciple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "cc7f2ce1-b442-4051-b1fe-90efde9bc181"
+   },
+   {
+    "name": "Dusk Legion Sergeant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5bfc9243-7aec-48e6-9f3b-1bbbb5370063"
+   },
+   {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.17,
+    "id": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Greedy Freebooter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.96,
+    "id": "692fe4e8-13b4-4bec-938e-a8073a7fbd71"
+   },
+   {
+    "name": "High-Society Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "51da4a4b-ea12-4169-a7cf-eb4427f13e84"
+   },
+   {
+    "name": "Indulgent Aristocrat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "07015524-874f-4856-a5c1-3148bd126886"
+   },
+   {
+    "name": "Lake-town Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "178c4cf6-6b11-40e4-9673-c560d6818a6b"
+   },
+   {
+    "name": "Mavren Fein, Dusk Apostle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "fdc3e998-760b-41ca-9f92-270aaa82f3fb"
+   },
+   {
+    "name": "Merciless Executioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.85,
+    "id": "7b135177-4786-4ebe-98cd-c1db9444e577"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Redemption Choir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "981dcacb-24a3-43bb-bb64-2b227f31dc3e"
+   },
+   {
+    "name": "Ruthless Lawbringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "667352ac-3e3f-468f-8bcd-9442c57b3928"
+   },
+   {
+    "name": "Selfless Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6911759c-7177-402c-a95a-f9f46efaf521"
+   },
+   {
+    "name": "Selfless Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Troop of Ponies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Yahenni, Undying Partisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "518b155a-cb84-48d3-9aba-07577f60f091"
+   },
+   {
+    "name": "Barrensteppe Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "2556a35b-2229-42c7-8cb3-c8c668403dd2"
+   },
+   {
+    "name": "Life Insurance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "60e1921e-6c98-4c60-88f4-8fbb6f30236e"
+   },
+   {
+    "name": "March of the Canonized",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "547581d0-025a-435a-8016-ee7c6b890e53"
+   },
+   {
+    "name": "Promise of Aclazotz",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "b88a3b40-bf04-4017-be97-08ab86e331d1"
+   },
+   {
+    "name": "Seal of Cleansing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "22a6673b-1528-4e0f-b316-bd482c7ed8aa"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Fanatical Offering",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.69,
+    "id": "d896dd52-b134-4b55-ab91-ccb05ecc50f4"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Utter End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "1819a0af-0775-431d-9637-13f8f10830f5"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Sorin, Lord of Innistrad",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.6,
+    "id": "ab98caf7-cc24-4027-ad8a-026150b61858"
+   },
+   {
+    "name": "Covetous Elegy",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.47,
+    "id": "f8f1f5e8-c1bf-405f-b8e3-655d5558e18d"
+   },
+   {
+    "name": "Innocent Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.51,
+    "id": "29184c64-03f3-4a50-ac18-e34b6c89635e"
+   },
+   {
+    "name": "Promise of Loyalty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "ab7e2cfa-9c5f-4594-bdcd-2dcd2fb3340b"
+   },
+   {
+    "name": "Rite of Oblivion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "a3f5ef77-84c2-46c9-a457-27d2e04bda28"
+   },
+   {
+    "name": "Single Combat",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.48,
+    "id": "ce0e7c6a-e628-4327-a16f-2062c5a662df"
+   },
+   {
+    "name": "Tragic Arrogance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "956d4728-e7a3-43f4-a350-86eca1b95d06"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   5,
+   13,
+   20,
+   9,
+   7,
+   6,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 32,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 35,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Elenda, the Dusk Rose",
+   "id": "e18feca3-1b1b-4456-8873-25a24849a917",
+   "usd": 6.89,
+   "cmc": 4,
+   "type": "Legendary Creature — Vampire Knight",
+   "synergy": 0.5,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Elenda's Hierophant",
+   "id": "d12f728a-1bbb-4bee-96d4-d721292997ba",
+   "usd": 5.63,
+   "cmc": 3,
+   "type": "Creature — Vampire Cleric",
+   "synergy": 0.45,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Charismatic Conqueror",
+   "id": "599c934d-bfff-43ce-a545-6e3cde124515",
+   "usd": 28.33,
+   "cmc": 2,
+   "type": "Creature — Vampire Soldier",
+   "synergy": 0.38,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Braids, Arisen Nightmare",
+   "id": "f96223d0-04c4-40c2-87a9-0c6bc74adddb",
+   "usd": 4.22,
+   "cmc": 3,
+   "type": "Legendary Creature — Nightmare",
+   "synergy": 0.36,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Blade of the Bloodchief",
+   "id": "34e7bebf-1844-476c-a947-978393908fa2",
+   "usd": 6.53,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.37,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Cordial Vampire",
+   "id": "0d91e61d-e3bf-4ddc-9f01-18b1abe35a61",
+   "usd": 3,
+   "cmc": 2,
+   "type": "Creature — Vampire",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Master of Dark Rites",
+   "id": "6394a522-37bb-4cf3-b434-5121c8000ac6",
+   "usd": 5.33,
+   "cmc": 1,
+   "type": "Creature — Vampire Cleric",
+   "synergy": 0.34,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Bloodghast",
+   "id": "cee85485-598f-4dfc-aa0b-7b1de86c7788",
+   "usd": 1.17,
+   "cmc": 2,
+   "type": "Creature — Vampire Spirit",
+   "synergy": 0.32,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Warren Soultrader",
+    "Pitiless Plunderer",
+    "Carmen, Cruel Skymarcher",
+    "Reassembling Skeleton"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite artifact ETB",
+    "Infinite artifact LTB"
+   ],
+   "id": "1580-4871-5332-5670"
+  },
+  {
+   "cards": [
+    "Warren Soultrader",
+    "Gravecrawler",
+    "Carmen, Cruel Skymarcher"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "2577-5332-5670"
+  },
+  {
+   "cards": [
+    "Yawgmoth, Thran Physician",
+    "Carmen, Cruel Skymarcher",
+    "Pawn of Ulamog"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite +1/+1 counters on a creature"
+   ],
+   "id": "4279-4314-5332--216"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927",
+   "large": "https://cards.scryfall.io/large/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927",
+   "png": "https://cards.scryfall.io/png/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.png?1783913927",
+   "art": "https://cards.scryfall.io/art_crop/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927",
+   "border": "https://cards.scryfall.io/border_crop/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927"
+  },
+  "set": "The Lost Caverns of Ixalan Commander",
+  "artist": "Randy Vargas"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "The Lost Caverns of Ixalan Commander",
+   "setCode": "lcc",
+   "released": "2023-11-17",
+   "artist": "Randy Vargas",
+   "illustration": "aa831df1-be43-4366-ac84-b3fae251e177",
+   "usd": 5.92,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lcc/26/carmen-cruel-skymarcher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927",
+     "large": "https://cards.scryfall.io/large/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927",
+     "png": "https://cards.scryfall.io/png/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.png?1783913927",
+     "art": "https://cards.scryfall.io/art_crop/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927",
+     "border": "https://cards.scryfall.io/border_crop/front/a/6/a61a6ff1-146c-4e2c-83d4-6d9fd3830a18.jpg?1783913927"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The Lost Caverns of Ixalan Commander",
+   "setCode": "lcc",
+   "released": "2023-11-17",
+   "artist": "Randy Vargas",
+   "illustration": "aa831df1-be43-4366-ac84-b3fae251e177",
+   "usd": 5.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lcc/5/carmen-cruel-skymarcher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.jpg?1783913936",
+     "large": "https://cards.scryfall.io/large/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.jpg?1783913936",
+     "png": "https://cards.scryfall.io/png/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.png?1783913936",
+     "art": "https://cards.scryfall.io/art_crop/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.jpg?1783913936",
+     "border": "https://cards.scryfall.io/border_crop/front/c/0/c0e07f8a-5290-47c4-a93d-0c3a14afebd3.jpg?1783913936"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Carmen lidera um deck branco e preto (Orzhov) que sacrifica as próprias criaturas pra drenar a vida dos outros, ganhando vida a cada turno. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Carmen custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Plaguecrafter, Accursed Marauder, Bartolomé del Presidio."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Plaguecrafter",
+   "Accursed Marauder",
+   "Bartolomé del Presidio",
+   "Yahenni, Undying Partisan"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 14
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 4 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 8
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 8,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 14
+  },
+  "ability": {
+   "does": "Sempre que qualquer jogador sacrifica uma permanente, Carmen ganha marcador +1/+1 e você ganha 1 de vida. Quando ataca, traz do cemitério uma permanente de custo até o poder dela.",
+   "use": "Use fichas e sacrifícios. Carmen cresce e recupera permanentes cada vez maiores."
+  }
+ }
+}

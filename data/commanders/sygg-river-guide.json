@@ -1,0 +1,831 @@
+{
+ "name": "Sygg, River Guide",
+ "slug": "sygg-river-guide",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 833,
+ "type": "Legendary Creature — Merfolk Wizard",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.jpg?1783942852",
+  "art": "https://cards.scryfall.io/art_crop/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.jpg?1783942852",
+  "small": "https://cards.scryfall.io/small/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.jpg?1783942852"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 39,
+ "strategies": {
+  "tokens": 0.15,
+  "voltron": 0.13,
+  "mill": 0.06,
+  "control": 0.22,
+  "combo": 0.25
+ },
+ "motors": {
+  "counters": 0.06
+ },
+ "table": {
+  "aggro": 0.16,
+  "engine": 0.06,
+  "reactive": 0.22
+ },
+ "tribes": {
+  "merfolk": 1
+ },
+ "topTags": [
+  "Merfolk",
+  "Combo",
+  "Control",
+  "Aggro",
+  "Tokens",
+  "Voltron"
+ ],
+ "oracle": "Islandwalk (This creature can't be blocked as long as defending player controls an Island.)\n{1}{W}: Target Merfolk you control gains protection from the color of your choice until end of turn.",
+ "manaCost": "{W}{U}",
+ "scryfall": "https://scryfall.com/card/lrw/251/sygg-river-guide?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sygg-river-guide",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kopala, Warden of Waves",
+  "Svyelun of Sea and Sky",
+  "Emperor Mihail II",
+  "Kumena, Tyrant of Orazca",
+  "Hakbal of the Surging Soul",
+  "Prime Speaker Zegana"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Bident of Thassa",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "94751d5e-7693-44af-b1b5-e440677dc7a2"
+   },
+   {
+    "name": "Dawn-Blessed Pennant",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "294266b6-0343-4fa5-90b8-0adf7df490e4"
+   },
+   {
+    "name": "Firdoch Core",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "8e45cd37-bf97-4742-978d-96f96ed653cd"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 20,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Meandering River",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "e283db9e-6a51-4b28-9f6c-0c040a9d6d8c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Atlantean Skirmisher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c95ad4af-bb71-4ca2-bcc0-2c27c3b9ecc3"
+   },
+   {
+    "name": "Deepchannel Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "1b742172-7118-45e7-9945-62bd77d94e85"
+   },
+   {
+    "name": "Deepway Navigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "d988e28b-fa60-4b60-8229-7a15932c784b"
+   },
+   {
+    "name": "Eclipsed Merrow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "2352750d-404d-4928-9bdb-1b0db599b70f"
+   },
+   {
+    "name": "Emperor Mihail II",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "444ccd33-e88f-4d37-8a99-e10096eef5d3"
+   },
+   {
+    "name": "Forensic Researcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "1384df5d-d705-49cb-a982-1588cbf303d8"
+   },
+   {
+    "name": "Gravelgill Scoundrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "320bc30c-7a8a-411a-9f36-9c69126e131b"
+   },
+   {
+    "name": "Harpoon Sniper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "c10ccaef-2a75-43d6-95f2-c3690ae5c87a"
+   },
+   {
+    "name": "Judge of Currents",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "3073f3f5-bff8-4ec1-a68f-c83d63435843"
+   },
+   {
+    "name": "Kopala, Warden of Waves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "0b018020-73e0-437c-a130-298b2f738c6f"
+   },
+   {
+    "name": "Landscape Painter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.91,
+    "id": "c0bd30c4-3cdf-4eda-8be5-0fb5e5ddddbf"
+   },
+   {
+    "name": "Library Larcenist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "cb33529b-80bd-4f52-94cc-d8371c53ad75"
+   },
+   {
+    "name": "Master of the Pearl Trident",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.45,
+    "id": "6b48dc56-667c-4fde-8175-952463e233cc"
+   },
+   {
+    "name": "Merfolk Looter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "6d740928-bf61-4420-a403-63097538b97d"
+   },
+   {
+    "name": "Merfolk Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "ac545978-ad30-4c6b-8add-3edd6c0eb7f3"
+   },
+   {
+    "name": "Merrow Reejerey",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "6ae8ea86-46c3-4855-92e9-7906e554becb"
+   },
+   {
+    "name": "Mist Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "97d8fcf4-4606-4560-87da-a3c1a9d8da7e"
+   },
+   {
+    "name": "Namor, Atlantean King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6b06f1aa-53f1-49e1-b9f7-e4b489ef7d55"
+   },
+   {
+    "name": "Puresight Merrow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "77f25680-d1b3-4bf6-83e2-2eea0b5419ad"
+   },
+   {
+    "name": "Seafloor Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "a746c2ff-60f3-41c4-853d-e5159d005bea"
+   },
+   {
+    "name": "Silvergill Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "45ea8ca1-612d-4984-8572-06710d38bfa6"
+   },
+   {
+    "name": "Stonybrook Angler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "047709e7-c44f-47e4-a9cc-1d941264e454"
+   },
+   {
+    "name": "Stonybrook Banneret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "1b3bc8fd-97bd-4383-9ce4-8cfe7a6c1e62"
+   },
+   {
+    "name": "Stonybrook Schoolmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "69fa2293-f398-4ad8-895e-c739ddea56d0"
+   },
+   {
+    "name": "Svyelun of Sea and Sky",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "01f5ab00-5305-4ac4-915d-feeb591f9389"
+   },
+   {
+    "name": "Vodalian Wave-Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 4.24,
+    "id": "9889fe0b-d93f-4f84-9081-4bc4efc4127a"
+   },
+   {
+    "name": "Wake Thrasher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "7340b21f-726d-47e8-a2bf-1cde21be70f4"
+   },
+   {
+    "name": "Wanderbrine Preacher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "3fc3f5f2-5a83-4358-8f23-42f26f345140"
+   },
+   {
+    "name": "Aquitect's Defenses",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "9af9a907-fd2e-4ae0-ac7b-529074b79a14"
+   },
+   {
+    "name": "Curiosity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c353b2d-ba5c-4e5d-8936-c8bff002c713"
+   },
+   {
+    "name": "Deeproot Pilgrimage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.75,
+    "id": "e2449311-a705-4a31-a345-a36d436ae561"
+   },
+   {
+    "name": "Deeproot Waters",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a624ef59-69e6-4a41-b41a-3d19e287fe08"
+   },
+   {
+    "name": "Intruder Alarm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 6.32,
+    "id": "8d62468e-ed9d-4932-bbbd-103b33b98b25"
+   },
+   {
+    "name": "Spreading Seas",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "37454c1c-4098-4ac2-884e-3f65f1384bdb"
+   },
+   {
+    "name": "Staggering Insight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "125b8be1-76b9-434e-a505-5099d950767c"
+   },
+   {
+    "name": "Verity Circle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "58b0d8be-f2e7-4bc9-a700-ed4c06785ecf"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Azorius Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9740ceaf-4ef9-48dd-ab7d-cd5eb3be8cec"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "High Tide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.38,
+    "id": "babd2248-5517-4b7b-a159-9a1f7b5583c8"
+   },
+   {
+    "name": "Mana Tithe",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.02,
+    "id": "9ae707d5-d81d-4320-b947-6016dc188898"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Prophesied End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "1f95399a-9766-4f3d-aa6a-ece55e0530d9"
+   },
+   {
+    "name": "Rewind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "b832abcc-9ffd-47bf-827a-01b303c610ee"
+   },
+   {
+    "name": "Riverguard's Reflexes",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "88a79f3e-ca74-467c-b0a8-22802ac5b465"
+   },
+   {
+    "name": "Shore Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "4dc3b49e-3674-494c-bdea-4374cefd10f4"
+   },
+   {
+    "name": "Turnabout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "04cfc84b-88ae-4fb8-b568-e0635e2a194a"
+   },
+   {
+    "name": "Unexpected Assistance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "7b540a5f-7f1b-421a-864f-5af469556fc6"
+   },
+   {
+    "name": "Aquitect's Will",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "3c4273f6-bcce-4761-80ef-14cd4fc4bb19"
+   },
+   {
+    "name": "Borrowing 100,000 Arrows",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "26334142-e9a2-4bf0-983e-dca4b4d817d7"
+   },
+   {
+    "name": "Cone of Cold",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "d010948a-d3f8-4ce3-9c9b-6e905a3f7087"
+   },
+   {
+    "name": "Hidden Strings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "216e8047-6f54-49ce-bf86-27dc8fc8c8f7"
+   },
+   {
+    "name": "Summon the School",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "13a4c124-216b-44b1-b49a-3db3f033e4cd"
+   },
+   {
+    "name": "Sygg's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "8bc13fc2-e254-4db5-ad4d-f92711a1a6ca"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   2,
+   6,
+   25,
+   18,
+   8,
+   3,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 28,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 7
+  },
+  "usd": 39,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Merrow Commerce",
+   "id": "3ad0c3b4-fd24-44ad-8b30-4176f07be3d6",
+   "usd": 14.98,
+   "cmc": 2,
+   "type": "Kindred Enchantment — Merfolk",
+   "synergy": 0.7,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lord of Atlantis",
+   "id": "a9407b60-8921-4531-bdbe-9a82aaa38d28",
+   "usd": 12.35,
+   "cmc": 2,
+   "type": "Creature — Merfolk",
+   "synergy": 0.7,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wanderwine Hub",
+   "id": "ccec69de-7203-4810-a8ec-8748705ee3a2",
+   "usd": 3.97,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.69,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Merrow Harbinger",
+   "id": "b47af11c-1090-4f0a-8eea-64a3b639e535",
+   "usd": 2.45,
+   "cmc": 4,
+   "type": "Creature — Merfolk Wizard",
+   "synergy": 0.67,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vodalian Hexcatcher",
+   "id": "ed65b564-3817-47a9-bdab-472b72d1de6b",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.66,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Wanderwine Prophets",
+   "id": "6cdbb6ff-c945-4dd6-aba6-4fd4b77824c0",
+   "usd": 15.87,
+   "cmc": 6,
+   "type": "Creature — Merfolk Wizard",
+   "synergy": 0.58,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Lullmage Mentor",
+   "id": "e34de3df-3236-4281-a043-7583c76d89cc",
+   "usd": 6.78,
+   "cmc": 3,
+   "type": "Creature — Merfolk Wizard",
+   "synergy": 0.56,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Adept Watershaper",
+   "id": "6e53f246-8347-4632-9d5b-4aeb12f7b762",
+   "usd": 0.36,
+   "cmc": 3,
+   "type": "Creature — Merfolk Cleric",
+   "synergy": 0.54,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Lorwyn",
+   "setCode": "lrw",
+   "released": "2007-10-12",
+   "artist": "Larry MacDougall",
+   "illustration": "fcfddf98-1d43-4653-9ce5-b0c506f431fa",
+   "usd": 1.86,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lrw/251/sygg-river-guide?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.jpg?1783942852",
+     "large": "https://cards.scryfall.io/large/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.jpg?1783942852",
+     "png": "https://cards.scryfall.io/png/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.png?1783942852",
+     "art": "https://cards.scryfall.io/art_crop/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.jpg?1783942852",
+     "border": "https://cards.scryfall.io/border_crop/front/f/b/fb1aefaf-1b96-4c08-a73e-98e401655965.jpg?1783942852"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sygg lidera um deck branco e azul (Azorius) de Tritões que monta uma combinação de cartas que vence de uma vez, fazendo as criaturas crescerem a cada turno. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sygg custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Merrow Reejerey, Stonybrook Banneret, Master of the Pearl Trident."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Merrow Reejerey",
+   "Stonybrook Banneret",
+   "Master of the Pearl Trident",
+   "Merfolk Sovereign"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "19 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 1
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 19,
+   "removal": 1,
+   "wipe": 1,
+   "counter": 4,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Não pode ser bloqueado por quem tem ilha. Pagando 2, um tritão ganha proteção contra uma cor.",
+   "use": "Jogue tritões e proteja-os de remoções com a proteção contra cor. Contra quem tem ilha, Sygg ataca livre."
+  }
+ }
+}

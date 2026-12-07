@@ -1,0 +1,890 @@
+{
+ "name": "Kona, Rescue Beastie",
+ "slug": "kona-rescue-beastie",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 11114,
+ "type": "Legendary Creature — Beast Survivor",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453",
+  "art": "https://cards.scryfall.io/art_crop/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453",
+  "small": "https://cards.scryfall.io/small/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 38,
+ "strategies": {
+  "voltron": 0.12,
+  "stompy": 1,
+  "control": 0.14,
+  "combo": 0.14
+ },
+ "motors": {
+  "landfall": 0.06,
+  "counters": 0.15,
+  "permanents": 0.25
+ },
+ "table": {
+  "aggro": 0.69,
+  "engine": 0.82,
+  "reactive": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Big Mana",
+  "Ramp",
+  "Aggro",
+  "Stompy",
+  "Good Stuff",
+  "Vehicles"
+ ],
+ "oracle": "Survival — At the beginning of your second main phase, if Kona is tapped, you may put a permanent card from your hand onto the battlefield.",
+ "manaCost": "{3}{G}",
+ "scryfall": "https://scryfall.com/card/dsk/187/kona-rescue-beastie?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kona-rescue-beastie",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ghalta, Stampede Tyrant",
+  "Braids, Conjurer Adept",
+  "Ilharg, the Raze-Boar",
+  "Purphoros, Bronze-Blooded",
+  "Mayael the Anima",
+  "Atla Palani, Nest Tender"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cultivator's Caravan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "249aa94c-85ab-4606-aa2c-c902bd83ac21"
+   },
+   {
+    "name": "Dodgy Jalopy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "9b5617c2-6d23-4bfb-bc1f-c27f0cfdb022"
+   },
+   {
+    "name": "Honor-Worn Shaku",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "dd39f563-2ea9-4ddd-8d76-900fa14b480c"
+   },
+   {
+    "name": "Larval Scoutlander",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "d6083f43-58dc-46fc-aeff-347b1080417b"
+   },
+   {
+    "name": "Lumbering Worldwagon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.53,
+    "id": "9f989c59-7b2a-4036-9ea2-cd0c7e85c15b"
+   },
+   {
+    "name": "Sledge-Class Seedship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "dc0cb4b6-cc20-49ea-84b2-2f3af3b0a19e"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Springleaf Drum",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "e15ab0aa-4059-4923-9816-6f7a9e5b5a18"
+   },
+   {
+    "name": "Forest",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Holdout Settlement",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "cf08c317-6f2d-47e3-ab5b-8af73fd3e404"
+   },
+   {
+    "name": "Mosswort Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "fbf2148a-e8d8-453f-9901-2941bf0d15d4"
+   },
+   {
+    "name": "Scene of the Crime",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "de039992-631b-4feb-a522-acdb0a6d1f26"
+   },
+   {
+    "name": "Survivors' Encampment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "c7b0404e-0f42-456b-91ce-f960195c4951"
+   },
+   {
+    "name": "Altanak, the Thrice-Called",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.26,
+    "id": "807b0674-8eba-4204-b6b6-fa2b785a79e9"
+   },
+   {
+    "name": "Ancient Stone Idol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 0.87,
+    "id": "333f6334-f027-4bec-95d7-7af80508c4ca"
+   },
+   {
+    "name": "Archetype of Endurance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 1.12,
+    "id": "3145ca68-7a9d-4161-9456-518591251b56"
+   },
+   {
+    "name": "Citanul Stalwart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "a842a945-21d9-432c-b970-6da65b16f309"
+   },
+   {
+    "name": "Dawnglade Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "d26025f0-72c0-4875-b2d7-916666b835d9"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "End-Raze Forerunners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.76,
+    "id": "47a74813-6d8b-4b11-8a5e-5b83d2d98c34"
+   },
+   {
+    "name": "Fear of Exposure",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "93bb4abc-5af1-4cf5-919b-244b6a36f8ec"
+   },
+   {
+    "name": "Fierce Empath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "28a1dd7f-2e42-4062-a941-b489b98a49fc"
+   },
+   {
+    "name": "Garruk's Packleader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "8054d748-c0e0-4715-9d1e-2cdfd4cf56e5"
+   },
+   {
+    "name": "Gene Pollinator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "ce7a8eec-a029-4ee1-b2d6-405d903d4640"
+   },
+   {
+    "name": "Ghalta, Primal Hunger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 12,
+    "usd": 1.19,
+    "id": "6a9c39e4-a8cf-42dd-8d0e-45634b335546"
+   },
+   {
+    "name": "Giant Adephage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.57,
+    "id": "893b22a7-b46c-4473-8d88-11ddf4406af1"
+   },
+   {
+    "name": "Giant Ankheg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.21,
+    "id": "bc420f2c-09fa-4f90-a1c3-7d151ecaa8b3"
+   },
+   {
+    "name": "Goreclaw, Terror of Qal Sisma",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.05,
+    "id": "ee47f23a-3ba9-4615-b170-c89d8ab99d78"
+   },
+   {
+    "name": "Jaspera Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "1a68615d-9808-479d-aa80-50651246954e"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Loam Dryad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "61c9441d-18d9-4ec6-859e-e9a7893b54e3"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Moldgraf Monstrosity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "714ba062-f8ae-4ae6-a1c2-8fa093cc0fb2"
+   },
+   {
+    "name": "Pathrazer of Ulamog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 2.52,
+    "id": "c9b1d4d8-7df9-41e0-b2d9-dbca9c9f6994"
+   },
+   {
+    "name": "Quakestrider Ceratops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "067f72c2-ead6-4879-bc9d-696c9f87c0b2"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Saruli Caretaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "ef3358cb-714c-49bf-b7e9-a69d02d7799e"
+   },
+   {
+    "name": "Soul of the Harvest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.52,
+    "id": "d7ce9104-0ad3-4d3d-bb2c-c456c25030f6"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Titanoth Rex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.31,
+    "id": "9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88"
+   },
+   {
+    "name": "Ulamog's Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "699c0f6f-b26b-4741-8140-8a6030cad127"
+   },
+   {
+    "name": "Verdant Sun's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.4,
+    "id": "e8fce06a-56f7-4d0c-b094-ff147fec8256"
+   },
+   {
+    "name": "Woodfall Primus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.5,
+    "id": "97914abe-71d5-4bd6-87d7-8e7379abf1aa"
+   },
+   {
+    "name": "Worldspine Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 3.4,
+    "id": "edb684f3-7787-4e54-96a2-61f95b6494a8"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Leyline Immersion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "197f5adc-e14b-4c84-896f-ef5f01f7ff57"
+   },
+   {
+    "name": "Sandwurm Convergence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 0.41,
+    "id": "3ad9cb61-4072-449b-9b32-83e2192cb292"
+   },
+   {
+    "name": "The World Spell",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.51,
+    "id": "f3a9112a-6a1d-4d89-9866-189b55cd326d"
+   },
+   {
+    "name": "Unnatural Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dee1f36-a81c-4608-b166-36de5b8dc041"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Horrid Vigor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "c175c998-7b80-4187-bdbc-5b6e0d7eac91"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Ram Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "44063a90-e4cf-4bcd-a128-792de15371a7"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Garruk, Primal Hunter",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 2.24,
+    "id": "79cfc0d7-fccb-47fb-87b6-08dd32528be6"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Coordinated Clobbering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "d498cd5d-5807-4297-bc8a-c0941f2f5ce2"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Monstrous Emergence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "b999eb47-b842-47f1-be91-c79fc46e1896"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   }
+  ],
+  "curve": [
+   7,
+   10,
+   7,
+   13,
+   3,
+   3,
+   2,
+   19
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 35,
+   "Criaturas": 32,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 38,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Kodama of the East Tree",
+   "id": "af5105ee-09e2-4344-ab39-00f0e9034c47",
+   "usd": 4.44,
+   "cmc": 6,
+   "type": "Legendary Creature — Spirit",
+   "synergy": 0.53,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Relic of Legends",
+   "id": "89691cda-e38b-4f53-bee6-4c234186e6ad",
+   "usd": 0.72,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.54,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Ghalta, Stampede Tyrant",
+   "id": "2e751853-b0ee-42ab-a7be-8d192599b8f6",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.5,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Apex Altisaur",
+   "id": "1e6beba4-128c-418e-83ed-8a82afc0c39e",
+   "usd": 9.99,
+   "cmc": 9,
+   "type": "Creature — Dinosaur",
+   "synergy": 0.46,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Stonehoof Chieftain",
+   "id": "da197a26-746e-40ba-afef-50c35711f277",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Enduring Vitality",
+   "id": "9d76a30c-0431-4334-892a-9822dda9671a",
+   "usd": 14.82,
+   "cmc": 3,
+   "type": "Enchantment Creature — Elk Glimmer",
+   "synergy": 0.4,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tyvar, the Pummeler",
+   "id": "5f7687b1-630a-4e95-89c7-eaf456d8cb68",
+   "usd": 5.93,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Warrior",
+   "synergy": 0.41,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kogla, the Titan Ape",
+   "id": "3c35ca79-eb72-427a-a8ed-404b2214389a",
+   "usd": 3.86,
+   "cmc": 6,
+   "type": "Legendary Creature — Ape",
+   "synergy": 0.35,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099",
+   "large": "https://cards.scryfall.io/large/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099",
+   "png": "https://cards.scryfall.io/png/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.png?1787578099",
+   "art": "https://cards.scryfall.io/art_crop/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099",
+   "border": "https://cards.scryfall.io/border_crop/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Alex Horley-Orlandelli"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-09-14",
+   "artist": "Alex Horley-Orlandelli",
+   "illustration": "7e1e1482-79ed-42cc-80d2-654f80efb30b",
+   "usd": 3.72,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2785/kona-rescue-beastie?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099",
+     "large": "https://cards.scryfall.io/large/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099",
+     "png": "https://cards.scryfall.io/png/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.png?1787578099",
+     "art": "https://cards.scryfall.io/art_crop/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099",
+     "border": "https://cards.scryfall.io/border_crop/front/e/7/e7e62283-aa8a-45b2-8697-68988d65e978.jpg?1787578099"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Duskmourn: House of Horror",
+   "setCode": "dsk",
+   "released": "2024-09-27",
+   "artist": "Sam Wolfe Connelly",
+   "illustration": "f6885173-8a67-44d8-af13-928fb6d4cb03",
+   "usd": 3.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsk/358/kona-rescue-beastie?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/f/bf256f95-d184-4ea9-9039-fc64f461d9b3.jpg?1783909397",
+     "large": "https://cards.scryfall.io/large/front/b/f/bf256f95-d184-4ea9-9039-fc64f461d9b3.jpg?1783909397",
+     "png": "https://cards.scryfall.io/png/front/b/f/bf256f95-d184-4ea9-9039-fc64f461d9b3.png?1783909397",
+     "art": "https://cards.scryfall.io/art_crop/front/b/f/bf256f95-d184-4ea9-9039-fc64f461d9b3.jpg?1783909397",
+     "border": "https://cards.scryfall.io/border_crop/front/b/f/bf256f95-d184-4ea9-9039-fc64f461d9b3.jpg?1783909397"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Duskmourn: House of Horror",
+   "setCode": "dsk",
+   "released": "2024-09-27",
+   "artist": "Brian Valeza",
+   "illustration": "d090319e-043a-429e-8950-7862357ecf17",
+   "usd": 1.45,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsk/299/kona-rescue-beastie?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/c/3c3bfb93-c7f2-4a96-8c57-c356d8ce21c0.jpg?1783909417",
+     "large": "https://cards.scryfall.io/large/front/3/c/3c3bfb93-c7f2-4a96-8c57-c356d8ce21c0.jpg?1783909417",
+     "png": "https://cards.scryfall.io/png/front/3/c/3c3bfb93-c7f2-4a96-8c57-c356d8ce21c0.png?1783909417",
+     "art": "https://cards.scryfall.io/art_crop/front/3/c/3c3bfb93-c7f2-4a96-8c57-c356d8ce21c0.jpg?1783909417",
+     "border": "https://cards.scryfall.io/border_crop/front/3/c/3c3bfb93-c7f2-4a96-8c57-c356d8ce21c0.jpg?1783909417"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Duskmourn: House of Horror",
+   "setCode": "dsk",
+   "released": "2024-09-27",
+   "artist": "Brian Valeza",
+   "illustration": "f17b34e1-0482-473f-8700-bee1509ca7ea",
+   "usd": 1.48,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsk/187/kona-rescue-beastie?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453",
+     "large": "https://cards.scryfall.io/large/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453",
+     "png": "https://cards.scryfall.io/png/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.png?1783909453",
+     "art": "https://cards.scryfall.io/art_crop/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453",
+     "border": "https://cards.scryfall.io/border_crop/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kona lidera um deck mono-verde que coloca em campo monstros que ninguém segura, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kona custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Springleaf Drum, Jaspera Sentinel, Worldspine Wurm."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Springleaf Drum",
+   "Jaspera Sentinel",
+   "Worldspine Wurm",
+   "Terastodon"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "17 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 17,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Na segunda fase principal, se Kona estiver virado (por ter atacado, por exemplo), você pode colocar uma permanente da mão em campo de graça.",
+   "use": "Ataque com Kona ou vire-o de outro jeito, e guarde permanentes caras na mão. Todo turno uma delas entra de graça."
+  }
+ }
+}

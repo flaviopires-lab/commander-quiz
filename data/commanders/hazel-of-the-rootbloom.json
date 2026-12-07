@@ -1,0 +1,963 @@
+{
+ "name": "Hazel of the Rootbloom",
+ "slug": "hazel-of-the-rootbloom",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 12428,
+ "type": "Legendary Creature — Squirrel Druid",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+  "art": "https://cards.scryfall.io/art_crop/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+  "small": "https://cards.scryfall.io/small/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 103,
+ "strategies": {
+  "tokens": 1,
+  "stompy": 0.06,
+  "aristocrats": 0.27,
+  "combo": 0.07
+ },
+ "motors": {
+  "counters": 0.07
+ },
+ "table": {
+  "engine": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "Squirrels",
+  "Aristocrats",
+  "Food",
+  "Populate",
+  "+1/+1 Counters"
+ ],
+ "oracle": "{T}, Pay 2 life, Tap X untapped tokens you control: Add X mana in any combination of colors.\nAt the beginning of your end step, create a token that's a copy of target token you control. If that token is a Squirrel, instead create two tokens that are copies of it.",
+ "manaCost": "{2}{B}{G}",
+ "scryfall": "https://scryfall.com/card/blc/2/hazel-of-the-rootbloom?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/hazel-of-the-rootbloom",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Chatterfang, Squirrel General",
+  "Camellia, the Seedmiser",
+  "Jaheira, Friend of the Forest",
+  "Slimefoot, the Stowaway",
+  "Beledros Witherbloom",
+  "Nemata, Primeval Warden"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Chitterspitter",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "7ee33ff3-d3d6-4519-9d9f-72e342d8b215"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Idol of Oblivion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.6,
+    "id": "cbc25725-1485-4d98-abe1-906520f868d8"
+   },
+   {
+    "name": "Maskwood Nexus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.6,
+    "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b"
+   },
+   {
+    "name": "Skullclamp",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 4.35,
+    "id": "e1da8b79-249b-439a-a0ad-c8784bd716df"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sword of the Squeak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "a3f4d41d-69a5-412f-aa25-f1acc5cacab2"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "eff598b0-0b32-41d0-b980-584576e58626"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Grim Backwoods",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "606c5f42-fe5f-4dcd-b8f4-b67beabe3f0a"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Oran-Rief, the Vastwood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "d46d3ef7-b81f-42f4-9c1b-fa53f11eae65"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Swarmyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 5.43,
+    "id": "b89329f2-d386-40a7-9098-6d80beeb8843"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Twilight Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "3cc8186b-b46f-46c0-8dfb-9e423e430048"
+   },
+   {
+    "name": "Viridescent Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "54d852fc-0f3a-4791-a147-b21ca6964763"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.16,
+    "id": "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8"
+   },
+   {
+    "name": "Academy Manufactor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 8.21,
+    "id": "76480f4d-ad6d-4ed6-82c6-fa12abc22557"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Beledros Witherbloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "4ce4f18c-d9c6-47cf-8b4d-bc0973fb2033"
+   },
+   {
+    "name": "Camellia, the Seedmiser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.7,
+    "id": "2c16eaec-924c-42f6-9fea-07edd7ed93b9"
+   },
+   {
+    "name": "Chatterfang, Squirrel General",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 8.2,
+    "id": "1785cf85-1ac0-4246-9b89-1a8221a8e1b2"
+   },
+   {
+    "name": "Chittering Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "7e361851-346e-4747-bbce-e2dc19e39b31"
+   },
+   {
+    "name": "Deep Forest Hermit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.49,
+    "id": "3287775f-7bec-4e8f-bb8d-daf5ce92e4a8"
+   },
+   {
+    "name": "End-Raze Forerunners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.76,
+    "id": "47a74813-6d8b-4b11-8a5e-5b83d2d98c34"
+   },
+   {
+    "name": "Gilded Goose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "5ea59511-24b1-4925-9948-9d4c0d27d1c5"
+   },
+   {
+    "name": "Haywire Mite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.52,
+    "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7"
+   },
+   {
+    "name": "Hazel's Brewmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.34,
+    "id": "52af8b70-a9c8-40d7-99da-fa51dc293688"
+   },
+   {
+    "name": "Honored Dreyleader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "51557afd-ed50-4efd-b4b0-188450d61077"
+   },
+   {
+    "name": "Insatiable Frugivore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "2ef58a8f-ce72-40c2-b032-818cc16267ce"
+   },
+   {
+    "name": "Moonstone Eulogist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "13158f3b-9d85-4689-9afa-7d9a8a2d1b09"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bc9926d7-91b7-4067-b590-a0430bf68d16"
+   },
+   {
+    "name": "Nested Shambler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "9851f290-f502-49f8-9b48-67f7966d4e34"
+   },
+   {
+    "name": "Ogre Slumlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "76995067-81a3-41c5-bc95-bfa5a953700d"
+   },
+   {
+    "name": "Poison-Tip Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.42,
+    "id": "1677d49e-3d63-45bd-9849-01b1bdd95ad8"
+   },
+   {
+    "name": "Prosperous Innkeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "096d3c0c-98e2-4cfc-a6e1-fddb0359c63f"
+   },
+   {
+    "name": "Ravenous Squirrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "9f44a15c-1bb4-4fb8-88a0-e4d3f2dee1b4"
+   },
+   {
+    "name": "Scurry of Squirrels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.83,
+    "id": "0739248e-a76f-4713-84ab-95a0f8c15f4f"
+   },
+   {
+    "name": "Skyfisher Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "87300ac8-8b6f-4c37-8058-beb59eaa66be"
+   },
+   {
+    "name": "Squirrel Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "8f739d55-30d6-4879-872a-82c6778113de"
+   },
+   {
+    "name": "The Odd Acorn Gang",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b7860327-f420-4df7-8ba8-0a0504154f21"
+   },
+   {
+    "name": "Tireless Provisioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.14,
+    "id": "5dbc2162-238d-492b-b629-94f771230d92"
+   },
+   {
+    "name": "Toski, Bearer of Secrets",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 6.58,
+    "id": "e82e61d1-488d-4627-a54c-d8496a967814"
+   },
+   {
+    "name": "Woe Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f458ae68-5cda-4c40-a348-47b4196fba02"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Beastmaster Ascension",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 6.52,
+    "id": "f404d133-fc1a-4751-ac72-554e6553e486"
+   },
+   {
+    "name": "Binding the Old Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "41802f18-7d46-431a-acb3-dbcc82eb415a"
+   },
+   {
+    "name": "Gourmand's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "89670a1b-a6f1-491d-bbb4-92e3382da653"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Squirrel Nest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "6f2aa025-e041-4ed5-a046-9debc474fda0"
+   },
+   {
+    "name": "Wolfwillow Haven",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "72b886c3-234c-49ce-9a11-456c1e8f092f"
+   },
+   {
+    "name": "Cache Grab",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "dfd977dc-a7c3-4d0a-aca7-b25bd154e963"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Plumb the Forbidden",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "79c27df1-0c05-4208-a80c-73185ab35424"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Saw in Half",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 5.88,
+    "id": "05e6a7bc-a35a-4e68-99a0-be264553b5de"
+   },
+   {
+    "name": "Second Harvest",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 4.27,
+    "id": "aaecd005-b849-4e75-a8e0-24231bf2a0c9"
+   },
+   {
+    "name": "Tear Asunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "e408c673-4a1f-45db-827a-75c501e1b3d6"
+   },
+   {
+    "name": "Windgrace's Judgment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "f1f6efcf-6ac3-4bf9-9bd2-d5c78a5defb3"
+   },
+   {
+    "name": "Garruk, Cursed Huntsman",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 6,
+    "usd": 1.71,
+    "id": "abef512f-8f1d-4257-b16f-c0eed58670ec"
+   },
+   {
+    "name": "Casualties of War",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "2467f50a-bf45-4046-9086-1bfcf3438af4"
+   },
+   {
+    "name": "Chatter of the Squirrel",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "5f7e1991-9ffa-4a57-b8eb-ebe542a47f09"
+   },
+   {
+    "name": "Chatterstorm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "c5239410-9102-4e30-a8fe-3c410bd85bba"
+   },
+   {
+    "name": "Decree of Pain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "bfdcc324-311a-4a76-aa14-0c02487c0df3"
+   },
+   {
+    "name": "For the Common Good",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 2.99,
+    "id": "3ec72a27-b622-47d7-bdf3-970ccaef0d2a"
+   },
+   {
+    "name": "Maelstrom Pulse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "66f17263-b916-40f4-b175-fcfd5630103d"
+   },
+   {
+    "name": "Rootcast Apprenticeship",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "00756441-a734-4960-9c69-f03a508a1522"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   },
+   {
+    "name": "Swarmyard Massacre",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 4.24,
+    "id": "8486f472-afad-4fdd-a57a-d20d8871b543"
+   }
+  ],
+  "curve": [
+   7,
+   8,
+   12,
+   15,
+   11,
+   7,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 103,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Valley Rotcaller",
+   "id": "4da80a9a-b1d5-4fc5-92f7-36946195d0c7",
+   "usd": 2.37,
+   "cmc": 2,
+   "type": "Creature — Squirrel Warlock",
+   "synergy": 0.56,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "The Unbeatable Squirrel Girl",
+   "id": "d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef",
+   "usd": 1.55,
+   "cmc": 4,
+   "type": "Legendary Creature — Squirrel Human Hero",
+   "synergy": 0.54,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thornvault Forager",
+   "id": "8c2d6b02-a453-40f9-992a-5c5542987cfb",
+   "usd": 1.79,
+   "cmc": 2,
+   "type": "Creature — Squirrel Ranger",
+   "synergy": 0.51,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Haunted Mire",
+   "id": "3e041aef-5771-4a3f-af07-e85a66c48979",
+   "usd": 0.31,
+   "cmc": 0,
+   "type": "Land — Swamp Forest",
+   "synergy": 0.37,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Peregrin Took",
+   "id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15",
+   "usd": 0.61,
+   "cmc": 3,
+   "type": "Legendary Creature — Halfling Citizen",
+   "synergy": 0.36,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Squirrel Mob",
+   "id": "fa6bfc95-ec7e-46dd-88fd-b0e1ba48bfbc",
+   "usd": 1.06,
+   "cmc": 3,
+   "type": "Creature — Squirrel",
+   "synergy": 0.35,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mirkwood Bats",
+   "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99",
+   "usd": 1.92,
+   "cmc": 4,
+   "type": "Creature — Bat",
+   "synergy": 0.28,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vinereap Mentor",
+   "id": "29b615ba-45c4-42a1-8525-1535f0b55300",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Squirrel Druid",
+   "synergy": 0.28,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+   "large": "https://cards.scryfall.io/large/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+   "png": "https://cards.scryfall.io/png/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.png?1783910738",
+   "art": "https://cards.scryfall.io/art_crop/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+   "border": "https://cards.scryfall.io/border_crop/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738"
+  },
+  "set": "Bloomburrow Commander",
+  "artist": "Anna Pavleeva"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow Commander",
+   "setCode": "blc",
+   "released": "2024-08-02",
+   "artist": "Anna Pavleeva",
+   "illustration": "019a2b87-257e-43bd-ab98-556d421bd96c",
+   "usd": 3.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blc/2/hazel-of-the-rootbloom?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+     "large": "https://cards.scryfall.io/large/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+     "png": "https://cards.scryfall.io/png/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.png?1783910738",
+     "art": "https://cards.scryfall.io/art_crop/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738",
+     "border": "https://cards.scryfall.io/border_crop/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg?1783910738"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow Commander",
+   "setCode": "blc",
+   "released": "2024-08-02",
+   "artist": "TAPIOCA",
+   "illustration": "690229b4-9f6f-48bb-96ad-4c35f98dec81",
+   "usd": 487.41,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blc/102/hazel-of-the-rootbloom?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/6/e68bb0bf-2907-4413-bfe3-c5f1b40c2b93.jpg?1783910706",
+     "large": "https://cards.scryfall.io/large/front/e/6/e68bb0bf-2907-4413-bfe3-c5f1b40c2b93.jpg?1783910706",
+     "png": "https://cards.scryfall.io/png/front/e/6/e68bb0bf-2907-4413-bfe3-c5f1b40c2b93.png?1783910706",
+     "art": "https://cards.scryfall.io/art_crop/front/e/6/e68bb0bf-2907-4413-bfe3-c5f1b40c2b93.jpg?1783910706",
+     "border": "https://cards.scryfall.io/border_crop/front/e/6/e68bb0bf-2907-4413-bfe3-c5f1b40c2b93.jpg?1783910706"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Hazel of the Rootbloom lidera um deck preto e verde (Golgari) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Hazel of the Rootbloom custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Chatterfang, Squirrel General, Chitterspitter, Swarmyard Massacre."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Chatterfang, Squirrel General",
+   "Chitterspitter",
+   "Swarmyard Massacre",
+   "The Odd Acorn Gang"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 29 cartas da lista também. O campo enche rápido.",
+    "n": 33
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "11 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 11
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 12,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 33,
+   "lifegain": 11
+  },
+  "ability": {
+   "does": "Virando Hazel, pagando 2 de vida e virando fichas, você gera uma mana por ficha. No fim do seu turno, copia uma ficha sua (ou duas cópias, se for esquilo).",
+   "use": "Use cartas que criam fichas fortes ou úteis. Todo turno a melhor delas se multiplica, e as fichas ainda viram mana."
+  }
+ }
+}

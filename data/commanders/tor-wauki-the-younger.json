@@ -1,0 +1,878 @@
+{
+ "name": "Tor Wauki the Younger",
+ "slug": "tor-wauki-the-younger",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 2423,
+ "type": "Legendary Creature — Human Archer",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/d/adea296b-b320-4588-9d6e-cbb5db7c39e3.jpg?1783921459",
+  "art": "https://cards.scryfall.io/art_crop/front/a/d/adea296b-b320-4588-9d6e-cbb5db7c39e3.jpg?1783921459",
+  "small": "https://cards.scryfall.io/small/front/a/d/adea296b-b320-4588-9d6e-cbb5db7c39e3.jpg?1783921459"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "burn": 1,
+  "control": 0.06,
+  "spells": 0.74
+ },
+ "motors": {
+  "draw": 0.07
+ },
+ "table": {
+  "aggro": 0.06,
+  "reactive": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Burn",
+  "Spellslinger",
+  "Obosh Companion",
+  "Storm",
+  "Pingers",
+  "Group Slug"
+ ],
+ "oracle": "Reach, lifelink\nIf another source you control would deal noncombat damage to a permanent or player, it deals that much damage plus 1 to that permanent or player instead.\nWhenever you cast an instant or sorcery spell, Tor Wauki deals 2 damage to any target.",
+ "manaCost": "{3}{B}{R}",
+ "scryfall": "https://scryfall.com/card/dmc/46/tor-wauki-the-younger?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/tor-wauki-the-younger",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Vial Smasher the Fierce",
+  "Ob Nixilis, Captive Kingpin",
+  "Kaervek the Merciless",
+  "Judith, the Scourge Diva",
+  "Solphim, Mayhem Dominus",
+  "Ojer Axonil, Deepest Might"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Hawkeye's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Geothermal Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "6da04570-5d3c-4e9f-a9c1-20589a4bcc24"
+   },
+   {
+    "name": "Jagged Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "5d809f5b-d965-4cb1-a9f8-2048f8534373"
+   },
+   {
+    "name": "Mountain",
+    "qty": 17,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Rakdos Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e1f01964-c610-4d0f-a2b4-f52e46dc50d2"
+   },
+   {
+    "name": "Swamp",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Black Waltz No. 3",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "fe86e41b-b0f6-4aa1-8827-c095c721f304"
+   },
+   {
+    "name": "Danitha, Spear of Agony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "6489814b-3d10-423e-988c-324740d36748"
+   },
+   {
+    "name": "Electrostatic Field",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.27,
+    "id": "21923a95-e65e-4f4a-81f8-fc0895beb107"
+   },
+   {
+    "name": "Erebor Flamesmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "552730c5-e3a6-468f-91b2-82c272dda400"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Hawkeye, Young Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "3cebccbb-dde2-41fe-bfdc-0a46ee185749"
+   },
+   {
+    "name": "Judith, Carnage Connoisseur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "3eaa19ce-cace-499e-8b23-ef9e56b23700"
+   },
+   {
+    "name": "Kessig Flamebreather",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.37,
+    "id": "303ad78a-b02a-44dc-afe6-7f95781a5062"
+   },
+   {
+    "name": "Massacre Girl, Most Wanted",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "9028d31f-9c41-47e3-885b-6a869bca8178"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Pestilent Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "5f9a0387-5116-484b-bb2b-064bd42e7fff"
+   },
+   {
+    "name": "Sawblade Scamp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "7f04c2e5-9100-439a-9aa4-28d388518e4a"
+   },
+   {
+    "name": "Spear Spewer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "dbee1daa-b4ba-49ee-bed1-e70fa09942a2"
+   },
+   {
+    "name": "Syr Carah, the Bold",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "080a249a-df47-4769-bb63-0d8ab3f2467c"
+   },
+   {
+    "name": "Thermo-Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "78b194b3-108a-4152-bd37-52c302e25ad6"
+   },
+   {
+    "name": "Unruly Catapult",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "3dc275f8-f060-4c15-9b8f-63cf3857eaa7"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Fiery Inscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "8c321159-43e5-40fc-9f0c-4ecc4f6cfd20"
+   },
+   {
+    "name": "Mechanized Warfare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.65,
+    "id": "ba2d026f-bdca-4376-9d70-c81c707598e8"
+   },
+   {
+    "name": "Theater of Horrors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.65,
+    "id": "f0b88e4f-070f-48d1-a5f9-c22dfc7ab31b"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Armor of Shadows",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "32f5d5be-777f-4e7b-b18c-ce4a9cedb7d0"
+   },
+   {
+    "name": "Bladebrand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "ae6f6255-865a-45fa-811d-ce477df730f2"
+   },
+   {
+    "name": "Blood Pact",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "ee769671-655b-40d6-a6d8-bf8c901df17f"
+   },
+   {
+    "name": "Cling to Dust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "52c2de5f-e486-4cfe-9fb6-be0078ce5f93"
+   },
+   {
+    "name": "Cremate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "013d5260-f906-4f6a-97ed-725197743b60"
+   },
+   {
+    "name": "Electrickery",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "5ed81ee8-d5e4-4127-876e-9bff81f9c726"
+   },
+   {
+    "name": "Expedite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "b86c0628-0b61-44f2-91cc-1c3c309631ce"
+   },
+   {
+    "name": "Flick a Coin",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "673a67b2-fbb0-4be4-9edd-93946a583f23"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Mirrodin Avenged",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "750b2090-7fd4-4048-a148-9a5fc7b6f265"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Shock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b23900fb-efe9-43ab-9f67-4545dd01fb9c"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Undying Malice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "97b3cf11-e352-4ee1-8c03-13898f576ef9"
+   },
+   {
+    "name": "You Are Already Dead",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "768727ce-4f84-4527-8d69-3c9b7877b748"
+   },
+   {
+    "name": "Blazing Volley",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3adc0288-acdf-4a99-9bfb-919cae1aeb69"
+   },
+   {
+    "name": "Cornered by Black Mages",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "688fcf8a-0a44-416a-8086-83acf9a6fe69"
+   },
+   {
+    "name": "Crash Through",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "9eb16918-6363-4849-8d74-e26822a0ddf7"
+   },
+   {
+    "name": "End the Festivities",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 1.06,
+    "id": "bec748e6-7245-4a71-aeee-cefed8346948"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Grab the Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "50895202-f1a1-4840-a11a-55b78b8b5929"
+   },
+   {
+    "name": "Grapeshot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "e3e2d90a-3557-49d5-9986-cb50fd31f396"
+   },
+   {
+    "name": "Light Up the Stage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "912b94c9-7200-452d-940f-df0a7cceb377"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Renegade Tactics",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "6062f91d-7ef0-4417-b5af-f4ee2105e559"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Smash to Dust",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "747881c7-3788-4dd6-b78d-b2a5ded20e14"
+   },
+   {
+    "name": "Tectonic Hazard",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "5204c781-f568-4c7f-b3f7-ce4dd678689b"
+   },
+   {
+    "name": "Warlord's Fury",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "0ebd63cf-7e8c-4c8d-844d-98535d5f3039"
+   }
+  ],
+  "curve": [
+   4,
+   22,
+   19,
+   13,
+   2,
+   3,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 18,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 18,
+   "Feitiços": 16
+  },
+  "usd": 28,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Storm-Kiln Artist",
+   "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5",
+   "usd": 1.84,
+   "cmc": 4,
+   "type": "Creature — Dwarf Shaman",
+   "synergy": 0.44,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Coruscation Mage",
+   "id": "dc2c1de0-6233-469a-be72-a050b97d2c8f",
+   "usd": 1.69,
+   "cmc": 2,
+   "type": "Creature — Otter Wizard",
+   "synergy": 0.33,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Needle Drop",
+   "id": "d3f89bcf-46f8-4598-a949-7f10134606aa",
+   "usd": 0.87,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Torbran, Thane of Red Fell",
+   "id": "79f591cd-d277-4ba5-b1bf-1c09cac9cb8a",
+   "usd": 3.14,
+   "cmc": 4,
+   "type": "Legendary Creature — Dwarf Noble",
+   "synergy": 0.34,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mana Geyser",
+   "id": "dfbda387-3c7d-4c80-97c3-60c9d4757244",
+   "usd": 1.21,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.31,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Dark Ritual",
+   "id": "11e12a84-e7be-4afc-a230-c2e644743fa8",
+   "usd": 10.97,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.18,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sol Ring",
+   "id": "f01703b6-b81f-4618-83cb-96aae2dab86f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": -0.03,
+   "inclusion": 0.83,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Seething Song",
+   "id": "f493ce26-005c-4ddc-80f0-47bea4fd013a",
+   "usd": 10.92,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.23,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Smaug the Impenetrable",
+    "Makeshift Munitions",
+    "Tor Wauki the Younger"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "533-5427-7839"
+  },
+  {
+   "cards": [
+    "Smaug the Impenetrable",
+    "Street Urchin",
+    "Tor Wauki the Younger"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "330-5427-7839"
+  },
+  {
+   "cards": [
+    "Walking Ballista",
+    "Unspeakable Symbol",
+    "Tor Wauki the Younger",
+    "The Rollercrusher Ride"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite lifegain triggers",
+    "Infinite lifegain"
+   ],
+   "id": "791-3693-5427-5934"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Karl Kopinski",
+   "illustration": "a8b5b6b1-0182-4743-946e-136aaf3dcdb0",
+   "usd": 0.46,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/DMC-46/tor-wauki-the-younger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/5/55a1936a-8c34-4935-aaa4-0665982bd4b4.jpg?1787679705",
+     "large": "https://cards.scryfall.io/large/front/5/5/55a1936a-8c34-4935-aaa4-0665982bd4b4.jpg?1787679705",
+     "png": "https://cards.scryfall.io/png/front/5/5/55a1936a-8c34-4935-aaa4-0665982bd4b4.png?1787679705",
+     "art": "https://cards.scryfall.io/art_crop/front/5/5/55a1936a-8c34-4935-aaa4-0665982bd4b4.jpg?1787679705",
+     "border": "https://cards.scryfall.io/border_crop/front/5/5/55a1936a-8c34-4935-aaa4-0665982bd4b4.jpg?1787679705"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Tor Wauki the Younger lidera um deck preto e vermelho (Rakdos) que causa dano a todos os oponentes ao mesmo tempo, comprando muitas cartas. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Tor Wauki the Younger custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Guttersnipe, Firebrand Archer, You Are Already Dead."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Guttersnipe",
+   "Firebrand Archer",
+   "You Are Already Dead",
+   "Lightning Bolt"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 16
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "20 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 20,
+   "removal": 16,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Todo dano que não é de combate das suas fontes aumenta em 1. Cada mágica instantânea ou feitiço causa 2 de dano a qualquer alvo.",
+   "use": "Encha o deck de mágicas de dano. Cada uma bate com bônus e ainda dispara Tor Wauki."
+  }
+ }
+}

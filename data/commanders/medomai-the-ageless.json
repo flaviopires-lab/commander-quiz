@@ -1,0 +1,879 @@
+{
+ "name": "Medomai the Ageless",
+ "slug": "medomai-the-ageless",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 620,
+ "type": "Legendary Creature — Sphinx",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.jpg?1783939729",
+  "art": "https://cards.scryfall.io/art_crop/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.jpg?1783939729",
+  "small": "https://cards.scryfall.io/small/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.jpg?1783939729"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 29,
+ "strategies": {
+  "voltron": 0.08,
+  "control": 0.23,
+  "combo": 0.13
+ },
+ "motors": {
+  "draw": 0.1,
+  "permanents": 0.07
+ },
+ "table": {
+  "reactive": 0.23
+ },
+ "tribes": {
+  "sphinxes": 0.26
+ },
+ "topTags": [
+  "Extra Turns",
+  "Flying",
+  "Sphinxes",
+  "Control",
+  "Combo",
+  "Counterspells"
+ ],
+ "oracle": "Flying\nWhenever Medomai deals combat damage to a player, take an extra turn after this one.\nMedomai can't attack during extra turns.",
+ "manaCost": "{4}{W}{U}",
+ "scryfall": "https://scryfall.com/card/ths/196/medomai-the-ageless?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/medomai-the-ageless",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Azor, the Lawbringer",
+  "Dragonlord Ojutai",
+  "Isperia the Inscrutable",
+  "Daxos of Meletis",
+  "Brago, King Eternal",
+  "Taigam, Ojutai Master"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Darksteel Ingot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f279fcf1-e4f5-4873-9d73-8d62e0343b81"
+   },
+   {
+    "name": "Elixir of Immortality",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.93,
+    "id": "6741ab27-9e1f-4aa5-96b9-b450eda7c5c2"
+   },
+   {
+    "name": "Fleetfeather Sandals",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "2222f499-09f9-45a6-8255-9de79df76f1c"
+   },
+   {
+    "name": "Prowler's Helm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "c100a22c-bf34-42b7-9339-4733698c0935"
+   },
+   {
+    "name": "Spear of Heliod",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.95,
+    "id": "34ef01da-d311-4d4f-9f7b-328e7bb17db4"
+   },
+   {
+    "name": "Adventurer's Inn",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "f0da2ee1-986e-4cbf-92eb-d96fdb572ca5"
+   },
+   {
+    "name": "Crossroads Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.18,
+    "id": "64db46d4-f91f-49cc-971c-b8e19f0c4ea9"
+   },
+   {
+    "name": "Encroaching Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "a591bffd-2f03-48f4-a719-04f2142abd77"
+   },
+   {
+    "name": "Hidden Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "4ba8f2e7-8357-4862-97dc-1942d066023a"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Night Market",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "a8c1dce3-6136-4294-9d2b-5ef8527d733b"
+   },
+   {
+    "name": "Plains",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sharlayan, Nation of Scholars",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "7a745b5e-cdb8-4d05-ac5c-87be69536da6"
+   },
+   {
+    "name": "Transguild Promenade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0baaa39-7fce-4feb-9118-b1d6bc24f548"
+   },
+   {
+    "name": "Uncharted Haven",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "68b90f54-d629-4126-82cc-13b51d6c1c3e"
+   },
+   {
+    "name": "Unknown Shores",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.09,
+    "id": "492181e4-5825-45d4-b8a1-37f29c32a845"
+   },
+   {
+    "name": "Valgavoth's Lair",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "65ff914e-3f3e-4b7a-b69d-73575b68fb8e"
+   },
+   {
+    "name": "Ajani's Sunstriker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "373d6799-e031-4043-8437-ed4880be0de9"
+   },
+   {
+    "name": "Angelic Wall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "7fe8f88e-8a51-494b-a008-fbfe624f97f7"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Auramancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d0957032-6d98-4cac-889b-890e9bfe1f86"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Celestial Archon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "c40cb58f-370f-487a-9a96-bdce173aa3c6"
+   },
+   {
+    "name": "Coastline Chimera",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.03,
+    "id": "01320a31-25fa-4324-8225-d150c6aa58a1"
+   },
+   {
+    "name": "Doorkeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "ca527a9e-3a01-4e0b-add4-a6882f1c89d1"
+   },
+   {
+    "name": "Evangel of Heliod",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "ccc00c82-7c2a-4699-8058-e57f690ece96"
+   },
+   {
+    "name": "Fabled Hero",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "642d9a5c-5697-4747-adce-5a71bcf1c086"
+   },
+   {
+    "name": "Favored Hoplite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "19a43ca9-50ce-41b7-b8ef-8a5810edf254"
+   },
+   {
+    "name": "Fiendslayer Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.81,
+    "id": "6788d4ac-86f1-4ac5-915d-fdfe7e408443"
+   },
+   {
+    "name": "Heliod's Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "49663acb-582e-495a-b45e-5fc5f4949f22"
+   },
+   {
+    "name": "Heliod, God of the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.99,
+    "id": "b83e9693-4996-498c-95f7-884d40341298"
+   },
+   {
+    "name": "Hopeful Eidolon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "4c69995b-ef31-4635-8d5a-b31f73993364"
+   },
+   {
+    "name": "Messenger Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.05,
+    "id": "13dd3172-0b45-4dc8-adc6-9e0ba112e664"
+   },
+   {
+    "name": "Mnemonic Wall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a3e6784b-78e8-4f0b-8d27-d49c7cea9252"
+   },
+   {
+    "name": "Nimbus Naiad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.06,
+    "id": "19e9c9a2-4c5b-4518-a127-e4ffb23437d6"
+   },
+   {
+    "name": "Observant Alseid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "e1410d10-476a-4ed2-ae44-75383ed0e359"
+   },
+   {
+    "name": "Opaline Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "160d39b0-76c5-4218-97e5-5903f781dafc"
+   },
+   {
+    "name": "Phalanx Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "96d22985-4354-4015-bd74-0ddf4f0cdf17"
+   },
+   {
+    "name": "Prescient Chimera",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "f4bb655d-8d62-4a79-9a9d-7384d1cb2cc0"
+   },
+   {
+    "name": "Prognostic Sphinx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "d9d36763-2975-4b5c-aeda-2d0159cb5191"
+   },
+   {
+    "name": "Thassa, God of the Sea",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 7.77,
+    "id": "9f9db424-e668-48b4-b275-7b35be4e1bf8"
+   },
+   {
+    "name": "Triton Fortune Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "1173ff96-998c-4fe7-9b28-602d990e0339"
+   },
+   {
+    "name": "Wavecrash Triton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "7336ca1e-13ef-4e49-a526-3f285bc339bb"
+   },
+   {
+    "name": "Wingsteed Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "dd9e0e31-251e-49dd-abeb-2ebc807c92d3"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Chosen by Heliod",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "d730d496-ace5-4a83-9d66-6f9c5fd24d3f"
+   },
+   {
+    "name": "Claustrophobia",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "05846389-4ee3-4e41-a6dd-0809bfc299f8"
+   },
+   {
+    "name": "Divine Favor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "95d3d625-614a-4d31-8879-ebf3aed8df89"
+   },
+   {
+    "name": "Fate Foretold",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "90d3ef99-6c86-4d70-a9a4-9c3cd4eb9538"
+   },
+   {
+    "name": "Gift of Immortality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "4ae22015-073a-4666-9e3b-15dcf61f50ce"
+   },
+   {
+    "name": "Illusionary Armor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "d09346ff-6e63-499b-9265-c15a7b2cdece"
+   },
+   {
+    "name": "Ordeal of Heliod",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "dd652c85-f8ca-4e38-a21b-f21b729bcf92"
+   },
+   {
+    "name": "Pacifism",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "433eed50-81af-4a59-b624-57b6f5f1bb0f"
+   },
+   {
+    "name": "Annul",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4feeebea-aa55-4599-ab5a-4e41a54d0dfd"
+   },
+   {
+    "name": "Cancel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "475bff39-220a-4490-9c2e-d311e306a6db"
+   },
+   {
+    "name": "Dauntless Onslaught",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "6f64fc1b-e22c-499c-91a8-6cd4dac719c7"
+   },
+   {
+    "name": "Disperse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "2ff7c89c-41dc-4ac3-bbce-38ab86f435ea"
+   },
+   {
+    "name": "Divine Verdict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "ed07b708-7232-4b87-b5d9-edaa20a69293"
+   },
+   {
+    "name": "Essence Scatter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "32840097-0531-4c43-b6a8-e76c17420b04"
+   },
+   {
+    "name": "Eyes in the Skies",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "077aafc3-d94c-4ac0-8b7e-aadbb114e4c7"
+   },
+   {
+    "name": "Frost Breath",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "393fc485-d3c1-4826-933d-89f66df769d4"
+   },
+   {
+    "name": "Gainsay",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "e658939a-fa5a-4497-b35c-b6fbfa3f6882"
+   },
+   {
+    "name": "Gods Willing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "138f0e49-71d5-4582-92be-797e753f0f42"
+   },
+   {
+    "name": "Griptide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "77480b11-2470-401a-be19-710ea32b719d"
+   },
+   {
+    "name": "Lost in a Labyrinth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.03,
+    "id": "09aa7744-680f-4c2a-8fa0-9cb0c176ae8f"
+   },
+   {
+    "name": "Opportunity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.25,
+    "id": "2237063a-2c2a-44fc-9103-c6e5db171ae5"
+   },
+   {
+    "name": "Pay No Heed",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "457ea1f3-890c-4bff-9938-cd46252477f4"
+   },
+   {
+    "name": "Rapid Hybridization",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.15,
+    "id": "ccda5bda-5afd-4548-bd48-12c780bfa68b"
+   },
+   {
+    "name": "Ray of Dissolution",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "b55c31d1-6b05-4ea1-a444-51ad57ebcfa0"
+   },
+   {
+    "name": "Scatter Arc",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "32ed969f-2c8e-4421-9448-dc5a2afdc81d"
+   },
+   {
+    "name": "Voyage's End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "c55c60dc-40ed-4a36-9daa-702f79ffe818"
+   },
+   {
+    "name": "Divination",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "cb3b35b8-f321-46d8-a441-6b9a6efa9021"
+   },
+   {
+    "name": "Glimpse the Future",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.06,
+    "id": "f4d875e9-713d-4ddb-ae0a-db8483366319"
+   },
+   {
+    "name": "Hands of Binding",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "afeef50a-f5c9-47ab-ad04-645f49bbae6b"
+   },
+   {
+    "name": "Thassa's Bounty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.06,
+    "id": "3ac987ac-3f81-4704-b42c-651f44670641"
+   }
+  ],
+  "curve": [
+   0,
+   9,
+   16,
+   21,
+   8,
+   6,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 27,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 18,
+   "Feitiços": 4
+  },
+  "usd": 29,
+  "priced": 75
+ },
+ "upgrades": [
+  {
+   "name": "Duelist's Heritage",
+   "id": "166411ca-cbfb-4636-a422-27b53c1faa76",
+   "usd": 0.48,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.29,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Warden of Evos Isle",
+   "id": "40d26ee1-5264-4f5a-ac01-8304888589aa",
+   "usd": 0.33,
+   "cmc": 3,
+   "type": "Creature — Bird Wizard",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Watcher of the Spheres",
+   "id": "354b9ea4-3d55-48cc-b426-c46b1d1bb397",
+   "usd": 0.71,
+   "cmc": 2,
+   "type": "Creature — Bird Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Jubilant Skybonder",
+   "id": "7f8f2d69-fba9-40e5-8ef7-75e14ef4070a",
+   "usd": 0.31,
+   "cmc": 3,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Rogue's Passage",
+   "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+   "usd": 0.4,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.3,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Fireshrieker",
+   "id": "484fbce6-71bd-40eb-a71b-86958a094708",
+   "usd": 0.32,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Windreader Sphinx",
+   "id": "11fac13f-bb14-48d5-90c2-0b70b252287c",
+   "usd": 0.31,
+   "cmc": 7,
+   "type": "Creature — Sphinx",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Theros",
+   "setCode": "ths",
+   "released": "2013-09-27",
+   "artist": "David Palumbo",
+   "illustration": "f4a8bc25-ea2f-43a8-8c51-28ab27261bf4",
+   "usd": 10.73,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ths/196/medomai-the-ageless?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.jpg?1783939729",
+     "large": "https://cards.scryfall.io/large/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.jpg?1783939729",
+     "png": "https://cards.scryfall.io/png/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.png?1783939729",
+     "art": "https://cards.scryfall.io/art_crop/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.jpg?1783939729",
+     "border": "https://cards.scryfall.io/border_crop/front/b/5/b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d.jpg?1783939729"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Medomai the Ageless lidera um deck branco e azul (Azorius) que controla a mesa e deixa os outros sem saída, comprando muitas cartas. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Medomai the Ageless custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Aqueous Form, Thassa, God of the Sea, Gift of Immortality."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Aqueous Form",
+   "Thassa, God of the Sea",
+   "Gift of Immortality",
+   "Cancel"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "O próprio comandante faz isso, e mais 2 cartas da lista também. Os outros ficam limitados no que podem fazer.",
+    "n": 6
+   },
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "5 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 5
+   },
+   {
+    "id": "extraTurn",
+    "title": "Turnos extras",
+    "text": "O próprio comandante faz isso. Turnos a mais valem muito.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 5,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 4,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 6,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Voa. Quando causa dano, ganha um turno extra (não ataca em turnos extras).",
+   "use": "Ataque com Medomai todo turno para ganhar turnos extras."
+  }
+ }
+}

@@ -1,0 +1,922 @@
+{
+ "name": "Orvar, the All-Form",
+ "slug": "orvar-the-all-form",
+ "colors": [
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 11997,
+ "type": "Legendary Creature — Shapeshifter",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/f/7f36775e-9e48-49cc-a771-d58481712edc.jpg?1783928258",
+  "art": "https://cards.scryfall.io/art_crop/front/7/f/7f36775e-9e48-49cc-a771-d58481712edc.jpg?1783928258",
+  "small": "https://cards.scryfall.io/small/front/7/f/7f36775e-9e48-49cc-a771-d58481712edc.jpg?1783928258"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 29,
+ "strategies": {
+  "tokens": 0.26,
+  "stompy": 0.08,
+  "control": 0.29,
+  "theft": 1,
+  "combo": 0.5,
+  "spells": 0.43
+ },
+ "motors": {
+  "draw": 0.26,
+  "blink": 0.07,
+  "permanents": 0.09
+ },
+ "table": {
+  "engine": 0.08,
+  "reactive": 0.29
+ },
+ "tribes": {},
+ "topTags": [
+  "Clones",
+  "Combo",
+  "Spellslinger",
+  "Control",
+  "Tokens",
+  "Cantrips"
+ ],
+ "oracle": "Changeling\nWhenever you cast an instant or sorcery spell, if it targets one or more other permanents you control, create a token that's a copy of one of those permanents.\nWhen a spell or ability an opponent controls causes you to discard this card, create a token that's a copy of target permanent.",
+ "manaCost": "{3}{U}",
+ "scryfall": "https://scryfall.com/card/khm/70/orvar-the-all-form?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/orvar-the-all-form",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ivy, Gleeful Spellthief",
+  "Zada, Hedron Grinder",
+  "Feather, the Redeemed",
+  "Deekah, Fractal Theorist",
+  "Sakashima of a Thousand Faces",
+  "Octavia, Living Thesis"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Coveted Jewel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "06a7ad3b-87d4-47f0-9450-facac00dfe97"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Powerstone Shard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "d62fd366-c287-48c3-9ded-5dc63a34518c"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Cloudpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2f28ecdc-a4f0-4327-a78c-340be41555ee"
+   },
+   {
+    "name": "Glimmerpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "8b63efb6-249c-4f57-9af1-baffe938520c"
+   },
+   {
+    "name": "Island",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Mystic Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.37,
+    "id": "4cd86997-d7b9-4b5b-9488-11f5c679e4d3"
+   },
+   {
+    "name": "Aether Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d5859a42-5a82-47db-9f1d-ffe3f2b61a02"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Archmage Emeritus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.77,
+    "id": "dd547601-d650-4a02-a3a4-890bcef03a7c"
+   },
+   {
+    "name": "Augur of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "934b4a7a-f42f-401b-8411-5ecb26bafe01"
+   },
+   {
+    "name": "Master of Waves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "14cd5387-c6aa-4430-8edb-05da6b4e2ff5"
+   },
+   {
+    "name": "Micromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "e6af54ea-b57a-4e50-8e46-1747cca14430"
+   },
+   {
+    "name": "Mind Flayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2ae53d84-208e-4db8-bf07-4026261601f7"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Murmuring Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "d3fbbf86-d784-4dd0-b3f1-818c2a74a940"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Precursor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "92ce65e5-6f1f-44bd-bb47-09d00c7942d6"
+   },
+   {
+    "name": "Scholar of the Ages",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.22,
+    "id": "8bfa31b5-8a4f-4766-9606-648cb8ee2916"
+   },
+   {
+    "name": "Scourge of Fleets",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.55,
+    "id": "a79471f9-5cc0-48f5-9fa4-1f1374993825"
+   },
+   {
+    "name": "Shipwreck Dowser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "1f20fe3d-792a-4030-a25c-e81b48b2bcb4"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Stormchaser Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "3dd5c860-9d27-40d9-af38-aaf40bd52423"
+   },
+   {
+    "name": "Talrand, Sky Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.65,
+    "id": "1be3ed47-072e-481a-b3d9-dc232ac4b24f"
+   },
+   {
+    "name": "Torrential Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.52,
+    "id": "92872fea-2fb4-4154-815e-cad9d966e60f"
+   },
+   {
+    "name": "Venser, Shaper Savant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "61c1b191-e471-479b-96a8-6d0325965767"
+   },
+   {
+    "name": "Wavebreak Hippocamp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "8deeb2b0-9bcb-439c-870a-8f46cf6fd995"
+   },
+   {
+    "name": "Jace's Sanctum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.62,
+    "id": "8148adc6-7946-4abd-8601-b1f4cd6916c2"
+   },
+   {
+    "name": "Vesuvan Duplimancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "10d0a85b-a4b4-4aff-a350-3a2e8794b4b8"
+   },
+   {
+    "name": "Cerulean Wisps",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.95,
+    "id": "0dca4f46-0aad-484f-b4ea-ed61a4fc1a89"
+   },
+   {
+    "name": "Chase Inspiration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "06f9f257-c7ef-44b7-8b2b-f038fba900af"
+   },
+   {
+    "name": "Chilling Trap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "b64fc99a-1732-4b69-80b9-ae0f4c9ac41d"
+   },
+   {
+    "name": "Clockspinning",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "1323d548-e2fe-47c5-8df3-f181aed537c5"
+   },
+   {
+    "name": "Dive Down",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "65d5cff9-a3ec-432d-9ce5-68949e524279"
+   },
+   {
+    "name": "Dream's Grip",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "7ffaa6a2-7c86-45b4-8892-b837e05f11a6"
+   },
+   {
+    "name": "Enervate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": null,
+    "id": "9df15887-ead7-4218-a7aa-a149a04a4f64"
+   },
+   {
+    "name": "Fleeting Distraction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "c0b86a7b-4912-43a7-ab89-c3432385baa1"
+   },
+   {
+    "name": "Ghostly Flicker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082"
+   },
+   {
+    "name": "Gigadrowse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "bf9f85b3-eb8c-43de-aaac-8a887e9c58da"
+   },
+   {
+    "name": "High Tide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.38,
+    "id": "babd2248-5517-4b7b-a159-9a1f7b5583c8"
+   },
+   {
+    "name": "Leap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.5,
+    "id": "0841423d-7a27-4bc5-9ac2-0ba47648c6f1"
+   },
+   {
+    "name": "Mind Games",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "4da50979-1f5d-48d1-9406-dfc785273c04"
+   },
+   {
+    "name": "Mizzium Skin",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "d9859344-4efc-4b87-a3fb-147e496cee68"
+   },
+   {
+    "name": "Moonlace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.66,
+    "id": "c781cc80-5f57-4677-a9da-3523191cc7c6"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Shimmering Mirage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "7263e20e-5473-42e9-90c3-3bcd848644ca"
+   },
+   {
+    "name": "Shore Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "4dc3b49e-3674-494c-bdea-4374cefd10f4"
+   },
+   {
+    "name": "Stream of Unconsciousness",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "54ba05db-6b09-4b6a-b7fe-13c1e1058e25"
+   },
+   {
+    "name": "Teferi's Time Twist",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c878bdc0-d697-4a2f-bba5-758b27f4247a"
+   },
+   {
+    "name": "Thermal Flux",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "523ab8a0-906a-43b3-a554-db0d3dcd62d3"
+   },
+   {
+    "name": "Twiddle",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "1b25858a-ab2d-441a-a3fe-6d5ecd7f05be"
+   },
+   {
+    "name": "Twisted Image",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.42,
+    "id": "60c38f83-32af-4819-b259-a986860f484a"
+   },
+   {
+    "name": "Twitch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": null,
+    "id": "6c47db5b-7cc4-446f-b96c-e0c69ed9f0b0"
+   },
+   {
+    "name": "You See a Guard Approach",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "30c5fd8e-753a-45e1-bcdd-fb6e072ffbb0"
+   },
+   {
+    "name": "Aquitect's Will",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "3c4273f6-bcce-4761-80ef-14cd4fc4bb19"
+   },
+   {
+    "name": "Energy Tap",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "9f67692d-9df6-4841-a36b-26c28110b63b"
+   },
+   {
+    "name": "Enter the Enigma",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "cf5479c7-9e46-4a57-abe7-8cc670de89e4"
+   },
+   {
+    "name": "Hidden Strings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "216e8047-6f54-49ce-bf86-27dc8fc8c8f7"
+   },
+   {
+    "name": "Quasiduplicate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "f0b75745-08a8-432c-9175-d39a92406b3d"
+   },
+   {
+    "name": "Ravenform",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "f2d5e87b-1ee8-47db-9bc3-f5becfe79b37"
+   },
+   {
+    "name": "Slip Through Space",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "2dee6dca-9c7e-4347-bea7-7fecc69e5827"
+   },
+   {
+    "name": "Trait Doctoring",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "e21a7981-5940-4b75-907f-7600a742f946"
+   }
+  ],
+  "curve": [
+   6,
+   24,
+   10,
+   7,
+   9,
+   3,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 20,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 25,
+   "Feitiços": 8
+  },
+  "usd": 29,
+  "priced": 60
+ },
+ "upgrades": [
+  {
+   "name": "Whim of Volrath",
+   "id": "e259da60-c8bc-4a77-98ed-e529dc067732",
+   "usd": 11.18,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.58,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Shadow Rift",
+   "id": "06f6d0bd-19b9-45d0-8768-691a6a593d81",
+   "usd": null,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.45,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Sapphire Medallion",
+   "id": "a77850b2-6478-449e-bdb9-5b92650e3504",
+   "usd": 9.59,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.16,
+   "inclusion": 0.75,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spellseeker",
+   "id": "a749c591-2fbe-41d8-ac5b-56ebce82d33e",
+   "usd": 17.28,
+   "cmc": 3,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.37,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Spark Double",
+   "id": "c41b9ba2-0006-4d8e-b600-efe81ff5e0cc",
+   "usd": 11.03,
+   "cmc": 4,
+   "type": "Creature — Illusion",
+   "synergy": 0.34,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Essence Flux",
+   "id": "c94b37df-aaa5-4981-be3b-c934a7971123",
+   "usd": 0.79,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.34,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Snap",
+   "id": "f13406c6-f208-402a-94d3-a94a24f03563",
+   "usd": 2.81,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.27,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Sakashima of a Thousand Faces",
+   "id": "714c3a1f-7b30-4ed8-8f38-6176758741fb",
+   "usd": 25.75,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Rogue",
+   "synergy": 0.3,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Orvar, the All-Form",
+    "Peregrine Drake",
+    "Mind Games"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite creature tokens",
+    "Infinite creature ETB"
+   ],
+   "id": "565-2909-3821"
+  },
+  {
+   "cards": [
+    "Orvar, the All-Form",
+    "Peregrine Drake",
+    "Whim of Volrath"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite copies of permanents you control",
+    "Infinite creature tokens"
+   ],
+   "id": "565-2450-3821"
+  },
+  {
+   "cards": [
+    "Orvar, the All-Form",
+    "Peregrine Drake",
+    "Clockspinning"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite copies of permanents you control",
+    "Infinite creature tokens"
+   ],
+   "id": "112-565-3821"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311",
+   "large": "https://cards.scryfall.io/large/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311",
+   "png": "https://cards.scryfall.io/png/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.png?1788258311",
+   "art": "https://cards.scryfall.io/art_crop/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311",
+   "border": "https://cards.scryfall.io/border_crop/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Robin Eisenberg"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-08-31",
+   "artist": "Robin Eisenberg",
+   "illustration": "cc7d0315-1fc2-46e9-9bf2-52857be33a93",
+   "usd": 4.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2867/orvar-the-all-form?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311",
+     "large": "https://cards.scryfall.io/large/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311",
+     "png": "https://cards.scryfall.io/png/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.png?1788258311",
+     "art": "https://cards.scryfall.io/art_crop/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311",
+     "border": "https://cards.scryfall.io/border_crop/front/4/0/40bb0bdb-4292-4617-a9ef-79302d94a075.jpg?1788258311"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-08-19",
+   "artist": "Uta Natsume",
+   "illustration": "5c750992-fdd7-4b75-8121-d26d315b7ddc",
+   "usd": 4.48,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1683/orvar-the-all-form?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/b/0bfdc564-51cc-4523-9d84-9d07907f41fe.jpg?1783909743",
+     "large": "https://cards.scryfall.io/large/front/0/b/0bfdc564-51cc-4523-9d84-9d07907f41fe.jpg?1783909743",
+     "png": "https://cards.scryfall.io/png/front/0/b/0bfdc564-51cc-4523-9d84-9d07907f41fe.png?1783909743",
+     "art": "https://cards.scryfall.io/art_crop/front/0/b/0bfdc564-51cc-4523-9d84-9d07907f41fe.jpg?1783909743",
+     "border": "https://cards.scryfall.io/border_crop/front/0/b/0bfdc564-51cc-4523-9d84-9d07907f41fe.jpg?1783909743"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2021-06-19",
+   "artist": "DZO",
+   "illustration": "108bcd9e-8382-4c4b-adda-437c1dbac8d5",
+   "usd": 4.19,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/KHM-305/orvar-the-all-form?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/c/5c999e35-b819-45b8-af05-8aaacc3c691c.jpg?1793154041",
+     "large": "https://cards.scryfall.io/large/front/5/c/5c999e35-b819-45b8-af05-8aaacc3c691c.jpg?1793154041",
+     "png": "https://cards.scryfall.io/png/front/5/c/5c999e35-b819-45b8-af05-8aaacc3c691c.png?1793154041",
+     "art": "https://cards.scryfall.io/art_crop/front/5/c/5c999e35-b819-45b8-af05-8aaacc3c691c.jpg?1793154041",
+     "border": "https://cards.scryfall.io/border_crop/front/5/c/5c999e35-b819-45b8-af05-8aaacc3c691c.jpg?1793154041"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Chase Stone",
+   "illustration": "196256f2-6d24-4205-90bf-f5f73c61bbc4",
+   "usd": 1.77,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/KHM-70/orvar-the-all-form?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/2/92fb4d1b-ffc1-4fb4-9834-428952348abb.jpg?1795507314",
+     "large": "https://cards.scryfall.io/large/front/9/2/92fb4d1b-ffc1-4fb4-9834-428952348abb.jpg?1795507314",
+     "png": "https://cards.scryfall.io/png/front/9/2/92fb4d1b-ffc1-4fb4-9834-428952348abb.png?1795507314",
+     "art": "https://cards.scryfall.io/art_crop/front/9/2/92fb4d1b-ffc1-4fb4-9834-428952348abb.jpg?1795507314",
+     "border": "https://cards.scryfall.io/border_crop/front/9/2/92fb4d1b-ffc1-4fb4-9834-428952348abb.jpg?1795507314"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Orvar lidera um deck mono-azul que usa as cartas dos próprios oponentes contra eles, comprando muitas cartas. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Orvar custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Mind Games, Thermal Flux, Dream's Grip."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Mind Games",
+   "Thermal Flux",
+   "Dream's Grip",
+   "Twiddle"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "21 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 21
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 21,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 1,
+   "ramp": 7,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 9,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Quando você conjura uma mágica instantânea ou feitiço mirando outra permanente sua, cria uma cópia dela. Se um oponente fizer você descartar Orvar, também ganha uma cópia.",
+   "use": "Use mágicas baratas que miram suas próprias permanentes, como proteção ou desvirar. Cada uma cria uma cópia da sua melhor permanente."
+  }
+ }
+}

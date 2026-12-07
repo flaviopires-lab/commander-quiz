@@ -1,0 +1,903 @@
+{
+ "name": "Doran, Besieged by Time",
+ "slug": "doran-besieged-by-time",
+ "colors": [
+  "B",
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 15128,
+ "type": "Legendary Creature — Treefolk Druid",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.jpg?1783904413",
+  "art": "https://cards.scryfall.io/art_crop/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.jpg?1783904413",
+  "small": "https://cards.scryfall.io/small/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.jpg?1783904413"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "stompy": 0.14,
+  "reanimator": 0.05
+ },
+ "motors": {
+  "counters": 0.13,
+  "lifegain": 0.2
+ },
+ "table": {
+  "aggro": 0.24,
+  "engine": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Toughness Matters",
+  "Treefolk",
+  "Defenders",
+  "Aggro",
+  "Lifegain",
+  "Midrange"
+ ],
+ "oracle": "Each creature spell you cast with toughness greater than its power costs {1} less to cast.\nWhenever a creature you control attacks or blocks, it gets +X/+X until end of turn, where X is the difference between its power and toughness.",
+ "manaCost": "{1}{W}{B}{G}",
+ "scryfall": "https://scryfall.com/card/ecl/215/doran-besieged-by-time?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/doran-besieged-by-time",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Doran, the Siege Tower",
+  "Colfenor, the Last Yew",
+  "Arcades, the Strategist",
+  "Sapling of Colfenor",
+  "Ikra Shidiqi, the Usurper",
+  "Rasaad yn Bashir"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bark of Doran",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "98210276-1b85-4db5-8ab4-ecb08f5d2ee2"
+   },
+   {
+    "name": "Colfenor's Urn",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "753c8720-b45c-47a0-8f25-87813660d14e"
+   },
+   {
+    "name": "Firdoch Core",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "8e45cd37-bf97-4742-978d-96f96ed653cd"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sandsteppe Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "e7482def-e87e-4a7f-9c18-7859483b2a66"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Sunpetal Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "10133c76-755c-413d-a515-f1c31c053eae"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Ancient Lumberknot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "22264087-bac4-4746-b6ce-0d44cce163e6"
+   },
+   {
+    "name": "Arboreal Grazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "9eb7b2ae-a364-485b-ae75-10dbb0af5541"
+   },
+   {
+    "name": "Baldin, Century Herdmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "fc018483-69a7-4c4c-adfe-44071f53a7de"
+   },
+   {
+    "name": "Bedrock Tortoise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.98,
+    "id": "701bd623-3100-44dc-adec-53fa3a95ab19"
+   },
+   {
+    "name": "Blighted Blackthorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "3515531a-45d6-4fe0-96a3-7ca1ce545068"
+   },
+   {
+    "name": "Bosk Banneret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "203f41a7-ecf5-4757-9162-01ffd2a42ee9"
+   },
+   {
+    "name": "Catapult Fodder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "e61b3afa-66e0-4f7b-84bc-7ae2cc6d28d4"
+   },
+   {
+    "name": "Colfenor, the Last Yew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.38,
+    "id": "afa3b31a-b52a-43c0-9084-e0535e1bd871"
+   },
+   {
+    "name": "Doran, the Siege Tower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.76,
+    "id": "e0ad8e7f-cda0-4529-94fc-dd3709158a94"
+   },
+   {
+    "name": "Essence of Antiquity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "aee2945d-bf6d-4328-a482-df24c2973b56"
+   },
+   {
+    "name": "Faeburrow Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "145dcac4-2c53-4ae9-9ede-24dc07474b01"
+   },
+   {
+    "name": "Fangorn, Tree Shepherd",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.36,
+    "id": "0fb0f946-2127-4aa3-88ac-9bd2e94d8983"
+   },
+   {
+    "name": "Fecund Greenshell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.73,
+    "id": "80b3e815-0e2e-4325-b1d5-5531b7b92da6"
+   },
+   {
+    "name": "Felothar the Steadfast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.19,
+    "id": "2c3549f6-25df-4ea7-84ad-922ccd4af6b2"
+   },
+   {
+    "name": "Foraging Wickermaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "f524bc08-caeb-4362-b960-eb8e0e4159d0"
+   },
+   {
+    "name": "Ghalta the Immovable",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "a9f3aa55-908f-42db-8135-4201433df850"
+   },
+   {
+    "name": "Gnarlbark Elm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.06,
+    "id": "1e9d65b6-22ff-49f2-8b2a-aeaef91088d3"
+   },
+   {
+    "name": "Great Forest Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "8793a19e-6743-4031-86d9-2ff55f384549"
+   },
+   {
+    "name": "Ikra Shidiqi, the Usurper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "a6fd7a8c-e0cd-4fb5-b492-8f3ef7579682"
+   },
+   {
+    "name": "Indomitable Ancients",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "a4e20d78-8c01-40ed-bc69-89d4d5028552"
+   },
+   {
+    "name": "Moonlit Lamenter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fb8fc509-cff6-470f-abf6-b07f6c3f94e1"
+   },
+   {
+    "name": "Nyx-Fleece Ram",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "771fcea9-1007-4ff6-8000-99017978ac1c"
+   },
+   {
+    "name": "Quickbeam, Upstart Ent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "b889037f-b95f-4756-80aa-04097d2818c3"
+   },
+   {
+    "name": "Reaping Willow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "97c33cc2-3573-410a-908b-c0392fff524b"
+   },
+   {
+    "name": "Sinister Gnarlbark",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "939a4eaa-4d9b-47d1-94a4-fb1e9a95e539"
+   },
+   {
+    "name": "Slumbering Walker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "81e82915-e734-4754-829f-f5da6a7c550d"
+   },
+   {
+    "name": "Sun-Dappled Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5e41d46a-fdf1-4290-90cb-fc5e5e31ad97"
+   },
+   {
+    "name": "Sylvan Caryatid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.06,
+    "id": "2662837c-3837-4da9-80b4-79edb0b6c289"
+   },
+   {
+    "name": "Tapestry Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "17843894-9ea9-4cfa-8565-36b291b1a505"
+   },
+   {
+    "name": "Tree of Redemption",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.62,
+    "id": "4f55dae2-e6b4-4498-8abd-86d9717691f4"
+   },
+   {
+    "name": "Unhallowed Phalanx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "d5ec541b-1799-4c0e-a3fb-c008cf2eb911"
+   },
+   {
+    "name": "Wall of Blossoms",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "df901113-e273-4fe0-a264-8e9e26e70905"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Zetalpa, Primal Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "78c71a23-8e73-406e-bbd0-4474c17c1d04"
+   },
+   {
+    "name": "Assault Formation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "40452217-9d8c-48e7-b5b4-2740b97bea2a"
+   },
+   {
+    "name": "Dormant Grove",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "e7d3012e-1798-4f72-8d9a-b2d16f817502"
+   },
+   {
+    "name": "Jaws of Defeat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d2c24039-522b-4f52-8d18-bf5de43b1137"
+   },
+   {
+    "name": "Prismatic Undercurrents",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "bb7490f2-1425-495f-b7d4-2f1e0df7490e"
+   },
+   {
+    "name": "Sapling Nursery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 2.21,
+    "id": "3199bea9-fef7-45fe-8777-2103d84a9347"
+   },
+   {
+    "name": "Treefolk Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "677166cf-4e1e-43ac-a67b-afaf33c0d14e"
+   },
+   {
+    "name": "Abzan Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "bd5b386e-e71e-492d-8456-6cd178ef5b3d"
+   },
+   {
+    "name": "Bar the Door",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "b593f544-2d82-4237-b9a9-88503b5036cc"
+   },
+   {
+    "name": "Blight Rot",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "5201bdeb-ba47-459b-ac0d-603367914578"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Keep Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4ab1601c-634c-4f21-8926-ba3cb92008c1"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Tower Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "adacc68a-0bc5-49ee-b5f8-d61024952ce9"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Reunion of the House",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "71e4a360-89dd-4f25-9b85-75d0b131e208"
+   },
+   {
+    "name": "Slaughter the Strong",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "9b4a42d9-4568-414d-8caf-9a7c33073059"
+   },
+   {
+    "name": "Spry and Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "152b7374-e991-443f-b6ca-914415635c4a"
+   },
+   {
+    "name": "Tend the Sprigs",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "388f6d9d-bb9a-4a3d-93c5-701db194863c"
+   }
+  ],
+  "curve": [
+   5,
+   2,
+   14,
+   17,
+   8,
+   8,
+   3,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 34,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 8
+  },
+  "usd": 32,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Betor, Kin to All",
+   "id": "b475b071-5545-483e-a397-89451f258602",
+   "usd": 5.33,
+   "cmc": 5,
+   "type": "Legendary Creature — Spirit Dragon",
+   "synergy": 0.44,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Arbor Adherent",
+   "id": "57d0502f-5ae8-40b6-9f2b-cd4418016219",
+   "usd": 3.49,
+   "cmc": 4,
+   "type": "Creature — Dog Druid",
+   "synergy": 0.39,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tree of Perdition",
+   "id": "750b4c88-26c7-43ec-b6b9-ece3263dfd59",
+   "usd": 3.57,
+   "cmc": 4,
+   "type": "Creature — Plant",
+   "synergy": 0.37,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sapling of Colfenor",
+   "id": "33c19062-9e1c-4cae-bb97-7ca9e4523593",
+   "usd": 4.61,
+   "cmc": 5,
+   "type": "Legendary Creature — Treefolk Shaman",
+   "synergy": 0.38,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Treefolk Harbinger",
+   "id": "9ef45cdc-2e1c-40c7-8978-b09a50f511fb",
+   "usd": 5.49,
+   "cmc": 1,
+   "type": "Creature — Treefolk Druid",
+   "synergy": 0.37,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Brave the Sands",
+   "id": "09ab8b60-cdb1-43a8-b180-b562bb89b5a1",
+   "usd": 6,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.34,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Last March of the Ents",
+   "id": "7f1b99e0-ffb7-4f98-8ee5-4357bb79dd2e",
+   "usd": 18.44,
+   "cmc": 8,
+   "type": "Sorcery",
+   "synergy": 0.33,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "The Walls of Ba Sing Se",
+   "id": "918acc15-1510-47d5-b49c-06ee2936e8a5",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.31,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370",
+   "large": "https://cards.scryfall.io/large/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370",
+   "png": "https://cards.scryfall.io/png/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.png?1783904370",
+   "art": "https://cards.scryfall.io/art_crop/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370",
+   "border": "https://cards.scryfall.io/border_crop/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370"
+  },
+  "set": "Lorwyn Eclipsed",
+  "artist": "Serena Malyon"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Lorwyn Eclipsed",
+   "setCode": "ecl",
+   "released": "2026-01-23",
+   "artist": "Serena Malyon",
+   "illustration": "cac5e71b-01ff-4bbb-847a-4c94c8a4653b",
+   "usd": 2.62,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ecl/334/doran-besieged-by-time?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370",
+     "large": "https://cards.scryfall.io/large/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370",
+     "png": "https://cards.scryfall.io/png/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.png?1783904370",
+     "art": "https://cards.scryfall.io/art_crop/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370",
+     "border": "https://cards.scryfall.io/border_crop/front/9/f/9f0a1644-58bb-4826-9832-0ffc372fac1e.jpg?1783904370"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Lorwyn Eclipsed",
+   "setCode": "ecl",
+   "released": "2026-01-23",
+   "artist": "Carl Critchlow",
+   "illustration": "6b884e09-b506-4047-add5-c010d4e0af03",
+   "usd": 0.49,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ecl/215/doran-besieged-by-time?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.jpg?1783904413",
+     "large": "https://cards.scryfall.io/large/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.jpg?1783904413",
+     "png": "https://cards.scryfall.io/png/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.png?1783904413",
+     "art": "https://cards.scryfall.io/art_crop/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.jpg?1783904413",
+     "border": "https://cards.scryfall.io/border_crop/front/5/6/568aa70a-6765-486a-bd37-5d38b16c46de.jpg?1783904413"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Doran lidera um deck branco, preto e verde (Abzan) que coloca em campo monstros que ninguém segura, ganhando vida a cada turno. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Doran custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Great Forest Druid, Felothar the Steadfast, Doran, the Siege Tower."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Great Forest Druid",
+   "Felothar the Steadfast",
+   "Doran, the Siege Tower",
+   "Assault Formation"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Criaturas com resistência maior que o poder custam 1 a menos. Quando suas criaturas atacam ou bloqueiam, ganham +X/+X, onde X é a diferença entre poder e resistência.",
+   "use": "Jogue criaturas com muita resistência e pouco poder, como muralhas e defensores. Elas saem baratas e viram ameaças fortes no ataque."
+  }
+ }
+}

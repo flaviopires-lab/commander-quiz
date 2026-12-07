@@ -1,0 +1,976 @@
+{
+ "name": "Captain Sisay",
+ "slug": "captain-sisay",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3033,
+ "type": "Legendary Creature — Human Soldier",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.jpg?1783945664",
+  "art": "https://cards.scryfall.io/art_crop/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.jpg?1783945664",
+  "small": "https://cards.scryfall.io/small/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.jpg?1783945664"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 41,
+ "strategies": {
+  "tokens": 0.12,
+  "stompy": 0.09,
+  "control": 0.26,
+  "combo": 0.32
+ },
+ "motors": {
+  "counters": 0.22,
+  "permanents": 0.37
+ },
+ "table": {
+  "engine": 0.61,
+  "reactive": 0.26
+ },
+ "tribes": {},
+ "topTags": [
+  "Legends",
+  "Toolbox",
+  "Historic",
+  "Combo",
+  "Stax",
+  "+1/+1 Counters"
+ ],
+ "oracle": "{T}: Search your library for a legendary card, reveal that card, put it into your hand, then shuffle.",
+ "manaCost": "{2}{G}{W}",
+ "scryfall": "https://scryfall.com/card/inv/237/captain-sisay?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/captain-sisay",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Sisay, Weatherlight Captain",
+  "Kethis, the Hidden Hand",
+  "Jodah, the Unifier",
+  "Reki, the History of Kamigawa",
+  "Kolvori, God of Kinship",
+  "Shanid, Sleepers' Scourge"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Heroes' Podium",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.57,
+    "id": "1b2bee5c-7ea0-4713-a60b-dccaf89c5d48"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mask of Avacyn",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.09,
+    "id": "0aa1b193-c80e-4026-bd82-f16314e14431"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Talisman of Unity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 4.55,
+    "id": "89e8443d-daf4-4cef-9080-d7568b5c540e"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Forest",
+    "qty": 17,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scattered Groves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "51fda0ad-4495-4d1c-8de6-ade0b62f4d8a"
+   },
+   {
+    "name": "Selesnya Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6718d4e7-768e-473f-8064-a68422e977f6"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Windurst, Federation Center",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "c74024bd-b383-468d-9cf5-d112a29f6457"
+   },
+   {
+    "name": "Anafenza, Kin-Tree Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "1717da7b-9e87-4694-873b-abd4e3bcd5e2"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Brigid, Clachan's Heart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f06bb01b-658e-4ca1-96fc-bea1d0fb19cb"
+   },
+   {
+    "name": "Emil, Vastlands Roamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "3654416d-8558-4af2-9e10-18dbc8f2b376"
+   },
+   {
+    "name": "Ghalta and Mavren",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 2.85,
+    "id": "a9ec900f-1e31-4440-a75a-20b256734d5b"
+   },
+   {
+    "name": "Haliya, Ascendant Cadet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "683d6eba-7f98-4105-b318-7f2290012f32"
+   },
+   {
+    "name": "King Darien XLVIII",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "10eca3b1-f35a-4984-bfc0-818e619b1ece"
+   },
+   {
+    "name": "Kona, Rescue Beastie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.48,
+    "id": "6f035294-2787-4719-8520-227bf03e84e7"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Kyler, Sigardian Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.59,
+    "id": "62a78aae-598e-4f2b-a7bc-c3afc1d0d191"
+   },
+   {
+    "name": "Lathiel, the Bounteous Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "29d3484f-abd1-43fe-99f8-e0fa0a7b6692"
+   },
+   {
+    "name": "Leinore, Autumn Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.47,
+    "id": "bd7e1645-ea8f-41c4-b3ee-58f44fc5c574"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Loran of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.05,
+    "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de"
+   },
+   {
+    "name": "Odric, Lunarch Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78"
+   },
+   {
+    "name": "Phlox, Unorthodox Doctor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2695e76e-c27d-49fc-9ef2-d9eaff449f3d"
+   },
+   {
+    "name": "Rinoa Heartilly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "ba79d293-bf42-48b6-a868-5249f4beeb76"
+   },
+   {
+    "name": "Selvala, Explorer Returned",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "28c1b84a-a21b-4df1-9fc9-5b387fb56810"
+   },
+   {
+    "name": "Serah Farron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "62fa74c0-43ae-445c-8039-ca9d00e9709a"
+   },
+   {
+    "name": "Shalai, Voice of Plenty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.28,
+    "id": "53876046-cdb8-4157-96cd-7832d3ad2549"
+   },
+   {
+    "name": "Shanna, Sisay's Legacy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "b90df81c-d738-46b3-8e96-9db0b3507ee0"
+   },
+   {
+    "name": "Sigarda, Champion of Light",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.81,
+    "id": "5c6cf357-c231-4512-aa9a-ab4a60007136"
+   },
+   {
+    "name": "Sigarda, Font of Blessings",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 4.8,
+    "id": "cba71725-d6df-44d7-a93b-934573759711"
+   },
+   {
+    "name": "Sigarda, Host of Herons",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.94,
+    "id": "8f7a6f6d-dfe3-40d3-90dc-58baa8924baf"
+   },
+   {
+    "name": "Sovereign Okinec Ahau",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "36e170f4-07ba-4300-96cd-80a28ccf4754"
+   },
+   {
+    "name": "Storm, Windrider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "03dd3f0d-de0d-4cdf-8ceb-21487dacd91b"
+   },
+   {
+    "name": "Surrak, the Hunt Caller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "deb328c7-fdda-4d63-9fe4-0482c1de6098"
+   },
+   {
+    "name": "Tolsimir Wolfblood",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.24,
+    "id": "d027f4be-e24f-4960-97bd-554e147df7a5"
+   },
+   {
+    "name": "Tolsimir, Friend to Wolves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "f7fce047-49f1-40ae-8410-6501cb0f8201"
+   },
+   {
+    "name": "Torens, Fist of the Angels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f8566528-ba96-4425-8831-b5d6197da9ae"
+   },
+   {
+    "name": "Trelasarra, Moon Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f6a4b54c-a8fa-464e-a3dd-f3f3a08606f5"
+   },
+   {
+    "name": "Wakka, Devoted Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "9f7fcef4-99fc-4df2-b0f5-4398f71b2fcf"
+   },
+   {
+    "name": "Wylie Duke, Atiin Hero",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "bc97ffcf-4f51-44cd-8daa-a7dae4592ee5"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Political Triumph",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "dec3dd36-b8ca-432b-8973-d37c6efc4c1a"
+   },
+   {
+    "name": "Strength of the Harvest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "a7143aa7-b16d-4e63-910c-6ceec55483f3"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Divine Resilience",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "f3a08245-a535-4d24-b8c0-78759bb9c4b0"
+   },
+   {
+    "name": "Fleeting Flight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "55139100-9342-41fd-b10a-8e9932e605d4"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Giant Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "fd1f95bf-48ea-455a-8a6c-0249b11c8900"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Ajani, the Greathearted",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.18,
+    "id": "6cc78151-8cb0-4521-9674-fb0c67e24a17"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explosive Vegetation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "8de3fdf8-d55e-4ffc-8f8b-6314d4d467ce"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Urza's Ruinous Blast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.89,
+    "id": "76b10977-64eb-4a50-a481-d67cc2950f56"
+   }
+  ],
+  "curve": [
+   9,
+   8,
+   10,
+   9,
+   12,
+   7,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 42,
+   "Criaturas": 33,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 6,
+   "Planeswalkers": 1,
+   "Feitiços": 5
+  },
+  "usd": 41,
+  "priced": 58
+ },
+ "upgrades": [
+  {
+   "name": "Elesh Norn, Grand Cenobite",
+   "id": "78c2bfef-06a5-4c7f-8283-ea3fb673b7a1",
+   "usd": 20.14,
+   "cmc": 7,
+   "type": "Legendary Creature — Phyrexian Praetor",
+   "synergy": 0.42,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Reki, the History of Kamigawa",
+   "id": "86317339-5a39-41eb-8aee-5ea926da8cd4",
+   "usd": 16.66,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Shaman",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Selvala, Heart of the Wilds",
+   "id": "812856be-cf51-42de-96d2-4ac91e71d442",
+   "usd": 6.61,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Scout",
+   "synergy": 0.41,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Eiganjo, Seat of the Empire",
+   "id": "c375a022-5b57-496d-a802-e4ea8376e9e4",
+   "usd": 7.13,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.37,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Marvin, Murderous Mimic",
+   "id": "5b2495c8-76c1-4b5b-885e-8597013438c6",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Delighted Halfling",
+   "id": "71384418-173a-4f77-adab-56e52fa23692",
+   "usd": 22.26,
+   "cmc": 1,
+   "type": "Creature — Halfling Citizen",
+   "synergy": 0.35,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Yasharn, Implacable Earth",
+   "id": "12878fbd-dbe5-44bc-9f34-38fd374ec10a",
+   "usd": 0.35,
+   "cmc": 4,
+   "type": "Legendary Creature — Elemental Boar",
+   "synergy": 0.37,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Lightning Greaves",
+   "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78",
+   "usd": 3.43,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.33,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Captain Sisay",
+    "Mindslaver",
+    "Mistveil Plains"
+   ],
+   "results": [
+    "You control one opponent on their turn each turn cycle",
+    "Lock"
+   ],
+   "id": "723-1007-1167"
+  },
+  {
+   "cards": [
+    "Captain Sisay",
+    "Mindslaver",
+    "Wheel of Sun and Moon"
+   ],
+   "results": [
+    "You control one opponent on their turn each turn cycle",
+    "Lock"
+   ],
+   "id": "723-1167-2660"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464",
+   "large": "https://cards.scryfall.io/large/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464",
+   "png": "https://cards.scryfall.io/png/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.png?1793187464",
+   "art": "https://cards.scryfall.io/art_crop/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464",
+   "border": "https://cards.scryfall.io/border_crop/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464"
+  },
+  "set": "Stardates",
+  "artist": "Nicky Barkla"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Stardates",
+   "setCode": "sds",
+   "released": "2026-11-13",
+   "artist": "Nicky Barkla",
+   "illustration": "089da9d9-4cd0-4266-bc7a-d9741b8bd934",
+   "usd": 1.48,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sds/22/captain-sisay?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464",
+     "large": "https://cards.scryfall.io/large/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464",
+     "png": "https://cards.scryfall.io/png/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.png?1793187464",
+     "art": "https://cards.scryfall.io/art_crop/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464",
+     "border": "https://cards.scryfall.io/border_crop/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Avatar: The Last Airbender Eternal",
+   "setCode": "tle",
+   "released": "2025-11-21",
+   "artist": "Viacom",
+   "illustration": "c4c67c1c-3cfe-4d64-a954-18a71ef91481",
+   "usd": 6.07,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tle/47/captain-sisay?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/2/22ca9f67-0097-4ff9-9246-fce61eab13d4.jpg?1783904845",
+     "large": "https://cards.scryfall.io/large/front/2/2/22ca9f67-0097-4ff9-9246-fce61eab13d4.jpg?1783904845",
+     "png": "https://cards.scryfall.io/png/front/2/2/22ca9f67-0097-4ff9-9246-fce61eab13d4.png?1783904845",
+     "art": "https://cards.scryfall.io/art_crop/front/2/2/22ca9f67-0097-4ff9-9246-fce61eab13d4.jpg?1783904845",
+     "border": "https://cards.scryfall.io/border_crop/front/2/2/22ca9f67-0097-4ff9-9246-fce61eab13d4.jpg?1783904845"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2025-02-10",
+   "artist": "Tsubonari",
+   "illustration": "b1b2664a-708c-4ed8-80f6-e72c67ea3743",
+   "usd": 15.75,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1913/captain-sisay?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/b/2b141f71-63b3-45ac-b93a-01a68be5d2b6.jpg?1783907927",
+     "large": "https://cards.scryfall.io/large/front/2/b/2b141f71-63b3-45ac-b93a-01a68be5d2b6.jpg?1783907927",
+     "png": "https://cards.scryfall.io/png/front/2/b/2b141f71-63b3-45ac-b93a-01a68be5d2b6.png?1783907927",
+     "art": "https://cards.scryfall.io/art_crop/front/2/b/2b141f71-63b3-45ac-b93a-01a68be5d2b6.jpg?1783907927",
+     "border": "https://cards.scryfall.io/border_crop/front/2/b/2b141f71-63b3-45ac-b93a-01a68be5d2b6.jpg?1783907927"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-03-08",
+   "artist": "Magali Villeneuve",
+   "illustration": "b6bdecc0-79dd-41be-bedc-9496554ff935",
+   "usd": 11.73,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/51/captain-sisay?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/4/f44d22ed-7b85-4669-b49c-b1872a448611.jpg?1783931311",
+     "large": "https://cards.scryfall.io/large/front/f/4/f44d22ed-7b85-4669-b49c-b1872a448611.jpg?1783931311",
+     "png": "https://cards.scryfall.io/png/front/f/4/f44d22ed-7b85-4669-b49c-b1872a448611.png?1783931311",
+     "art": "https://cards.scryfall.io/art_crop/front/f/4/f44d22ed-7b85-4669-b49c-b1872a448611.jpg?1783931311",
+     "border": "https://cards.scryfall.io/border_crop/front/f/4/f44d22ed-7b85-4669-b49c-b1872a448611.jpg?1783931311"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Invasion",
+   "setCode": "inv",
+   "released": "2000-10-02",
+   "artist": "Ray Lago",
+   "illustration": "760d2d5c-69c5-4f0f-a1b1-2e800cc402b3",
+   "usd": 12.96,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/inv/237/captain-sisay?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.jpg?1783945664",
+     "large": "https://cards.scryfall.io/large/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.jpg?1783945664",
+     "png": "https://cards.scryfall.io/png/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.png?1783945664",
+     "art": "https://cards.scryfall.io/art_crop/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.jpg?1783945664",
+     "border": "https://cards.scryfall.io/border_crop/front/d/2/d24d441c-f37f-44fe-8a93-f5c89df807e4.jpg?1783945664"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster 2",
+   "setCode": "mb2",
+   "released": "2024-08-02",
+   "artist": "Kaja Foglio",
+   "illustration": "93b0cb88-c105-401e-80bd-03d240316ca3",
+   "usd": 23.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mb2/250/captain-sisay?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/d/bdf479f3-807c-4a2d-978f-89ee7bbab8aa.jpg?1783910545",
+     "large": "https://cards.scryfall.io/large/front/b/d/bdf479f3-807c-4a2d-978f-89ee7bbab8aa.jpg?1783910545",
+     "png": "https://cards.scryfall.io/png/front/b/d/bdf479f3-807c-4a2d-978f-89ee7bbab8aa.png?1783910545",
+     "art": "https://cards.scryfall.io/art_crop/front/b/d/bdf479f3-807c-4a2d-978f-89ee7bbab8aa.jpg?1783910545",
+     "border": "https://cards.scryfall.io/border_crop/front/b/d/bdf479f3-807c-4a2d-978f-89ee7bbab8aa.jpg?1783910545"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "From the Vault: Legends",
+   "setCode": "v11",
+   "released": "2011-08-26",
+   "artist": "Ray Lago",
+   "illustration": "760d2d5c-69c5-4f0f-a1b1-2e800cc402b3",
+   "usd": 13.47,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/v11/2/captain-sisay?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/9/59e31568-e630-45c1-8c65-f757acd307e2.jpg?1783941034",
+     "large": "https://cards.scryfall.io/large/front/5/9/59e31568-e630-45c1-8c65-f757acd307e2.jpg?1783941034",
+     "png": "https://cards.scryfall.io/png/front/5/9/59e31568-e630-45c1-8c65-f757acd307e2.png?1783941034",
+     "art": "https://cards.scryfall.io/art_crop/front/5/9/59e31568-e630-45c1-8c65-f757acd307e2.jpg?1783941034",
+     "border": "https://cards.scryfall.io/border_crop/front/5/9/59e31568-e630-45c1-8c65-f757acd307e2.jpg?1783941034"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Captain Sisay lidera um deck branco e verde (Selesnya) que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Captain Sisay custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Urza's Ruinous Blast, Shalai, Voice of Plenty, Sigarda, Font of Blessings."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Urza's Ruinous Blast",
+   "Shalai, Voice of Plenty",
+   "Sigarda, Font of Blessings",
+   "Loran of the Third Path"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "O próprio comandante faz isso. Você acha a carta certa na hora certa.",
+    "n": 4
+   },
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "3 cartas deixam seu time difícil de destruir.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 3,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 4,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 3,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Virando, busca qualquer carta lendária no deck.",
+   "use": "Encha o deck de cartas lendárias poderosas. Sisay busca uma por turno."
+  }
+ }
+}

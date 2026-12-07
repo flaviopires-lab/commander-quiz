@@ -1,0 +1,910 @@
+{
+ "name": "Taii Wakeen, Perfect Shot",
+ "slug": "taii-wakeen-perfect-shot",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 5566,
+ "type": "Legendary Creature — Human Mercenary",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg?1783911784",
+  "art": "https://cards.scryfall.io/art_crop/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg?1783911784",
+  "small": "https://cards.scryfall.io/small/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg?1783911784"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 24,
+ "strategies": {
+  "tokens": 0.07,
+  "burn": 1,
+  "control": 0.22,
+  "combo": 0.12,
+  "spells": 0.33
+ },
+ "motors": {},
+ "table": {
+  "reactive": 0.22
+ },
+ "tribes": {},
+ "topTags": [
+  "Burn",
+  "Spellslinger",
+  "Control",
+  "Pingers",
+  "Combo",
+  "Tokens"
+ ],
+ "oracle": "Whenever a source you control deals noncombat damage to a creature equal to that creature's toughness, draw a card.\n{X}, {T}: If a source you control would deal noncombat damage to a permanent or player this turn, it deals that much damage plus X instead.",
+ "manaCost": "{R}{W}",
+ "scryfall": "https://scryfall.com/card/otj/234/taii-wakeen-perfect-shot?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/taii-wakeen-perfect-shot",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Rem Karolus, Stalwart Slayer",
+  "Firesong and Sunspeaker",
+  "Torbran, Thane of Red Fell",
+  "Ojer Axonil, Deepest Might",
+  "Solphim, Mayhem Dominus",
+  "Imodane, the Pyrohammer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Glittering Stockpile",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "74713a58-e343-4504-9900-cf9d76951242"
+   },
+   {
+    "name": "Hawkeye's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Abraded Bluffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "19e96521-b4ce-4a36-a887-200e05ccc804"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Mountain",
+    "qty": 18,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sunscorched Desert",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "405434c7-9206-45b7-af0f-d59aae294d39"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Coruscation Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.69,
+    "id": "dc2c1de0-6233-469a-be72-a050b97d2c8f"
+   },
+   {
+    "name": "Cunning Sparkmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "699842c1-6507-48ee-b98b-3774d1f07c76"
+   },
+   {
+    "name": "Erebor Flamesmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "552730c5-e3a6-468f-91b2-82c272dda400"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Firesong and Sunspeaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "4d5edf4f-5695-42fc-9e57-c4faef60fbc3"
+   },
+   {
+    "name": "Firespitter Whelp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ddcc3c1b-b564-4444-9a1a-0f62f8e6b8bb"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Heartflame Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "811b283f-22f3-47b1-a802-11dc8c25d0ee"
+   },
+   {
+    "name": "Imodane, the Pyrohammer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "14b44833-0482-4b47-a594-4050bb87f1a5"
+   },
+   {
+    "name": "Kindlespark Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "a839fba3-1b66-4dd1-bf43-9b015b44fc81"
+   },
+   {
+    "name": "Prodigal Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "cf16600a-c2a5-49e4-89e2-260cfaf58b52"
+   },
+   {
+    "name": "Radiant Scrollwielder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "c8152ab0-c6fc-4568-b837-4e84129e7b57"
+   },
+   {
+    "name": "Rem Karolus, Stalwart Slayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "b31e307a-9689-4e11-8c5f-96b7a4b50bed"
+   },
+   {
+    "name": "Ro Laren, Double Agent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e3f8d2fa-397f-4a3f-b273-dcc322015743"
+   },
+   {
+    "name": "Rodeo Pyromancers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "df877a29-06e1-474d-8600-410bbec674ae"
+   },
+   {
+    "name": "Syr Carah, the Bold",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "080a249a-df47-4769-bb63-0d8ab3f2467c"
+   },
+   {
+    "name": "Tal Shiar Analyst",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "66daae4f-8024-4d87-b42f-e5271d29e646"
+   },
+   {
+    "name": "Thermo-Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "78b194b3-108a-4152-bd37-52c302e25ad6"
+   },
+   {
+    "name": "Unruly Catapult",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "3dc275f8-f060-4c15-9b8f-63cf3857eaa7"
+   },
+   {
+    "name": "Assemble the Legion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "10ce686a-eecd-4b32-a882-9a6ca3274ae6"
+   },
+   {
+    "name": "Circle of Flame",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "96cbfd4a-ac95-4191-84f9-199a9e1807c4"
+   },
+   {
+    "name": "Fiery Inscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "8c321159-43e5-40fc-9f0c-4ecc4f6cfd20"
+   },
+   {
+    "name": "Glassworks // Shattered Yard",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 0.16,
+    "id": "fe32f667-8d9f-4414-913e-256cbc2fbc45"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Cast into the Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "2ef878cb-27b6-47d8-ad11-bd20529b0e7e"
+   },
+   {
+    "name": "Chandra's Pyrohelix",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "1c482f51-9222-4e9e-a9fd-bb14a0afe156"
+   },
+   {
+    "name": "Dual Shot",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "0bb504d2-d3de-4b09-9007-3d403fc9a216"
+   },
+   {
+    "name": "Electrickery",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "5ed81ee8-d5e4-4127-876e-9bff81f9c726"
+   },
+   {
+    "name": "Ghostfire Slice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "2adea3ee-138f-455b-a001-586883c44758"
+   },
+   {
+    "name": "Lava Dart",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "b16dd041-451d-4914-8c46-aa315a90d802"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Lightning Helix",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "4101e3fe-b0e7-4f0f-b9ac-9b61a4d628b3"
+   },
+   {
+    "name": "Marrow Shards",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "53ca60ee-e54b-4a28-b6a6-7bf3503c35b4"
+   },
+   {
+    "name": "Razorgrass Ambush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "57065dca-f90e-4184-bbc4-95d726a4160b"
+   },
+   {
+    "name": "Shock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b23900fb-efe9-43ab-9f67-4545dd01fb9c"
+   },
+   {
+    "name": "Spikefield Hazard",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "a69541db-3f4e-412f-aa8e-dec1e74f74dc"
+   },
+   {
+    "name": "Thraben Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "dd28a646-f38f-4cdf-948c-969cd979e5e6"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Twin Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "688d8e93-d071-4089-9ef9-565ac4ae9ae0"
+   },
+   {
+    "name": "Your Temple Is Under Attack",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "7ad8aa76-b643-4bd2-aaeb-036c1d50db54"
+   },
+   {
+    "name": "The Wanderer",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "c6ec3686-cecd-4dee-8a68-c3e4baec25ca"
+   },
+   {
+    "name": "Blazing Volley",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3adc0288-acdf-4a99-9bfb-919cae1aeb69"
+   },
+   {
+    "name": "Boiling Earth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "cdaab44c-4ce1-43fb-915c-c687fe8559ce"
+   },
+   {
+    "name": "End the Festivities",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 1.06,
+    "id": "bec748e6-7245-4a71-aeee-cefed8346948"
+   },
+   {
+    "name": "Fear, Fire, Foes!",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "37be98a4-0cba-46b4-be93-a9805fe77160"
+   },
+   {
+    "name": "Fiery Confluence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "85d431c2-e4fa-426d-83cb-ecb782e7e87d"
+   },
+   {
+    "name": "Flame Jab",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "e227f18f-7260-4066-bae2-01db4fd1abdd"
+   },
+   {
+    "name": "Forked Bolt",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "364ed745-0dff-477a-a2c5-987639936337"
+   },
+   {
+    "name": "Grapeshot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "e3e2d90a-3557-49d5-9986-cb50fd31f396"
+   },
+   {
+    "name": "Iroh's Demonstration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "18d15fed-1f8f-4407-a221-a47ce75001a8"
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065"
+   },
+   {
+    "name": "Scouring Sands",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "273f25fc-9c9f-4b73-a28b-1461d8fcd443"
+   },
+   {
+    "name": "Smash to Dust",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "747881c7-3788-4dd6-b78d-b2a5ded20e14"
+   },
+   {
+    "name": "Tectonic Hazard",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "5204c781-f568-4c7f-b3f7-ce4dd678689b"
+   }
+  ],
+  "curve": [
+   3,
+   15,
+   22,
+   13,
+   5,
+   2,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 19,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 17,
+   "Planeswalkers": 1,
+   "Feitiços": 13
+  },
+  "usd": 24,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Gut Shot",
+   "id": "461987da-8860-4a04-8f93-d182523ca311",
+   "usd": 5.06,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.46,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Kessig Flamebreather",
+   "id": "303ad78a-b02a-44dc-afe6-7f95781a5062",
+   "usd": 2.37,
+   "cmc": 2,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.43,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mana Geyser",
+   "id": "dfbda387-3c7d-4c80-97c3-60c9d4757244",
+   "usd": 1.21,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Storm-Kiln Artist",
+   "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5",
+   "usd": 1.84,
+   "cmc": 4,
+   "type": "Creature — Dwarf Shaman",
+   "synergy": 0.39,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Repercussion",
+   "id": "d0f3c78e-16c0-4fbc-8ef4-fbf610f9d464",
+   "usd": 16.26,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Electrostatic Field",
+   "id": "21923a95-e65e-4f4a-81f8-fc0895beb107",
+   "usd": 2.27,
+   "cmc": 2,
+   "type": "Creature — Wall",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Goblin Sharpshooter",
+   "id": "4f72e9e2-ed47-40ff-bc2e-8446ef545022",
+   "usd": 25.49,
+   "cmc": 3,
+   "type": "Creature — Goblin",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Brash Taunter",
+   "id": "275f8721-a6e5-489b-851f-1676aad5ec39",
+   "usd": 3.54,
+   "cmc": 5,
+   "type": "Creature — Goblin",
+   "synergy": 0.37,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Taii Wakeen, Perfect Shot",
+    "Boros Reckoner",
+    "Chain of Plasma"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Infinite self-discard triggers",
+    "Infinite draw triggers"
+   ],
+   "id": "2164-3587-5872"
+  },
+  {
+   "cards": [
+    "Taii Wakeen, Perfect Shot",
+    "Spitemare",
+    "Chain of Plasma"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Infinite self-discard triggers",
+    "Infinite draw triggers"
+   ],
+   "id": "2164-5016-5872"
+  },
+  {
+   "cards": [
+    "Taii Wakeen, Perfect Shot",
+    "Screaming Nemesis",
+    "Chain of Plasma"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Infinite self-discard triggers",
+    "Infinite draw triggers"
+   ],
+   "id": "2164-5759-5872"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734",
+   "large": "https://cards.scryfall.io/large/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734",
+   "png": "https://cards.scryfall.io/png/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.png?1783911734",
+   "art": "https://cards.scryfall.io/art_crop/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734",
+   "border": "https://cards.scryfall.io/border_crop/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734"
+  },
+  "set": "Outlaws of Thunder Junction",
+  "artist": "David Auden Nash"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "David Auden Nash",
+   "illustration": "4828b514-9ed9-4d98-be26-d796a439c20f",
+   "usd": 0.79,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/365/taii-wakeen-perfect-shot?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734",
+     "large": "https://cards.scryfall.io/large/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734",
+     "png": "https://cards.scryfall.io/png/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.png?1783911734",
+     "art": "https://cards.scryfall.io/art_crop/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734",
+     "border": "https://cards.scryfall.io/border_crop/front/3/c/3c558349-87bc-4e0f-96c2-b075f7da97d5.jpg?1783911734"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "David Auden Nash",
+   "illustration": "4828b514-9ed9-4d98-be26-d796a439c20f",
+   "usd": 0.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/234/taii-wakeen-perfect-shot?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg?1783911784",
+     "large": "https://cards.scryfall.io/large/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg?1783911784",
+     "png": "https://cards.scryfall.io/png/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.png?1783911784",
+     "art": "https://cards.scryfall.io/art_crop/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg?1783911784",
+     "border": "https://cards.scryfall.io/border_crop/front/1/6/1643af0b-fcbf-4636-8c50-77ec77eaa34d.jpg?1783911784"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Taii Wakeen lidera um deck branco e vermelho (Boros) que causa dano a todos os oponentes ao mesmo tempo. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Taii Wakeen custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: End the Festivities, Tectonic Hazard, Blazing Volley."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "End the Festivities",
+   "Tectonic Hazard",
+   "Blazing Volley",
+   "Electrickery"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "6 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 6
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "24 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 24
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 8,
+   "removal": 24,
+   "wipe": 6,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 1,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Quando uma fonte sua causa dano não de combate exato para matar uma criatura (igual à resistência dela), você compra uma carta. Pagando X e virando, todo dano não de combate seu no turno aumenta em X.",
+   "use": "Use mágicas de dano em criaturas. Cada remoção certeira compra carta, e o bônus de X fecha jogos com dano direto."
+  }
+ }
+}

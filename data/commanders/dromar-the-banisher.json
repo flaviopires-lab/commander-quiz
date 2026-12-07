@@ -1,0 +1,889 @@
+{
+ "name": "Dromar, the Banisher",
+ "slug": "dromar-the-banisher",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 644,
+ "type": "Legendary Creature — Dragon",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/f/cfcc3c72-fff5-454c-814c-eb952fd23ba9.jpg?1783945663",
+  "art": "https://cards.scryfall.io/art_crop/front/c/f/cfcc3c72-fff5-454c-814c-eb952fd23ba9.jpg?1783945663",
+  "small": "https://cards.scryfall.io/small/front/c/f/cfcc3c72-fff5-454c-814c-eb952fd23ba9.jpg?1783945663"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 52,
+ "strategies": {
+  "tokens": 0.09,
+  "voltron": 0.06,
+  "stompy": 0.06,
+  "control": 1,
+  "theft": 0.14,
+  "combo": 0.09
+ },
+ "motors": {
+  "draw": 0.09,
+  "blink": 0.11,
+  "permanents": 0.17
+ },
+ "table": {
+  "aggro": 0.09,
+  "reactive": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Control",
+  "Color Hack",
+  "Bounce",
+  "Discard",
+  "Enchantress",
+  "Stax"
+ ],
+ "oracle": "Flying\nWhenever Dromar deals combat damage to a player, you may pay {2}{U}. If you do, choose a color, then return all creatures of that color to their owners' hands.",
+ "manaCost": "{3}{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/inv/244/dromar-the-banisher?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/dromar-the-banisher",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Crosis, the Purger",
+  "Treva, the Renewer",
+  "Chromium, the Mutable",
+  "Yennett, Cryptic Sovereign",
+  "Nevinyrral, Urborg Tyrant",
+  "Zur the Enchanter"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Distorting Lens",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.83,
+    "id": "6d82d9b7-4b1c-447c-8044-9e114604017e"
+   },
+   {
+    "name": "Midnight Clock",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "0b3c33b7-5b15-4b61-bfd6-1ffa823eb28a"
+   },
+   {
+    "name": "Obelisk of Esper",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "70b347b1-9277-4ad0-88c8-faacace08827"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Azorius Aethermage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "6b640ff8-8baa-4069-b5a9-8a4fb22a056e"
+   },
+   {
+    "name": "Baleful Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 6.23,
+    "id": "be8439e6-f779-49f0-806a-b04995697a6a"
+   },
+   {
+    "name": "Blind Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.87,
+    "id": "5c54ec26-c7f1-4258-9cc9-1709987f293c"
+   },
+   {
+    "name": "Eastern Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "d75f7d29-9c73-4b5e-a6fd-5608bb737278"
+   },
+   {
+    "name": "Eight-and-a-Half-Tails",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "ef722374-0305-4c30-ab45-cb772b252faf"
+   },
+   {
+    "name": "Ersatz Gnomes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "5a2747ab-00c8-4f59-b9a6-54ff4e99f6c8"
+   },
+   {
+    "name": "Llawan, Cephalid Empress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.85,
+    "id": "a9821970-a5da-4045-93d8-f58c9e5797c1"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Northern Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.07,
+    "id": "5ed1fb50-b7c3-43e9-a0ef-a33135a12300"
+   },
+   {
+    "name": "Order of the Sacred Torch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": null,
+    "id": "37066fc5-4cae-46ab-83c6-d1f262c67fac"
+   },
+   {
+    "name": "Pentarch Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.48,
+    "id": "ced01039-e19f-466b-bbc6-9bcb8d3ae845"
+   },
+   {
+    "name": "Scuttlemutt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "5fbd8e7c-13cb-4aea-a3cb-c7ed29d43163"
+   },
+   {
+    "name": "Southern Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.52,
+    "id": "b2fa1570-3103-494c-8316-8f0bf484f22d"
+   },
+   {
+    "name": "Stormscape Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.4,
+    "id": "865e5cdd-566c-4bed-a392-583b71ec2718"
+   },
+   {
+    "name": "Stromgald Cabal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": null,
+    "id": "a8eb95ec-f745-460a-8a3b-59e4d6deaac0"
+   },
+   {
+    "name": "Tidal Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "a72a3051-7f46-4b6b-b4fb-0f170d9687ab"
+   },
+   {
+    "name": "Vodalian Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "81ec203a-067e-4360-9b4d-2d67db472aab"
+   },
+   {
+    "name": "Western Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "4f829763-3dce-453f-a783-177ea085ee01"
+   },
+   {
+    "name": "Breath of Dreams",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "e40c9657-fab4-489d-8eb0-960ba2605add"
+   },
+   {
+    "name": "Circle of Protection: Green",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "eecc0e7d-a15b-4930-93d1-832c4fed733b"
+   },
+   {
+    "name": "Deathgrip",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": null,
+    "id": "fc86164d-24f1-4fad-a358-f61dbfd86bd9"
+   },
+   {
+    "name": "Dissipation Field",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 3.32,
+    "id": "dd2d9f47-2bd2-4a97-90c7-beca18a8e7fa"
+   },
+   {
+    "name": "Douse",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "93a8d857-184d-4339-88f4-261378e5bd3c"
+   },
+   {
+    "name": "Flooded Woodlands",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.81,
+    "id": "de89e9e1-485b-42e5-9728-5d6f948999e1"
+   },
+   {
+    "name": "Insight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.76,
+    "id": "b44a4bbf-2afd-48c5-b6b0-73c32bc3561b"
+   },
+   {
+    "name": "Righteous War",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.16,
+    "id": "bbcacb8e-1aff-4807-b70c-a17d6703d279"
+   },
+   {
+    "name": "Shifting Sky",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "fed441d0-b8c8-4d63-80ff-cc4fb47d0b26"
+   },
+   {
+    "name": "Sisay's Ingenuity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "bbe20cc1-621a-4813-9bbb-ace006e173ff"
+   },
+   {
+    "name": "Sleeper's Robe",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "3411f0fd-8b85-4d0d-a202-701a24ffac9f"
+   },
+   {
+    "name": "Teferi's Moat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.91,
+    "id": "37566afe-d383-4aa1-a9e4-c4bdf91a06d3"
+   },
+   {
+    "name": "Warped Devotion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "ffd41ebd-91a8-4972-8f93-3306e68519f9"
+   },
+   {
+    "name": "Aether Gust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "783da808-6698-4e55-9fac-430a6effe2b1"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Alter Reality",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.14,
+    "id": "64cd68be-6e6a-4577-8465-a892463b6d6c"
+   },
+   {
+    "name": "Celestial Purge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "cd38afd4-d7a4-493d-bdea-72be9a1d9a07"
+   },
+   {
+    "name": "Dromar's Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "69f752d3-3f42-4275-be09-d257c89da70d"
+   },
+   {
+    "name": "Esper Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "62add4fe-c19e-40bd-82f6-cb1307a331b1"
+   },
+   {
+    "name": "Hibernation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a33661f0-7dde-4b08-87da-1eeb723ddf9f"
+   },
+   {
+    "name": "Mind Bend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 3.28,
+    "id": "692a5bfa-9a50-4610-acd7-19fc0a53f798"
+   },
+   {
+    "name": "Moonlace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.66,
+    "id": "c781cc80-5f57-4677-a9da-3523191cc7c6"
+   },
+   {
+    "name": "Out of the Way",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "2201ade5-8add-49f2-8045-ae351aaf061c"
+   },
+   {
+    "name": "Prismatic Lace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 5.45,
+    "id": "d1129585-6d59-4217-9404-747a100f1e8c"
+   },
+   {
+    "name": "Sleight of Mind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "3cdb4f1c-6754-4269-8fac-d4edc02c8e00"
+   },
+   {
+    "name": "Sway of Illusion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "ff65e386-9aec-4deb-a4ec-d9a97bd87645"
+   },
+   {
+    "name": "Void Rend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "2daab74d-d66b-4164-aa19-24e8d5536f7d"
+   },
+   {
+    "name": "Govern the Guildless",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "23106341-9200-4eee-93d0-d6173b0b39c4"
+   },
+   {
+    "name": "Nature's Ruin",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": null,
+    "id": "f123d665-b3d2-4edb-9f8d-49da748f8628"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Ondu Inversion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.92,
+    "id": "b6e6be8c-41c3-4348-a8dd-b40ceb24e9b4"
+   },
+   {
+    "name": "Perish",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "77192bdf-d89f-45a1-a30b-20107e990031"
+   },
+   {
+    "name": "Trait Doctoring",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "e21a7981-5940-4b75-907f-7600a742f946"
+   },
+   {
+    "name": "Vindicate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ae2e7646-5a11-4aef-bd5c-6dc011c3d0b2"
+   },
+   {
+    "name": "Wash Out",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "dc468f97-08f7-4103-898f-b14fa61b99bc"
+   }
+  ],
+  "curve": [
+   2,
+   7,
+   17,
+   19,
+   13,
+   3,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 19,
+   "Encantamentos": 13,
+   "Mágicas instantâneas": 14,
+   "Feitiços": 8
+  },
+  "usd": 52,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Painter's Servant",
+   "id": "29e7e04b-2993-416f-b279-732ead8d3c07",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.4,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Whim of Volrath",
+   "id": "e259da60-c8bc-4a77-98ed-e529dc067732",
+   "usd": 11.18,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.37,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Glamerdye",
+   "id": "829a0a1c-761f-4a7f-b59a-c889d995f446",
+   "usd": 2.89,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.37,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Dromar's Cavern",
+   "id": "10380662-88bd-4bc5-b8c3-14af425fc5a5",
+   "usd": 0.18,
+   "cmc": 0,
+   "type": "Land — Lair",
+   "synergy": 0.32,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Darkest Hour",
+   "id": "aeeb0f91-2084-448a-8226-95d7c87dd6bb",
+   "usd": 5.13,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Mother of Runes",
+   "id": "a5e19147-e459-43a6-8ef0-e37968a462e3",
+   "usd": 11.76,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.29,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Spectral Shift",
+   "id": "b1a3f75d-9a79-4c16-8f50-43a18add4579",
+   "usd": 0.55,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.3,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Swirl the Mists",
+   "id": "2ea50e09-4ab3-439e-83d7-d584f8af8f16",
+   "usd": 0.45,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.26,
+   "inclusion": 0.26,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2020-09-01",
+   "artist": "Dave Dorman",
+   "illustration": "5f08c3e6-17d7-479a-bfdc-74ee1cb8a238",
+   "usd": 3.2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/INV-244/dromar-the-banisher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/0/607e45c7-2931-4d05-96fa-4adf7ab55daf.jpg?1783929622",
+     "large": "https://cards.scryfall.io/large/front/6/0/607e45c7-2931-4d05-96fa-4adf7ab55daf.jpg?1783929622",
+     "png": "https://cards.scryfall.io/png/front/6/0/607e45c7-2931-4d05-96fa-4adf7ab55daf.png?1783929622",
+     "art": "https://cards.scryfall.io/art_crop/front/6/0/607e45c7-2931-4d05-96fa-4adf7ab55daf.jpg?1783929622",
+     "border": "https://cards.scryfall.io/border_crop/front/6/0/607e45c7-2931-4d05-96fa-4adf7ab55daf.jpg?1783929622"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Dromar lidera um deck branco, azul e preto (Esper) que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Dromar custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Sway of Illusion, Distorting Lens, Blind Seer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Sway of Illusion",
+   "Distorting Lens",
+   "Blind Seer",
+   "Shifting Sky"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "5 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 5
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 5,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 3,
+   "theft": 1,
+   "tokens": 0,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Dragão voador. Quando causa dano, pagando 3, devolve à mão todas as criaturas de uma cor.",
+   "use": "Ataque e escolha a cor principal dos oponentes para limpar a mesa sem tocar nas suas criaturas."
+  }
+ }
+}

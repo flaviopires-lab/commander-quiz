@@ -1,0 +1,937 @@
+{
+ "name": "Kefka, Dancing Mad",
+ "slug": "kefka-dancing-mad",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1671,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.jpg?1783906346",
+  "art": "https://cards.scryfall.io/art_crop/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.jpg?1783906346",
+  "small": "https://cards.scryfall.io/small/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.jpg?1783906346"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "stompy": 0.08,
+  "burn": 0.32,
+  "mill": 0.32,
+  "control": 0.15,
+  "theft": 1,
+  "spells": 0.26,
+  "reanimator": 0.44,
+  "chaos": 0.42
+ },
+ "motors": {
+  "draw": 0.18,
+  "permanents": 0.08
+ },
+ "table": {
+  "aggro": 0.1,
+  "engine": 0.13,
+  "reactive": 0.15
+ },
+ "tribes": {},
+ "topTags": [
+  "Theft",
+  "Discard",
+  "Reanimator",
+  "Chaos",
+  "Burn",
+  "Mill"
+ ],
+ "oracle": "During your turn, Kefka has indestructible.\nAt the beginning of your end step, exile a card at random from each opponent's graveyard. You may cast any number of spells from among cards exiled this way without paying their mana costs. Then each player who owns a spell you cast this way loses life equal to its mana value.",
+ "manaCost": "{5}{B}{R}",
+ "scryfall": "https://scryfall.com/card/fic/84/kefka-dancing-mad?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kefka-dancing-mad",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jeleva, Nephalia's Scourge",
+  "Valki, God of Lies",
+  "Gisa, Glorious Resurrector",
+  "Prosper, Tome-Bound",
+  "Tergrid, God of Fright",
+  "Kaervek the Merciless"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Indulgence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "7e8c867f-172f-4c17-9ca6-6b4aa853f525"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Canyon Slough",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "5879b2da-c783-4f87-b4ec-d13eefda30a7"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dragonskull Summit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "33e29673-5cf3-4b63-b526-0d9865873d64"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Mountain",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Peak",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.82,
+    "id": "7e6f1a55-0fec-4b94-9640-9110ca8d0212"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Black Waltz No. 3",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "fe86e41b-b0f6-4aa1-8827-c095c721f304"
+   },
+   {
+    "name": "Burglar Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "de1c8758-ce3d-49cf-8173-c0eb46f5e7bc"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Eye Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "374b02bb-8dc7-45ec-8c6b-4b9dfb52795f"
+   },
+   {
+    "name": "Gaius van Baelsar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "a4ee8ba5-6a79-4652-b2a4-a3dae804bc28"
+   },
+   {
+    "name": "Garland, Knight of Cornelia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "dd463dbe-5f2c-4d4f-86f8-ad8ff407af62"
+   },
+   {
+    "name": "Gonti, Night Minister",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d87556a9-22d7-4337-b98f-82a681f764ac"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Hecteyes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "8680d052-c07b-4d9b-bda9-b5f69f44f424"
+   },
+   {
+    "name": "Indulgent Tormentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "af042ca9-c57d-4477-965e-182fc557ca6b"
+   },
+   {
+    "name": "Jecht, Reluctant Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "4ec91fe8-b3da-47fa-b45e-94b62a260aba"
+   },
+   {
+    "name": "Kardur, Doomscourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9"
+   },
+   {
+    "name": "Locke, Treasure Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "42cd66f2-0704-4c8e-b5de-6df93f4a8bed"
+   },
+   {
+    "name": "Mindwrack Harpy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "2dabd3ef-eac8-48ed-b2c1-f4ce8adcedf5"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Murderous Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "80fffad3-2486-4350-8dff-54a215ebfc28"
+   },
+   {
+    "name": "Necrogoyf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "f200ea9a-198b-4ba2-ad2b-ea4a133b7f40"
+   },
+   {
+    "name": "Ravening Warg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "ea7b5052-b343-466d-879e-2a211657ef0a"
+   },
+   {
+    "name": "Sepulchral Primordial",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "2ed2b1d9-3c23-4f2e-b816-6f2bea74b797"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Strago and Relm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "a8c971d0-9ac4-4b34-ae19-1152c1c9dac1"
+   },
+   {
+    "name": "Summon: Anima",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "aa4f6703-21f8-4c29-ad5a-5afb54188ade"
+   },
+   {
+    "name": "Summon: Esper Valigarmanda",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "7f0298b4-c7ca-49b8-baaa-b9fad4c2bfd5"
+   },
+   {
+    "name": "Sycorax Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "3d27ceaf-f4cf-489b-b305-552a9d065584"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "The Master of Lake-town",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.71,
+    "id": "3788ada6-34a9-41af-a31c-2d090550e503"
+   },
+   {
+    "name": "Troop of Ponies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+   },
+   {
+    "name": "Wildfire Devils",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "f2181ef5-963a-4e3b-805d-b3a04f4bef5e"
+   },
+   {
+    "name": "Bandit's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "485dc8d8-9e44-4a0f-9ff6-fa448e232290"
+   },
+   {
+    "name": "Havoc Festival",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.39,
+    "id": "04560623-c768-4273-a40d-7e3f39e832cf"
+   },
+   {
+    "name": "Painful Quandary",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 2.1,
+    "id": "05757669-e8a6-4a2f-8479-d4e2ade822ca"
+   },
+   {
+    "name": "Stolen Strategy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "6e37dde2-2ad4-46c6-ab69-8487f8a2bdb6"
+   },
+   {
+    "name": "The Eldest Reborn",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "4d29351e-5608-40e8-8220-6c9635d48ad4"
+   },
+   {
+    "name": "Tinybones Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.11,
+    "id": "5724a15f-0ba0-421a-9cd4-a2b701e6141f"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Laughing Mad",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "cd5b9daf-6325-4eb4-a069-4a8cc7807884"
+   },
+   {
+    "name": "Pain 101",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "a1c70bf2-b2bd-4585-ba50-304f4dad8e62"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Duress",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "34c3a894-ee75-4db9-a69f-711bb3cc150a"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Hex Magic",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "259bed47-1950-43ae-8efd-3009537529a8"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Path of the Schemer",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "5832df72-99dc-4c9e-b8e6-90b666abf08d"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Snort",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "46f1179d-6e48-46ed-ab41-abddace7b5d4"
+   },
+   {
+    "name": "Syphon Mind",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "be3f418b-25c3-4370-a1de-50e8e88c2ef6"
+   },
+   {
+    "name": "Vicious Rumors",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b1939952-608e-4786-beeb-a6ff0fa36624"
+   }
+  ],
+  "curve": [
+   7,
+   6,
+   18,
+   10,
+   12,
+   7,
+   3,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 35,
+   "Criaturas": 28,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 12
+  },
+  "usd": 35,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Harmonic Prodigy",
+   "id": "63a565e3-d7a8-469d-898f-49fef634c107",
+   "usd": 6,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.44,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Breach the Multiverse",
+   "id": "daf51a76-7a57-4462-ae18-a19e817e49e5",
+   "usd": 7,
+   "cmc": 7,
+   "type": "Sorcery",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Gogo, Mysterious Mime",
+   "id": "0db05dc8-03f8-4ab4-9ca3-2aaaa0099eb4",
+   "usd": 0.77,
+   "cmc": 4,
+   "type": "Legendary Creature — Wizard",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Prosper, Tome-Bound",
+   "id": "d743336e-d5c7-4053-a23d-92ec7581f74e",
+   "usd": 7.55,
+   "cmc": 4,
+   "type": "Legendary Creature — Tiefling Warlock",
+   "synergy": 0.41,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mindcrank",
+   "id": "8858a941-8175-476d-8177-2db4ffdcb3ad",
+   "usd": 10.99,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Magus of the Wheel",
+   "id": "0e952dd9-ef09-40f0-993f-eb3a1516616a",
+   "usd": 1.17,
+   "cmc": 3,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.29,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dark Deal",
+   "id": "d6f0fcd5-232f-4e99-8cfc-ea0fe9c915a6",
+   "usd": 2.49,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313",
+   "large": "https://cards.scryfall.io/large/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313",
+   "png": "https://cards.scryfall.io/png/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.png?1783906313",
+   "art": "https://cards.scryfall.io/art_crop/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313",
+   "border": "https://cards.scryfall.io/border_crop/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313"
+  },
+  "set": "Final Fantasy Commander",
+  "artist": "Anton Solovianchyk"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Anton Solovianchyk",
+   "illustration": "57301093-2fe0-4de0-8aa9-e585f3f87af5",
+   "usd": 1.52,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/174/kefka-dancing-mad?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313",
+     "large": "https://cards.scryfall.io/large/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313",
+     "png": "https://cards.scryfall.io/png/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.png?1783906313",
+     "art": "https://cards.scryfall.io/art_crop/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313",
+     "border": "https://cards.scryfall.io/border_crop/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Anton Solovianchyk",
+   "illustration": "57301093-2fe0-4de0-8aa9-e585f3f87af5",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/84/kefka-dancing-mad?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.jpg?1783906346",
+     "large": "https://cards.scryfall.io/large/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.jpg?1783906346",
+     "png": "https://cards.scryfall.io/png/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.png?1783906346",
+     "art": "https://cards.scryfall.io/art_crop/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.jpg?1783906346",
+     "border": "https://cards.scryfall.io/border_crop/front/2/1/21cfc161-11b8-4253-a872-3b08a13b6991.jpg?1783906346"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kefka lidera um deck preto e vermelho (Rakdos) que usa as cartas dos próprios oponentes contra eles, comprando muitas cartas. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kefka custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Locke, Treasure Hunter, Syphon Mind, Gonti, Night Minister."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Locke, Treasure Hunter",
+   "Syphon Mind",
+   "Gonti, Night Minister",
+   "Etali, Primal Storm"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "18 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 18,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 3,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Indestrutível no seu turno. No fim do turno, exila uma carta aleatória de cada cemitério de oponente e conjura de graça; o dono perde vida igual ao custo.",
+   "use": "Encha os cemitérios dos oponentes. Use as cartas deles."
+  }
+ }
+}

@@ -1,0 +1,832 @@
+{
+ "name": "Bartel Runeaxe",
+ "slug": "bartel-runeaxe",
+ "colors": [
+  "B",
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 67,
+ "type": "Legendary Creature — Giant Warrior",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/c/3c635e33-c9f1-4508-986d-c0289921c299.jpg?1783942205",
+  "art": "https://cards.scryfall.io/art_crop/front/3/c/3c635e33-c9f1-4508-986d-c0289921c299.jpg?1783942205",
+  "small": "https://cards.scryfall.io/small/front/3/c/3c635e33-c9f1-4508-986d-c0289921c299.jpg?1783942205"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 61,
+ "strategies": {
+  "voltron": 0.5,
+  "control": 0.5
+ },
+ "motors": {
+  "permanents": 0.5
+ },
+ "table": {
+  "aggro": 1,
+  "engine": 0.5
+ },
+ "tribes": {},
+ "topTags": [
+  "Aggro",
+  "Giants",
+  "Auras",
+  "Enchantress",
+  "Equipment",
+  "Good Stuff"
+ ],
+ "oracle": "Vigilance\nBartel Runeaxe can't be the target of Aura spells.",
+ "manaCost": "{3}{B}{R}{G}",
+ "scryfall": "https://scryfall.com/card/me3/145/bartel-runeaxe?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/bartel-runeaxe",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Vaevictis Asmadi",
+  "Adun Oakenshield",
+  "Xira Arien",
+  "Darigaaz, the Igniter",
+  "Darigaaz Reincarnated",
+  "Karrthus, Tyrant of Jund"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Mountain",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rockfall Vale",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.05,
+    "id": "e3c8a8b6-23ba-45ad-80d1-8e2dc79897f7"
+   },
+   {
+    "name": "Rootbound Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "42d174e5-b8c2-45eb-8e08-1b94fc27cbee"
+   },
+   {
+    "name": "Swamp",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Beanstalk Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "71096773-69dd-4fb7-a088-e0fe096eaf6b"
+   },
+   {
+    "name": "Bearer of the Heavens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.4,
+    "id": "061d9fa5-a8e0-4263-9804-22d648554eba"
+   },
+   {
+    "name": "Boldwyr Heavyweights",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.61,
+    "id": "88d90bc4-7f70-4203-b554-800c70c775ef"
+   },
+   {
+    "name": "Bonecrusher Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "b5b71cd2-de35-451f-b16e-2e3936169407"
+   },
+   {
+    "name": "Borderland Behemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "e4cbde6a-fbc8-403a-98ad-769d25aa4732"
+   },
+   {
+    "name": "Calamity Bearer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "a15edad1-ff68-4f20-95f6-99fe549bea98"
+   },
+   {
+    "name": "Earthshaker Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.17,
+    "id": "dbcdbf7a-9294-47ad-9f93-c16b78c7463a"
+   },
+   {
+    "name": "Giant Harbinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "1f72f461-98d7-45e0-9968-9afb240fbf1e"
+   },
+   {
+    "name": "Grabby Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "fab7646a-61e8-446b-9dba-ac6e0db82f10"
+   },
+   {
+    "name": "Hamletback Goliath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "368ee4e3-c9eb-4898-99cd-bbe148936f99"
+   },
+   {
+    "name": "Hearthcage Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.23,
+    "id": "fb0d4d3f-d3ad-4c70-b9af-9bfcdd9efd1f"
+   },
+   {
+    "name": "Ondu Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "14024eba-58aa-4c28-afbe-cde407f7ddd7"
+   },
+   {
+    "name": "Quakebringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.94,
+    "id": "c5bbffb9-1f1c-40e5-97f4-29bf1fc68625"
+   },
+   {
+    "name": "Stinkdrinker Daredevil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "bca9593b-764f-4fb8-80bd-91cdebc83356"
+   },
+   {
+    "name": "Stormkeld Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "bacb1fe5-0adf-461f-b698-9d09a8728c63"
+   },
+   {
+    "name": "Sunder Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "5baeb29b-5462-4692-ba26-844d2952f77f"
+   },
+   {
+    "name": "Sunrise Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.49,
+    "id": "9ee59bd3-062b-428c-868c-d68d9009d966"
+   },
+   {
+    "name": "Surtland Flinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "4a628052-8175-495f-bfab-eeb3a0388e4e"
+   },
+   {
+    "name": "Thundercloud Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "17676da2-1d9a-4181-bc6c-1f75750f7578"
+   },
+   {
+    "name": "Two-Headed Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "70c12e75-7e65-4706-b976-e47835910928"
+   },
+   {
+    "name": "Awaken the Ancient",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "e4125304-fd68-4051-96d5-625ffa9b0d3c"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Elemental Bond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.47,
+    "id": "8efbc925-54ac-4dda-82af-9091b1cf2fda"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Kenrith's Transformation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.06,
+    "id": "44d60a41-3f5e-4559-b18c-22c0fe15235e"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48"
+   },
+   {
+    "name": "Raised by Giants",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "11c93414-935e-462b-ad89-27ca21d01bf9"
+   },
+   {
+    "name": "Up the Beanstalk",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.82,
+    "id": "2d5e991f-23b2-4db0-a452-7755125b1fd2"
+   },
+   {
+    "name": "Utopia Sprawl",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "5ea568df-04a1-4012-98ec-ba75e189e0ca"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Assassin's Trophy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.25,
+    "id": "aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Crush Underfoot",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "756025a8-1096-4e7c-bbfe-6237e4a76216"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Entish Restoration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.63,
+    "id": "cd4dbf80-187b-40e3-9e0b-526f78d9a34e"
+   },
+   {
+    "name": "Expedite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "b86c0628-0b61-44f2-91cc-1c3c309631ce"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Nature's Claim",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.84,
+    "id": "d24b6640-ef2f-4c92-beb3-afdf78f9c2d5"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Squash",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "e0b99299-bf84-4654-a331-e4406768b33c"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Culling Ritual",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "abaad8c5-763d-4276-9b19-623cd19f59b9"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Giant's Ire",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "046fa2db-4c73-401a-b9a4-b039554be625"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Migration Path",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "21e3dfad-69b6-416c-966b-0d9c876d22fe"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Skyshroud Claim",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "71081c50-6498-4d45-a60a-6ec6e192d89f"
+   },
+   {
+    "name": "Vandalblast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 2.13,
+    "id": "71067239-d46f-4201-a91c-6aa4c41fa8b1"
+   }
+  ],
+  "curve": [
+   4,
+   6,
+   13,
+   13,
+   10,
+   7,
+   4,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 20,
+   "Encantamentos": 10,
+   "Mágicas instantâneas": 14,
+   "Feitiços": 14
+  },
+  "usd": 61,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Boldwyr Aggressor",
+   "id": "76bbccd2-8a90-49a7-921a-6565b495efdf",
+   "usd": 0.11,
+   "cmc": 5,
+   "type": "Creature — Giant Warrior",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Grave Titan",
+   "id": "3b4faa6e-5013-4c59-80f5-662a386672eb",
+   "usd": 0.37,
+   "cmc": 6,
+   "type": "Creature — Giant",
+   "synergy": 0.29,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Obsidian Battle-Axe",
+   "id": "c7978371-9ea8-4264-9a2f-38226ea25018",
+   "usd": 0.42,
+   "cmc": 3,
+   "type": "Kindred Artifact — Warrior Equipment",
+   "synergy": 0.3,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Tectonic Giant",
+   "id": "4134a2aa-623c-49fc-bd87-26b861860ad5",
+   "usd": 0.37,
+   "cmc": 4,
+   "type": "Creature — Elemental Giant",
+   "synergy": 0.27,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Outland Colossus",
+   "id": "1caad298-52cb-46f1-8212-fe657ab80159",
+   "usd": 0.14,
+   "cmc": 5,
+   "type": "Creature — Giant",
+   "synergy": 0.27,
+   "inclusion": 0.27,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Inferno Titan",
+   "id": "f839aadb-084e-4ddc-ba62-d654a695cc6b",
+   "usd": 8.31,
+   "cmc": 6,
+   "type": "Creature — Giant",
+   "synergy": 0.25,
+   "inclusion": 0.27,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Golgari Signet",
+   "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c",
+   "usd": 0.38,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.22,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Ajani's Anguish",
+   "id": "d8e22864-a05a-4ec0-806f-3569db27cf20",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.23,
+   "inclusion": 0.25,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Legends",
+   "setCode": "leg",
+   "released": "1994-06-01",
+   "artist": "Andi Rusu",
+   "illustration": "55dc61f6-a0ed-4630-aece-79ba212dd742",
+   "usd": 19.96,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/leg/222/bartel-runeaxe?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/1/f1a42691-98bb-4234-9b56-085e6677f3e4.jpg?1783948040",
+     "large": "https://cards.scryfall.io/large/front/f/1/f1a42691-98bb-4234-9b56-085e6677f3e4.jpg?1783948040",
+     "png": "https://cards.scryfall.io/png/front/f/1/f1a42691-98bb-4234-9b56-085e6677f3e4.png?1783948040",
+     "art": "https://cards.scryfall.io/art_crop/front/f/1/f1a42691-98bb-4234-9b56-085e6677f3e4.jpg?1783948040",
+     "border": "https://cards.scryfall.io/border_crop/front/f/1/f1a42691-98bb-4234-9b56-085e6677f3e4.jpg?1783948040"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Bartel Runeaxe lidera um deck preto, vermelho e verde (Jund) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Bartel Runeaxe custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Calamity Bearer, Sunrise Sovereign, Stinkdrinker Daredevil."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Calamity Bearer",
+   "Sunrise Sovereign",
+   "Stinkdrinker Daredevil",
+   "Thundercloud Shaman"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "14 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 12,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 14,
+   "tutor": 1,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Vigilância. Não pode receber auras.",
+   "use": "Equipe Bartel e ataque com vigilância."
+  }
+ }
+}

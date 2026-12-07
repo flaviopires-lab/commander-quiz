@@ -1,0 +1,943 @@
+{
+ "name": "Dynaheir, Invoker Adept",
+ "slug": "dynaheir-invoker-adept",
+ "colors": [
+  "R",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1509,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/3/c301b389-d802-4a8b-8681-9b50c8667423.jpg?1787770266",
+  "art": "https://cards.scryfall.io/art_crop/front/c/3/c301b389-d802-4a8b-8681-9b50c8667423.jpg?1787770266",
+  "small": "https://cards.scryfall.io/small/front/c/3/c301b389-d802-4a8b-8681-9b50c8667423.jpg?1787770266"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.27,
+  "voltron": 0.06,
+  "burn": 0.06,
+  "mill": 0.06,
+  "control": 0.08,
+  "theft": 0.32,
+  "combo": 0.65,
+  "spells": 0.06,
+  "reanimator": 0.23
+ },
+ "motors": {
+  "permanents": 0.71
+ },
+ "table": {
+  "engine": 1,
+  "reactive": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "Activated Abilities",
+  "Artifacts",
+  "Combo",
+  "Tap / Untap",
+  "Zirda Companion",
+  "Clones"
+ ],
+ "oracle": "Haste\nYou may activate abilities of other creatures you control as though those creatures had haste.\n{T}: When you next activate an ability that isn't a mana ability this turn by spending four or more mana to activate it, copy that ability. You may choose new targets for the copy.",
+ "manaCost": "{1}{U}{R}{W}",
+ "scryfall": "https://scryfall.com/card/clb/273/dynaheir-invoker-adept?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/dynaheir-invoker-adept",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Zirda, the Dawnwaker",
+  "Agatha of the Vile Cauldron",
+  "Mairsil, the Pretender",
+  "Kurkesh, Onakke Ancient",
+  "Tazri, Stalwart Survivor",
+  "Experiment Kraj"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Chaos Wand",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "67eb6ab9-d264-4ec6-9dac-3b16ee8c9ec0"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Hawkeye's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Sewer-veillance Cam",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "ab47a37b-b66d-4f70-9bf0-4d5ed6b518f3"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Thrór's Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ad0dba36-d056-4bc1-987a-391da26ad267"
+   },
+   {
+    "name": "Treasure Chest",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "6ecbeb07-0f45-49bf-9a12-f4ca09969122"
+   },
+   {
+    "name": "Unbender Tine",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "2b322b16-d288-4643-80b2-e1077e6d4869"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Fields of Strife",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.15,
+    "id": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
+   },
+   {
+    "name": "Hall of Tagsin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "a8007012-39c5-4247-ba77-1cfcaade37fa"
+   },
+   {
+    "name": "Island",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Mystic Monastery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "df73f8dd-5b01-4602-83f2-d336f75871d4"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Spectacle Summit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "a0a66f7b-eab4-45da-8895-c2c2c7eb05f8"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Thriving Bluff",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "82c96473-d7b9-48dc-9569-cdb649c78463"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Amphin Mutineer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "967b5ed9-7275-4564-8bf9-2748fea2f387"
+   },
+   {
+    "name": "Apprentice Wizard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "e13026a8-7e3c-45b2-9838-080f14ae4b29"
+   },
+   {
+    "name": "Arcane Investigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "dc457520-9947-4f65-bbe7-9b95bd2c23af"
+   },
+   {
+    "name": "Arcanis the Omnipotent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "9d31e3e3-f398-4c0e-a2c9-4c614a4d41de"
+   },
+   {
+    "name": "Azure Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "e5a7ed36-a552-4d46-929a-48f34ae9279a"
+   },
+   {
+    "name": "Bane's Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "2164a728-131f-41ce-9346-8036c86543e2"
+   },
+   {
+    "name": "Bhaal's Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3fd3e535-8412-4f79-a2b1-dfda9db1c496"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Captivating Crew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "13710c49-496d-41f9-87a4-5794dea9145d"
+   },
+   {
+    "name": "Clever Conjurer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "b9784c97-3839-4a4b-ae8a-965844dbeb70"
+   },
+   {
+    "name": "Coastline Marauders",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "7a47e6bc-422a-4627-b21e-5a042193bed0"
+   },
+   {
+    "name": "Faerie Formation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "15709316-7382-46b9-9b70-53a5147e7051"
+   },
+   {
+    "name": "Forensic Researcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "1384df5d-d705-49cb-a982-1588cbf303d8"
+   },
+   {
+    "name": "Gandalf, Wandering Wizard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "1f8403a2-849c-4a59-b0ed-c8803995028d"
+   },
+   {
+    "name": "Gold Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "12331b1d-a561-4a8c-8e85-ed3a607ce508"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Ioreth of the Healing House",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "03ab74cd-978a-49eb-9d38-bc8b472b3cef"
+   },
+   {
+    "name": "Iron Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "5bd0a588-b695-4060-b5d5-c6a74710ff0f"
+   },
+   {
+    "name": "Kelpie Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0112ebfb-55ad-401c-9dc5-ffd829f5b5bf"
+   },
+   {
+    "name": "League Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "07478486-b065-4173-837e-cd3335a0567d"
+   },
+   {
+    "name": "Mystic Archaeologist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "c069ff32-6759-48a2-8674-4f729c91dcd0"
+   },
+   {
+    "name": "Nimbleclaw Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "0df69a02-0b89-46af-abbc-51d1c419daed"
+   },
+   {
+    "name": "Omen Hawker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "d0749c3c-e3f7-4c96-8c5b-4fd2401544c4"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Palladium Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "f7c6aba3-38c3-45d1-83e1-40829eb07862"
+   },
+   {
+    "name": "Plargg, Dean of Chaos",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "08b7a48c-9776-4377-b924-c8b89c6981bb"
+   },
+   {
+    "name": "Queen Kayla bin-Kroog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "85b126d6-e56e-4453-982a-f79647f1b2e5"
+   },
+   {
+    "name": "Silver Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "3ebcc053-21c6-4708-b9fc-532e3749962f"
+   },
+   {
+    "name": "Tymora's Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "af5535db-696f-4c43-a8b9-c8e521b62c9c"
+   },
+   {
+    "name": "Unwavering Initiate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.06,
+    "id": "8a73fe35-68d6-4882-aeab-5c1e7b97b938"
+   },
+   {
+    "name": "Vhal, Candlekeep Researcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "46738fb3-ab5e-486c-b66a-1526ba1cdfa8"
+   },
+   {
+    "name": "Vizier of Tumbling Sands",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "a9aef509-50f0-4848-87d5-3c169453186f"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Improbable Alliance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "29ab3610-342d-4a67-9be8-a7efb89a4b46"
+   },
+   {
+    "name": "Jeskai Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.2,
+    "id": "9a8399fc-4cba-44c5-888e-2cfc0f6739f6"
+   },
+   {
+    "name": "Oblivion Ring",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "bff31eba-8ab3-403e-8d82-37a18b279bec"
+   },
+   {
+    "name": "Verity Circle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "58b0d8be-f2e7-4bc9-a700-ed4c06785ecf"
+   },
+   {
+    "name": "Absorb",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "21892cbc-1af2-4ea1-8907-cec514b53004"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Disdainful Stroke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e5d04dc3-854d-4e32-a53e-546e133b7f0b"
+   },
+   {
+    "name": "Dramatic Reversal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "2ad14406-4504-4951-83f0-82c298964d6c"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Izzet Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "15af0592-a1cb-4b1e-b051-dde978939706"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Stern Lesson",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "3151caa2-10ed-4f30-83eb-cd1bd3f642ce"
+   },
+   {
+    "name": "To Arms!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "ddc5e5fb-d1e2-4384-b630-ae8cb143d558"
+   },
+   {
+    "name": "Cone of Cold",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "d010948a-d3f8-4ce3-9c9b-6e905a3f7087"
+   },
+   {
+    "name": "Hour of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "14d60131-8715-477d-8a67-5f1f99a906a8"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   },
+   {
+    "name": "Ureni's Rebuff",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "722716df-9cea-40a7-924b-c28497e227e6"
+   },
+   {
+    "name": "Wild Ride",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "abc8c6f5-6135-428e-8476-1751f82623f9"
+   }
+  ],
+  "curve": [
+   5,
+   5,
+   23,
+   21,
+   6,
+   2,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 12,
+   "Terrenos": 35,
+   "Criaturas": 32,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 5
+  },
+  "usd": 28,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Wand of Wonder",
+   "id": "df67ec01-9d4c-4ae1-9c8a-f94d649c81bc",
+   "usd": 2.21,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Enigma Jewel",
+   "id": "2e98970d-06a8-4c91-ba47-4a02c5b949f2",
+   "usd": 1.29,
+   "cmc": 1,
+   "type": "Legendary Artifact // Legendary Artifact",
+   "synergy": 0.51,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Illusionist's Bracers",
+   "id": "9dd8d940-a973-4469-bf78-90318d98f3ab",
+   "usd": 6.37,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.5,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Aphetto Alchemist",
+   "id": "dfd2628f-63c4-4e19-83ea-26041650faab",
+   "usd": 7.86,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.44,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Lithoform Engine",
+   "id": "6683416a-5820-4cd0-b28a-60a53239e9ef",
+   "usd": 6.6,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Fatestitcher",
+   "id": "7e4becff-8280-4e29-a370-bf82fb6734d5",
+   "usd": 0.71,
+   "cmc": 4,
+   "type": "Creature — Zombie Wizard",
+   "synergy": 0.42,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Orthion, Hero of Lavabrink",
+   "id": "71dadbb3-7b8a-4656-973f-65a3284afe07",
+   "usd": 5.79,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Soldier",
+   "synergy": 0.42,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Timestream Navigator",
+   "id": "086afafe-6b6c-4a54-8ce7-0040295d309c",
+   "usd": 0.34,
+   "cmc": 2,
+   "type": "Creature — Human Pirate Wizard",
+   "synergy": 0.42,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Dynaheir, Invoker Adept",
+    "Orthion, Hero of Lavabrink",
+    "Kelpie Guide"
+   ],
+   "results": [
+    "Infinite untap of permanents you control",
+    "Infinite copies of creatures you control with haste",
+    "Infinite creature tokens with haste"
+   ],
+   "id": "2085-2136-4785"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628",
+   "large": "https://cards.scryfall.io/large/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628",
+   "png": "https://cards.scryfall.io/png/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.png?1783922628",
+   "art": "https://cards.scryfall.io/art_crop/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628",
+   "border": "https://cards.scryfall.io/border_crop/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628"
+  },
+  "set": "Commander Legends: Battle for Baldur's Gate",
+  "artist": "Pedro Potier"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Pedro Potier",
+   "illustration": "c03f1281-047a-4603-99c2-c094a9f5fc1c",
+   "usd": 0.22,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/421/dynaheir-invoker-adept?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628",
+     "large": "https://cards.scryfall.io/large/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628",
+     "png": "https://cards.scryfall.io/png/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.png?1783922628",
+     "art": "https://cards.scryfall.io/art_crop/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628",
+     "border": "https://cards.scryfall.io/border_crop/front/0/9/09541c8e-5a75-4833-aa9c-b90834f9b242.jpg?1783922628"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Caroline Gariba",
+   "illustration": "a9d42f81-5d50-44ec-806f-442f4536c8dd",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/532/dynaheir-invoker-adept?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/c/5c92d2a9-a4f9-4fff-a57f-9cd2370bb5bf.jpg?1783922580",
+     "large": "https://cards.scryfall.io/large/front/5/c/5c92d2a9-a4f9-4fff-a57f-9cd2370bb5bf.jpg?1783922580",
+     "png": "https://cards.scryfall.io/png/front/5/c/5c92d2a9-a4f9-4fff-a57f-9cd2370bb5bf.png?1783922580",
+     "art": "https://cards.scryfall.io/art_crop/front/5/c/5c92d2a9-a4f9-4fff-a57f-9cd2370bb5bf.jpg?1783922580",
+     "border": "https://cards.scryfall.io/border_crop/front/5/c/5c92d2a9-a4f9-4fff-a57f-9cd2370bb5bf.jpg?1783922580"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Dynaheir lidera um deck branco, azul e vermelho (Jeskai) que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Dynaheir custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Ioreth of the Healing House, Omen Hawker, Vizier of Tumbling Sands."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Ioreth of the Healing House",
+   "Omen Hawker",
+   "Vizier of Tumbling Sands",
+   "Kelpie Guide"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "15 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 15
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "19 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 19,
+   "removal": 3,
+   "wipe": 1,
+   "counter": 3,
+   "ramp": 15,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 5,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Tem ímpeto, e suas criaturas podem usar habilidades no turno em que entram. Virando, copia uma habilidade de 4 ou mais de mana.",
+   "use": "Use criaturas com habilidades caras."
+  }
+ }
+}

@@ -1,0 +1,978 @@
+{
+ "name": "Toluz, Clever Conductor",
+ "slug": "toluz-clever-conductor",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1837,
+ "type": "Legendary Creature — Human Rogue",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg?1783923066",
+  "art": "https://cards.scryfall.io/art_crop/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg?1783923066",
+  "small": "https://cards.scryfall.io/small/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg?1783923066"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 26,
+ "strategies": {
+  "tokens": 0.11,
+  "control": 0.28,
+  "combo": 0.28,
+  "reanimator": 0.11
+ },
+ "motors": {
+  "draw": 0.3,
+  "blink": 0.12,
+  "counters": 0.07
+ },
+ "table": {
+  "engine": 0.06,
+  "reactive": 0.28
+ },
+ "tribes": {},
+ "topTags": [
+  "Discard",
+  "Cycling",
+  "Self-Discard",
+  "Wheels",
+  "Combo",
+  "Control"
+ ],
+ "oracle": "When Toluz enters, it connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)\nWhenever you discard one or more cards, exile them from your graveyard.\nWhen Toluz dies, put the cards exiled with it into their owner's hand.",
+ "manaCost": "{W/U}{U}{U/B}",
+ "scryfall": "https://scryfall.com/card/snc/228/toluz-clever-conductor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/toluz-clever-conductor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Raffine, Scheming Seer",
+  "Kamiz, Obscura Oculus",
+  "Oskar, Rubbish Reclaimer",
+  "Varina, Lich Queen",
+  "Sefris of the Hidden Ways",
+  "Queza, Augur of Agonies"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cryptcaller Chariot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "a0c8259c-055e-4bff-b945-c0ecb057a8f0"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Fluctuator",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "c06a2fb3-d933-461f-bcf8-5c614bb75d0b"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Barren Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.66,
+    "id": "380eb7fd-bc79-4cad-9c2b-9b2b10761a72"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Contaminated Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "a91fa6ef-3ee8-4de0-ae90-97c3eb2cea6d"
+   },
+   {
+    "name": "Desert of the Mindful",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "517f71a7-ec5b-46a6-b5ff-8c06abf0a630"
+   },
+   {
+    "name": "Drifting Meadow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "8cb024fa-2df1-4414-b0d7-6f700d152c51"
+   },
+   {
+    "name": "Fetid Pools",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3a9ef172-58c3-4854-a3d5-cd467d38b1ba"
+   },
+   {
+    "name": "Irrigated Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f94855f6-9aa8-4635-a1c1-8713f9d7aa13"
+   },
+   {
+    "name": "Island",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Lonely Sandbar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "42f8591e-df30-49ec-962c-a75d32e6d9f5"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Polluted Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "bb724bec-3509-4f5f-84c0-b1b54063d06f"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Umbral Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aed490b7-471c-48ae-bfe0-d07721e26ef8"
+   },
+   {
+    "name": "A.I.M. Scientists",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "ab96b656-100e-491a-a8c9-94dbb9482c4d"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Archfiend of Ifnir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "83057af6-cb88-4401-92ef-5b5d10463140"
+   },
+   {
+    "name": "Cloud of Faeries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "03aff125-8962-4a0a-a2b4-e5d693b75400"
+   },
+   {
+    "name": "Curator of Mysteries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "98b959ad-8920-4b28-a954-f733bf36bde8"
+   },
+   {
+    "name": "Drannith Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "ff5a821c-eaec-4f69-97c7-8299cdebc2f4"
+   },
+   {
+    "name": "Flourishing Fox",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "78b81339-746d-4f71-9943-01c0f6a5683a"
+   },
+   {
+    "name": "Forgotten Creation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "1d314354-1fb1-498c-8342-ecafac9ff37a"
+   },
+   {
+    "name": "Kang, Temporal Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "fb96ee86-5139-472a-9c4b-8a8a4280fc7e"
+   },
+   {
+    "name": "Lazotep Chancellor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "82e68f3d-ef94-4651-a256-c72017f64b21"
+   },
+   {
+    "name": "Leader, Super-Genius",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "2c8aab8d-2dfe-49c8-9aa8-536b0587b467"
+   },
+   {
+    "name": "Moonstone, Harsh Mistress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "1a1b2bd0-e17d-4b34-a8ee-7c913a6bc945"
+   },
+   {
+    "name": "Nimble Obstructionist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "832426d7-be22-4092-b614-7fa417af03bd"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Queza, Augur of Agonies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1a86cef1-8af5-4bd9-aa34-37d6038ff500"
+   },
+   {
+    "name": "Roxxon Brutes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.1,
+    "id": "66550490-74e1-4bf1-8741-1266dfab3a03"
+   },
+   {
+    "name": "Ruthless Sniper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "d916306a-5cb3-4a38-9038-a433525c5b7b"
+   },
+   {
+    "name": "Scrounging Skyray",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "d60bece3-6f63-4d9e-bca0-cef2d38f1472"
+   },
+   {
+    "name": "Skirge Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "2d92fcf1-2ccd-47d2-9a24-f44b766a0b68"
+   },
+   {
+    "name": "Stockman, Mad Fly-entist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.07,
+    "id": "01ca65e2-898e-4150-a6bf-e61b183fd98a"
+   },
+   {
+    "name": "Street Wraith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "5d09cc57-2275-4b6b-aaf6-a6d781cd9365"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Tormod, the Desecrator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "89903d5e-241f-477e-a336-2abe0232c04a"
+   },
+   {
+    "name": "Ultron, Unlimited",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "bf5b410f-d6cb-4a74-a975-372975cf21f6"
+   },
+   {
+    "name": "Valiant Rescuer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "a2b13ff6-67e9-4760-aef4-a8548ea44344"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Vizier of Tumbling Sands",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "a9aef509-50f0-4848-87d5-3c169453186f"
+   },
+   {
+    "name": "Astral Drift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "07a2c7fa-7aea-4da4-b7d5-9c24f5024c74"
+   },
+   {
+    "name": "Cast Out",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "4b491874-4be1-496a-bf04-abe1f5af4482"
+   },
+   {
+    "name": "Defiled Crypt // Cadaver Lab",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "d94fb4da-0d3f-4d84-966b-914b84b23289"
+   },
+   {
+    "name": "Drake Haven",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "e2502a3a-2c1d-490e-b958-969dfc7f875a"
+   },
+   {
+    "name": "Dying to Serve",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f71edf94-5ad4-4d0d-aff1-71b3af39e3cc"
+   },
+   {
+    "name": "Faith of the Devoted",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f8c5e6a-a161-4630-842a-4c8d4071d6e6"
+   },
+   {
+    "name": "Feast of Sanity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "9f71309d-1b62-461d-b939-87f2932937a7"
+   },
+   {
+    "name": "New Perspectives",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "286be1fb-8ed2-4228-9df8-0ea413714778"
+   },
+   {
+    "name": "Solitary Confinement",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "b9031a7f-8821-443c-9c9d-552fb25b2101"
+   },
+   {
+    "name": "Ancient Excavation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.74,
+    "id": "442f0af0-b745-49f2-9e95-2688403fc995"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Dihada's Ploy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "9091e8dc-b546-4b74-9dc9-aef55f60d13a"
+   },
+   {
+    "name": "Fall to Earth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "8c8e39b0-c5c7-447e-a483-ceb72a980fc7"
+   },
+   {
+    "name": "Forsake the Worldly",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "cca4e95e-f14e-4cfa-918a-cfb15f912293"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Miscalculation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "4b4956a2-9a39-4152-9c98-70e4b2acfa26"
+   },
+   {
+    "name": "Nasty End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "c34f88d7-15a1-434f-88d7-3d4fcf406d54"
+   },
+   {
+    "name": "Neutralize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "0430da3c-9460-4b62-ae28-2e7e6f4d06a4"
+   },
+   {
+    "name": "Obscura Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "9961562d-cad9-40e5-afae-3ebce77a2260"
+   },
+   {
+    "name": "Tolarian Winds",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.07,
+    "id": "3fdd9981-bb5e-450d-90c3-4405a7097939"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Void Rend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "2daab74d-d66b-4164-aa19-24e8d5536f7d"
+   },
+   {
+    "name": "Akroma's Vengeance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.41,
+    "id": "e45b4cba-cd60-4491-a334-30976d0990b7"
+   },
+   {
+    "name": "Boon of the Wish-Giver",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "6273a59d-8ae2-4569-b145-517819ff9a7f"
+   },
+   {
+    "name": "Breakthrough",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "22075f41-3aeb-406d-99b6-88ddae992d0b"
+   },
+   {
+    "name": "Decree of Justice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "21637fbe-d9d3-4d5b-a361-0687385d4738"
+   },
+   {
+    "name": "Decree of Pain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "bfdcc324-311a-4a76-aa14-0c02487c0df3"
+   },
+   {
+    "name": "Razaketh's Rite",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "dd36987a-48c3-477b-b859-0268e84b7e7b"
+   },
+   {
+    "name": "Spectacular Pileup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "a24a6309-0e69-45f0-a9ff-44d4997e7e4d"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   }
+  ],
+  "curve": [
+   7,
+   7,
+   12,
+   13,
+   12,
+   10,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 35,
+   "Criaturas": 27,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 8
+  },
+  "usd": 26,
+  "priced": 72
+ },
+ "upgrades": [
+  {
+   "name": "Monument to Endurance",
+   "id": "d21433ba-0a14-42bc-ad0b-a4ef823a3295",
+   "usd": 14.22,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.51,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Windfall",
+   "id": "9ce7113b-08f7-4584-b65f-a7b5caa90c2f",
+   "usd": 5.67,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.44,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ledger Shredder",
+   "id": "7ea4b5bc-18a4-45db-a56a-ab3f8bd2fb0d",
+   "usd": 8.86,
+   "cmc": 2,
+   "type": "Creature — Bird Advisor",
+   "synergy": 0.45,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Bone Miser",
+   "id": "a7fa6901-e74f-448c-9d26-99a692092512",
+   "usd": 32.71,
+   "cmc": 5,
+   "type": "Creature — Zombie Wizard",
+   "synergy": 0.44,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ketramose, the New Dawn",
+   "id": "cffae8d0-7b4e-42ed-8124-24a86b38f490",
+   "usd": 3.01,
+   "cmc": 3,
+   "type": "Legendary Creature — God",
+   "synergy": 0.39,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Teval's Judgment",
+   "id": "40ed0cef-8ff6-4169-a9f3-7dd5cf56b79f",
+   "usd": 8.3,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ominous Seas",
+   "id": "ce8965f2-756a-4461-a643-db024a11c2de",
+   "usd": 1.44,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.31,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Remote Isle",
+   "id": "a340af37-c0a7-4f26-974b-95397b5c32f7",
+   "usd": 0.24,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.3,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Ketramose, the New Dawn",
+    "Toluz, Clever Conductor",
+    "Feast of Sanity"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Infinite self-discard triggers",
+    "Near-infinite lifegain triggers"
+   ],
+   "id": "325-602-6282"
+  },
+  {
+   "cards": [
+    "Ketramose, the New Dawn",
+    "Toluz, Clever Conductor",
+    "Queza, Augur of Agonies"
+   ],
+   "results": [
+    "Infinite self-discard triggers",
+    "Near-infinite lifeloss",
+    "Near-infinite lifegain triggers"
+   ],
+   "id": "325-1786-6282"
+  },
+  {
+   "cards": [
+    "Ketramose, the New Dawn",
+    "Toluz, Clever Conductor",
+    "Feast of Sanity",
+    "Skirge Familiar"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Infinite self-discard triggers",
+    "Near-infinite lifegain triggers"
+   ],
+   "id": "325-602-1742-6282"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993",
+   "large": "https://cards.scryfall.io/large/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993",
+   "png": "https://cards.scryfall.io/png/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.png?1783922993",
+   "art": "https://cards.scryfall.io/art_crop/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993",
+   "border": "https://cards.scryfall.io/border_crop/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993"
+  },
+  "set": "Streets of New Capenna",
+  "artist": "Justin Hernandez & Alexis Hernandez"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Justin Hernandez & Alexis Hernandez",
+   "illustration": "f1452051-9299-4b8e-9804-8bb2d4017c1f",
+   "usd": 1.41,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/401/toluz-clever-conductor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993",
+     "large": "https://cards.scryfall.io/large/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993",
+     "png": "https://cards.scryfall.io/png/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.png?1783922993",
+     "art": "https://cards.scryfall.io/art_crop/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993",
+     "border": "https://cards.scryfall.io/border_crop/front/3/e/3eb9bc34-783e-492d-b97f-89b39d80a62f.jpg?1783922993"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Donato Giancola",
+   "illustration": "e0d8c43e-5d02-4e29-ad5f-ed2eb81e6ea7",
+   "usd": 0.2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/228/toluz-clever-conductor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg?1783923066",
+     "large": "https://cards.scryfall.io/large/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg?1783923066",
+     "png": "https://cards.scryfall.io/png/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.png?1783923066",
+     "art": "https://cards.scryfall.io/art_crop/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg?1783923066",
+     "border": "https://cards.scryfall.io/border_crop/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg?1783923066"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Toluz lidera um deck branco, azul e preto (Esper) que controla a mesa e deixa os outros sem saída, comprando muitas cartas. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Toluz custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Archfiend of Ifnir, Unearth, Ancient Excavation."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Archfiend of Ifnir",
+   "Unearth",
+   "Ancient Excavation",
+   "Tolarian Winds"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 14 cartas da lista também. A mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 18,
+   "removal": 8,
+   "wipe": 2,
+   "counter": 4,
+   "ramp": 4,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Ao entrar, compra e descarta. Cartas descartadas vão para exílio e voltam para a mão quando Toluz morre.",
+   "use": "Descarte bastante. As cartas voltam depois."
+  }
+ }
+}

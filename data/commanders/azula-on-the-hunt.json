@@ -1,0 +1,787 @@
+{
+ "name": "Azula, On the Hunt",
+ "slug": "azula-on-the-hunt",
+ "colors": [
+  "B"
+ ],
+ "universe": "avatar",
+ "popularity": 0,
+ "type": "Legendary Creature — Human Noble",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.jpg?1783904977",
+  "art": "https://cards.scryfall.io/art_crop/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.jpg?1783904977",
+  "small": "https://cards.scryfall.io/small/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.jpg?1783904977"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 27,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.2,
+  "poison": 0.4,
+  "aristocrats": 0.4,
+  "burn": 0.2
+ },
+ "motors": {
+  "draw": 0.2,
+  "permanents": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Clues",
+  "Tokens",
+  "Aristocrats",
+  "Infect",
+  "Sacrifice"
+ ],
+ "oracle": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\nWhenever Azula attacks, you lose 1 life and create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+ "manaCost": "{3}{B}",
+ "scryfall": "https://scryfall.com/card/tla/85/azula-on-the-hunt?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/azula-on-the-hunt",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tymna the Weaver",
+  "Captain Lannery Storm",
+  "Sophina, Spearsage Deserter",
+  "Ognis, the Dragon's Lash",
+  "Grand Warlord Radha",
+  "Radha, Heir to Keld"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fire Nation Warship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "41ecc1de-353e-4131-b735-d2ce18c9c2d5"
+   },
+   {
+    "name": "Meteor Sword",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "68b1c746-a4b8-4a45-9f0e-3962f0ae40e3"
+   },
+   {
+    "name": "Phoenix Fleet Airship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "73d722e3-ab21-4429-a435-6249ba334013"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Tamiyo's Journal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 2.45,
+    "id": "9602f893-38ad-4a24-be2a-c11c9b6aaf7f"
+   },
+   {
+    "name": "The Fire Nation Drill",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "54d762f6-e131-480f-b294-10f5a63d9c98"
+   },
+   {
+    "name": "Transmutation Font",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 2.15,
+    "id": "e6cfe673-d688-499a-882b-4fe5418739e3"
+   },
+   {
+    "name": "Vat of Rebirth",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "20a961ea-0639-4f5d-8cf4-f909c59a4ae1"
+   },
+   {
+    "name": "Hidden Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "f67fd04f-05da-4418-97de-abeb7346cc69"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Polluted Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "bb724bec-3509-4f5f-84c0-b1b54063d06f"
+   },
+   {
+    "name": "Swamp",
+    "qty": 36,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Alpharael, Stonechosen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "33063d26-37f7-4e35-8da2-5770dfabdc41"
+   },
+   {
+    "name": "Beetle-Headed Merchants",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.08,
+    "id": "c2eed79f-38c1-4aac-9525-d54cb114f17f"
+   },
+   {
+    "name": "Buzzard-Wasp Colony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "42d83229-0555-4361-8964-4b525c825843"
+   },
+   {
+    "name": "Callous Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "f22610e9-6b14-4914-bb67-bd6723bec9aa"
+   },
+   {
+    "name": "Canyon Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.18,
+    "id": "30a30bfb-f0f3-425b-b37d-20079ee27046"
+   },
+   {
+    "name": "Cat-Gator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.18,
+    "id": "ec83a825-79e6-42a4-919c-3bc498ff4433"
+   },
+   {
+    "name": "Fire Nation Engineer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "5daba108-277d-46c8-ac35-7610f4786813"
+   },
+   {
+    "name": "Fire Nation Sentinels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "4a08c7c4-d20f-4c5b-a308-b8c84c9030a9"
+   },
+   {
+    "name": "Fire Navy Trebuchet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "e58372cc-9a89-47a4-a0db-df5435e26cd3"
+   },
+   {
+    "name": "Foggy Swamp Hunters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "3f6e5869-ca25-4b98-a844-8a498cb40aab"
+   },
+   {
+    "name": "Gixian Puppeteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.01,
+    "id": "2cc86e18-ffbc-4c5f-a694-922332b146cc"
+   },
+   {
+    "name": "Homicide Investigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "21d6accd-167a-4b21-a488-44d54cdfa608"
+   },
+   {
+    "name": "Joo Dee, One of Many",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c0b0dfd2-4eb7-446e-b25f-0ce95576c01e"
+   },
+   {
+    "name": "June, Bounty Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "148bbaab-bc7b-46ab-8e18-ade69d71d847"
+   },
+   {
+    "name": "Lion Vulture",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "ae735220-413d-4309-8e31-38ff27ead5ee"
+   },
+   {
+    "name": "Mai, Scornful Striker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.04,
+    "id": "74dd4c0e-27b8-4c47-b7a6-a281413cd6b4"
+   },
+   {
+    "name": "Merchant of Many Hats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "752ffa24-93b6-4b33-bf10-7222357ac472"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bc9926d7-91b7-4067-b590-a0430bf68d16"
+   },
+   {
+    "name": "Nyla, Shirshu Sleuth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "e4760b87-b109-496a-98d1-353f67c265b8"
+   },
+   {
+    "name": "Persuasive Interrogators",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "f0713025-581f-451b-97a3-97d891285dcc"
+   },
+   {
+    "name": "Pirate Peddlers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "5c998994-6c3b-4f34-9b31-babba2b17266"
+   },
+   {
+    "name": "Purple Pentapus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "c3ec1b6e-2f63-4b84-a101-8764c3e6d0f2"
+   },
+   {
+    "name": "Rankle, Master of Pranks",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.66,
+    "id": "4821d865-2a46-4611-ab93-1a9fdde08302"
+   },
+   {
+    "name": "Raven Eagle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "2262f24b-db6b-4f86-96d0-47a20fc015ab"
+   },
+   {
+    "name": "Ravenous Chupacabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "a4dfbac0-1849-41c5-853a-1fee108d0b01"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Susurian Voidborn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "beb97e7b-0ae7-4b08-9ceb-6a7f825bcd49"
+   },
+   {
+    "name": "Wolfbat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "2ae83b4e-e5a4-4c98-8d16-eef3c71b8ff2"
+   },
+   {
+    "name": "Zodiark, Umbral God",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.64,
+    "id": "9ba292d5-5139-42ea-950d-0a638445277f"
+   },
+   {
+    "name": "Obsessive Pursuit",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "76c0043c-5599-4463-9a2f-94ec801c1706"
+   },
+   {
+    "name": "Consuming Corruption",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "9068b3a4-9130-42d8-a26b-52010b7daa8b"
+   },
+   {
+    "name": "Dark Endurance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "fac87b49-a0cd-42d5-b30a-efc6d5526fc3"
+   },
+   {
+    "name": "Hazel's Nocturne",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "239363df-4de8-4b64-80fc-a1f4b5c36027"
+   },
+   {
+    "name": "Heartless Act",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "b57c57a8-d72b-4c6c-a2db-a7ef61190f42"
+   },
+   {
+    "name": "Presumed Dead",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "4dd64e5c-ea0b-4ea0-aba3-88e7e96ac7ba"
+   },
+   {
+    "name": "Sold Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.06,
+    "id": "1affba6d-2cca-4cdf-8690-1e23ffbe8462"
+   },
+   {
+    "name": "Zuko's Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "ad8933d6-cdc7-4d60-a78e-b43ffecfb136"
+   },
+   {
+    "name": "Black Sun's Zenith",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "eda98f51-a918-4ef7-a123-7d4200c79620"
+   },
+   {
+    "name": "Deadly Precision",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "4661daf6-d960-4278-8946-70948efaf99d"
+   },
+   {
+    "name": "Decode Transmissions",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "cecb4936-14ca-49f9-b209-6519cab54b30"
+   },
+   {
+    "name": "Diresight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "144d5261-ee05-4b7f-ba9d-68aefbdab48e"
+   },
+   {
+    "name": "Epic Downfall",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "3b4a6804-04f5-4467-bb1c-9466a47bc55f"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Foul Play",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "8e8fd73b-942a-44f1-85e3-bb599bccb05b"
+   },
+   {
+    "name": "Macabre Waltz",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "4d1f3c84-89ba-4426-a80b-d524f172c912"
+   },
+   {
+    "name": "Ozai's Cruelty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "22cad680-d46a-4589-a633-b6ee9a78d61e"
+   },
+   {
+    "name": "Pitiless Carnage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "fa76fc45-a106-4dc9-9d44-a005eaa2784d"
+   },
+   {
+    "name": "Ruinous Waterbending",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "53161747-c82b-41e8-90ea-7791ea262a85"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   6,
+   5,
+   14,
+   13,
+   11,
+   7,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 39,
+   "Criaturas": 30,
+   "Encantamentos": 1,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 12
+  },
+  "usd": 27,
+  "priced": 58
+ },
+ "upgrades": [
+  {
+   "name": "Academy Manufactor",
+   "id": "76480f4d-ad6d-4ed6-82c6-fa12abc22557",
+   "usd": 8.21,
+   "cmc": 3,
+   "type": "Artifact Creature — Assembly-Worker",
+   "synergy": 0.65,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Marionette Apprentice",
+   "id": "d16f8670-f038-400a-83e7-a53a7f8c47ac",
+   "usd": 1.73,
+   "cmc": 2,
+   "type": "Creature — Human Artificer",
+   "synergy": 0.49,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Marionette Master",
+   "id": "dd21a925-c76f-4c1d-b5b8-8d3352730e5f",
+   "usd": 2.5,
+   "cmc": 6,
+   "type": "Creature — Human Artificer",
+   "synergy": 0.49,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Azula Always Lies",
+   "id": "416b9207-a2af-44d1-9b87-4943f6e46d42",
+   "usd": 0.22,
+   "cmc": 2,
+   "type": "Instant — Lesson",
+   "synergy": 0.5,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Costly Plunder",
+   "id": "598405fd-02d2-4bf8-b241-7a2ae6338913",
+   "usd": 0.28,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.47,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Deadly Dispute",
+   "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3",
+   "usd": 0.38,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.35,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Disciple of the Vault",
+   "id": "4c539843-4e3f-47a7-92e1-412eaaa2d9c5",
+   "usd": 0.92,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Eviscerator's Insight",
+   "id": "b00573bd-5bbb-4531-a0bb-a40f62b92b88",
+   "usd": 0.24,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Toraji",
+   "illustration": "87e9aa70-e5ec-4669-bd83-77763575ceeb",
+   "usd": 0.26,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/85/azula-on-the-hunt?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.jpg?1783904977",
+     "large": "https://cards.scryfall.io/large/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.jpg?1783904977",
+     "png": "https://cards.scryfall.io/png/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.png?1783904977",
+     "art": "https://cards.scryfall.io/art_crop/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.jpg?1783904977",
+     "border": "https://cards.scryfall.io/border_crop/front/1/3/1335a145-248a-4f1e-8760-9a5d531e14e3.jpg?1783904977"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Azula lidera um deck mono-preto que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode envenenar os oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Azula custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Raven Eagle, June, Bounty Hunter, Obsessive Pursuit."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Raven Eagle",
+   "June, Bounty Hunter",
+   "Obsessive Pursuit",
+   "Deadly Precision"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "9 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 9
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. O campo enche rápido.",
+    "n": 12
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 0
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 10,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 0,
+   "tutor": 2,
+   "graveyard": 9,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 12,
+   "lifegain": 9
+  },
+  "ability": {
+   "does": "Gera mana ao atacar. Quando ataca, perde 1 de vida e cria uma pista.",
+   "use": "Ataque todo turno para gerar pistas e mana."
+  }
+ }
+}

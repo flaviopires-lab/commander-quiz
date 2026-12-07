@@ -1,0 +1,932 @@
+{
+ "name": "Witherbloom, the Balancer",
+ "slug": "witherbloom-the-balancer",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 19576,
+ "type": "Legendary Creature — Elder Dragon",
+ "cmc": 8,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg?1783903624",
+  "art": "https://cards.scryfall.io/art_crop/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg?1783903624",
+  "small": "https://cards.scryfall.io/small/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg?1783903624"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "tokens": 1,
+  "stompy": 0.33,
+  "aristocrats": 0.1,
+  "combo": 0.23,
+  "spells": 0.74,
+  "reanimator": 0.05
+ },
+ "motors": {
+  "permanents": 0.48,
+  "lifegain": 0.13
+ },
+ "table": {
+  "engine": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "Spellslinger",
+  "Affinity",
+  "X Spells",
+  "Combo",
+  "Ramp"
+ ],
+ "oracle": "Affinity for creatures (This spell costs {1} less to cast for each creature you control.)\nFlying, deathtouch\nInstant and sorcery spells you cast have affinity for creatures.",
+ "manaCost": "{6}{B}{G}",
+ "scryfall": "https://scryfall.com/card/sos/245/witherbloom-the-balancer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/witherbloom-the-balancer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Hogaak, Arisen Necropolis",
+  "Beledros Witherbloom",
+  "Wort, the Raidmother",
+  "Galazeth Prismari",
+  "Tasigur, the Golden Fang",
+  "Ghalta, Primal Hunger"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cauldron of Essence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.05,
+    "id": "b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Deathcap Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 3.13,
+    "id": "78897104-80e1-4d8a-9958-145b40f679e8"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Titan's Grave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "a9ab41c8-3ee2-4676-9b8b-20c34d9f5f21"
+   },
+   {
+    "name": "Vernal Fen",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "0466cf57-bb3e-4359-8fe8-d6cc1288fdc6"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.16,
+    "id": "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8"
+   },
+   {
+    "name": "Adventurous Eater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "d40cc7da-c731-418e-8547-7033d1939450"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Arnyn, Deathbloom Botanist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "6168b472-0930-4db5-9920-407340b99050"
+   },
+   {
+    "name": "Beledros Witherbloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "4ce4f18c-d9c6-47cf-8b4d-bc0973fb2033"
+   },
+   {
+    "name": "Blech, Loafing Pest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f588fa50-7cc5-41ba-90df-2d252eb5c785"
+   },
+   {
+    "name": "Bogwater Lumaret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "7a42f51a-3377-47bb-b6fb-c0515bf1dcfb"
+   },
+   {
+    "name": "Burrog Banemaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "3e4f9d23-1a17-4188-ac91-f8ddea46a1c4"
+   },
+   {
+    "name": "Cheerful Osteomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "3c34660c-25e3-4ff5-9b2b-5554ded2bcc3"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Essenceknit Scholar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2a3cba55-3fae-4d45-ae03-4d662ec13718"
+   },
+   {
+    "name": "Infirmary Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "911442e3-3003-4683-a766-e791e9553667"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Lluwen, Exchange Student",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "a0bcb638-c3c8-4973-9537-5c471f43f34f"
+   },
+   {
+    "name": "Moseo, Vein's New Dean",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.34,
+    "id": "6877180c-22a1-4c4d-9178-316f4c34661b"
+   },
+   {
+    "name": "Noxious Newt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "3a028306-c5d7-4f8f-b6f4-0d103fd47000"
+   },
+   {
+    "name": "Old-Growth Educator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "4df937eb-ea7b-465a-ab6b-8bd15ca9c387"
+   },
+   {
+    "name": "Pest Mascot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d882beb9-6766-4818-afbb-f6fd7a2d5b70"
+   },
+   {
+    "name": "Pestbrood Sloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "c1251ae6-2f19-4f84-ab02-6a6cc7ce6056"
+   },
+   {
+    "name": "Shopkeeper's Bane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "97f7fbb9-228c-4a74-975b-38d3b6cecb32"
+   },
+   {
+    "name": "Studious First-Year",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "24f888dd-785c-4089-a89c-03f9080130ed"
+   },
+   {
+    "name": "Teacher's Pest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "eaa358ac-761d-4507-aa15-3d4684027207"
+   },
+   {
+    "name": "Tender Wildguide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.78,
+    "id": "6b8bfa91-adb0-4596-8c16-d8bb64fdb26d"
+   },
+   {
+    "name": "Witherbloom Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "7f80a11b-188b-464c-b00d-c9d1cfb8ddee"
+   },
+   {
+    "name": "Awakening Zone",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "13724768-83d3-4da2-82d7-35787c4f9877"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Burrog Barrage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "95d5b0a8-2b66-418e-9e5e-ecf7b304c31e"
+   },
+   {
+    "name": "Dina's Guidance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.69,
+    "id": "775c1e50-08a4-413f-ab0f-f1c2a79cfe94"
+   },
+   {
+    "name": "Dissection Practice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "ddbf1242-6832-475e-9a77-65dd9b4bb32a"
+   },
+   {
+    "name": "Foolish Fate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "d278f4c9-d20b-4a76-8c5c-4d3e985948b9"
+   },
+   {
+    "name": "Glorious Decay",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "a335f396-1004-4fee-842a-a35ff6ba17f2"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Scatter the Seeds",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "6b28c2a8-ee7d-4eea-8046-a47e81ddd28d"
+   },
+   {
+    "name": "Scour from Existence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "6e47edb2-e43d-479f-a911-e72b67a06c3b"
+   },
+   {
+    "name": "Szat's Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 1.09,
+    "id": "9828be7b-1eae-4718-9e71-2f625121b00b"
+   },
+   {
+    "name": "Wander Off",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "3d409512-50b9-4a38-91b0-19ba25227992"
+   },
+   {
+    "name": "Witherbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "254437f7-7a8a-4b11-9cea-e8e7ea23c59e"
+   },
+   {
+    "name": "Animist's Awakening",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "d5ace571-0644-40d6-a05f-15f2e47d8861"
+   },
+   {
+    "name": "Army of the Damned",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.93,
+    "id": "b46b0818-cd87-41b4-85d2-c474b995d4c0"
+   },
+   {
+    "name": "Chatterstorm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "c5239410-9102-4e30-a8fe-3c410bd85bba"
+   },
+   {
+    "name": "Collective Unconscious",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.04,
+    "id": "3b64755f-1381-4537-a12d-48da274993e6"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Damnable Pact",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.05,
+    "id": "17fa6dc2-5a2e-4758-9ca4-e020eb032d74"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Ezuri's Predation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb4184ef-88a5-4f89-a9cf-5b14a768d6ba"
+   },
+   {
+    "name": "Follow the Lumarets",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "f9488480-2b6c-40bc-a93e-29fb1292a2e4"
+   },
+   {
+    "name": "Gelatinous Genesis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "4e5c2be0-76ab-4873-a1fc-9ff65a9347c7"
+   },
+   {
+    "name": "Grapple with Death",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "62842fb4-8bd3-4d80-b4f9-5bc3c5cebd3a"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "In Garruk's Wake",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 2.71,
+    "id": "57a6f727-8239-45e6-9dbb-67d2d3c9239d"
+   },
+   {
+    "name": "Mind Roots",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "9d5fdbda-ebbe-45d6-a668-5ddee057a063"
+   },
+   {
+    "name": "Pest Infestation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "c9b8626d-d3d8-4460-9adf-112f48f173f6"
+   },
+   {
+    "name": "Root Manipulation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "5390a79c-bc4b-4edb-a845-0d3514986401"
+   },
+   {
+    "name": "Saproling Migration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "52589a1d-bb98-4af2-8813-8598fb20b4f2"
+   },
+   {
+    "name": "Saproling Symbiosis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 1.47,
+    "id": "64ae774a-c1de-4c9e-a2ec-86d71cb2d1db"
+   },
+   {
+    "name": "Send in the Pest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "283b508b-89f0-4c23-9686-b049e402b73c"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   },
+   {
+    "name": "Stargaze",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "777fc599-8de7-44d2-8fdd-9bddf5948a0c"
+   },
+   {
+    "name": "Sylvan Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "cd68c02d-aa09-47ee-b989-65965e82b9f3"
+   },
+   {
+    "name": "Zombify",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "dc798e6f-13c4-457c-b052-b7b65bc83cfe"
+   }
+  ],
+  "curve": [
+   8,
+   8,
+   14,
+   15,
+   8,
+   6,
+   1,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 3,
+   "Terrenos": 36,
+   "Criaturas": 23,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 23
+  },
+  "usd": 36,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Awaken the Woods",
+   "id": "1c95f8b8-faba-4412-8d8f-093e2ec903f0",
+   "usd": 12.14,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.62,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sprout Swarm",
+   "id": "0b915355-4e98-44df-81bd-961a3d3c86b8",
+   "usd": 2.14,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.6,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Torment of Hailfire",
+   "id": "f69d77d1-5980-436c-bf48-790939b069aa",
+   "usd": 32.99,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.52,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Birds of Paradise",
+   "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
+   "usd": 9.2,
+   "cmc": 1,
+   "type": "Creature — Bird",
+   "synergy": 0.43,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sedgemoor Witch",
+   "id": "e900c1eb-968b-4046-b824-c167a7a5b682",
+   "usd": 2.49,
+   "cmc": 3,
+   "type": "Creature — Human Warlock",
+   "synergy": 0.49,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Fyndhorn Elves",
+   "id": "450744cf-7eba-491b-97b0-ca80c6368bbb",
+   "usd": 1.68,
+   "cmc": 1,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.42,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Chatterfang, Squirrel General",
+   "id": "1785cf85-1ac0-4246-9b89-1a8221a8e1b2",
+   "usd": 8.2,
+   "cmc": 3,
+   "type": "Legendary Creature — Squirrel Warrior",
+   "synergy": 0.44,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Enduring Vitality",
+   "id": "9d76a30c-0431-4334-892a-9822dda9671a",
+   "usd": 14.82,
+   "cmc": 3,
+   "type": "Enchantment Creature — Elk Glimmer",
+   "synergy": 0.44,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Witherbloom, the Balancer",
+    "Sprout Swarm"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite magecraft triggers",
+    "Infinite storm count"
+   ],
+   "id": "3209-7496"
+  },
+  {
+   "cards": [
+    "Witherbloom, the Balancer",
+    "Phyrexian Altar",
+    "Lab Rats"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite death triggers"
+   ],
+   "id": "3887-4050-7496"
+  },
+  {
+   "cards": [
+    "Witherbloom, the Balancer",
+    "Earthcraft",
+    "Lab Rats"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite magecraft triggers",
+    "Infinite storm count"
+   ],
+   "id": "2757-3887-7496"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609",
+   "large": "https://cards.scryfall.io/large/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609",
+   "png": "https://cards.scryfall.io/png/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.png?1783903609",
+   "art": "https://cards.scryfall.io/art_crop/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609",
+   "border": "https://cards.scryfall.io/border_crop/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609"
+  },
+  "set": "Secrets of Strixhaven",
+  "artist": "Kev Walker"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secrets of Strixhaven",
+   "setCode": "sos",
+   "released": "2026-04-24",
+   "artist": "Kev Walker",
+   "illustration": "64429485-db67-4215-b1c5-de53fd63397e",
+   "usd": 8.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sos/288/witherbloom-the-balancer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609",
+     "large": "https://cards.scryfall.io/large/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609",
+     "png": "https://cards.scryfall.io/png/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.png?1783903609",
+     "art": "https://cards.scryfall.io/art_crop/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609",
+     "border": "https://cards.scryfall.io/border_crop/front/c/c/cc22696c-a9ef-48b7-a74a-7dd0a9c3d1bb.jpg?1783903609"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secrets of Strixhaven",
+   "setCode": "sos",
+   "released": "2026-04-24",
+   "artist": "Chris Rahn",
+   "illustration": "ada52c25-74a0-4ca8-aba6-a3b479a278bb",
+   "usd": 2.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sos/245/witherbloom-the-balancer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg?1783903624",
+     "large": "https://cards.scryfall.io/large/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg?1783903624",
+     "png": "https://cards.scryfall.io/png/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.png?1783903624",
+     "art": "https://cards.scryfall.io/art_crop/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg?1783903624",
+     "border": "https://cards.scryfall.io/border_crop/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg?1783903624"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Witherbloom lidera um deck preto e verde (Golgari) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Witherbloom custa 8 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Exsanguinate, Pest Infestation, In Garruk's Wake."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Exsanguinate",
+   "Pest Infestation",
+   "In Garruk's Wake",
+   "Army of the Damned"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "19 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 19
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "13 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 1,
+   "graveyard": 6,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 13,
+   "lifegain": 19
+  },
+  "ability": {
+   "does": "Witherbloom e suas mágicas instantâneas e feitiços ficam 1 mais baratos para cada criatura que você controla. Ela voa e tem toque mortífero.",
+   "use": "Encha a mesa de criaturas e depois jogue mágicas: com campo cheio, elas saem quase de graça e você conjura várias por turno."
+  }
+ }
+}

@@ -1,0 +1,912 @@
+{
+ "name": "The Goose Mother",
+ "slug": "the-goose-mother",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 2489,
+ "type": "Legendary Creature — Bird Hydra",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.jpg?1783903751",
+  "art": "https://cards.scryfall.io/art_crop/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.jpg?1783903751",
+  "small": "https://cards.scryfall.io/small/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.jpg?1783903751"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.59,
+  "voltron": 0.08,
+  "stompy": 0.2
+ },
+ "motors": {
+  "counters": 1,
+  "permanents": 0.32,
+  "lifegain": 0.1
+ },
+ "table": {
+  "aggro": 0.05,
+  "engine": 0.18
+ },
+ "tribes": {
+  "hydras": 0.18
+ },
+ "topTags": [
+  "+1/+1 Counters",
+  "Tokens",
+  "Food",
+  "Artifacts",
+  "X Spells",
+  "Hydras"
+ ],
+ "oracle": "Flying\nThe Goose Mother enters with X +1/+1 counters on it.\nWhen The Goose Mother enters, create half X Food tokens, rounded up.\nWhenever The Goose Mother attacks, you may sacrifice a Food. If you do, draw a card.",
+ "manaCost": "{X}{G}{U}",
+ "scryfall": "https://scryfall.com/card/soc/312/the-goose-mother?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-goose-mother",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Zaxara, the Exemplary",
+  "Prime Speaker Zegana",
+  "Vorel of the Hull Clade",
+  "Lonis, Cryptozoologist",
+  "Brenard, Ginger Sculptor",
+  "Rocco, Street Chef"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Candy Trail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.6,
+    "id": "1a860925-d912-49e5-9ddc-41ab26916bb3"
+   },
+   {
+    "name": "Golden Egg",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "525142c3-f17c-4e02-a02d-fa385215aa12"
+   },
+   {
+    "name": "Heaped Harvest",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3b5349db-0e0a-4b15-886e-0db403ef49cb"
+   },
+   {
+    "name": "Inspiring Statuary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "4f7e4c0a-683b-4b22-9ea5-ed6470b8b1d7"
+   },
+   {
+    "name": "Medic's Kitesail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "8b07409a-1dce-461d-95e4-1130521ff4c4"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Gingerbread Cabin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "3b583cc8-95e6-4772-afe3-d405b65836e0"
+   },
+   {
+    "name": "Island",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Academy Manufactor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 8.21,
+    "id": "76480f4d-ad6d-4ed6-82c6-fa12abc22557"
+   },
+   {
+    "name": "Beanstalk Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "71096773-69dd-4fb7-a088-e0fe096eaf6b"
+   },
+   {
+    "name": "Curious Pair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "7f78a570-d776-42f2-a609-6da0156c8de7"
+   },
+   {
+    "name": "Elanor Gardner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3bc3328b-326f-42e8-9544-e0e099f74061"
+   },
+   {
+    "name": "Elusive Otter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "563a2e85-9694-4a9d-89ec-bbd0949aeea9"
+   },
+   {
+    "name": "Fblthp, Impossibly Lost",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a3a2edbb-d144-4670-acad-17316cea98d2"
+   },
+   {
+    "name": "Feasting Hobbit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "17662301-7284-40d4-af51-45a496c0eac0"
+   },
+   {
+    "name": "Feasting Troll King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.45,
+    "id": "9a6bb435-1205-416a-a5a0-ca6d37b4dcb2"
+   },
+   {
+    "name": "Genesis Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "55502dd7-a92b-41bc-b6b1-8e0347649faf"
+   },
+   {
+    "name": "Gilded Goose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "5ea59511-24b1-4925-9948-9d4c0d27d1c5"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Hollow Scavenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "0ad345b6-7077-4dd2-b515-c774a3185fe4"
+   },
+   {
+    "name": "Hydroid Krasis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "52e5d3fe-46bc-4014-9819-5aa7c7e64838"
+   },
+   {
+    "name": "Junk Winder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "947ea43a-f8a6-47d9-b2b0-5c304b26caa8"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Loot, the Nexus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3cfa4fc6-4d90-4576-a83f-6496c7f21104"
+   },
+   {
+    "name": "Nasty Little Rabbit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "96bc7d25-2828-478a-8fe5-a1f4ede8c9c0"
+   },
+   {
+    "name": "Peregrin Took",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15"
+   },
+   {
+    "name": "Provisions Merchant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "a015282d-bcd4-44ab-ae26-41e4e3b23fc0"
+   },
+   {
+    "name": "Shimmer Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "51deaa80-8ebe-4b49-9f04-2abf25641b4e"
+   },
+   {
+    "name": "Sphinx of False Conclusions",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c6e304e8-22fe-437d-b59f-ebb7c9bba2d9"
+   },
+   {
+    "name": "Syr Ginger, the Meal Ender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.39,
+    "id": "7fbdba12-1369-41ae-b0e9-c405c0f0a2e5"
+   },
+   {
+    "name": "The Third Doctor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2934f5e5-2274-4de7-a8c7-ca034f1fec29"
+   },
+   {
+    "name": "Tireless Provisioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.14,
+    "id": "5dbc2162-238d-492b-b629-94f771230d92"
+   },
+   {
+    "name": "Tough Cookie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "09ffe48f-abfa-4110-805e-35671b42386d"
+   },
+   {
+    "name": "Troyan, Gutsy Explorer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "72968bfe-0fa4-432f-9599-4c32cb143716"
+   },
+   {
+    "name": "Vorel of the Hull Clade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "82c8cac8-29ce-43cc-bdb4-428c614d8545"
+   },
+   {
+    "name": "Beorn's Hospitality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "153ca57e-30f0-4ad7-ae9d-c55cbf0fd4c9"
+   },
+   {
+    "name": "Enchanted River's Grasp",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "ad40a4b9-9fab-49c1-8e9f-6e0776966833"
+   },
+   {
+    "name": "Fae Offering",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "9de8307a-7da3-4a4c-98dc-d6624b1f869d"
+   },
+   {
+    "name": "Killer Service",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "8482f9e3-ddcd-4bf0-8f3c-52c2d82d44d1"
+   },
+   {
+    "name": "Night of the Sweets' Revenge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.9,
+    "id": "27f53bed-7075-4303-aa9e-fcca0a266e19"
+   },
+   {
+    "name": "Trail of Crumbs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "198be33b-d6d1-4c96-bdfa-4b4098079042"
+   },
+   {
+    "name": "Welcome to Sweettooth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8e629a31-2e06-4f95-9628-34670dcf68b9"
+   },
+   {
+    "name": "Broken Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "1d7d5b71-7c1b-4fc2-a5ec-7285e17ffe0f"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Disdainful Stroke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e5d04dc3-854d-4e32-a53e-546e133b7f0b"
+   },
+   {
+    "name": "Embrace the Paradox",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "c0cf5e0f-3668-46f2-850d-d91a538e8ead"
+   },
+   {
+    "name": "Eureka Moment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2e3c4532-62e9-4029-b0a5-1bf1a3424654"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Invigorating Surge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "472ff365-4c52-42be-9024-c3569014e25d"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Repulsive Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "71701c28-f113-4d38-8fd3-a19cd9749661"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Stew the Coneys",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "bcc7c41c-f416-457e-91ba-1f338f45eeac"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Giant Opportunity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d284306-3365-45b4-8539-c2af7b3e16c4"
+   },
+   {
+    "name": "Many Partings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "29267b6b-e0d9-4514-8932-16bf8e6db3bb"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Return from the Wilds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "9597d9ea-d9b2-4009-8e7c-02caa3585bc5"
+   },
+   {
+    "name": "Revive the Shire",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "46b7f493-1b57-4b07-8510-30703282f879"
+   },
+   {
+    "name": "Rise and Shine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "e851f976-35ac-40c7-bcef-6c01e1ad5843"
+   },
+   {
+    "name": "Spider Food",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "b9fd720b-e9c2-4e82-917e-bab6c544afb0"
+   },
+   {
+    "name": "Urban Evolution",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "85df7b1b-7cd6-499d-aa9d-5599a79a3512"
+   }
+  ],
+  "curve": [
+   10,
+   6,
+   20,
+   18,
+   3,
+   2,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 27,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 10
+  },
+  "usd": 34,
+  "priced": 59
+ },
+ "upgrades": [
+  {
+   "name": "The Shire",
+   "id": "d5178a1b-588b-4414-a370-ac6eed51187a",
+   "usd": 1.97,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.54,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Jaheira, Friend of the Forest",
+   "id": "feb7ad1b-4466-48f7-b46d-cc83d4e22b51",
+   "usd": 7.48,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Elf Druid",
+   "synergy": 0.53,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Doubling Season",
+   "id": "05e65c68-68ad-4369-b4dd-7f1a26ac89ce",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.47,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Oko, Thief of Crowns",
+   "id": "3462a3d0-5552-49fa-9eb7-100960c55891",
+   "usd": 7.77,
+   "cmc": 3,
+   "type": "Legendary Planeswalker — Oko",
+   "synergy": 0.42,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Adrix and Nev, Twincasters",
+   "id": "b9c11061-bb34-4904-b9f1-ea106b517bbe",
+   "usd": 7.79,
+   "cmc": 4,
+   "type": "Legendary Creature — Merfolk Wizard",
+   "synergy": 0.38,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nuka-Cola Vending Machine",
+   "id": "bd5cc052-7175-4bb8-a52c-f1fb80cb731a",
+   "usd": 23.11,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Kappa Cannoneer",
+   "id": "99cd996f-be74-4dbb-9460-6d650cedfca6",
+   "usd": 0.54,
+   "cmc": 6,
+   "type": "Artifact Creature — Turtle Warrior",
+   "synergy": 0.35,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Cyberdrive Awakener",
+   "id": "19bf6b74-b236-42eb-8c88-d715cece6357",
+   "usd": 2.93,
+   "cmc": 6,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.33,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "The Goose Mother",
+    "A Realm Reborn",
+    "Academy Manufactor",
+    "Temur Sabertooth"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "215-4231-6723-6724"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027",
+   "large": "https://cards.scryfall.io/large/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027",
+   "png": "https://cards.scryfall.io/png/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.png?1783915027",
+   "art": "https://cards.scryfall.io/art_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027",
+   "border": "https://cards.scryfall.io/border_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027"
+  },
+  "set": "Wilds of Eldraine",
+  "artist": "Jesper Ejsing"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Jesper Ejsing",
+   "illustration": "b112ca57-73cd-4bf7-a789-cf94ca3f56cd",
+   "usd": 4.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/362/the-goose-mother?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027",
+     "large": "https://cards.scryfall.io/large/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027",
+     "png": "https://cards.scryfall.io/png/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.png?1783915027",
+     "art": "https://cards.scryfall.io/art_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027",
+     "border": "https://cards.scryfall.io/border_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg?1783915027"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secrets of Strixhaven Commander",
+   "setCode": "soc",
+   "released": "2026-04-24",
+   "artist": "Jesper Ejsing",
+   "illustration": "b112ca57-73cd-4bf7-a789-cf94ca3f56cd",
+   "usd": 0.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/soc/312/the-goose-mother?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.jpg?1783903751",
+     "large": "https://cards.scryfall.io/large/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.jpg?1783903751",
+     "png": "https://cards.scryfall.io/png/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.png?1783903751",
+     "art": "https://cards.scryfall.io/art_crop/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.jpg?1783903751",
+     "border": "https://cards.scryfall.io/border_crop/front/a/0/a094fa16-256f-4fb1-9738-3025085d1941.jpg?1783903751"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Goose Mother lidera um deck azul e verde (Simic) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Goose Mother custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Gilded Goose, Night of the Sweets' Revenge, Peregrin Took."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Gilded Goose",
+   "Night of the Sweets' Revenge",
+   "Peregrin Took",
+   "Academy Manufactor"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "18 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 18
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "16 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 16
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. A mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 2,
+   "ramp": 16,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 18,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Entra com X marcadores e cria metade de X comidas. Quando ataca, sacrificando comida, compra uma carta.",
+   "use": "Jogue com muita mana. Cada ataque compra cartas."
+  }
+ }
+}

@@ -1,0 +1,867 @@
+{
+ "name": "Sokka, Swordmaster",
+ "slug": "sokka-swordmaster",
+ "colors": [
+  "W"
+ ],
+ "universe": "avatar",
+ "popularity": 331,
+ "type": "Legendary Creature — Human Warrior Ally",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.jpg?1783904833",
+  "art": "https://cards.scryfall.io/art_crop/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.jpg?1783904833",
+  "small": "https://cards.scryfall.io/small/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.jpg?1783904833"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 52,
+ "strategies": {
+  "voltron": 1,
+  "combo": 0.07
+ },
+ "motors": {
+  "counters": 0.11,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.07
+ },
+ "tribes": {
+  "allies": 0.6
+ },
+ "topTags": [
+  "Equipment",
+  "Allies",
+  "Voltron",
+  "+1/+1 Counters",
+  "Aggro",
+  "Artifacts"
+ ],
+ "oracle": "Vigilance\nEquipment spells you cast cost {1} less to cast for each Ally you control.\nAt the beginning of combat on your turn, attach up to one target Equipment you control to Sokka.",
+ "manaCost": "{2}{W}",
+ "scryfall": "https://scryfall.com/card/tle/83/sokka-swordmaster?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sokka-swordmaster",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ardenn, Intrepid Archaeologist",
+  "Danitha Capashen, Paragon",
+  "Balan, Wandering Knight",
+  "Halvar, God of Battle",
+  "Kemba, Kha Enduring",
+  "Bruenor Battlehammer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adaptive Omnitool",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.85,
+    "id": "9e84f840-d7c6-4a82-8891-3d12281020ee"
+   },
+   {
+    "name": "Argentum Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 2.7,
+    "id": "fb1b7468-85f9-472e-9f7c-b268f84aea1c"
+   },
+   {
+    "name": "Bender's Waterskin",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "6d4a1712-d19e-4475-9614-a0b1af4da610"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Brass Knuckles",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "63f4448c-a946-45a3-9bce-0d82105e7cc1"
+   },
+   {
+    "name": "Captain's Claws",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "521ee576-5a51-4353-af38-c461f05d66ce"
+   },
+   {
+    "name": "Champion's Helm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "91485ae9-f2bc-4c6a-8325-cb88632416f8"
+   },
+   {
+    "name": "Colossus Hammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.02,
+    "id": "897a134e-7e61-4fe1-bbae-23ef1fe5c0cf"
+   },
+   {
+    "name": "Conformer Shuriken",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "019615fa-4bec-41e8-9c4c-2c6f91bdefb2"
+   },
+   {
+    "name": "Dragonfire Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 2.47,
+    "id": "031afea3-fbfb-4663-a8cc-9b7eb7b16020"
+   },
+   {
+    "name": "Glider Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "7517f2eb-a24d-49f6-82bf-08de55d3789a"
+   },
+   {
+    "name": "Hero's Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6f2fa911-5735-4ee2-828f-59dea6927b20"
+   },
+   {
+    "name": "Hero's Heirloom",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "5b7c0d2d-7107-4599-8d49-c7c57d21e467"
+   },
+   {
+    "name": "Kyoshi Battle Fan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "257e6862-96fe-4312-aff2-509d0696843a"
+   },
+   {
+    "name": "Lightning Greaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.43,
+    "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78"
+   },
+   {
+    "name": "Loxodon Warhammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.32,
+    "id": "13eeff85-9e4a-46c9-841f-f3b1c556ef18"
+   },
+   {
+    "name": "Mask of Memory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982"
+   },
+   {
+    "name": "Masterwork of Ingenuity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "80b38b13-fc19-4ffc-8100-249f9eb8cca6"
+   },
+   {
+    "name": "Maul of the Skyclaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "213dd8d4-4be1-40ce-88a2-962056903282"
+   },
+   {
+    "name": "Meteor Sword",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "68b1c746-a4b8-4a45-9f0e-3962f0ae40e3"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sword of Vengeance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.44,
+    "id": "f21b5fc1-7611-44ac-ad8d-1f0c6d4fc9a3"
+   },
+   {
+    "name": "Sword of the Animist",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 4.05,
+    "id": "64401acc-d080-4763-b67a-95164c11c69e"
+   },
+   {
+    "name": "Trusty Boomerang",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "df99a166-6d58-4d92-9037-2fdfbaf65629"
+   },
+   {
+    "name": "Wrecking Ball Arm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "e1f16620-08d6-49bd-9f75-d89ae46bfd1f"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Buried Ruin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "7ab1a074-9d92-4125-9200-84cd035f8f53"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 28,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Radiant Fountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.97,
+    "id": "7ee5e77f-ca43-480d-ac37-48336d3bf044"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Unclaimed Territory",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d3782952-3839-4a94-95bc-716611d3ece6"
+   },
+   {
+    "name": "Windbrisk Heights",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "df441bae-3b9c-46a9-8287-870c00d58a64"
+   },
+   {
+    "name": "Appa, Aang's Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.8,
+    "id": "1c5ae0d3-26e4-4d10-85ae-0578cf90eead"
+   },
+   {
+    "name": "Appa, Steadfast Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "235c508b-2c8e-4721-bea4-ca5b80b233b1"
+   },
+   {
+    "name": "Avatar Enthusiasts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "7292e5f2-d5a1-4e39-8f75-eba471819f04"
+   },
+   {
+    "name": "Bronze Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.18,
+    "id": "8cd5cc66-2ade-4142-9269-7d9905b029e5"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Cid, Freeflier Pilot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "afa9e3e6-a633-46ad-b52a-48574b2f3d07"
+   },
+   {
+    "name": "Cloudsteel Kirin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "a13ddda7-da6e-415e-8886-295514f862d4"
+   },
+   {
+    "name": "Danitha Capashen, Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "21b78c55-20cf-4a65-b50b-2f8093465646"
+   },
+   {
+    "name": "Hada Freeblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "22700453-e1aa-43d1-9b51-cda8a37fc00d"
+   },
+   {
+    "name": "Hero of Goma Fada",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "4ca3400c-0687-4a92-9236-f5a0d7eae337"
+   },
+   {
+    "name": "Jeong Jeong's Deserters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "060966f9-5e56-4512-9ef3-2b216daf093c"
+   },
+   {
+    "name": "Katara, Heroic Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.17,
+    "id": "bc2ec498-54eb-41a7-bdf2-8772430e177f"
+   },
+   {
+    "name": "Kazandu Blademaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "9642bdbf-c03f-4c48-a5c8-c9201a08b834"
+   },
+   {
+    "name": "Kyoshi Warrior Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "7a2acb28-c0e2-492b-a227-ef49e905e0fb"
+   },
+   {
+    "name": "Lantern Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "fea3b271-226d-4223-8be8-51b5b2b7cae8"
+   },
+   {
+    "name": "Makindi Patrol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "ae03f018-3062-4b1c-99b8-13fcffd70b49"
+   },
+   {
+    "name": "Makindi Shieldmate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "e76e9555-966c-4fc3-9ef4-a0154ccb8329"
+   },
+   {
+    "name": "Master Piandao",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "3e4a042c-f2a6-45e7-9444-acd1ca838b87"
+   },
+   {
+    "name": "Momo, Playful Pet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9350bf4a-fa12-4867-b31f-1f1394d99571"
+   },
+   {
+    "name": "Ondu Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "ced43447-fefc-482a-b8fa-33b9616aa532"
+   },
+   {
+    "name": "Sokka, Wolf Cove's Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "039cb105-f8f7-4d04-a137-34b13491ee9a"
+   },
+   {
+    "name": "Stone Haven Outfitter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "4e7d41f4-a63f-4089-92e7-6fabda82b85d"
+   },
+   {
+    "name": "Stoneforge Acolyte",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "a5b1ec11-48c3-49d8-9dcd-1da5ffaf9184"
+   },
+   {
+    "name": "All That Glitters",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "Path to Redemption",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "f936d64a-0db4-49c1-8a57-6d99e012a555"
+   },
+   {
+    "name": "Retreat to Emeria",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "9f18221f-e900-48ef-9b8e-e8ee52b31939"
+   },
+   {
+    "name": "Crib Swap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "8f2fb3c6-af75-47a3-9f97-521872c32890"
+   },
+   {
+    "name": "Dawn Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.28,
+    "id": "fc47e26a-2ba6-4b7a-bb03-43f7ecb9012e"
+   },
+   {
+    "name": "Dispatch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77"
+   },
+   {
+    "name": "Reprieve",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.72,
+    "id": "1bd3fa8a-6c50-4f7f-9ae3-0810eec5e3db"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Ravnica at War",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "e0f83824-43c6-4101-88fd-9109958b23e2"
+   },
+   {
+    "name": "Requisition Raid",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "154e9ba9-0d0e-4b0e-acf2-f66a993cf3a2"
+   }
+  ],
+  "curve": [
+   4,
+   9,
+   22,
+   17,
+   4,
+   5,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 26,
+   "Terrenos": 36,
+   "Criaturas": 23,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 4
+  },
+  "usd": 52,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Earth Kingdom Protectors",
+   "id": "d263472e-1d75-4cb9-8f7b-986fa22bc841",
+   "usd": 0.26,
+   "cmc": 1,
+   "type": "Creature — Human Soldier Ally",
+   "synergy": 0.7,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Puresteel Paladin",
+   "id": "d8f8a324-006d-4cb8-9816-620a603b4229",
+   "usd": 1.48,
+   "cmc": 2,
+   "type": "Creature — Human Knight",
+   "synergy": 0.64,
+   "inclusion": 0.76,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Invasion Reinforcements",
+   "id": "b8845bba-d116-43cd-8ae0-e553f3324d66",
+   "usd": 0.25,
+   "cmc": 2,
+   "type": "Creature — Human Warrior Ally",
+   "synergy": 0.67,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hakoda, Selfless Commander",
+   "id": "9aef3ddb-9bb7-42c8-975b-b1917955a416",
+   "usd": 0.32,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Warrior Ally",
+   "synergy": 0.63,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sram, Senior Edificer",
+   "id": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207",
+   "usd": 1.75,
+   "cmc": 2,
+   "type": "Legendary Creature — Dwarf Advisor",
+   "synergy": 0.56,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "South Pole Voyager",
+   "id": "4b5ad895-be8d-476b-91ca-22fad7a3cc58",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Human Scout Ally",
+   "synergy": 0.59,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Suki, Courageous Rescuer",
+   "id": "33b97433-e16c-422e-a0ca-f6b1e98d8681",
+   "usd": 0.35,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Warrior Ally",
+   "synergy": 0.54,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.39,
+   "inclusion": 0.75,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801",
+   "large": "https://cards.scryfall.io/large/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801",
+   "png": "https://cards.scryfall.io/png/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.png?1783904801",
+   "art": "https://cards.scryfall.io/art_crop/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801",
+   "border": "https://cards.scryfall.io/border_crop/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801"
+  },
+  "set": "Avatar: The Last Airbender Eternal",
+  "artist": "Jason Kiantoro"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Avatar: The Last Airbender Eternal",
+   "setCode": "tle",
+   "released": "2025-11-21",
+   "artist": "Jason Kiantoro",
+   "illustration": "24838c8a-3d72-4373-9cec-ab86d1613230",
+   "usd": 2.75,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tle/174/sokka-swordmaster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801",
+     "large": "https://cards.scryfall.io/large/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801",
+     "png": "https://cards.scryfall.io/png/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.png?1783904801",
+     "art": "https://cards.scryfall.io/art_crop/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801",
+     "border": "https://cards.scryfall.io/border_crop/front/a/0/a08b578d-cc45-421e-86cf-9e3c9066a726.jpg?1783904801"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender Eternal",
+   "setCode": "tle",
+   "released": "2025-11-21",
+   "artist": "Jason Kiantoro",
+   "illustration": "24838c8a-3d72-4373-9cec-ab86d1613230",
+   "usd": 1.1,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tle/83/sokka-swordmaster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.jpg?1783904833",
+     "large": "https://cards.scryfall.io/large/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.jpg?1783904833",
+     "png": "https://cards.scryfall.io/png/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.png?1783904833",
+     "art": "https://cards.scryfall.io/art_crop/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.jpg?1783904833",
+     "border": "https://cards.scryfall.io/border_crop/front/2/f/2fcfb238-121c-46b8-a4a9-1b45b4dbb4a0.jpg?1783904833"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sokka lidera um deck mono-branco de Aliados que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sokka custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Master Piandao, Colossus Hammer, Meteor Sword."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Master Piandao",
+   "Colossus Hammer",
+   "Meteor Sword",
+   "Stoneforge Acolyte"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Vigilância. Equipamentos custam menos por aliado. No combate, equipa Sokka de graça.",
+   "use": "Jogue aliados para baratear equipamentos. Sokka equipa de graça."
+  }
+ }
+}

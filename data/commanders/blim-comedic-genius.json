@@ -1,0 +1,894 @@
+{
+ "name": "Blim, Comedic Genius",
+ "slug": "blim-comedic-genius",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 6356,
+ "type": "Legendary Creature — Imp",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.jpg?1783928776",
+  "art": "https://cards.scryfall.io/art_crop/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.jpg?1783928776",
+  "small": "https://cards.scryfall.io/small/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.jpg?1783928776"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 52,
+ "strategies": {
+  "voltron": 0.07,
+  "combat": 0.16,
+  "burn": 0.39,
+  "control": 0.12,
+  "theft": 1,
+  "chaos": 0.58
+ },
+ "motors": {
+  "permanents": 0.08
+ },
+ "table": {
+  "reactive": 0.12,
+  "politics": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Donate",
+  "Chaos",
+  "Group Slug",
+  "Discard",
+  "Group Hug",
+  "Forced Combat"
+ ],
+ "oracle": "Flying\nWhenever Blim deals combat damage to a player, that player gains control of target permanent you control. Then each player loses life and discards cards equal to the number of permanents they control but don't own.",
+ "manaCost": "{2}{B}{R}",
+ "scryfall": "https://scryfall.com/card/cmr/272/blim-comedic-genius?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/blim-comedic-genius",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Zedruu the Greathearted",
+  "Jon Irenicus, Shattered One",
+  "The Beamtown Bullies",
+  "Xantcha, Sleeper Agent",
+  "Lynde, Cheerful Tormentor",
+  "Slicer, Hired Muscle"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Coveted Jewel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "06a7ad3b-87d4-47f0-9450-facac00dfe97"
+   },
+   {
+    "name": "Hithlain Rope",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "bbe6e907-eafb-402c-8b8f-4c01fb168a0b"
+   },
+   {
+    "name": "Immortal Coil",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.56,
+    "id": "0b79ec57-7c45-4ef9-9051-449d473b65ea"
+   },
+   {
+    "name": "Jinxed Idol",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": null,
+    "id": "269da2cd-0a50-4b07-a343-35371a9dcbb4"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Pendant of Prosperity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.07,
+    "id": "a0a34d52-cbab-4d81-8e10-2597a2e25696"
+   },
+   {
+    "name": "Prowler's Helm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "c100a22c-bf34-42b7-9339-4733698c0935"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Peak",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.82,
+    "id": "7e6f1a55-0fec-4b94-9640-9110ca8d0212"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Abyssal Persecutor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.2,
+    "id": "9f2b9f27-459c-4585-9051-b83ffe053a74"
+   },
+   {
+    "name": "Akroan Horse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "31a8954f-467d-4eb9-8a48-d25bae9529b8"
+   },
+   {
+    "name": "Alexios, Deimos of Kosmos",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "e81b94b2-4052-4686-a788-9baf0fa0f81a"
+   },
+   {
+    "name": "Archfiend of the Dross",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fc4f3ba3-4764-46fc-ba1c-1bca901e917d"
+   },
+   {
+    "name": "Bazaar Trader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 5.57,
+    "id": "9235ef13-a363-4cab-b69d-39093a621a5c"
+   },
+   {
+    "name": "Cinder Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.47,
+    "id": "de97c939-2c44-4c43-9d66-1087bcee692b"
+   },
+   {
+    "name": "Demonic Taskmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "af33e187-b535-49ac-90fa-17a5ed72d920"
+   },
+   {
+    "name": "Ebon Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.07,
+    "id": "254ea05c-c349-4a95-8751-779b044603bb"
+   },
+   {
+    "name": "Evil Eye of Orms-by-Gore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.1,
+    "id": "e3b3dbd4-7c3d-49df-98b0-068db5399083"
+   },
+   {
+    "name": "Goldnight Castigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "ca3d3c9a-d41b-4743-87a6-68d116460fe2"
+   },
+   {
+    "name": "Humble Defector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d17c10a1-12fe-4a58-81ed-03a8bdd06686"
+   },
+   {
+    "name": "Kardur, Doomscourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9"
+   },
+   {
+    "name": "Plague Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "230b9bc8-29c8-49cb-b4f5-1aceeda8bf45"
+   },
+   {
+    "name": "Priest of the Blood Rite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "14db0f35-905b-45c9-a0cc-1c47720380eb"
+   },
+   {
+    "name": "Rust Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.75,
+    "id": "967a08cd-72b3-4b3f-9f23-15697704acb3"
+   },
+   {
+    "name": "Steel Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.23,
+    "id": "88d9b1ae-755d-49e4-b012-db95019491c6"
+   },
+   {
+    "name": "Vislor Turlough",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "f25ec946-036b-480a-bab6-c4102e5c31db"
+   },
+   {
+    "name": "Wretched Anurid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "ed8635a8-9e12-4e15-b757-892d0154caea"
+   },
+   {
+    "name": "Xantcha, Sleeper Agent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.46,
+    "id": "91316746-ec2b-4c1a-b9c4-a870d6318c33"
+   },
+   {
+    "name": "Aggressive Mining",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "e15a3f1a-83af-4541-8d1c-bf7844f969c9"
+   },
+   {
+    "name": "Captive Audience",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 4.03,
+    "id": "065f63b2-472e-4148-8294-88ed38a5685f"
+   },
+   {
+    "name": "Colfenor's Plans",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "f8d06368-d226-4089-84d4-950a3ebdfb15"
+   },
+   {
+    "name": "Curse of Hospitality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5fda0610-8ef0-4f3b-80e6-3581bc8fa955"
+   },
+   {
+    "name": "Custody Battle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.23,
+    "id": "b72257f5-0cf9-45ca-8dc7-a1a93bd7dd1e"
+   },
+   {
+    "name": "Demonic Lore",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "47733f20-f7b2-4a01-b429-0ec49b230fd9"
+   },
+   {
+    "name": "Demonic Pact",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.66,
+    "id": "5b0b7242-df91-48cf-bf4e-b68306c9965f"
+   },
+   {
+    "name": "Forbidden Crypt",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 2.53,
+    "id": "76f5f509-707b-4ed6-9824-626dea5869b0"
+   },
+   {
+    "name": "Greed's Gambit",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "5b60a1a6-b2ca-4dc2-a6d9-eff97092079a"
+   },
+   {
+    "name": "Lich's Mastery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.56,
+    "id": "77f4c9cb-f364-4556-8673-4b19d52a2cff"
+   },
+   {
+    "name": "Midnight Oil",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "14875840-044d-482f-845e-79240cad66f3"
+   },
+   {
+    "name": "Oath of Lim-Dûl",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "f16df768-06de-43a0-b548-44fb0887490b"
+   },
+   {
+    "name": "Treacherous Blessing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "35b3ad6b-9966-489f-a4c9-2639a634fd62"
+   },
+   {
+    "name": "Witch Hunt",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "1db6d2a4-183e-47ff-bebe-efefd4bcc4be"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Chef's Kiss",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "44306173-9afb-4440-9d71-dd8a88ea2d70"
+   },
+   {
+    "name": "Offer Immortality",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "b0aac10a-6d47-4a6c-8a10-2b7c06f3ff32"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Deadly Tempest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.93,
+    "id": "5f673d4a-76fa-4e9d-b7f6-299d80c55cb5"
+   },
+   {
+    "name": "Disrupt Decorum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "72352edf-72b8-4054-a8d1-d35b304b0db6"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Fateful Handoff",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "0bbed8f9-3615-428b-8d0d-18291c5a99be"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Harmless Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "47082081-bf52-4914-bac2-ace398beff56"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   }
+  ],
+  "curve": [
+   7,
+   1,
+   17,
+   12,
+   17,
+   4,
+   3,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 13,
+   "Terrenos": 37,
+   "Criaturas": 19,
+   "Encantamentos": 14,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 8
+  },
+  "usd": 52,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Sleeper Agent",
+   "id": "60096938-d520-424a-afe4-0c5ee8b90aa1",
+   "usd": 1.72,
+   "cmc": 1,
+   "type": "Creature — Phyrexian Minion",
+   "synergy": 0.61,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Whispersilk Cloak",
+   "id": "a3f31ac4-09ca-4712-a311-50d28824bfad",
+   "usd": 2.08,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.54,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Nefarious Lich",
+   "id": "d90f5a4e-8c3a-4803-bb59-d3d7c23761db",
+   "usd": 4.21,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.52,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Grid Monitor",
+   "id": "c4ab6c59-cd0f-4c29-8e26-6882dca61fb7",
+   "usd": 7.62,
+   "cmc": 4,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.48,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Waste Not",
+   "id": "c77cddce-4e99-4e90-94be-287c8a0ec5f3",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Khârn the Betrayer",
+   "id": "c29e6c69-7830-4898-9d1e-97dfc2e868d9",
+   "usd": 5.27,
+   "cmc": 4,
+   "type": "Legendary Creature — Astartes Berserker",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Silent Arbiter",
+   "id": "14f42cc9-8b7f-4f8a-8d68-8480e668c239",
+   "usd": 11.64,
+   "cmc": 4,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Geth's Grimoire",
+   "id": "0a21d76d-d86c-4348-be45-f65167d2b5a9",
+   "usd": 8.49,
+   "cmc": 4,
+   "type": "Artifact — Book",
+   "synergy": 0.35,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Demonic Pact",
+    "Blim, Comedic Genius"
+   ],
+   "results": [
+    "Target opponent loses the game at the beginning of their next upkeep"
+   ],
+   "id": "3769-6676"
+  },
+  {
+   "cards": [
+    "Archfiend of the Dross",
+    "Heartless Act",
+    "Blim, Comedic Genius"
+   ],
+   "results": [
+    "Target opponent loses the game at the beginning of their next upkeep"
+   ],
+   "id": "1165-2861-3769"
+  },
+  {
+   "cards": [
+    "Blim, Comedic Genius",
+    "Vilis, Broker of Blood",
+    "Underworld Dreams"
+   ],
+   "results": [
+    "Infinite card draw for target opponent",
+    "Infinite draw triggers for target opponent",
+    "Near-infinite damage to one opponent"
+   ],
+   "id": "2720-3769-4691"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends",
+   "setCode": "cmr",
+   "released": "2020-11-20",
+   "artist": "Jason A. Engle",
+   "illustration": "a5789595-44e8-4e6f-9006-e27d936131d2",
+   "usd": 0.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmr/272/blim-comedic-genius?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.jpg?1783928776",
+     "large": "https://cards.scryfall.io/large/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.jpg?1783928776",
+     "png": "https://cards.scryfall.io/png/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.png?1783928776",
+     "art": "https://cards.scryfall.io/art_crop/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.jpg?1783928776",
+     "border": "https://cards.scryfall.io/border_crop/front/3/d/3d8cd7dc-028a-4da2-b2a1-435d40cf48ca.jpg?1783928776"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Blim lidera um deck preto e vermelho (Rakdos) que usa as cartas dos próprios oponentes contra eles, acumulando artefatos e encantamentos. Também pode deixar o caos decidir a partida.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Blim custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Harmless Offering, Demonic Pact, Demonic Lore."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Harmless Offering",
+   "Demonic Pact",
+   "Demonic Lore",
+   "Bazaar Trader"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "6 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 6
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "20 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 20,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 6,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Quando Blim causa dano a um jogador, você dá uma permanente sua a ele. Cada jogador perde vida e descarta cartas igual ao número de permanentes que controla mas não são dele.",
+   "use": "Dê permanentes ruins para os oponentes. Quanto mais presentes eles tiverem, mais perdem."
+  }
+ }
+}

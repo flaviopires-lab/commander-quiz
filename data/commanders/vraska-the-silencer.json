@@ -1,0 +1,887 @@
+{
+ "name": "Vraska, the Silencer",
+ "slug": "vraska-the-silencer",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 2335,
+ "type": "Legendary Creature — Gorgon Assassin",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.jpg?1783911782",
+  "art": "https://cards.scryfall.io/art_crop/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.jpg?1783911782",
+  "small": "https://cards.scryfall.io/small/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.jpg?1783911782"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.22,
+  "stompy": 0.1,
+  "poison": 0.23,
+  "aristocrats": 0.23,
+  "control": 0.57,
+  "theft": 0.46,
+  "combo": 0.07,
+  "spells": 0.06,
+  "reanimator": 0.15
+ },
+ "motors": {
+  "counters": 0.13,
+  "permanents": 0.64
+ },
+ "table": {
+  "aggro": 0.09,
+  "engine": 0.21,
+  "reactive": 0.57
+ },
+ "tribes": {},
+ "topTags": [
+  "Deathtouch",
+  "Treasure",
+  "Control",
+  "Theft",
+  "Artifacts",
+  "Infect"
+ ],
+ "oracle": "Deathtouch\nWhenever a nontoken creature an opponent controls dies, you may pay {1}. If you do, return that card to the battlefield tapped under your control. It's a Treasure artifact with \"{T}, Sacrifice this artifact: Add one mana of any color,\" and it loses all other card types.",
+ "manaCost": "{1}{B}{G}",
+ "scryfall": "https://scryfall.com/card/otj/237/vraska-the-silencer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vraska-the-silencer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Shelob, Child of Ungoliant",
+  "Gisa, Glorious Resurrector",
+  "Glissa, the Traitor",
+  "Chevill, Bane of Monsters",
+  "Tergrid, God of Fright",
+  "Kalitas, Traitor of Ghet"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "eff598b0-0b32-41d0-b980-584576e58626"
+   },
+   {
+    "name": "Viridian Longbow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.88,
+    "id": "f4607634-6206-4c6c-b389-abcbfe969b65"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "92d4646c-a375-4835-aa58-8bb77d1a5abf"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Ambush Viper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "37f9be6b-ae6e-4708-9749-83bebd351102"
+   },
+   {
+    "name": "Aveline de Grandpré",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "db3b4f73-e241-4d60-a877-25327092c291"
+   },
+   {
+    "name": "Chevill, Bane of Monsters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.49,
+    "id": "fecbf0a3-ebe1-43b6-a720-462ba19002eb"
+   },
+   {
+    "name": "Dragon Sniper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.2,
+    "id": "074b1e00-45bb-4436-8f5e-058512b2d08a"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Freestrider Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "32370f05-52a2-405f-b2bb-1b8a9b0b69f8"
+   },
+   {
+    "name": "Fynn, the Fangbearer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "699efb9e-2649-432b-8b2d-10775114c314"
+   },
+   {
+    "name": "Glissa Sunslayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "403f76f9-054b-49ad-86e8-a87c77a8e7d0"
+   },
+   {
+    "name": "Hardbristle Bandit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "78d18a88-c224-473a-8f42-115aee150761"
+   },
+   {
+    "name": "Harvester of Souls",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.77,
+    "id": "3e02dd03-cced-43b7-ba8f-cdcf9083252a"
+   },
+   {
+    "name": "Honest Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "259ddf66-76af-4857-83c3-c812327a6e23"
+   },
+   {
+    "name": "Hooded Blightfang",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "e419f0fc-cf43-4b7c-ae75-83b125c20da7"
+   },
+   {
+    "name": "Hythonia the Cruel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "a9fbc814-4281-4ac6-a844-68bcd848f229"
+   },
+   {
+    "name": "Leyline Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "c5d9286d-449b-4959-98ae-bd6a35be221d"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nightshade Dryad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "71f9252d-241f-45ea-9d80-663150963b59"
+   },
+   {
+    "name": "Ochran Assassin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "541ef933-64f8-4075-9bd3-97149ac84b2b"
+   },
+   {
+    "name": "Pharika's Chosen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "e9d5e8ce-3699-4850-bdb6-4a98d92cc193"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Poison-Tip Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.42,
+    "id": "1677d49e-3d63-45bd-9849-01b1bdd95ad8"
+   },
+   {
+    "name": "Rattleback Apothecary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "9a88e233-f09c-49e7-b1e3-386fba851fdf"
+   },
+   {
+    "name": "Reaper of the Wilds",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "016d333a-6a04-42ff-ba65-b3a5d251893e"
+   },
+   {
+    "name": "Royal Assassin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "67ef9842-7142-4c63-8aea-fa73f02722a5"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Saryth, the Viper's Fang",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "efae1856-af9b-4cd8-ac8a-1f1eb469d5db"
+   },
+   {
+    "name": "The Serpent Society",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "209855ee-d531-4b58-926b-8da171d46619"
+   },
+   {
+    "name": "Vraska, the Cutting Glare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "5c28b012-5efb-488f-a1c1-09e2dddfd6ee"
+   },
+   {
+    "name": "Xathrid Gorgon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "e07524e0-303d-465d-b112-ca605b9b27fc"
+   },
+   {
+    "name": "Agent of the Iron Throne",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.53,
+    "id": "5a5984d3-1e76-4d97-9373-b59cfa9c38ae"
+   },
+   {
+    "name": "Binding the Old Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "41802f18-7d46-431a-acb3-dbcc82eb415a"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48"
+   },
+   {
+    "name": "Vraska Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.89,
+    "id": "06e546c2-737e-4b17-bf60-3069b1ccdf31"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Bite Down",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "f8d70b3b-f6f9-4b3c-ad70-0ce369e812b5"
+   },
+   {
+    "name": "Cosmic Hunger",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "b8eef541-6851-4312-ad2b-74f45c7ede6c"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Deathsprout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "26a0ae4f-a48c-4333-a53f-70702b5b4c9e"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Tragic Slip",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "132ccc20-cb42-4474-b747-7e41a661060e"
+   },
+   {
+    "name": "Vraska's Fall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0173b7b4-2832-4943-ba45-8ba498d7a056"
+   },
+   {
+    "name": "Witherbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "254437f7-7a8a-4b11-9cea-e8e7ea23c59e"
+   },
+   {
+    "name": "Vraska the Unseen",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.65,
+    "id": "a6ab9d2b-6cb3-4477-8d0e-712c530383bd"
+   },
+   {
+    "name": "Vraska, Swarm's Eminence",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "59ee2974-07e9-4506-903c-457cb7327dd8"
+   },
+   {
+    "name": "Culling Ritual",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "abaad8c5-763d-4276-9b19-623cd19f59b9"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Deadly Brew",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "3e5493c3-0be2-467c-82f0-3ee1ca909d0c"
+   },
+   {
+    "name": "Extract a Confession",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "b308fa07-346a-42ce-9cb1-227348eaca72"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Treasured Find",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9317b616-eabe-461a-bd60-6dd8620becb4"
+   }
+  ],
+  "curve": [
+   10,
+   4,
+   18,
+   19,
+   9,
+   1,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 35,
+   "Criaturas": 29,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 12,
+   "Planeswalkers": 2,
+   "Feitiços": 10
+  },
+  "usd": 32,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Sheoldred's Edict",
+   "id": "a9225cc3-90f0-448f-a8d9-7c6c2796d077",
+   "usd": 1.31,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.49,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Revel in Riches",
+   "id": "79b0e035-8716-469d-99ae-a530cd96ef09",
+   "usd": 20.17,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Soul Shatter",
+   "id": "2c2fb07b-0f70-403b-be8b-b5217f12e671",
+   "usd": 3.73,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.43,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Vraska, Golgari Queen",
+   "id": "a36d3ea7-0f18-4865-b47b-755673db065e",
+   "usd": 4.57,
+   "cmc": 4,
+   "type": "Legendary Planeswalker — Vraska",
+   "synergy": 0.37,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Assassin's Trophy",
+   "id": "aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03",
+   "usd": 1.25,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.16,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Braids, Arisen Nightmare",
+   "id": "f96223d0-04c4-40c2-87a9-0c6bc74adddb",
+   "usd": 4.22,
+   "cmc": 3,
+   "type": "Legendary Creature — Nightmare",
+   "synergy": 0.29,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Viridian Revel",
+   "id": "2d7f565e-0fb8-40c8-9540-213d35af846a",
+   "usd": 1.08,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.31,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ohran Frostfang",
+   "id": "55fb93e6-d057-4b70-ad12-e98291fd4a2c",
+   "usd": 6.93,
+   "cmc": 5,
+   "type": "Snow Creature — Snake",
+   "synergy": 0.28,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762",
+   "large": "https://cards.scryfall.io/large/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762",
+   "png": "https://cards.scryfall.io/png/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.png?1783911762",
+   "art": "https://cards.scryfall.io/art_crop/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762",
+   "border": "https://cards.scryfall.io/border_crop/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762"
+  },
+  "set": "Outlaws of Thunder Junction",
+  "artist": "Jarel Threat"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Jarel Threat",
+   "illustration": "bec06b7a-5cde-4618-81fb-f61148056e07",
+   "usd": 3.87,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/299/vraska-the-silencer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762",
+     "large": "https://cards.scryfall.io/large/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762",
+     "png": "https://cards.scryfall.io/png/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.png?1783911762",
+     "art": "https://cards.scryfall.io/art_crop/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762",
+     "border": "https://cards.scryfall.io/border_crop/front/2/a/2a6cc9ab-a1d8-47de-8ac5-112e5fee00f9.jpg?1783911762"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Kieran Yanner",
+   "illustration": "5617013c-921b-4f5a-a607-9d90ca8510cf",
+   "usd": 2.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/237/vraska-the-silencer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.jpg?1783911782",
+     "large": "https://cards.scryfall.io/large/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.jpg?1783911782",
+     "png": "https://cards.scryfall.io/png/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.png?1783911782",
+     "art": "https://cards.scryfall.io/art_crop/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.jpg?1783911782",
+     "border": "https://cards.scryfall.io/border_crop/front/b/0/b042abf2-c40b-4235-a4fa-2e4901c375c3.jpg?1783911782"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vraska lidera um deck preto e verde (Golgari) que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vraska custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Chevill, Bane of Monsters, Viridian Longbow, Glissa Sunslayer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Chevill, Bane of Monsters",
+   "Viridian Longbow",
+   "Glissa Sunslayer",
+   "Morbid Opportunist"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 16
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 10,
+   "removal": 10,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 16,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Tem toque mortífero. Quando uma criatura de oponente morre, pagando 1 ela volta para você como tesouro.",
+   "use": "Mate criaturas dos oponentes. Elas viram mana para você."
+  }
+ }
+}

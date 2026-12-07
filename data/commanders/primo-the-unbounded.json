@@ -1,0 +1,889 @@
+{
+ "name": "Primo, the Unbounded",
+ "slug": "primo-the-unbounded",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 4351,
+ "type": "Legendary Creature — Fractal Wolf",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+  "art": "https://cards.scryfall.io/art_crop/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+  "small": "https://cards.scryfall.io/small/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 30,
+ "strategies": {
+  "tokens": 0.55,
+  "stompy": 0.34,
+  "spells": 0.06
+ },
+ "motors": {
+  "counters": 1
+ },
+ "table": {
+  "aggro": 0.06,
+  "engine": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Tokens",
+  "X Spells",
+  "Ramp",
+  "Aggro",
+  "Slime Against Humanity"
+ ],
+ "oracle": "Trample\nPrimo enters with twice X +1/+1 counters on it.\nWhenever one or more creatures you control with base power 0 deal combat damage to a player, create a 0/0 green and blue Fractal creature token. Put a number of +1/+1 counters on it equal to the damage dealt.",
+ "manaCost": "{X}{G}{G}{U}",
+ "scryfall": "https://scryfall.com/card/soc/6/primo-the-unbounded?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/primo-the-unbounded",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Esix, Fractal Bloom",
+  "Zaxara, the Exemplary",
+  "Adrix and Nev, Twincasters",
+  "Tanazir Quandrix",
+  "Kianne, Dean of Substance",
+  "Vorel of the Hull Clade"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Brass Infiniscope",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "7dbab676-0bc4-47a8-9fd2-1f58c6bd71bd"
+   },
+   {
+    "name": "Fractal Harness",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "8d196dcf-80bc-4a0a-83c9-ae87da5e74bf"
+   },
+   {
+    "name": "Geometric Nexus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "3f200a52-ecf6-4890-9307-e9296080ff9a"
+   },
+   {
+    "name": "Sequence Engine",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "ae50172c-8896-4ad2-8c83-d349ccca2308"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dreamroot Cascade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.39,
+    "id": "ef662b92-5a7f-48c9-bcc1-14b55e091aef"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Oran-Rief, the Vastwood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "d46d3ef7-b81f-42f4-9c1b-fa53f11eae65"
+   },
+   {
+    "name": "Overflowing Basin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "6357d665-2b28-4747-ab43-b90176d78d42"
+   },
+   {
+    "name": "Paradox Gardens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.15,
+    "id": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f"
+   },
+   {
+    "name": "Rain-Slicked Copse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "dc2582b4-1ec8-4f4e-b091-90629c271361"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Sodden Verdure",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "0fc67df2-8bd9-427d-94c5-14c733d9dcd2"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Altered Ego",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "d51e076a-be33-4b2b-b52f-fe7b5bc56206"
+   },
+   {
+    "name": "Ambitious Augmenter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "85629088-2007-4db5-9397-bac12a3d7498"
+   },
+   {
+    "name": "Berta, Wise Extrapolator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "75f89c36-c81d-4580-9a5c-218fed0c5c9a"
+   },
+   {
+    "name": "Biomathematician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "b41a35ef-dae1-4534-a12a-d3951b285273"
+   },
+   {
+    "name": "Deekah, Fractal Theorist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "186e15a7-d97e-40df-adaa-96d9bd64f3ca"
+   },
+   {
+    "name": "Emil, Vastlands Roamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "3654416d-8558-4af2-9e10-18dbc8f2b376"
+   },
+   {
+    "name": "Forgotten Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479"
+   },
+   {
+    "name": "Fractal Tender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "ea7f5262-4ddb-410a-be72-4bac6af9b4ec"
+   },
+   {
+    "name": "Geometer's Arthropod",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "ec0f3613-1edc-40e8-8f26-2e5ef13be55e"
+   },
+   {
+    "name": "Hangarback Walker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "cc387ccf-f746-4855-81e5-64f5a5e0fdda"
+   },
+   {
+    "name": "Hydroid Krasis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "52e5d3fe-46bc-4014-9819-5aa7c7e64838"
+   },
+   {
+    "name": "Ingenious Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "8d242dc2-5117-4bd6-a0c9-813d36d01e11"
+   },
+   {
+    "name": "Jadzi, Steward of Fate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "a95b6baf-01e6-49c3-9a26-394b127d53c3"
+   },
+   {
+    "name": "Kinetic Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "f18ee3a2-997e-47e6-96b9-7438307f4bc5"
+   },
+   {
+    "name": "Lifeblood Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3431a77c-2027-406b-9230-5d0f8837af62"
+   },
+   {
+    "name": "Manifestation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "76fc5cd2-fbb0-4d13-9089-0292b356de48"
+   },
+   {
+    "name": "Nev, the Practical Dean",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c75a060a-c02b-459f-9912-245f8c163def"
+   },
+   {
+    "name": "Owlin Spiralmancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "8e6266b5-9a02-4b06-b80c-048926a4eda7"
+   },
+   {
+    "name": "Pensive Professor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "66d47940-84f9-4479-8562-45e5148435d4"
+   },
+   {
+    "name": "Primordial Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.28,
+    "id": "29515c55-3b48-4c1d-a10b-b27fd1eb7a93"
+   },
+   {
+    "name": "Pterafractyl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "ecd33152-e290-4505-addd-a8d08cefdddd"
+   },
+   {
+    "name": "Steelbane Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "c9889a59-519c-4adb-9002-dbed400a0d33"
+   },
+   {
+    "name": "Stonecoil Serpent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "4909ee20-f84e-480e-8215-78946cedf877"
+   },
+   {
+    "name": "Striding Shotcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "159c2891-c1e2-4ec3-8c20-d6b97315dd1c"
+   },
+   {
+    "name": "Tanazir Quandrix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5074d003-ea76-49a3-88e2-b19de15f3c09"
+   },
+   {
+    "name": "Zimone, All-Questioning",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "ca09bb5f-feab-4754-ac6b-3f06327d3fe9"
+   },
+   {
+    "name": "Zimone, Infinite Analyst",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "605afac4-d2e5-4e68-97d2-3ac2ead5f3a9"
+   },
+   {
+    "name": "Additive Evolution",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "b44ec684-d558-45eb-bcd6-8119428634c2"
+   },
+   {
+    "name": "Bred for the Hunt",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "d11dffef-98c8-400d-98a2-d4fa506f18c7"
+   },
+   {
+    "name": "Hardened Scales",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.61,
+    "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55"
+   },
+   {
+    "name": "Lattice Library",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d09d9228-fb12-45f5-ae43-cb5f4aedc1ce"
+   },
+   {
+    "name": "Paradox Zone",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.75,
+    "id": "b1116eb3-4d16-4404-b29d-7d96d7eaa703"
+   },
+   {
+    "name": "Unbound Flourishing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "aa5931c8-e453-4bfd-98b2-0baf5c55f1cb"
+   },
+   {
+    "name": "Decisive Denial",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f370b0b1-0b3b-4405-9a2b-5a4fee2b757a"
+   },
+   {
+    "name": "Embrace the Paradox",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "c0cf5e0f-3668-46f2-850d-d91a538e8ead"
+   },
+   {
+    "name": "Eureka Moment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2e3c4532-62e9-4029-b0a5-1bf1a3424654"
+   },
+   {
+    "name": "Fractal Anomaly",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "e1975a61-aef0-49a6-a6d6-c3a37e2e2b22"
+   },
+   {
+    "name": "Fractalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "e3c3b19b-01b6-4f5a-b428-513b778c5d89"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Nexus Mentality",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "d9ed2ef7-9433-4f2f-957b-b58d2ec391fe"
+   },
+   {
+    "name": "Perplexing Test",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "cf5fe687-91e0-4a2b-b973-3190c268a8e2"
+   },
+   {
+    "name": "Quandrix Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "318486e0-f255-40f5-8150-dc272eec9d7d"
+   },
+   {
+    "name": "Quandrix Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "b673dfb7-e384-4586-8326-ae6f23edfe78"
+   },
+   {
+    "name": "Silkguard",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "2b5fbcb8-9023-4a1c-b082-db44be8d8325"
+   },
+   {
+    "name": "Applied Geometry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "f109f2eb-895b-44a6-b6b5-81bf3831ccd5"
+   },
+   {
+    "name": "Body of Research",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.31,
+    "id": "98b56823-0076-49cc-b5aa-4accb8e2782e"
+   },
+   {
+    "name": "Emergent Sequence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "04a81975-5f0e-4593-a2da-b9689f9a985f"
+   },
+   {
+    "name": "Expansion Algorithm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.83,
+    "id": "ef261999-1c18-46f3-bbd6-72911e14328f"
+   },
+   {
+    "name": "Fractal Summoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "cc3f1f7e-eb19-49c1-a1ee-93b85ac8815c"
+   },
+   {
+    "name": "Growth Curve",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "1675a445-86ae-413b-b95a-a1c254a7f252"
+   },
+   {
+    "name": "Leyline Invocation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "4edfbed0-0c0d-4aa5-bfe0-5268aff0f958"
+   },
+   {
+    "name": "Mind into Matter",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "0a7f0fdf-1d4b-4458-a19c-274611e8a59a"
+   },
+   {
+    "name": "Oversimplify",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "4bfc75ff-3213-495d-9e46-3ba5e8b7b5d3"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Serpentine Curve",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "d651b9e9-d723-4340-a010-d71b2a697e73"
+   },
+   {
+    "name": "Wild Hypothesis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "04fdfabc-c247-4384-a5bb-f49035f8aae0"
+   }
+  ],
+  "curve": [
+   9,
+   8,
+   15,
+   12,
+   9,
+   7,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 27,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 12
+  },
+  "usd": 30,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Goldvein Hydra",
+   "id": "3baebc29-bc89-4b56-a821-b5d3ca0cd3b4",
+   "usd": 3.64,
+   "cmc": 1,
+   "type": "Creature — Hydra",
+   "synergy": 0.57,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Terrasymbiosis",
+   "id": "f0b29f17-5ee1-4f55-8b12-31a12774101f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.5,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Branching Evolution",
+   "id": "c0f1a736-8b12-4f58-a031-bf1733f65c51",
+   "usd": 6.42,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kami of Whispered Hopes",
+   "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+   "usd": 4.82,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.47,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ozolith, the Shattered Spire",
+   "id": "1d5bab94-362e-45e6-8988-69e2b2c681b1",
+   "usd": 6.48,
+   "cmc": 2,
+   "type": "Legendary Artifact",
+   "synergy": 0.46,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Doubling Season",
+   "id": "05e65c68-68ad-4369-b4dd-7f1a26ac89ce",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "The Earth Crystal",
+   "id": "d585e218-3dc8-4fbd-8ad2-795fbc9b2155",
+   "usd": 13.61,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.44,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Inspiring Call",
+   "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9",
+   "usd": 0.45,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.4,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+   "large": "https://cards.scryfall.io/large/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+   "png": "https://cards.scryfall.io/png/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.png?1783903867",
+   "art": "https://cards.scryfall.io/art_crop/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+   "border": "https://cards.scryfall.io/border_crop/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867"
+  },
+  "set": "Secrets of Strixhaven Commander",
+  "artist": "Aldo Domínguez"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secrets of Strixhaven Commander",
+   "setCode": "soc",
+   "released": "2026-04-24",
+   "artist": "Aldo Domínguez",
+   "illustration": "f0fc1061-4e3b-4522-8800-f86aa6b56a9b",
+   "usd": 1.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/soc/6/primo-the-unbounded?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+     "large": "https://cards.scryfall.io/large/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+     "png": "https://cards.scryfall.io/png/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.png?1783903867",
+     "art": "https://cards.scryfall.io/art_crop/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867",
+     "border": "https://cards.scryfall.io/border_crop/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg?1783903867"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Primo lidera um deck azul e verde (Simic) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Primo custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Fractal Harness, Hydroid Krasis, Unbound Flourishing."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Fractal Harness",
+   "Hydroid Krasis",
+   "Unbound Flourishing",
+   "Kinetic Ooze"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 21 cartas da lista também. O campo enche rápido.",
+    "n": 25
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 25,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Entra com o dobro de X marcadores. Quando criaturas suas com poder original 0 causam dano a um jogador, cria um fractal com marcadores iguais ao dano.",
+   "use": "Use criaturas que começam 0/0 e crescem com marcadores. Cada golpe gera uma criatura nova do mesmo tamanho."
+  }
+ }
+}

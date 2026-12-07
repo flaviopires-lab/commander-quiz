@@ -1,0 +1,939 @@
+{
+ "name": "Matoya, Archon Elder",
+ "slug": "matoya-archon-elder",
+ "colors": [
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1424,
+ "type": "Legendary Creature — Human Warlock",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.jpg?1783906634",
+  "art": "https://cards.scryfall.io/art_crop/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.jpg?1783906634",
+  "small": "https://cards.scryfall.io/small/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.jpg?1783906634"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.23,
+  "mill": 0.23,
+  "control": 0.37,
+  "theft": 0.06,
+  "combo": 0.45,
+  "spells": 0.55,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "draw": 0.76,
+  "counters": 0.1
+ },
+ "table": {
+  "aggro": 0.06,
+  "engine": 0.08,
+  "reactive": 0.37
+ },
+ "tribes": {},
+ "topTags": [
+  "Scry",
+  "Surveil",
+  "Card Draw",
+  "Spellslinger",
+  "Combo",
+  "Control"
+ ],
+ "oracle": "Whenever you scry or surveil, draw a card. (Draw after you scry or surveil.)",
+ "manaCost": "{2}{U}",
+ "scryfall": "https://scryfall.com/card/fin/62/matoya-archon-elder?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/matoya-archon-elder",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Eligeth, Crossroads Augur",
+  "Thassa, God of the Sea",
+  "Elrond, Lord of Rivendell",
+  "Elrond, Master of Healing",
+  "Galadriel of Lothlórien",
+  "Mirko, Obsessive Theorist"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Candlestick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "5aeae6fb-3834-4891-924e-3d1fb3e19e09"
+   },
+   {
+    "name": "Eye of Jace",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "0edba64a-39cf-4a8d-ba20-4f7da10b6c3d"
+   },
+   {
+    "name": "Seer's Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "09bcfd12-6b50-4fdf-9bda-6d52bba2f897"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "The Temporal Anchor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "1a212d59-b72e-4939-a757-c131ca4323ce"
+   },
+   {
+    "name": "Treasure Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "a924fe1e-a85e-4e14-88d2-ac55130638ab"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Conduit Pylons",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "5ffa48cc-b991-4d47-b7ec-cf678915c758"
+   },
+   {
+    "name": "Crystal Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "6f6f9d3d-600d-43f3-a915-612e5d53aaa1"
+   },
+   {
+    "name": "Hidden Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "4ba8f2e7-8357-4862-97dc-1942d066023a"
+   },
+   {
+    "name": "Island",
+    "qty": 27,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Rumble Arena",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "3f5d2c38-663c-4f64-8cfc-c102462e82ef"
+   },
+   {
+    "name": "Surveillance Room",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "8fb51fbb-ab7f-4484-a3c9-dc50cb6f2756"
+   },
+   {
+    "name": "The Grey Havens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "dd698f10-b0fc-42fc-84ec-f5a0d96bfa1d"
+   },
+   {
+    "name": "Tocasia's Dig Site",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "bbb5d40b-f0e1-4e98-b4d3-1ee2cfa5b579"
+   },
+   {
+    "name": "Zhalfirin Void",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.13,
+    "id": "d481d871-d1e3-439b-bfd5-5b2212f9b0c8"
+   },
+   {
+    "name": "Chasm Skulker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "794e01e7-430c-43cf-ba2b-1028cd088148"
+   },
+   {
+    "name": "Clinquant Skymage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "36012810-0e83-4640-8ba7-7262229f1b84"
+   },
+   {
+    "name": "Cruel Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "d9e31a88-c175-4d83-aacd-979dcb09f3f5"
+   },
+   {
+    "name": "Data, New Life",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "96b7e757-c64d-48c8-bd9c-caad5f3c78fb"
+   },
+   {
+    "name": "Elrond, Lord of Rivendell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "aa9fa919-7f49-41be-9993-426bc314f7df"
+   },
+   {
+    "name": "Elvish Mariner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.76,
+    "id": "7604d357-4196-421f-a5c3-c7cbe79f35cb"
+   },
+   {
+    "name": "Geist of Saint Thalia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.07,
+    "id": "9c334530-0880-46b5-a358-9603eee3cecf"
+   },
+   {
+    "name": "Homunculus Horde",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.54,
+    "id": "470c4d03-340a-4e0e-a59f-f19d05497785"
+   },
+   {
+    "name": "Il Mheg Pixie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "ae612312-3a8e-495f-8730-deaaf7505ca1"
+   },
+   {
+    "name": "Laboratory Maniac",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.27,
+    "id": "7a5be94c-08b8-4964-a79d-e22ea6e94be8"
+   },
+   {
+    "name": "Lyra, Tolarian Archangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "a5183681-447b-4023-91f7-00e9338f4417"
+   },
+   {
+    "name": "Mindwhisker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "aaa10f34-5bfd-4d87-8f07-58de3b0f5663"
+   },
+   {
+    "name": "Mischievous Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "20d89cec-528b-4b2a-87db-e11ce0000622"
+   },
+   {
+    "name": "Nightveil Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b5c266ca-f2fc-4815-be7e-ee59894e4cc4"
+   },
+   {
+    "name": "Oneirophage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "a378ac58-1751-40cd-8efd-188b0e05a054"
+   },
+   {
+    "name": "Prescient Chimera",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "f4bb655d-8d62-4a79-9a9d-7384d1cb2cc0"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "PuPu UFO",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "989b52f7-d8a5-4488-9a5d-f14a1d48686d"
+   },
+   {
+    "name": "Rune-Sealed Wall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.96,
+    "id": "46674bd4-5160-44b2-bd2a-2da85c1e2697"
+   },
+   {
+    "name": "Sigiled Starfish",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "97de7445-1790-4a6c-95ec-889c80e92701"
+   },
+   {
+    "name": "Unwelcome Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "902f8d86-fde2-4cdf-88f0-bf63d616f3af"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Enhanced Surveillance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "42e6f705-2af7-47c2-961a-cf4c02b29f21"
+   },
+   {
+    "name": "Eyes Everywhere",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "cf5aa4a2-f5fb-4771-9dd8-f41d8c65e687"
+   },
+   {
+    "name": "Jace's Sanctum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.62,
+    "id": "8148adc6-7946-4abd-8601-b1f4cd6916c2"
+   },
+   {
+    "name": "Lost Isle Calling",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "7b744230-8127-4d4f-9d40-75e7c2aab77c"
+   },
+   {
+    "name": "Oracle's Insight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "533d455a-88c9-4e41-b31e-5dcf821c6f6f"
+   },
+   {
+    "name": "Psychic Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "ef419666-2bb5-40bc-90bf-c1c4d7793141"
+   },
+   {
+    "name": "Consider",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "4f28e706-c488-4525-ad8a-977a5fa77f80"
+   },
+   {
+    "name": "Curate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "78cd258b-431e-42f7-a938-76ebc80d528d"
+   },
+   {
+    "name": "Deliberate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "c41c0dd0-fef2-4f3c-8f3c-9c9c521b5442"
+   },
+   {
+    "name": "Dissolve",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "b4fb87ab-8595-459a-a5f2-087296d9b120"
+   },
+   {
+    "name": "Don't Make a Sound",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b5f42e59-7315-41cb-9c41-346e44f0c5fb"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Ephara's Dispersal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "b622aad1-4f57-472e-9bd8-9404da88d6be"
+   },
+   {
+    "name": "Fading Hope",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7e405fee-eeba-40fb-a2fe-1b37ffb95c4d"
+   },
+   {
+    "name": "Hithlain Knots",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 4.13,
+    "id": "74868f21-b8a2-4aa0-9431-3f2171bde9c3"
+   },
+   {
+    "name": "Mission Briefing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5ed398e7-9d2b-4bd2-9a4b-2885e4749003"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Otherworldly Gaze",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "40bafd2b-acd4-46f0-abb2-139e2918ae99"
+   },
+   {
+    "name": "Select for Inspection",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "120f0fb0-4831-4759-b58c-05c4be90a4af"
+   },
+   {
+    "name": "Sinister Sabotage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "c3471c9c-6354-483f-960d-494f0e0a424f"
+   },
+   {
+    "name": "Spellgyre",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "f6f6620a-1d40-429d-9a0c-aaeb62adaa71"
+   },
+   {
+    "name": "Swallowed by Leviathan",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "2270642d-fe2a-4265-aff0-a24a43ebe0a1"
+   },
+   {
+    "name": "Unauthorized Exit",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c1a92400-f56d-4280-b533-425905fbdb2b"
+   },
+   {
+    "name": "Unexplained Disappearance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "9c99b239-50d2-4393-80ec-94dbfaa6ae70"
+   },
+   {
+    "name": "Voyage's End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "c55c60dc-40ed-4a36-9daa-702f79ffe818"
+   },
+   {
+    "name": "Aether Gale",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "4e336e87-e5af-46a0-8caf-5d9ad8d671fd"
+   },
+   {
+    "name": "Freeze in Place",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "1a8bb9c7-2c4b-48a1-806e-742addb72b4b"
+   },
+   {
+    "name": "Inscription of Insight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "281cdb1c-21ae-4430-8e0f-c993f52ba891"
+   },
+   {
+    "name": "Preordain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.88,
+    "id": "dd29a0e5-c1de-4e8a-8866-715e9f9cde1f"
+   },
+   {
+    "name": "Scour All Possibilities",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "a1344cfe-6ee6-44fc-b5fe-e7980a5143c6"
+   },
+   {
+    "name": "Serum Visions",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 1.86,
+    "id": "5b75eb6b-d76c-4b92-b042-13493f9ef164"
+   }
+  ],
+  "curve": [
+   7,
+   10,
+   22,
+   13,
+   8,
+   2,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 21,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 20,
+   "Feitiços": 6
+  },
+  "usd": 34,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Rivendell",
+   "id": "3f2ebaea-48af-41d9-b6e6-ceca7a6651fd",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.57,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Thassa, God of the Sea",
+   "id": "9f9db424-e668-48b4-b275-7b35be4e1bf8",
+   "usd": 7.77,
+   "cmc": 3,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.52,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Hermes, Overseer of Elpis",
+   "id": "e04a05e5-7bff-46a4-aae1-6713977e6e30",
+   "usd": 0.33,
+   "cmc": 4,
+   "type": "Legendary Creature — Elder Wizard",
+   "synergy": 0.51,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Planetarium of Wan Shi Tong",
+   "id": "0ebaf0bf-7aa2-469d-bdbb-0fbf6741eede",
+   "usd": 8.53,
+   "cmc": 6,
+   "type": "Legendary Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Cryptic Annelid",
+   "id": "5377e2d9-a846-4533-aeaf-9144ca8765da",
+   "usd": 0.35,
+   "cmc": 4,
+   "type": "Creature — Worm Beast",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Castle Vantress",
+   "id": "dead85f7-865c-4f7d-ad6c-014d4e90f8be",
+   "usd": 0.65,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.37,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Mystic Speculation",
+   "id": "92adfcb4-6a0a-46f9-a171-bfa9fade2156",
+   "usd": 3.36,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Thought Vessel",
+   "id": "df44b703-e025-480d-9c7b-55873407bdf4",
+   "usd": 1.95,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.2,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Matoya, Archon Elder",
+    "Curator of Mysteries",
+    "Prognostic Sphinx"
+   ],
+   "results": [
+    "Infinite self-discard triggers",
+    "Infinite draw triggers",
+    "Infinite rummaging"
+   ],
+   "id": "191-5437-6625"
+  },
+  {
+   "cards": [
+    "Matoya, Archon Elder",
+    "Mind Over Matter",
+    "Sigiled Starfish"
+   ],
+   "results": [
+    "Infinite self-discard triggers",
+    "Infinite draw triggers",
+    "Infinite looting"
+   ],
+   "id": "2708-4067-6625"
+  },
+  {
+   "cards": [
+    "Matoya, Archon Elder",
+    "Mind Over Matter",
+    "Rune-Sealed Wall"
+   ],
+   "results": [
+    "Infinite self-discard triggers",
+    "Infinite draw triggers",
+    "Infinite looting"
+   ],
+   "id": "4067-6625-6629"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487",
+   "large": "https://cards.scryfall.io/large/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487",
+   "png": "https://cards.scryfall.io/png/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.png?1783906487",
+   "art": "https://cards.scryfall.io/art_crop/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487",
+   "border": "https://cards.scryfall.io/border_crop/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487"
+  },
+  "set": "Final Fantasy",
+  "artist": "Luisa J. Preissler"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Luisa J. Preissler",
+   "illustration": "608f7d45-6d58-46d6-95a6-8d4463efa4ed",
+   "usd": 4.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/439/matoya-archon-elder?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487",
+     "large": "https://cards.scryfall.io/large/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487",
+     "png": "https://cards.scryfall.io/png/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.png?1783906487",
+     "art": "https://cards.scryfall.io/art_crop/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487",
+     "border": "https://cards.scryfall.io/border_crop/front/0/4/0429bba6-d496-49ac-b849-fb8274f86880.jpg?1783906487"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Luisa J. Preissler",
+   "illustration": "608f7d45-6d58-46d6-95a6-8d4463efa4ed",
+   "usd": 0.91,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/62/matoya-archon-elder?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.jpg?1783906634",
+     "large": "https://cards.scryfall.io/large/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.jpg?1783906634",
+     "png": "https://cards.scryfall.io/png/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.png?1783906634",
+     "art": "https://cards.scryfall.io/art_crop/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.jpg?1783906634",
+     "border": "https://cards.scryfall.io/border_crop/front/1/d/1dd61cf6-2fb5-4cff-ab00-7677ac85774c.jpg?1783906634"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Matoya lidera um deck mono-azul que conjura uma tempestade de mágicas, comprando muitas cartas. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Matoya custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Consider, Serum Visions, Opt."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Consider",
+   "Serum Visions",
+   "Opt",
+   "Deliberate"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "5 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 5
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 20 cartas da lista também. A mão raramente fica vazia.",
+    "n": 24
+   },
+   {
+    "id": "extraTurn",
+    "title": "Turnos extras",
+    "text": "Uma carta dá turnos a mais pra você.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 24,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 5,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 24,
+   "extraTurn": 1,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Toda vez que você prevê ou vigia, compra uma carta.",
+   "use": "Use cartas que preveem e vigiam. Cada uma compra carta."
+  }
+ }
+}

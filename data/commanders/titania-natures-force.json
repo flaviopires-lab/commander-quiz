@@ -1,0 +1,859 @@
+{
+ "name": "Titania, Nature's Force",
+ "slug": "titania-natures-force",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 2210,
+ "type": "Legendary Creature — Elemental",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1783909598",
+  "art": "https://cards.scryfall.io/art_crop/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1783909598",
+  "small": "https://cards.scryfall.io/small/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1783909598"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 27,
+ "strategies": {
+  "tokens": 0.45,
+  "stompy": 0.57,
+  "mill": 0.08,
+  "combo": 0.05,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "landfall": 1
+ },
+ "table": {
+  "aggro": 0.06,
+  "engine": 0.57
+ },
+ "tribes": {
+  "elementals": 0.6
+ },
+ "topTags": [
+  "Lands Matter",
+  "Ramp",
+  "Tokens",
+  "Landfall",
+  "Elementals",
+  "Mill"
+ ],
+ "oracle": "You may play Forests from your graveyard.\nWhenever a Forest you control enters, create a 5/3 green Elemental creature token.\nWhenever an Elemental you control dies, you may mill three cards.",
+ "manaCost": "{4}{G}{G}",
+ "scryfall": "https://scryfall.com/card/dsc/202/titania-natures-force?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/titania-natures-force",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Titania, Protector of Argoth",
+  "Omnath, Locus of Rage",
+  "Ashaya, Soul of the Wild",
+  "Greensleeves, Maro-Sorcerer",
+  "Multani, Yavimaya's Avatar",
+  "Azusa, Lost but Seeking"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Seer's Sundial",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "491b8613-d5cd-4749-9c1b-d27a388c616a"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Zuran Orb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 1.76,
+    "id": "618c8ecc-686d-41de-b9b1-1a7ee9cc7c14"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 35,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Augur of Autumn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "f3016946-2641-48fb-a77b-9c028592e8f2"
+   },
+   {
+    "name": "Avenger of Zendikar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.59,
+    "id": "c6f1e60f-a195-4590-80b0-86767de6c423"
+   },
+   {
+    "name": "Bane of Progress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.39,
+    "id": "54c98a43-d358-4bb5-ba65-dff25c2f12ea"
+   },
+   {
+    "name": "Beanstalk Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "71096773-69dd-4fb7-a088-e0fe096eaf6b"
+   },
+   {
+    "name": "Brawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.7,
+    "id": "8c05568e-fa50-46e9-aec4-1ba5e814029e"
+   },
+   {
+    "name": "Elfsworn Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "5128a5be-ffa6-4998-8488-872d80b24cb2"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Garruk's Packleader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "8054d748-c0e0-4715-9d1e-2cdfd4cf56e5"
+   },
+   {
+    "name": "Glacier Godmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "d3291c51-e963-4970-813d-9a06a47aa71e"
+   },
+   {
+    "name": "Insidious Fungus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.5,
+    "id": "d60d2e62-06da-410a-81ed-6cebb2632fb6"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Llanowar Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "c8026d80-2e91-46f9-ae97-1f137848236c"
+   },
+   {
+    "name": "Multani, Yavimaya's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "c37a0136-1c40-4cd1-8787-a25c377c1741"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Scaled Herbalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "6cb05274-5a94-44e3-889a-667cba1da033"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Thunderfoot Baloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.64,
+    "id": "80c1b1ea-2459-4986-8846-4db916d6b771"
+   },
+   {
+    "name": "Tireless Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "b0da1ea2-6a42-4551-a6ae-5a7ddb70b56b"
+   },
+   {
+    "name": "Titania, Protector of Argoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "732c208b-cd9e-48a9-9b9d-aba63066ba53"
+   },
+   {
+    "name": "Topiary Stomper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.92,
+    "id": "420a077c-1660-4921-9c0c-724ca8e33916"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Yedora, Grave Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "7b852b55-bee1-46fc-87e4-5c01b90bbd43"
+   },
+   {
+    "name": "Eusocial Engineering",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "011bd7d8-6d60-482a-91b7-d3f0aad13b71"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Khalni Heart Expedition",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "159c309c-568d-4780-9db5-b50a997e7bb2"
+   },
+   {
+    "name": "Sapling Nursery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 2.21,
+    "id": "3199bea9-fef7-45fe-8777-2103d84a9347"
+   },
+   {
+    "name": "Season of Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "65b9a718-01b9-46b2-85eb-55f6206ee5e4"
+   },
+   {
+    "name": "Sustenance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "5a61db44-80dc-4058-9c9d-65cd18e63fd4"
+   },
+   {
+    "name": "Zendikar's Roil",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.91,
+    "id": "60297593-2438-48d7-9414-48af114a93d2"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Cycle of Renewal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "233f4a05-057b-48f4-8f56-8d4a060a40e4"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Heritage Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4f8fee37-a050-4329-8b10-46d150e7a95e"
+   },
+   {
+    "name": "Lifestream's Blessing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "48b4101b-3428-4b6b-818a-6097a093e9b5"
+   },
+   {
+    "name": "Nature's Claim",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.84,
+    "id": "d24b6640-ef2f-4c92-beb3-afdf78f9c2d5"
+   },
+   {
+    "name": "Roiling Regrowth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "2c446dbb-b883-47e9-aab3-ac921ff218f8"
+   },
+   {
+    "name": "Wrenn and Seven",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 2.31,
+    "id": "302f0dc1-88ab-4961-b78c-fbe7980dca18"
+   },
+   {
+    "name": "Broken Bond",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b4dcb59f-2a47-4461-9831-204ad15696b5"
+   },
+   {
+    "name": "Circuitous Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "a806dec2-d4f9-4f8d-a1dd-170777941131"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Edge of Autumn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1c72229c-f3da-4e35-af79-14452efe581b"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Explosive Vegetation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "8de3fdf8-d55e-4ffc-8f8b-6314d4d467ce"
+   },
+   {
+    "name": "Far Wanderings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "db67c59e-a9fb-4580-a8cc-ac5ef6c07440"
+   },
+   {
+    "name": "Glimpse the Core",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "de7d6aed-3dc8-417d-a190-1660cfc8ee4a"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Migration Path",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "21e3dfad-69b6-416c-966b-0d9c876d22fe"
+   },
+   {
+    "name": "Nissa's Pilgrimage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ccf744d0-4349-4338-99aa-db0780c7296f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Search for Tomorrow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a0c73a9-38a2-4a3d-938e-b81ba166f0ff"
+   },
+   {
+    "name": "Vastwood Surge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "1dcd904c-fac6-490d-a9dd-ccdf39cbe597"
+   }
+  ],
+  "curve": [
+   5,
+   3,
+   13,
+   14,
+   7,
+   7,
+   5,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 40,
+   "Criaturas": 25,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 14
+  },
+  "usd": 27,
+  "priced": 59
+ },
+ "upgrades": [
+  {
+   "name": "Azusa, Lost but Seeking",
+   "id": "3ab9ec17-efcf-489d-a2db-52ada3145d61",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ancient Greenwarden",
+   "id": "89c97b40-ce0b-4b1d-87d2-2619e8950685",
+   "usd": 4.44,
+   "cmc": 6,
+   "type": "Creature — Elemental",
+   "synergy": 0.48,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Entish Restoration",
+   "id": "cd4dbf80-187b-40e3-9e0b-526f78d9a34e",
+   "usd": 1.63,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.45,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Splendid Reclamation",
+   "id": "bc1de106-0ebf-4ce9-8ce7-cd9db3391ff0",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Scute Swarm",
+   "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277",
+   "usd": 3.51,
+   "cmc": 3,
+   "type": "Creature — Insect",
+   "synergy": 0.38,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sylvan Safekeeper",
+   "id": "83036e21-21ea-4324-aa07-11757f80c417",
+   "usd": 5.45,
+   "cmc": 1,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.39,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Elemental Bond",
+   "id": "8efbc925-54ac-4dda-82af-9091b1cf2fda",
+   "usd": 3.47,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.38,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Oracle of Mul Daya",
+   "id": "ab19808f-a5b8-4dfd-800e-2064cd6538c8",
+   "usd": 3.53,
+   "cmc": 4,
+   "type": "Creature — Elf Shaman",
+   "synergy": 0.37,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Kodama of the East Tree",
+    "Ghost Town",
+    "Titania, Nature's Force",
+    "Evolving Wilds"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite creature ETB",
+    "Infinite creature tokens"
+   ],
+   "id": "1103-1479-2443-2841"
+  },
+  {
+   "cards": [
+    "Kodama of the East Tree",
+    "Ghost Town",
+    "Titania, Nature's Force",
+    "Fabled Passage"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite creature ETB",
+    "Infinite creature tokens"
+   ],
+   "id": "1103-1479-2841-3318"
+  },
+  {
+   "cards": [
+    "Kodama of the East Tree",
+    "Ghost Town",
+    "Titania, Nature's Force",
+    "Terramorphic Expanse"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite creature ETB",
+    "Infinite creature tokens"
+   ],
+   "id": "1103-1479-2841-3897"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706",
+   "large": "https://cards.scryfall.io/large/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706",
+   "png": "https://cards.scryfall.io/png/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.png?1783919706",
+   "art": "https://cards.scryfall.io/art_crop/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706",
+   "border": "https://cards.scryfall.io/border_crop/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706"
+  },
+  "set": "The Brothers' War Commander",
+  "artist": "Heonhwa"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "The Brothers' War Commander",
+   "setCode": "brc",
+   "released": "2022-11-18",
+   "artist": "Heonhwa",
+   "illustration": "b9f13a6d-1d3f-412c-891e-91bb4428b9a3",
+   "usd": 2.57,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/brc/45/titania-natures-force?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706",
+     "large": "https://cards.scryfall.io/large/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706",
+     "png": "https://cards.scryfall.io/png/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.png?1783919706",
+     "art": "https://cards.scryfall.io/art_crop/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706",
+     "border": "https://cards.scryfall.io/border_crop/front/4/c/4c376103-a651-4c91-ab3b-0da7bb84485c.jpg?1783919706"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Duskmourn: House of Horror Commander",
+   "setCode": "dsc",
+   "released": "2024-09-27",
+   "artist": "Heonhwa",
+   "illustration": "b9f13a6d-1d3f-412c-891e-91bb4428b9a3",
+   "usd": 1.03,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsc/202/titania-natures-force?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1783909598",
+     "large": "https://cards.scryfall.io/large/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1783909598",
+     "png": "https://cards.scryfall.io/png/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.png?1783909598",
+     "art": "https://cards.scryfall.io/art_crop/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1783909598",
+     "border": "https://cards.scryfall.io/border_crop/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1783909598"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Titania lidera um deck mono-verde de Elementais que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Titania custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Harrow, Titania, Protector of Argoth, Roiling Regrowth."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Harrow",
+   "Titania, Protector of Argoth",
+   "Roiling Regrowth",
+   "Zuran Orb"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "27 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 27
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. O campo enche rápido.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 27,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 5,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 13,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Você pode jogar florestas do cemitério. Cada floresta que entra cria um elemental 5/3. Elementais que morrem deixam você moer três cartas.",
+   "use": "Use florestas e efeitos que as mandam ao cemitério. Cada uma volta e cria criaturas."
+  }
+ }
+}

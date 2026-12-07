@@ -1,0 +1,910 @@
+{
+ "name": "Ertha Jo, Frontier Mentor",
+ "slug": "ertha-jo-frontier-mentor",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 834,
+ "type": "Legendary Creature — Kor Advisor",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/4/a4e81be6-6447-4f1e-be00-6fcdb2ab35af.jpg?1783911794",
+  "art": "https://cards.scryfall.io/art_crop/front/a/4/a4e81be6-6447-4f1e-be00-6fcdb2ab35af.jpg?1783911794",
+  "small": "https://cards.scryfall.io/small/front/a/4/a4e81be6-6447-4f1e-be00-6fcdb2ab35af.jpg?1783911794"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 16,
+ "strategies": {
+  "tokens": 0.33,
+  "voltron": 0.2,
+  "burn": 0.5,
+  "mill": 0.05,
+  "control": 0.2,
+  "theft": 0.05,
+  "combo": 0.2,
+  "spells": 0.08
+ },
+ "motors": {
+  "blink": 0.1,
+  "counters": 0.13,
+  "permanents": 0.13,
+  "lifegain": 0.05
+ },
+ "table": {
+  "aggro": 0.18,
+  "engine": 1,
+  "reactive": 0.2
+ },
+ "tribes": {},
+ "topTags": [
+  "Activated Abilities",
+  "Planeswalkers",
+  "Burn",
+  "Tokens",
+  "Combo",
+  "Control"
+ ],
+ "oracle": "When Ertha Jo enters, create a 1/1 red Mercenary creature token with \"{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.\"\nWhenever you activate an ability that targets a creature or player, copy that ability. You may choose new targets for the copy.",
+ "manaCost": "{2}{R}{W}",
+ "scryfall": "https://scryfall.com/card/otj/203/ertha-jo-frontier-mentor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/ertha-jo-frontier-mentor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Agrus Kos, Eternal Soldier",
+  "Zirda, the Dawnwaker",
+  "Dynaheir, Invoker Adept",
+  "Feather, the Redeemed",
+  "Brion Stoutarm",
+  "Zada, Hedron Grinder"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Basilica Skullbomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "8e2f0ae2-db68-4338-93f9-9d9268cec41e"
+   },
+   {
+    "name": "Boros Locket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "c61204b7-02c2-41be-8841-0b261798de7a"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Giant's Boulder",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "ce254758-c928-4b43-a952-13fac1845668"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Stone of Erech",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "bc02e193-df33-4eb1-adc1-b51ee931218a"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Lorehold Campus",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "b6ad08da-c9e8-4061-a4a6-032d6957a403"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Sunhome, Fortress of the Legion",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "4ebb97da-e4d5-41ba-9a70-2a1de91f513c"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Auriok Bladewarden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "51605471-1198-4296-a9b5-3bee14ac2091"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Chandra's Magmutt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "91d3e366-4da5-42c8-bbd5-a0c178c0da28"
+   },
+   {
+    "name": "Colossus of the Blood Age",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "bfa7f0a4-6b65-4e53-ba00-848df260d8e3"
+   },
+   {
+    "name": "Deadeye Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "e9a50b7a-8741-4520-8d45-8e6b128c2628"
+   },
+   {
+    "name": "Dori, Bearer of Friends",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d2f60ad0-c887-4585-85f8-afcf72fb80d0"
+   },
+   {
+    "name": "Eager Glyphmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "87eb45f0-3fbf-460d-8d6d-1e4af3ab15f1"
+   },
+   {
+    "name": "Esgaroth Garrison",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "573f67b0-6ce8-4857-a703-4a5728640736"
+   },
+   {
+    "name": "Fanatical Firebrand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "d1296316-7781-4e98-95e6-7020648be6a5"
+   },
+   {
+    "name": "Gallia, the Merrymaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "f27d50f0-d76e-4ce1-a8d9-d997af6a5b41"
+   },
+   {
+    "name": "Goblin Cratermaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.16,
+    "id": "e37ae38f-ef93-4861-9a3a-49378a4d50b4"
+   },
+   {
+    "name": "Hellspur Posse Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412"
+   },
+   {
+    "name": "Humble Defector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d17c10a1-12fe-4a58-81ed-03a8bdd06686"
+   },
+   {
+    "name": "Kabuto Moth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "cf3ccd16-bb1b-40d5-87a6-47a6132e0143"
+   },
+   {
+    "name": "Lake-town Toymaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.06,
+    "id": "67304269-c595-4cf0-8dbf-fcb2e9e01fe2"
+   },
+   {
+    "name": "Leonin Battlemage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "02c14e05-8c50-44de-8cd4-5b3a11ecdb30"
+   },
+   {
+    "name": "Owlin Historian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "5fe99be0-e1ec-485e-82f8-02eba7b82441"
+   },
+   {
+    "name": "Picard, Leading by Example",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "f9fa20c5-f241-4da2-9c99-c9b650095d74"
+   },
+   {
+    "name": "Prickly Pair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "e70f2278-8857-46e4-aa2b-fff5589b750f"
+   },
+   {
+    "name": "Prodigal Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "cf16600a-c2a5-49e4-89e2-260cfaf58b52"
+   },
+   {
+    "name": "Rubble Rouser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "afe61957-a9bb-42b0-98e8-b5fa418cbaff"
+   },
+   {
+    "name": "Savvy Profiteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "8256376f-011f-4cc8-9be4-47f5121ca75e"
+   },
+   {
+    "name": "Smaug, the Great Calamity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.13,
+    "id": "419ca9e5-8413-4378-a4ef-eda5a1024218"
+   },
+   {
+    "name": "Spikeshot Goblin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "ae922301-181d-4824-802d-e3ba1714cade"
+   },
+   {
+    "name": "Stun Sniper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "277bdef5-4887-42f5-b7c2-8c18f03db365"
+   },
+   {
+    "name": "Taii Wakeen, Perfect Shot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "1643af0b-fcbf-4636-8c50-77ec77eaa34d"
+   },
+   {
+    "name": "Tal Shiar Analyst",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "66daae4f-8024-4d87-b42f-e5271d29e646"
+   },
+   {
+    "name": "Thalia, the Survivor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "80226231-9e70-430e-aabc-f262f70b9226"
+   },
+   {
+    "name": "Thor Odinson",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "0e06f730-ae30-4ef2-88b1-073e02afdb25"
+   },
+   {
+    "name": "Tomik, Izzet Sparkmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5c5afd5f-6f37-4c3e-83f0-68fdcea98810"
+   },
+   {
+    "name": "Wanted Griffin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "624a176b-fe24-4441-8877-464cf172ccff"
+   },
+   {
+    "name": "Zookeeper Mechan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "8d5cd0be-4337-4aba-a4f6-5adab7735a73"
+   },
+   {
+    "name": "Brimstone Roundup",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "bd13011e-a4fc-4107-988f-60cfc851ecd3"
+   },
+   {
+    "name": "Burning Anger",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "3d5a8f92-4418-4993-9f56-0b2f5069597c"
+   },
+   {
+    "name": "Exploratory Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "61bb2ec5-5f04-4c34-ba72-7fa226922c5c"
+   },
+   {
+    "name": "Lassoed by the Law",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "ea96eeac-c316-4247-a81f-0ddf52675ebf"
+   },
+   {
+    "name": "Soul Snare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "18f3a850-b2e1-4970-9971-5f662fb3df31"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Ajani's Response",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "9cd1417a-badc-4abd-a8ca-5b31f85c1072"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Fling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a8beb929-b502-4ed5-940a-d6de233c09a6"
+   },
+   {
+    "name": "Shields Up!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "0b60c9af-8ea9-491d-a4a4-226a2143e7f3"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Take Up the Shield",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.95,
+    "id": "5199d708-8b11-461d-9e91-3e8cd70906f7"
+   },
+   {
+    "name": "Thorin's Last Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "127367b6-9cfe-4516-9bfd-5b951468a25c"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Wilt in the Heat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "f63f7209-fc0f-400c-8076-125f3131cb32"
+   },
+   {
+    "name": "Jaya, Venerated Firemage",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "129dc8a8-9fbc-4300-b559-243395dc6ed5"
+   },
+   {
+    "name": "Form a Posse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "39ee1387-c24e-4a66-8ad6-9afa9c0abcbb"
+   },
+   {
+    "name": "Highway Robbery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "31a88429-9204-4a23-a7a8-babbd6bab79f"
+   },
+   {
+    "name": "Molten Note",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "506f69aa-7dc4-4dd7-990a-7371fc1762c0"
+   },
+   {
+    "name": "Pursue the Past",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5926af99-efd4-4872-8b5f-8e730d76f91e"
+   },
+   {
+    "name": "Requisition Raid",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "154e9ba9-0d0e-4b0e-acf2-f66a993cf3a2"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   },
+   {
+    "name": "Test of Conviction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "837d7cec-f3f8-4555-86f2-c5ea1849d7d1"
+   }
+  ],
+  "curve": [
+   7,
+   6,
+   25,
+   11,
+   9,
+   5,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 34,
+   "Criaturas": 32,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 16,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Soulbright Flamekin",
+   "id": "945c52c8-a2c3-4f48-a5c3-2db92011e0cc",
+   "usd": 0.2,
+   "cmc": 2,
+   "type": "Creature — Elemental Shaman",
+   "synergy": 0.64,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Brash Taunter",
+   "id": "275f8721-a6e5-489b-851f-1676aad5ec39",
+   "usd": 3.54,
+   "cmc": 5,
+   "type": "Creature — Goblin",
+   "synergy": 0.56,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.51,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Yes Man, Personal Securitron",
+   "id": "8e2fac8c-a574-4414-ac68-632fc822ddbb",
+   "usd": 1.22,
+   "cmc": 3,
+   "type": "Legendary Artifact Creature — Robot",
+   "synergy": 0.53,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Jolly Balloon Man",
+   "id": "b16115c3-d2bb-458a-b768-0a61cd512ad2",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Jaxis, the Troublemaker",
+   "id": "78127c0c-672f-4e4b-9c23-6a5f237228fd",
+   "usd": 1.8,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Warrior",
+   "synergy": 0.5,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Angelic Sell-Sword",
+   "id": "7581a319-8d15-4b67-a3d5-b90f1e99079b",
+   "usd": 0.9,
+   "cmc": 5,
+   "type": "Creature — Angel Mercenary",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Realmbreaker, the Invasion Tree",
+   "id": "4aedd870-8435-41c4-8987-34092cb7de53",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.46,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "The Jolly Balloon Man",
+    "Ertha Jo, Frontier Mentor",
+    "Zealous Conscripts"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "1537-5640-5917"
+  },
+  {
+   "cards": [
+    "The Jolly Balloon Man",
+    "Ertha Jo, Frontier Mentor",
+    "Restoration Angel"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "1090-5640-5917"
+  },
+  {
+   "cards": [
+    "The Jolly Balloon Man",
+    "Ertha Jo, Frontier Mentor",
+    "Felidar Guardian"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "2781-5640-5917"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Michal Ivan",
+   "illustration": "bab5d40f-43f5-4465-9238-4a6612a0b9ff",
+   "usd": 0.15,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/OTJ-203/ertha-jo-frontier-mentor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/c/2c12c0db-cb9f-4692-8bbc-8287f57dc0cc.jpg?1787700709",
+     "large": "https://cards.scryfall.io/large/front/2/c/2c12c0db-cb9f-4692-8bbc-8287f57dc0cc.jpg?1787700709",
+     "png": "https://cards.scryfall.io/png/front/2/c/2c12c0db-cb9f-4692-8bbc-8287f57dc0cc.png?1787700709",
+     "art": "https://cards.scryfall.io/art_crop/front/2/c/2c12c0db-cb9f-4692-8bbc-8287f57dc0cc.jpg?1787700709",
+     "border": "https://cards.scryfall.io/border_crop/front/2/c/2c12c0db-cb9f-4692-8bbc-8287f57dc0cc.jpg?1787700709"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Ertha Jo lidera um deck branco e vermelho (Boros) que causa dano a todos os oponentes ao mesmo tempo, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Ertha Jo custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Humble Defector, Form a Posse, Spikeshot Goblin."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Humble Defector",
+   "Form a Posse",
+   "Spikeshot Goblin",
+   "Hellspur Posse Boss"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "16 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 16
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. O campo enche rápido.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 16,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 13,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Ao entrar, cria um mercenário 1/1. Habilidades que miram criaturas ou jogadores são copiadas.",
+   "use": "Use criaturas e artefatos com habilidades que miram criaturas ou jogadores. Ertha Jo dobra todas elas."
+  }
+ }
+}

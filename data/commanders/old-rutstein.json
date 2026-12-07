@@ -1,0 +1,920 @@
+{
+ "name": "Old Rutstein",
+ "slug": "old-rutstein",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 1081,
+ "type": "Legendary Creature — Human Peasant",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.jpg?1783924790",
+  "art": "https://cards.scryfall.io/art_crop/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.jpg?1783924790",
+  "small": "https://cards.scryfall.io/small/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.jpg?1783924790"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.43,
+  "stompy": 0.05,
+  "aristocrats": 0.16,
+  "mill": 0.67,
+  "combo": 0.09,
+  "reanimator": 1
+ },
+ "motors": {
+  "counters": 0.05
+ },
+ "table": {
+  "engine": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Mill",
+  "Graveyard",
+  "Self-Mill",
+  "Tokens",
+  "Dredge"
+ ],
+ "oracle": "When Old Rutstein enters and at the beginning of your upkeep, mill a card. If a land card is milled this way, create a Treasure token. If a creature card is milled this way, create a 1/1 green Insect creature token. If a noncreature, nonland card is milled this way, create a Blood token.",
+ "manaCost": "{1}{B}{G}",
+ "scryfall": "https://scryfall.com/card/vow/244/old-rutstein?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/old-rutstein",
+ "decksOnEdhrec": null,
+ "similar": [
+  "The Mycotyrant",
+  "Grist, the Hunger Tide",
+  "Sidisi, Brood Tyrant",
+  "Izoni, Thousand-Eyed",
+  "Sméagol, Helpful Guide",
+  "Meren of Clan Nel Toth"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Perpetual Timepiece",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "6edbedf9-273f-4d7f-80a2-705858bd4d6d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "92d4646c-a375-4835-aa58-8bb77d1a5abf"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Haunted Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "3e041aef-5771-4a3f-af07-e85a66c48979"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.16,
+    "id": "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8"
+   },
+   {
+    "name": "Brawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.7,
+    "id": "8c05568e-fa50-46e9-aec4-1ba5e814029e"
+   },
+   {
+    "name": "Caustic Caterpillar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "f03d4e0d-bddd-4835-91b8-11c2f15e54c3"
+   },
+   {
+    "name": "Deathbloom Ritualist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "45ff816d-1eb7-4985-90ec-f44802a696fc"
+   },
+   {
+    "name": "Dockside Chef",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "d80100c3-c81e-4084-8dfe-f8610637fd91"
+   },
+   {
+    "name": "Dreadhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "5ed5f627-1a5b-48ee-b4c4-3f7ef8b4c192"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Genesis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.55,
+    "id": "9b741d88-513a-4f47-a4fd-af42c5e44b6d"
+   },
+   {
+    "name": "Glowspore Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "a7978a10-795a-414a-a824-b65f7ba543bc"
+   },
+   {
+    "name": "Golgari Findbroker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "eb6104f6-127f-4ab8-94bb-d98783ecb377"
+   },
+   {
+    "name": "Golgari Thug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "6a8c5d3b-71b4-4e99-82e9-dfc0b98698b0"
+   },
+   {
+    "name": "Honest Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "259ddf66-76af-4857-83c3-c812327a6e23"
+   },
+   {
+    "name": "Izoni, Thousand-Eyed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "75955b0e-12d6-40ba-aab5-b7b7e2bde121"
+   },
+   {
+    "name": "Kagha, Shadow Archdruid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "6351adc8-2e44-4e5c-ae58-975b7332155e"
+   },
+   {
+    "name": "Kessig Cagebreakers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "e9bf3f93-a06f-4364-bb8e-b2b1eb77dcc3"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Old Stickfingers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1226b247-97f3-4afa-9698-0be701ff71b8"
+   },
+   {
+    "name": "Ravenous Chupacabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "a4dfbac0-1849-41c5-853a-1fee108d0b01"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Shigeki, Jukai Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "ed8ea0da-c9d4-4158-aaa7-ebe2fe2b1e15"
+   },
+   {
+    "name": "Skull Prophet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126"
+   },
+   {
+    "name": "Skyfisher Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "87300ac8-8b6f-4c37-8058-beb59eaa66be"
+   },
+   {
+    "name": "Splinterfright",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d4d5aafc-b1a6-4387-b9bf-59fca23fff94"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Timeless Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "8b63ec86-670b-4acd-b14c-3d90acbde087"
+   },
+   {
+    "name": "Undead Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "57c485c7-bf67-444d-ac07-fbe659716dcd"
+   },
+   {
+    "name": "Uurg, Spawn of Turg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d1974536-9e4f-4808-9e49-a036ec7bf65c"
+   },
+   {
+    "name": "Binding the Old Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "41802f18-7d46-431a-acb3-dbcc82eb415a"
+   },
+   {
+    "name": "Crawling Infestation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "3a404d9b-02dd-45bc-b3eb-bc28452da22e"
+   },
+   {
+    "name": "Crawling Sensation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d60bde4-5418-483f-9a75-17cf61927749"
+   },
+   {
+    "name": "Deadbridge Chant",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "e67b8f21-c173-4d1d-8224-2eba4bcc6975"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Corpse Churn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "c151c2e9-a7d1-42ee-a68c-885df78db53e"
+   },
+   {
+    "name": "Drag to the Roots",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "46f46095-6479-46b0-9e59-194d83f86a46"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Overwhelming Remorse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "202cbfa4-3b3d-47fd-84a6-892692c906d6"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Tear Asunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "e408c673-4a1f-45db-827a-75c501e1b3d6"
+   },
+   {
+    "name": "Grist, the Hunger Tide",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.56,
+    "id": "1925dc45-4dee-4772-aa16-3b4ca54be6c7"
+   },
+   {
+    "name": "Casualties of War",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "2467f50a-bf45-4046-9086-1bfcf3438af4"
+   },
+   {
+    "name": "Culling Ritual",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "abaad8c5-763d-4276-9b19-623cd19f59b9"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Diregraf Rebirth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "b51ed1ea-661e-49c6-9751-1eb7bb651bb1"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Ghoulcaller's Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "6a507ea6-d818-4443-b468-cf65c3e7031c"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Spider Spawning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "c229cbde-f370-4fef-8765-9773d516324a"
+   },
+   {
+    "name": "Squirming Emergence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "8ee16629-f9be-4cdb-bf52-1d640781ee00"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   },
+   {
+    "name": "Witherbloom Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "a1795305-9593-4a8e-bd4f-c954c988af8d"
+   }
+  ],
+  "curve": [
+   8,
+   4,
+   14,
+   13,
+   11,
+   8,
+   4,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 34,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 11
+  },
+  "usd": 28,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Aftermath Analyst",
+   "id": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259",
+   "usd": 2.05,
+   "cmc": 2,
+   "type": "Creature — Elf Detective",
+   "synergy": 0.31,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.24,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wight of the Reliquary",
+   "id": "a8c6ee26-fa74-4859-9a94-89b476d218d2",
+   "usd": 0.52,
+   "cmc": 2,
+   "type": "Creature — Zombie Knight",
+   "synergy": 0.25,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Hedge Shredder",
+   "id": "39e83502-2ffd-4169-94e3-116701323ed5",
+   "usd": 3.78,
+   "cmc": 4,
+   "type": "Artifact — Vehicle",
+   "synergy": 0.27,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Colossal Grave-Reaver",
+   "id": "7c3f7d76-528a-490a-852a-071adcd7bd55",
+   "usd": 9.25,
+   "cmc": 8,
+   "type": "Creature — Dragon",
+   "synergy": 0.25,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Icetill Explorer",
+   "id": "d9482aab-6ddf-48e1-84fa-b13d5ff81e69",
+   "usd": 23.7,
+   "cmc": 4,
+   "type": "Creature — Insect Scout",
+   "synergy": 0.22,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ripples of Undeath",
+   "id": "a201d1bc-e3fe-4f59-bd48-3683996ac308",
+   "usd": 9.11,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.22,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Six",
+   "id": "f9246b68-580f-4f53-883d-7900880e4b0d",
+   "usd": 5.56,
+   "cmc": 3,
+   "type": "Legendary Creature — Treefolk",
+   "synergy": 0.22,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749",
+   "large": "https://cards.scryfall.io/large/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749",
+   "png": "https://cards.scryfall.io/png/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.png?1783924749",
+   "art": "https://cards.scryfall.io/art_crop/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749",
+   "border": "https://cards.scryfall.io/border_crop/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749"
+  },
+  "set": "Innistrad: Crimson Vow",
+  "artist": "Mark Riddick"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Innistrad: Crimson Vow",
+   "setCode": "vow",
+   "released": "2021-11-19",
+   "artist": "Mark Riddick",
+   "illustration": "58764755-6ebd-4a58-98c8-d94c11405e04",
+   "usd": 0.43,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/vow/326/old-rutstein?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749",
+     "large": "https://cards.scryfall.io/large/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749",
+     "png": "https://cards.scryfall.io/png/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.png?1783924749",
+     "art": "https://cards.scryfall.io/art_crop/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749",
+     "border": "https://cards.scryfall.io/border_crop/front/9/0/90930e16-4a77-4ce6-bab4-e099184d1b54.jpg?1783924749"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Double Feature",
+   "setCode": "dbl",
+   "released": "2022-01-28",
+   "artist": "Greg Staples",
+   "illustration": "5a3aa8c2-7688-49c0-a516-0981033b52bd",
+   "usd": 0.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dbl/511/old-rutstein?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/b/2bda3765-c56f-4b27-83f8-d01e16265328.jpg?1783924151",
+     "large": "https://cards.scryfall.io/large/front/2/b/2bda3765-c56f-4b27-83f8-d01e16265328.jpg?1783924151",
+     "png": "https://cards.scryfall.io/png/front/2/b/2bda3765-c56f-4b27-83f8-d01e16265328.png?1783924151",
+     "art": "https://cards.scryfall.io/art_crop/front/2/b/2bda3765-c56f-4b27-83f8-d01e16265328.jpg?1783924151",
+     "border": "https://cards.scryfall.io/border_crop/front/2/b/2bda3765-c56f-4b27-83f8-d01e16265328.jpg?1783924151"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Crimson Vow",
+   "setCode": "vow",
+   "released": "2021-11-19",
+   "artist": "Greg Staples",
+   "illustration": "1c6dd8f5-f0f5-4efd-b47c-9778986df98d",
+   "usd": 0.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/vow/244/old-rutstein?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.jpg?1783924790",
+     "large": "https://cards.scryfall.io/large/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.jpg?1783924790",
+     "png": "https://cards.scryfall.io/png/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.png?1783924790",
+     "art": "https://cards.scryfall.io/art_crop/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.jpg?1783924790",
+     "border": "https://cards.scryfall.io/border_crop/front/6/2/625b8023-2ef1-4b7b-9e48-4f774fee14e0.jpg?1783924790"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Old Rutstein lidera um deck preto e verde (Golgari) que traz criaturas poderosas de volta do cemitério, fazendo as criaturas crescerem a cada turno. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Old Rutstein custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Dread Return, Syr Konrad, the Grim, Victimize."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Dread Return",
+   "Syr Konrad, the Grim",
+   "Victimize",
+   "Old Stickfingers"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "12 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 12
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "11 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 11
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 11,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 1,
+   "graveyard": 12,
+   "selfmill": 20,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 11,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Ao entrar e todo turno, mói uma carta: terreno vira tesouro, criatura vira inseto e outra carta vira sangue.",
+   "use": "Encha o cemitério devagar enquanto gera fichas."
+  }
+ }
+}

@@ -1,0 +1,939 @@
+{
+ "name": "Hofri Ghostforge",
+ "slug": "hofri-ghostforge",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1873,
+ "type": "Legendary Creature — Dwarf Cleric",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.jpg?1783903750",
+  "art": "https://cards.scryfall.io/art_crop/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.jpg?1783903750",
+  "small": "https://cards.scryfall.io/small/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.jpg?1783903750"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "tokens": 0.96,
+  "aristocrats": 0.7,
+  "burn": 0.12,
+  "control": 0.12,
+  "theft": 0.79,
+  "combo": 0.31,
+  "reanimator": 1
+ },
+ "motors": {
+  "blink": 0.34,
+  "counters": 0.06,
+  "permanents": 0.06
+ },
+ "table": {
+  "aggro": 0.18,
+  "engine": 0.13,
+  "reactive": 0.12
+ },
+ "tribes": {
+  "spirits": 0.6
+ },
+ "topTags": [
+  "Reanimator",
+  "Tokens",
+  "Theft",
+  "Aristocrats",
+  "Sacrifice",
+  "Spirits"
+ ],
+ "oracle": "Spirits you control get +1/+1 and have trample and haste.\nWhenever another nontoken creature you control dies, exile it. If you do, create a token that's a copy of that creature, except it's a Spirit in addition to its other types and it has \"When this token leaves the battlefield, return the exiled card to its owner's graveyard.\"",
+ "manaCost": "{3}{R}{W}",
+ "scryfall": "https://scryfall.com/card/soc/314/hofri-ghostforge?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/hofri-ghostforge",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Brenard, Ginger Sculptor",
+  "Myrkul, Lord of Bones",
+  "Feldon of the Third Path",
+  "Quintorius, Field Historian",
+  "Osgir, the Reconstructor",
+  "Gerrard, Weatherlight Hero"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Culling Dais",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "54dc8c2a-928d-465e-8f76-82a90cc66854"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Relic Vial",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "4b9ae607-e0bc-4415-ad58-65944848bbe9"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Lorehold Campus",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "b6ad08da-c9e8-4061-a4a6-032d6957a403"
+   },
+   {
+    "name": "Mountain",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Ascendant Dustspeaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.05,
+    "id": "de3de40b-a7ac-455e-add2-4e451b602d17"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Captivating Crew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "13710c49-496d-41f9-87a4-5794dea9145d"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Coercive Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "16a1d084-34f1-4278-ae54-d0dac288b1da"
+   },
+   {
+    "name": "Dark-Dweller Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "bd35664f-b99d-46b6-988e-8f2814b0a854"
+   },
+   {
+    "name": "Duergar Hedge-Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "a55e7048-4532-443b-9480-a139069ecf0a"
+   },
+   {
+    "name": "Emeritus of Conflict",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.29,
+    "id": "f58dba4f-1abb-47a3-a684-29c32bab95c0"
+   },
+   {
+    "name": "Ingot Chewer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "c2086d4e-c202-4677-8dee-ecabd61cf921"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Knight of the White Orchid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.32,
+    "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d"
+   },
+   {
+    "name": "Kor Cartographer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "6226b346-ca4c-45ea-871c-1a8fb7f9be0d"
+   },
+   {
+    "name": "Laelia, the Blade Reforged",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.63,
+    "id": "2cb16354-1211-4230-90e2-4858ba68f348"
+   },
+   {
+    "name": "Magus of the Wheel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.17,
+    "id": "0e952dd9-ef09-40f0-993f-eb3a1516616a"
+   },
+   {
+    "name": "Molten Primordial",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.82,
+    "id": "a8f5c7e2-f4da-4cee-a7d0-80b29bb73acd"
+   },
+   {
+    "name": "Pilgrim of the Ages",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "c86714f5-e909-413f-8eb6-99dbea4d1897"
+   },
+   {
+    "name": "Priest of Ancient Lore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "8b6f7b89-1648-4c2b-8d68-88ad43267c6f"
+   },
+   {
+    "name": "Quintorius, Field Historian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "8e3c7f00-e997-4b07-98af-45b9ea35d2d7"
+   },
+   {
+    "name": "Remorseful Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "665a1bd1-db82-4db9-af7d-af161d31a696"
+   },
+   {
+    "name": "Returned Pastcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.06,
+    "id": "7aa0e762-0fec-4f6b-b3d7-ad8295bf557d"
+   },
+   {
+    "name": "Reveillark",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.59,
+    "id": "53b4dcd6-b1b6-4f1c-9264-e58bdc87399b"
+   },
+   {
+    "name": "Selfless Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6911759c-7177-402c-a95a-f9f46efaf521"
+   },
+   {
+    "name": "Selfless Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5"
+   },
+   {
+    "name": "Skyclave Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e671de25-c47c-48a1-919b-6aa30dab142f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spirit Mascot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "123f1fde-d8de-4640-baa1-bb3781713168"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Troop of Ponies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+   },
+   {
+    "name": "Venerable Warsinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "cdd0062f-6b2a-49c4-bf47-9b05f16ca6eb"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Fanatical Devotion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "be0ed1fb-d380-4e3e-a43f-c39660a996e9"
+   },
+   {
+    "name": "Goblin Bombardment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 4.3,
+    "id": "e262f55e-9239-4a97-a19e-9b08fb34502e"
+   },
+   {
+    "name": "Intangible Virtue",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77"
+   },
+   {
+    "name": "Makeshift Munitions",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "60715b6d-b223-431a-85d8-27d7c05469b2"
+   },
+   {
+    "name": "Martyr's Cause",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.39,
+    "id": "4c1f026b-8c7f-4051-9922-5684a6b2c06b"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Fling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a8beb929-b502-4ed5-940a-d6de233c09a6"
+   },
+   {
+    "name": "Lorehold Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "5fe70295-e550-4577-a341-dab6c25aabfd"
+   },
+   {
+    "name": "Lorehold Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8e87f719-b9ff-487a-bd39-8e88f4ca4d41"
+   },
+   {
+    "name": "Release to Memory",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "b45c4bbf-2c61-4d49-96c8-34a0fb0d6d02"
+   },
+   {
+    "name": "Rootborn Defenses",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "50f1b7ba-7888-4f0d-a515-23dcf96bf87e"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Harness by Force",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "9bde89c1-aafa-43d9-adbf-671fa2b52d4f"
+   },
+   {
+    "name": "Kari Zev's Expertise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.95,
+    "id": "ab5c7400-6307-4c51-88b8-9c0232110714"
+   },
+   {
+    "name": "Mass Mutiny",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "b817473f-599d-45bb-a3b0-a96986ec5102"
+   },
+   {
+    "name": "Mob Rule",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 2.46,
+    "id": "8b04c928-9ee5-4e39-962e-4686e25b5c33"
+   },
+   {
+    "name": "Reconstruct History",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "3e565e38-43d5-482e-a911-ce525dfee74f"
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065"
+   },
+   {
+    "name": "Shackles of Treachery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "db743c6e-1385-468e-921a-7a525b88a1b6"
+   },
+   {
+    "name": "Storm of Souls",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "30cb1c3f-19d4-47d3-960e-f2de828e6feb"
+   },
+   {
+    "name": "Thrilling Discovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1278b2ef-6c11-4892-9388-833f67bcc858"
+   },
+   {
+    "name": "Wrangle",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "5ea93a49-5a7c-4d15-8548-a57c9460e0f0"
+   }
+  ],
+  "curve": [
+   3,
+   1,
+   23,
+   18,
+   5,
+   7,
+   5,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 32,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 10
+  },
+  "usd": 36,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.57,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "High Market",
+   "id": "894aa6b6-0d08-4c43-8734-9cb7b31359c6",
+   "usd": 0.53,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.57,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Atsushi, the Blazing Sky",
+   "id": "046eaee9-97ff-46de-b258-cba9fad358f9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ao, the Dawn Sky",
+   "id": "c8db8d7b-c61d-4a6f-9497-198b6d330e40",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.43,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Luminous Broodmoth",
+   "id": "2f4f1038-5c23-4e90-9462-06db891d88c7",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Zealous Conscripts",
+   "id": "e2801ee0-d217-4df8-88a8-df967188fb20",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.29,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Phyrexian Altar",
+   "id": "95d9f93c-50a8-41a9-be98-d1900bf1c12f",
+   "usd": 57.82,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Hofri Ghostforge",
+    "Mistmoon Griffin",
+    "Goblin Bombardment"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "510-3359-5147"
+  },
+  {
+   "cards": [
+    "Hofri Ghostforge",
+    "Mistmoon Griffin",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "510-2034-3359"
+  },
+  {
+   "cards": [
+    "Hofri Ghostforge",
+    "Mistmoon Griffin",
+    "Altar of Dementia"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "510-3359-5256"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230",
+   "large": "https://cards.scryfall.io/large/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230",
+   "png": "https://cards.scryfall.io/png/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.png?1783927230",
+   "art": "https://cards.scryfall.io/art_crop/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230",
+   "border": "https://cards.scryfall.io/border_crop/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230"
+  },
+  "set": "Strixhaven: School of Mages",
+  "artist": "Daarken"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Strixhaven: School of Mages",
+   "setCode": "stx",
+   "released": "2021-04-23",
+   "artist": "Daarken",
+   "illustration": "f0de45ee-3635-4bfc-9961-d56205ccb2c6",
+   "usd": 2.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/stx/344/hofri-ghostforge?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230",
+     "large": "https://cards.scryfall.io/large/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230",
+     "png": "https://cards.scryfall.io/png/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.png?1783927230",
+     "art": "https://cards.scryfall.io/art_crop/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230",
+     "border": "https://cards.scryfall.io/border_crop/front/7/6/76b530c0-86ac-4054-8067-e08764438aaa.jpg?1783927230"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secrets of Strixhaven Commander",
+   "setCode": "soc",
+   "released": "2026-04-24",
+   "artist": "Daarken",
+   "illustration": "f0de45ee-3635-4bfc-9961-d56205ccb2c6",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/soc/314/hofri-ghostforge?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.jpg?1783903750",
+     "large": "https://cards.scryfall.io/large/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.jpg?1783903750",
+     "png": "https://cards.scryfall.io/png/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.png?1783903750",
+     "art": "https://cards.scryfall.io/art_crop/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.jpg?1783903750",
+     "border": "https://cards.scryfall.io/border_crop/front/b/c/bc03cdb6-5ad0-452d-a698-bd19f5ebac83.jpg?1783903750"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Hofri Ghostforge lidera um deck branco e vermelho (Boros) de Espíritos que traz criaturas poderosas de volta do cemitério, fazendo criaturas saírem e voltarem do campo. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Hofri Ghostforge custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Goblin Bombardment, Karmic Guide, Selfless Spirit."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Goblin Bombardment",
+   "Karmic Guide",
+   "Selfless Spirit",
+   "Solemn Simulacrum"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "theft",
+    "title": "Usa as cartas dos oponentes",
+    "text": "5 cartas roubam ou copiam o que os outros jogam.",
+    "n": 5
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "8 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 8
+   },
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "3 cartas deixam seu time difícil de destruir.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 9,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 2,
+   "graveyard": 8,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 3,
+   "stax": 0,
+   "theft": 5,
+   "tokens": 7,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Espíritos ganham +1/+1, atropelar e ímpeto. Criaturas não ficha que morrem voltam como espíritos.",
+   "use": "Use criaturas com efeitos ao entrar. Cada uma volta como espírito."
+  }
+ }
+}

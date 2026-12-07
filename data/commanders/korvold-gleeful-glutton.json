@@ -1,0 +1,972 @@
+{
+ "name": "Korvold, Gleeful Glutton",
+ "slug": "korvold-gleeful-glutton",
+ "colors": [
+  "B",
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1285,
+ "type": "Legendary Creature — Dragon Noble",
+ "cmc": 8,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.jpg?1783914983",
+  "art": "https://cards.scryfall.io/art_crop/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.jpg?1783914983",
+  "small": "https://cards.scryfall.io/small/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.jpg?1783914983"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.09,
+  "voltron": 0.32,
+  "stompy": 0.06,
+  "combat": 0.07,
+  "aristocrats": 1,
+  "mill": 0.05,
+  "combo": 0.07,
+  "reanimator": 0.2
+ },
+ "motors": {
+  "landfall": 0.07,
+  "counters": 0.27,
+  "permanents": 0.05
+ },
+ "table": {
+  "aggro": 0.23,
+  "engine": 0.13
+ },
+ "tribes": {},
+ "topTags": [
+  "Sacrifice",
+  "Voltron",
+  "+1/+1 Counters",
+  "Delirium",
+  "Aggro",
+  "Aristocrats"
+ ],
+ "oracle": "This spell costs {1} less to cast for each card type among permanents you've sacrificed this turn.\nFlying, trample, haste\nWhenever Korvold deals combat damage to a player, put X +1/+1 counters on Korvold and draw X cards, where X is the number of permanent types among cards in your graveyard.",
+ "manaCost": "{5}{B}{R}{G}",
+ "scryfall": "https://scryfall.com/card/woc/26/korvold-gleeful-glutton?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/korvold-gleeful-glutton",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Korvold, Fae-Cursed King",
+  "Prossh, Skyraider of Kher",
+  "Vaevictis Asmadi, the Dire",
+  "Ziatora, the Incinerator",
+  "Wasitora, Nekoru Queen",
+  "Henzie \"Toolbox\" Torre"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Chromatic Star",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c2e8d492-2c67-410b-b556-c157a14c4cec"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fireshrieker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "484fbce6-71bd-40eb-a71b-86958a094708"
+   },
+   {
+    "name": "Glittering Stockpile",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "74713a58-e343-4504-9900-cf9d76951242"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Cabaretti Courtyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "c54ddd4e-f668-4ec8-b123-59afa977eba4"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Ebon Stronghold",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "add84934-3067-4f01-9b43-5af4ff247de3"
+   },
+   {
+    "name": "Escape Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "5df90940-15ea-418c-8547-6c75d69ec6d3"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Havenwood Battleground",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "6aded00a-0bf3-416e-8eac-15c04554705d"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Mountain Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "3094800e-9994-47c3-9ebc-536bf5de13cd"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Rocky Tar Pit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2aa1f7c6-f888-4384-9626-f106571e164c"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Savage Lands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "428df1ff-e13e-48a3-bcc9-301bdc9470fb"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Twisted Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2"
+   },
+   {
+    "name": "Invasion of Ergamon",
+    "qty": 1,
+    "cat": "Batalhas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "b3e0fc49-f765-4bd1-a2b9-23e703388b50"
+   },
+   {
+    "name": "Invasion of Zendikar",
+    "qty": 1,
+    "cat": "Batalhas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "8fed056f-a8f5-41ec-a7d2-a80a238872d1"
+   },
+   {
+    "name": "Baba Lysaga, Night Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "2ef42c3f-f22e-4e99-adb0-9e8f8d442347"
+   },
+   {
+    "name": "Blood Pet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "9ff08225-82a5-4636-be6a-d38d32f5663f"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Cankerbloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "89b39293-6f57-4294-85fc-c718bdbb4d40"
+   },
+   {
+    "name": "Demolisher Spawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.66,
+    "id": "16b97600-e4cf-4b9e-8f2d-2eb74298eb54"
+   },
+   {
+    "name": "Diamond Lion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "317a8ed5-1ec2-4a5d-a606-8c6ba781c8a3"
+   },
+   {
+    "name": "Dockside Chef",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "d80100c3-c81e-4084-8dfe-f8610637fd91"
+   },
+   {
+    "name": "Gilded Goose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "5ea59511-24b1-4925-9948-9d4c0d27d1c5"
+   },
+   {
+    "name": "Goldhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "c059e4b4-1542-4b5c-810a-9f0abac5792b"
+   },
+   {
+    "name": "Haywire Mite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.52,
+    "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Juri, Master of the Revue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5006eae5-3b77-45ab-a907-f5094b2eaf1f"
+   },
+   {
+    "name": "Lizard Blades",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.09,
+    "id": "a747e6cf-c687-4c4f-8e07-d51165d6cb62"
+   },
+   {
+    "name": "Mahadi, Emporium Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.03,
+    "id": "c3da2b1a-76c5-4d36-bdf8-025b86f61eb5"
+   },
+   {
+    "name": "Mayhem Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "674f3a8a-4552-4289-b92a-06ce158f115c"
+   },
+   {
+    "name": "Omnivorous Flytrap",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "4370a197-68cc-46dd-bf0a-e9dab4ff6638"
+   },
+   {
+    "name": "Orcish Lumberjack",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "14fb947c-563e-4811-98de-e25bd141a6e5"
+   },
+   {
+    "name": "Reckless Barbarian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c912e984-1d27-4da2-9733-d56e437bcf58"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Hedonist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "88c67e15-833c-406a-b75f-8de97fbacf5a"
+   },
+   {
+    "name": "Shigeki, Jukai Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "ed8ea0da-c9d4-4158-aaa7-ebe2fe2b1e15"
+   },
+   {
+    "name": "Skittering Precursor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "a3a3b943-7b38-4316-87d9-15e0c08abea5"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "The Balrog, Durin's Bane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "416880c3-cefb-45ea-bcc3-2ec7a70c8097"
+   },
+   {
+    "name": "Tinder Wall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "1e62598f-0a91-4cfd-9a28-c3bda61c9ead"
+   },
+   {
+    "name": "Wild Cantor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "e6b56946-a368-4cd7-9d35-be14afca935b"
+   },
+   {
+    "name": "Bitter Reunion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.9,
+    "id": "4ef0b4dc-5a15-4de6-9c27-0e21148c0797"
+   },
+   {
+    "name": "Blood Mist",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "2c01ef93-f41a-406f-91fc-f015b6014575"
+   },
+   {
+    "name": "Cindervines",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "a18da49b-fa47-4014-a8d8-aeccec17d8eb"
+   },
+   {
+    "name": "Khalni Heart Expedition",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "159c309c-568d-4780-9db5-b50a997e7bb2"
+   },
+   {
+    "name": "Seal of Doom",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "3647ef4a-fbf3-4f64-8376-72c9247bbc22"
+   },
+   {
+    "name": "Seal of Fire",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.81,
+    "id": "210f4f5a-4a36-4f2f-8821-d04f3f52c8db"
+   },
+   {
+    "name": "Seal of Primordium",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "fd5592ab-6883-4c5a-8d50-d9530d905b19"
+   },
+   {
+    "name": "Unbridled Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "393fc419-a6ce-447d-9994-744cf41f9a27"
+   },
+   {
+    "name": "Vessel of Volatility",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "81647b86-2c84-4a14-8d5a-919f7a5b8bc7"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Drag to the Roots",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "46f46095-6479-46b0-9e59-194d83f86a46"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Peer Past the Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "874eadb6-602e-47dc-8094-82e37ac89c94"
+   },
+   {
+    "name": "Roiling Regrowth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "2c446dbb-b883-47e9-aab3-ac921ff218f8"
+   },
+   {
+    "name": "Royal Treatment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "b6516b8f-ecfb-401e-ba8e-bf561aa2be64"
+   },
+   {
+    "name": "Violent Urge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "a47c968b-1edd-45ac-a67c-311647e7e2fc"
+   },
+   {
+    "name": "Grist, the Hunger Tide",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.56,
+    "id": "1925dc45-4dee-4772-aa16-3b4ca54be6c7"
+   },
+   {
+    "name": "Convert to Slime",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "a4dfb147-10f6-49f1-b777-12125e87189b"
+   },
+   {
+    "name": "Deluge of Doom",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "948927b2-087a-4f57-844e-68fc8ab01bc0"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Lich-Knights' Conquest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.72,
+    "id": "59cd67d3-3327-42ad-9db1-50e2f591818c"
+   },
+   {
+    "name": "Malevolent Rumble",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "a178cfe8-f9fa-4255-88d0-54a0bed079f5"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Squirming Emergence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "8ee16629-f9be-4cdb-bf52-1d640781ee00"
+   },
+   {
+    "name": "Terror Tide",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "0a281d2c-20b9-4887-a924-9be6c07b7629"
+   }
+  ],
+  "curve": [
+   3,
+   16,
+   17,
+   15,
+   7,
+   2,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Batalhas": 2,
+   "Criaturas": 27,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 28,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Fear of Missing Out",
+   "id": "1d28d7db-5ecc-46bb-ba62-2953d9d0b74a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tree of Tales",
+   "id": "3b3134b3-1bad-4b41-9e56-700125ff31fa",
+   "usd": 1.56,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "id": "5dbc2162-238d-492b-b629-94f771230d92",
+   "usd": 3.14,
+   "cmc": 3,
+   "type": "Creature — Elf Scout",
+   "synergy": 0.33,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vraska, Golgari Queen",
+   "id": "a36d3ea7-0f18-4865-b47b-755673db065e",
+   "usd": 4.57,
+   "cmc": 4,
+   "type": "Legendary Planeswalker — Vraska",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Awakening Zone",
+   "id": "13724768-83d3-4da2-82d7-35787c4f9877",
+   "usd": 0.36,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.31,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Fabled Passage",
+   "id": "1661f505-a459-4fae-9fc0-d9e0ee9aaddb",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.18,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Korvold, Fae-Cursed King",
+   "id": "607c1793-8e5a-4ebf-87c6-7f9c99bbd29a",
+   "usd": 0.49,
+   "cmc": 5,
+   "type": "Legendary Creature — Dragon Noble",
+   "synergy": 0.17,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Eternal Witness",
+   "id": "39704000-65d3-4d39-849e-a3b617376bbc",
+   "usd": 2.31,
+   "cmc": 3,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.17,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979",
+   "large": "https://cards.scryfall.io/large/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979",
+   "png": "https://cards.scryfall.io/png/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.png?1783914979",
+   "art": "https://cards.scryfall.io/art_crop/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979",
+   "border": "https://cards.scryfall.io/border_crop/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979"
+  },
+  "set": "Wilds of Eldraine Commander",
+  "artist": "Francisco Miyara"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Wilds of Eldraine Commander",
+   "setCode": "woc",
+   "released": "2023-09-08",
+   "artist": "Francisco Miyara",
+   "illustration": "639c582e-73c0-47b9-8474-ec22b0ad9e89",
+   "usd": 1.17,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woc/38/korvold-gleeful-glutton?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979",
+     "large": "https://cards.scryfall.io/large/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979",
+     "png": "https://cards.scryfall.io/png/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.png?1783914979",
+     "art": "https://cards.scryfall.io/art_crop/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979",
+     "border": "https://cards.scryfall.io/border_crop/front/3/8/384f4e7c-8d9f-4cc8-b3a5-4d5e9117f241.jpg?1783914979"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Wilds of Eldraine Commander",
+   "setCode": "woc",
+   "released": "2023-09-08",
+   "artist": "Francisco Miyara",
+   "illustration": "639c582e-73c0-47b9-8474-ec22b0ad9e89",
+   "usd": 0.65,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woc/26/korvold-gleeful-glutton?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.jpg?1783914983",
+     "large": "https://cards.scryfall.io/large/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.jpg?1783914983",
+     "png": "https://cards.scryfall.io/png/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.png?1783914983",
+     "art": "https://cards.scryfall.io/art_crop/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.jpg?1783914983",
+     "border": "https://cards.scryfall.io/border_crop/front/f/7/f766370c-0b20-4999-8232-3f13534c2f7e.jpg?1783914983"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Korvold lidera um deck preto, vermelho e verde (Jund) que sacrifica as próprias criaturas pra drenar a vida dos outros, fazendo as criaturas crescerem a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Korvold custa 8 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Goldhound, Seal of Primordium, Haywire Mite."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Goldhound",
+   "Seal of Primordium",
+   "Haywire Mite",
+   "Wild Cantor"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "27 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 27
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. A mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 15,
+   "removal": 12,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 27,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Custa menos por tipos sacrificados no turno. Voa, atropelar e ímpeto. Quando causa dano, ganha marcadores e compra cartas por tipos no cemitério.",
+   "use": "Sacrifique tipos variados antes de jogá-lo."
+  }
+ }
+}

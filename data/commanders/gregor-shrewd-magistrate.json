@@ -1,0 +1,872 @@
+{
+ "name": "Gregor, Shrewd Magistrate",
+ "slug": "gregor-shrewd-magistrate",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 841,
+ "type": "Legendary Creature — Human Advisor",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.jpg?1783915138",
+  "art": "https://cards.scryfall.io/art_crop/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.jpg?1783915138",
+  "small": "https://cards.scryfall.io/small/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.jpg?1783915138"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 22,
+ "strategies": {
+  "tokens": 0.06,
+  "voltron": 1,
+  "control": 0.28,
+  "spells": 0.21
+ },
+ "motors": {
+  "draw": 0.28,
+  "counters": 0.07,
+  "permanents": 0.56
+ },
+ "table": {
+  "aggro": 0.13,
+  "reactive": 0.28
+ },
+ "tribes": {},
+ "topTags": [
+  "Voltron",
+  "Equipment",
+  "Auras",
+  "Card Draw",
+  "Control",
+  "Spellslinger"
+ ],
+ "oracle": "Skulk (This creature can't be blocked by creatures with greater power.)\nWhenever Gregor, Shrewd Magistrate deals combat damage to a player, draw cards equal to its power.",
+ "manaCost": "{1}{W}{U}",
+ "scryfall": "https://scryfall.com/card/slx/21/gregor-shrewd-magistrate?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/gregor-shrewd-magistrate",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Glenn, the Voice of Calm",
+  "Daxos of Meletis",
+  "Lu Xun, Scholar General",
+  "Grazilaxx, Illithid Scholar",
+  "Tetsuko Umezawa, Fugitive",
+  "Kamiz, Obscura Oculus"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Decanter of Endless Water",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "0e85b700-1589-4fb9-8fea-39b63c8541c0"
+   },
+   {
+    "name": "Fireshrieker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "484fbce6-71bd-40eb-a71b-86958a094708"
+   },
+   {
+    "name": "Fractured Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "aeaa7115-bebe-4650-9575-f7855c0055cd"
+   },
+   {
+    "name": "Scroll of the Masters",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "d6c7f24e-5ead-4b32-a804-4c89929508f6"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Sword of the Chosen",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "6de493a9-d1df-4507-b7c3-e775c4c50db9"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Anointer of Champions",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3379dc97-abdf-43d7-8625-f8ac04b5687e"
+   },
+   {
+    "name": "Infantry Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "ec4b0fd0-045d-4a96-9a57-c7ba1548b4cd"
+   },
+   {
+    "name": "Leonin Lightscribe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f3b5977c-c616-4f9b-98c0-999465bde3dd"
+   },
+   {
+    "name": "Mavinda, Students' Advocate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "8b3d521f-31cd-4bd2-b6b6-771c79252789"
+   },
+   {
+    "name": "Mischievous Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "20d89cec-528b-4b2a-87db-e11ce0000622"
+   },
+   {
+    "name": "Murmuring Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "d3fbbf86-d784-4dd0-b3f1-818c2a74a940"
+   },
+   {
+    "name": "Pippin, Guard of the Citadel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6b88c947-5aac-4931-ab9e-63447c26f3b2"
+   },
+   {
+    "name": "Prince Imrahil the Fair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "7d486def-7c3f-41e9-bb28-4582450a7b9e"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Silverblade Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.85,
+    "id": "79c43502-5b82-43b6-a62d-162b49667f39"
+   },
+   {
+    "name": "Talrand, Sky Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.65,
+    "id": "1be3ed47-072e-481a-b3d9-dc232ac4b24f"
+   },
+   {
+    "name": "The Council of Four",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.71,
+    "id": "0873cfa8-046c-4b14-ae22-3fd6a691f763"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Curiosity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c353b2d-ba5c-4e5d-8936-c8bff002c713"
+   },
+   {
+    "name": "Duelist's Heritage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "166411ca-cbfb-4636-a422-27b53c1faa76"
+   },
+   {
+    "name": "Flaming Fist",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "ec122c9f-5513-4ba7-ae04-3c2060121d73"
+   },
+   {
+    "name": "Adamant Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "1fd2c9ab-b3dd-4f68-b91f-0f075a045757"
+   },
+   {
+    "name": "Archon's Glory",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "e71768e7-4ef7-4fb2-838b-eb3a7f662d38"
+   },
+   {
+    "name": "Arrester's Zeal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "f501024b-79e8-48f8-8102-38d3e439dc64"
+   },
+   {
+    "name": "Beaming Defiance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7e22411c-11c1-4770-8491-7952dd406e01"
+   },
+   {
+    "name": "Behind the Mask",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "e522b043-fbd8-48a4-9f20-39e2a66a35ec"
+   },
+   {
+    "name": "Blessed Defiance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "1555cdcb-3471-4ee7-99c3-d05311bf433c"
+   },
+   {
+    "name": "Bovine Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9fe4ad5a-3337-467a-b857-7297085da11f"
+   },
+   {
+    "name": "Crumb and Get It",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "3c7b3b25-d4b3-4451-9f5c-6eb369541175"
+   },
+   {
+    "name": "Dispel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "bceab6b3-6b64-4964-a501-ce806a6c13ad"
+   },
+   {
+    "name": "Fight as One",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "5c62ea13-9bd5-46ce-a861-68cf9a2c6f8c"
+   },
+   {
+    "name": "Flare of Faith",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1b4354c6-ea21-46c0-93c4-744dbacbfcf4"
+   },
+   {
+    "name": "Jump Scare",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "a2dd8903-31ca-470d-b2ff-280f6d40c794"
+   },
+   {
+    "name": "Kaya's Onslaught",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "f28e151f-b61b-486f-b7f8-7abde207c442"
+   },
+   {
+    "name": "Lightshield Parry",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "dcf6a0e7-1fd4-425f-b634-c93236daea35"
+   },
+   {
+    "name": "Moment of Heroism",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "0bc29ce4-1741-477b-8c25-040e30e5dd24"
+   },
+   {
+    "name": "Moment of Triumph",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "ac6094b6-d700-47e4-aed6-4d406018ec60"
+   },
+   {
+    "name": "Mordenkainen's Polymorph",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "b6551442-d74c-4f16-a9de-0cfdc88208a5"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Relic's Roar",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "35096eb3-ad7b-4b6e-b799-cb4cc447883e"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Resolute Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "78b82476-4320-4719-9785-af8d68503234"
+   },
+   {
+    "name": "Rustler Rampage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "33ed7ca3-894b-45f4-a15f-51b6bcd3f474"
+   },
+   {
+    "name": "Serpentine Ambush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b59b03db-f4f2-47df-b861-b6ac5772f47a"
+   },
+   {
+    "name": "Shore Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "4dc3b49e-3674-494c-bdea-4374cefd10f4"
+   },
+   {
+    "name": "Spell Pierce",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "8dd4374f-0301-4b2e-bc99-2cd19568cb3b"
+   },
+   {
+    "name": "Startling Development",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "a12680db-957f-48c1-9062-2edd9115ba26"
+   },
+   {
+    "name": "Strength of Arms",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "a08fb8ec-6890-48f9-97db-0584a9a77578"
+   },
+   {
+    "name": "Take Heart",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "457eb507-bbbf-4064-bdb0-cfeefe2195df"
+   },
+   {
+    "name": "Water Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "4ea4993c-d1ba-4b33-955b-e0874fd2132f"
+   },
+   {
+    "name": "Wing It",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "e23abf47-22fa-4dca-bd42-fafa1c8b592f"
+   },
+   {
+    "name": "Wings of Velis Vel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "cc5f287b-beaa-4b51-8db7-91982e2c0bb0"
+   },
+   {
+    "name": "Wings of the Cosmos",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "d6b26c95-f90d-43fb-8c99-2a3aa13ac2c6"
+   },
+   {
+    "name": "Yip Yip!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "43f4b10e-165b-4100-82f3-728e1b0c78ed"
+   },
+   {
+    "name": "You're Not Alone",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "1867b5cb-2bb0-4f49-b302-036fdffa2344"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Single Combat",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.48,
+    "id": "ce0e7c6a-e628-4327-a16f-2062c5a662df"
+   },
+   {
+    "name": "Suppression Ray",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "0cccd328-457a-48ab-97fb-4bc319db2e60"
+   }
+  ],
+  "curve": [
+   6,
+   23,
+   21,
+   6,
+   2,
+   4,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 12,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 34,
+   "Feitiços": 4
+  },
+  "usd": 22,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Steel of the Godhead",
+   "id": "0d3c9145-14d0-4731-bc07-eb4c3f71d7e4",
+   "usd": 3.18,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.52,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Reliquary Tower",
+   "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9",
+   "usd": 2.67,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.31,
+   "inclusion": 0.79,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Thought Vessel",
+   "id": "df44b703-e025-480d-9c7b-55873407bdf4",
+   "usd": 1.95,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.31,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Empyrial Plate",
+   "id": "d9086f9e-2c29-48ee-b0af-889351e86152",
+   "usd": 1.77,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Wizard Class",
+   "id": "d1f629fb-b097-4240-8560-ef47f5678f48",
+   "usd": 2.66,
+   "cmc": 1,
+   "type": "Enchantment — Class",
+   "synergy": 0.4,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spirit Mantle",
+   "id": "8ac5a048-e8aa-48e8-b51b-b4e9a5b63ea6",
+   "usd": 0.33,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Nerd Rage",
+   "id": "e9857669-5fad-458a-8eda-c1790298add7",
+   "usd": 1.62,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "All That Glitters",
+   "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd",
+   "usd": 0.6,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Universes Within",
+   "setCode": "slx",
+   "released": "2023-09-08",
+   "artist": "Filipe Pagliuso",
+   "illustration": "5145d983-cbc8-4e8e-a646-98acb24ccf38",
+   "usd": 4.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slx/21/gregor-shrewd-magistrate?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.jpg?1783915138",
+     "large": "https://cards.scryfall.io/large/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.jpg?1783915138",
+     "png": "https://cards.scryfall.io/png/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.png?1783915138",
+     "art": "https://cards.scryfall.io/art_crop/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.jpg?1783915138",
+     "border": "https://cards.scryfall.io/border_crop/front/8/8/88818c8b-dfd8-4aa6-b7bb-1c8e67d01c48.jpg?1783915138"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-10-13",
+   "artist": "Paolo Puggioni",
+   "illustration": "3064d81d-51f2-405b-82c3-c7d18f793426",
+   "usd": 4.21,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/145/gregor-shrewd-magistrate?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/e/6e5df29a-af3b-4acc-8312-f2024ab039e0.jpg?1783929163",
+     "large": "https://cards.scryfall.io/large/front/6/e/6e5df29a-af3b-4acc-8312-f2024ab039e0.jpg?1783929163",
+     "png": "https://cards.scryfall.io/png/front/6/e/6e5df29a-af3b-4acc-8312-f2024ab039e0.png?1783929163",
+     "art": "https://cards.scryfall.io/art_crop/front/6/e/6e5df29a-af3b-4acc-8312-f2024ab039e0.jpg?1783929163",
+     "border": "https://cards.scryfall.io/border_crop/front/6/e/6e5df29a-af3b-4acc-8312-f2024ab039e0.jpg?1783929163"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Gregor lidera um deck branco e azul (Azorius) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Gregor custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Duelist's Heritage, Aqueous Form, Flare of Faith."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Duelist's Heritage",
+   "Aqueous Form",
+   "Flare of Faith",
+   "Pippin, Guard of the Citadel"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 1
+   },
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 1,
+   "removal": 2,
+   "wipe": 2,
+   "counter": 3,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Não pode ser bloqueado por criaturas maiores. Quando causa dano, compra cartas iguais ao poder.",
+   "use": "Fortaleça Gregor sem deixá-lo grande demais."
+  }
+ }
+}

@@ -1,0 +1,867 @@
+{
+ "name": "Lathiel, the Bounteous Dawn",
+ "slug": "lathiel-the-bounteous-dawn",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 8405,
+ "type": "Legendary Creature — Unicorn",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/9/29d3484f-abd1-43fe-99f8-e0fa0a7b6692.jpg?1783928769",
+  "art": "https://cards.scryfall.io/art_crop/front/2/9/29d3484f-abd1-43fe-99f8-e0fa0a7b6692.jpg?1783928769",
+  "small": "https://cards.scryfall.io/small/front/2/9/29d3484f-abd1-43fe-99f8-e0fa0a7b6692.jpg?1783928769"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "tokens": 0.06
+ },
+ "motors": {
+  "counters": 0.82,
+  "lifegain": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "+1/+1 Counters",
+  "Unicorns",
+  "Tokens",
+  "Combo",
+  "Aggro"
+ ],
+ "oracle": "Lifelink\nAt the beginning of each end step, if you gained life this turn, distribute up to that many +1/+1 counters among any number of other target creatures.",
+ "manaCost": "{2}{G}{W}",
+ "scryfall": "https://scryfall.com/card/cmr/285/lathiel-the-bounteous-dawn?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/lathiel-the-bounteous-dawn",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Heliod, Sun-Crowned",
+  "Karlov of the Ghost Council",
+  "Treva, the Renewer",
+  "The Gaffer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Pristine Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6b6307f3-bc63-463c-8ffc-a8b8b829e5d7"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Well of Lost Dreams",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 5.2,
+    "id": "a8c10535-c77e-4a40-b19f-23f7cb691230"
+   },
+   {
+    "name": "Adventurer's Inn",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "f0da2ee1-986e-4cbf-92eb-d96fdb572ca5"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Graypelt Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "0849b6dd-0330-4b7e-b7da-98e767adb4a0"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Radiant Fountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.97,
+    "id": "7ee5e77f-ca43-480d-ac37-48336d3bf044"
+   },
+   {
+    "name": "Selesnya Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6718d4e7-768e-473f-8064-a68422e977f6"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Abzan Battle Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "c0fb53e6-441f-4faa-bf0e-0847cf83279d"
+   },
+   {
+    "name": "Abzan Falconer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.85,
+    "id": "f7e2b0e1-c9ea-4f91-b19e-73b1bd6a0884"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Angel of Vitality",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "c279947e-168f-4af5-902b-aba724f52b8a"
+   },
+   {
+    "name": "Armorcraft Judge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "73ce0c46-689c-41e5-b95c-39e9bcd51100"
+   },
+   {
+    "name": "Bloombrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "6b804503-9c70-4b1f-bb13-a65fb6dd3ef8"
+   },
+   {
+    "name": "Brightmare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "e1f3af80-3fdd-4a35-b7a4-a8a419057e23"
+   },
+   {
+    "name": "Celestial Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "92663b89-488b-4b8e-82b7-a998ec99256d"
+   },
+   {
+    "name": "Conclave Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.82,
+    "id": "c6d36786-6e36-4a9b-97ad-ad7d9d2b8d92"
+   },
+   {
+    "name": "Daxos, Blessed by the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63"
+   },
+   {
+    "name": "Dazzling Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a0bdf4d1-576f-41b6-a077-8725be608331"
+   },
+   {
+    "name": "Duskshell Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "66a3918e-978e-4bfb-ba83-6519704dee92"
+   },
+   {
+    "name": "Envoy of the Ancestors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "fc1dfbfc-90e0-48fa-98f1-39929f823619"
+   },
+   {
+    "name": "Fertilid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2d73ea23-52ab-4b92-b263-dc8b9e5a1010"
+   },
+   {
+    "name": "Good-Fortune Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "eabbe163-2b15-42e3-89ce-7363e6250d3a"
+   },
+   {
+    "name": "Hamza, Guardian of Arashin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "adc7f8f3-140d-4dd0-aacc-b81b2b93eb67"
+   },
+   {
+    "name": "Healer's Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "069cfaa5-bba4-4503-b54e-b98fa9f0a0fc"
+   },
+   {
+    "name": "Impassioned Orator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "696d6c4b-69d7-498b-87d4-0a03b16cc971"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Loyal Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "c1d7203b-55ed-4d08-ac2e-2c4b4b93c274"
+   },
+   {
+    "name": "Mesa Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "ae56c64b-47f7-4a73-94a0-95ad328ce1b7"
+   },
+   {
+    "name": "Nykthos Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "8885ac9f-5dfd-4a3b-847e-90252a2ef631"
+   },
+   {
+    "name": "Pridemalkin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "91a3ef02-a5d6-4282-ae00-2f58d956c94f"
+   },
+   {
+    "name": "Prosperous Innkeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "096d3c0c-98e2-4cfc-a6e1-fddb0359c63f"
+   },
+   {
+    "name": "Ruin-Lurker Bat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Seraphic Steed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "7ada7ab4-0dee-4ff3-9817-1e61ca3f2ccf"
+   },
+   {
+    "name": "Splendor Mare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "535ccc75-b24e-4071-b6a0-fc5267a454e3"
+   },
+   {
+    "name": "Sunscorch Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "da6b530c-5a56-4dc1-8d36-6ed8d2c158a9"
+   },
+   {
+    "name": "Trelasarra, Moon Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f6a4b54c-a8fa-464e-a3dd-f3f3a08606f5"
+   },
+   {
+    "name": "Tuskguard Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "be1165a2-e697-4ceb-91ba-693a3a006f27"
+   },
+   {
+    "name": "Cleric Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.19,
+    "id": "47ce8b7e-d8e1-489a-a69e-99089eeb8739"
+   },
+   {
+    "name": "Dawn of Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf2a9e82-8670-4b7f-b5f0-8e10f8aeff1c"
+   },
+   {
+    "name": "Gift of Paradise",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48273e83-139a-43a4-9bb8-171d3620da60"
+   },
+   {
+    "name": "Griffin Aerie",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6ea1ee60-5644-4f78-913d-32c36065957f"
+   },
+   {
+    "name": "Leyline of Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.81,
+    "id": "40960e47-3065-485e-aede-29a62411034e"
+   },
+   {
+    "name": "Light of Promise",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d5f80411-0a95-4e0a-b7a8-af23ddf385cc"
+   },
+   {
+    "name": "Stocking the Pantry",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "79292989-f10b-4a89-baa0-7095e642aaa4"
+   },
+   {
+    "name": "Congregate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "1e73f893-b8ab-4c1f-821a-c7dc8de99351"
+   },
+   {
+    "name": "Feed the Clan",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "52f7c53d-0b53-400f-aa67-967547f3e394"
+   },
+   {
+    "name": "Inscription of Abundance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "d0429a79-af7a-4de1-be3a-773498cfdc22"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Invoke the Divine",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7213d9e1-e9c6-45d8-bb7f-336c41e7b6f7"
+   },
+   {
+    "name": "Life Goes On",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "3888197f-5da4-4413-9cad-b37a12ba1e60"
+   },
+   {
+    "name": "Pledge of Unity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "ca9b3518-7fcd-49e2-a4c4-e5daa8be6c21"
+   },
+   {
+    "name": "Pulse of Murasa",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a4b9f8f4-d704-4f16-8495-cf8185285859"
+   },
+   {
+    "name": "Revitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a5ae9732-9332-4f53-8608-52ecea32c5d2"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Ajani, the Greathearted",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.18,
+    "id": "6cc78151-8cb0-4521-9674-fb0c67e24a17"
+   },
+   {
+    "name": "Camaraderie",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.51,
+    "id": "ca18b625-6767-45b9-bc2c-765f1ba7bd44"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Sanctify",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "880e071a-6d6c-41c4-b2eb-c9e6626d0c7f"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   }
+  ],
+  "curve": [
+   5,
+   6,
+   18,
+   19,
+   9,
+   3,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 36,
+   "Criaturas": 32,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 36,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Soul Warden",
+   "id": "d96266b3-a7cb-40ce-a328-ac13719fe5f0",
+   "usd": 5.1,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.56,
+   "inclusion": 0.71,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Essence Warden",
+   "id": "31ca84d1-30a6-432b-966c-089fb6652a89",
+   "usd": 9.61,
+   "cmc": 1,
+   "type": "Creature — Elf Shaman",
+   "synergy": 0.52,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Soul's Attendant",
+   "id": "3223c0ac-cc22-4886-8919-11273b477cc7",
+   "usd": 9.09,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.46,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Rhox Faithmender",
+   "id": "c79a8938-aae6-42ff-888c-2783e11a8d4f",
+   "usd": 2.19,
+   "cmc": 4,
+   "type": "Creature — Rhino Monk",
+   "synergy": 0.47,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Authority of the Consuls",
+   "id": "42ce2d7f-5924-47c0-b5ed-dacf9f9617a0",
+   "usd": 6.33,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.39,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kami of Whispered Hopes",
+   "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+   "usd": 4.82,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.33,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Spike Feeder",
+   "id": "090a5f1f-9a1a-4e93-8c33-a0204c2917d5",
+   "usd": null,
+   "cmc": 3,
+   "type": "Creature — Spike",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "The Wind Crystal",
+   "id": "19bd0885-baaa-40f2-9c59-b1ea53807540",
+   "usd": 8.33,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.31,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787",
+   "large": "https://cards.scryfall.io/large/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787",
+   "png": "https://cards.scryfall.io/png/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.png?1783916787",
+   "art": "https://cards.scryfall.io/art_crop/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787",
+   "border": "https://cards.scryfall.io/border_crop/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Shawn Wood"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Shawn Wood",
+   "illustration": "c2a725f1-38b0-41e0-9e01-1216d3b612e2",
+   "usd": 33.97,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/180/lathiel-the-bounteous-dawn?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787",
+     "large": "https://cards.scryfall.io/large/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787",
+     "png": "https://cards.scryfall.io/png/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.png?1783916787",
+     "art": "https://cards.scryfall.io/art_crop/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787",
+     "border": "https://cards.scryfall.io/border_crop/front/0/0/00e84208-b622-424d-b9b7-2f093e75c593.jpg?1783916787"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-08-10",
+   "artist": "Lucas Graciano",
+   "illustration": "b761c8da-e25a-4979-b5fb-759a17168451",
+   "usd": 0.88,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/CMR-285/lathiel-the-bounteous-dawn?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/4/744a260d-d546-48e8-8991-c355c719f2b3.jpg?1793497836",
+     "large": "https://cards.scryfall.io/large/front/7/4/744a260d-d546-48e8-8991-c355c719f2b3.jpg?1793497836",
+     "png": "https://cards.scryfall.io/png/front/7/4/744a260d-d546-48e8-8991-c355c719f2b3.png?1793497836",
+     "art": "https://cards.scryfall.io/art_crop/front/7/4/744a260d-d546-48e8-8991-c355c719f2b3.jpg?1793497836",
+     "border": "https://cards.scryfall.io/border_crop/front/7/4/744a260d-d546-48e8-8991-c355c719f2b3.jpg?1793497836"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Lathiel lidera um deck branco e verde (Selesnya) que vence com um exército de criaturas, ganhando vida a cada turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Lathiel custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Conclave Mentor, Cleric Class, Trelasarra, Moon Dancer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Conclave Mentor",
+   "Cleric Class",
+   "Trelasarra, Moon Dancer",
+   "Inspiring Call"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 33 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 37
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 9,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 37
+  },
+  "ability": {
+   "does": "No fim de cada turno em que você ganhou vida, distribui marcadores +1/+1 entre suas outras criaturas, um para cada ponto de vida ganho.",
+   "use": "Use cartas que ganham vida. Cada ponto vira um marcador, e o time cresce todo turno."
+  }
+ }
+}

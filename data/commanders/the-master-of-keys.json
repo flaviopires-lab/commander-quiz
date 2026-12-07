@@ -1,0 +1,914 @@
+{
+ "name": "The Master of Keys",
+ "slug": "the-master-of-keys",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 7953,
+ "type": "Legendary Enchantment Creature — Horror",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+  "art": "https://cards.scryfall.io/art_crop/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+  "small": "https://cards.scryfall.io/small/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "voltron": 0.07,
+  "mill": 0.29,
+  "control": 0.23,
+  "combo": 0.23,
+  "reanimator": 0.44
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.1,
+  "reactive": 0.23
+ },
+ "tribes": {},
+ "topTags": [
+  "Enchantress",
+  "Reanimator",
+  "Mill",
+  "Self-Mill",
+  "Combo",
+  "Control"
+ ],
+ "oracle": "Flying\nWhen The Master of Keys enters, put X +1/+1 counters on it and mill twice X cards.\nEach enchantment card in your graveyard has escape. The escape cost is equal to the card's mana cost plus exile three other cards from your graveyard. (You may cast cards from your graveyard for their escape cost.)",
+ "manaCost": "{X}{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/dsc/4/the-master-of-keys?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-master-of-keys",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tameshi, Reality Architect",
+  "Zur the Enchanter",
+  "Zur, Eternal Schemer",
+  "Hanna, Ship's Navigator",
+  "Alela, Artful Provocateur",
+  "Anikthea, Hand of Erebos"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Contaminated Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "a91fa6ef-3ee8-4de0-ae90-97c3eb2cea6d"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Obscura Storefront",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d8eaf8d2-8029-49d9-a94b-a72dc31fc81f"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Alseid of Life's Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "36c8c075-9597-412e-9fc4-9d73b4405d12"
+   },
+   {
+    "name": "Archon of Sun's Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "0d3af89d-d22c-45e8-9fec-170ac9bb0a34"
+   },
+   {
+    "name": "Balemurk Leech",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f0621b32-95c5-4f70-96cf-d46d20efc85d"
+   },
+   {
+    "name": "Demon of Fate's Design",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.39,
+    "id": "0d3668fe-78d9-4c2c-8c83-5cace9d39e03"
+   },
+   {
+    "name": "Doomwake Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "0be3f848-ba01-4890-a3a1-ed0dfb564632"
+   },
+   {
+    "name": "Entity Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "ae54d697-6d06-4af1-a617-8a47a6ab9c01"
+   },
+   {
+    "name": "Fear of Impostors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "bdee441e-14ab-42d1-b447-5a6488fd713a"
+   },
+   {
+    "name": "Fear of Infinity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "81756844-c642-406f-842d-35c1e404fec0"
+   },
+   {
+    "name": "Fear of Sleep Paralysis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.43,
+    "id": "845e9d68-11a9-4759-a031-13464d337e12"
+   },
+   {
+    "name": "Gravebreaker Lamia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.59,
+    "id": "408a2073-d068-44bc-b596-5a3a3a446ee1"
+   },
+   {
+    "name": "Gremlin Tamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "3593a222-21c5-4f91-bde1-763ea08071da"
+   },
+   {
+    "name": "Grim Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "732b5444-0410-430b-87ca-cf2d9f165bd7"
+   },
+   {
+    "name": "Inquisitive Glimmer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f1f66e3e-9f1f-4601-aa30-30b66805a5a8"
+   },
+   {
+    "name": "Mesa Enchantress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.87,
+    "id": "c4f9e9fc-8b89-40ee-9b20-10e4a23e6333"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Mindwrack Harpy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "2dabd3ef-eac8-48ed-b2c1-f4ce8adcedf5"
+   },
+   {
+    "name": "Sage of Mysteries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "4138fd65-e0c3-42a1-9c0d-4d5f20228b55"
+   },
+   {
+    "name": "Scrabbling Skullcrab",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "c1017b8e-e7fa-41de-8eb2-2e4a59db5117"
+   },
+   {
+    "name": "Skullsnap Nuisance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "0fdcdfd0-8c66-4767-a894-58cf0c6d7e07"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Starfield Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "e8f2fcb4-8d06-49ac-9c70-9c54d77c6d86"
+   },
+   {
+    "name": "Victor, Valgavoth's Seneschal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "51392ece-c9f5-46b0-9dce-0a1a0343a536"
+   },
+   {
+    "name": "Zur the Enchanter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.45,
+    "id": "561cfc04-65ea-49a4-8638-b4631a7cf828"
+   },
+   {
+    "name": "All That Glitters",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd"
+   },
+   {
+    "name": "Bottomless Pool // Locker Room",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "606fe87c-d17b-4fa7-8e82-e7002d8229ef"
+   },
+   {
+    "name": "Cacophony Unleashed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.97,
+    "id": "908d9aa5-818c-4651-b135-cc6d1983ad99"
+   },
+   {
+    "name": "Cast Out",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "4b491874-4be1-496a-bf04-abe1f5af4482"
+   },
+   {
+    "name": "Cemetery Tampering",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "b6d4cf14-c43e-454b-ae76-3678617067f8"
+   },
+   {
+    "name": "Defiled Crypt // Cadaver Lab",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "d94fb4da-0d3f-4d84-966b-914b84b23289"
+   },
+   {
+    "name": "Derelict Attic // Widow's Walk",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.23,
+    "id": "2cae24c1-53f1-4f3f-8795-b634c46a17c4"
+   },
+   {
+    "name": "Estrid's Invocation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "8920e7e4-d89e-4ff9-8922-27fdc2f8ed6e"
+   },
+   {
+    "name": "Ethereal Armor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "fd0e8a82-0201-483e-a976-5f29764b35a4"
+   },
+   {
+    "name": "Glasswing Grace",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "744cd820-87c0-4fda-b633-f65ec07a24eb"
+   },
+   {
+    "name": "Grasp of Fate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "43787574-7700-47ab-b57c-98ef968cce71"
+   },
+   {
+    "name": "Imprisoned in the Moon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "0d150547-09f5-45ce-a825-89944b066bd4"
+   },
+   {
+    "name": "Restricted Office // Lecture Hall",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 11,
+    "usd": 0.32,
+    "id": "ac794b2f-b5ea-449d-bb0b-4f0e6cc145ef"
+   },
+   {
+    "name": "Seal of Cleansing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "22a6673b-1528-4e0f-b316-bd482c7ed8aa"
+   },
+   {
+    "name": "Seal of Doom",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "3647ef4a-fbf3-4f64-8376-72c9247bbc22"
+   },
+   {
+    "name": "Seal of Removal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "6dfc7060-e374-486f-8029-d3fdfe4b61e7"
+   },
+   {
+    "name": "Secrets of the Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "066311f5-51fc-4da9-a5fa-fa5059a88e5b"
+   },
+   {
+    "name": "Sigil of the Empty Throne",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.47,
+    "id": "6875be24-1515-488f-a899-929c8e480dfd"
+   },
+   {
+    "name": "Soul Snare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "18f3a850-b2e1-4970-9971-5f662fb3df31"
+   },
+   {
+    "name": "Stillness in Motion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "a6289251-17e4-4987-96b9-2fb1a8f90e2a"
+   },
+   {
+    "name": "The Eldest Reborn",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "4d29351e-5608-40e8-8220-6c9635d48ad4"
+   },
+   {
+    "name": "The Tale of Tamiyo",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "aaeba193-05d3-4c2d-a304-bbe7114c2eef"
+   },
+   {
+    "name": "Unable to Scream",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "7c59e0cd-10a8-4a32-9c0a-a2c6ef1ed9a6"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Thirst for Meaning",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "b91bd773-b36b-4a7a-a9e4-3a07cff90646"
+   },
+   {
+    "name": "Extinguish All Hope",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "4f41977d-bb32-4509-ade0-94adff44efaa"
+   },
+   {
+    "name": "Redress Fate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.44,
+    "id": "19f56096-f692-4719-af38-6a4955f2b65c"
+   },
+   {
+    "name": "Sevinne's Reclamation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0"
+   },
+   {
+    "name": "Singularity Rupture",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.72,
+    "id": "a34012e3-ec7a-4713-a2c2-f8efff49e364"
+   },
+   {
+    "name": "Space-Time Anomaly",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "edb8dc2a-ddce-48fa-b57e-0e57c87c6671"
+   }
+  ],
+  "curve": [
+   4,
+   9,
+   15,
+   15,
+   6,
+   5,
+   4,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 23,
+   "Encantamentos": 23,
+   "Mágicas instantâneas": 5,
+   "Feitiços": 5
+  },
+  "usd": 28,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Ripples of Undeath",
+   "id": "a201d1bc-e3fe-4f59-bd48-3683996ac308",
+   "usd": 9.11,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.6,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.56,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dress Down",
+   "id": "d0f92907-606f-4cdf-b0fd-3d452193a988",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.52,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Necromancy",
+   "id": "3dd34a1a-e76b-46ee-be8d-5f7f4a092648",
+   "usd": 19.27,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.47,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mirrormade",
+   "id": "a26cbfbe-fbb8-4804-b065-ab2c42ddad9b",
+   "usd": 2.85,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.41,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Mystic Remora",
+   "id": "40140991-cffa-4b52-9a25-37e9a8aa9ddd",
+   "usd": 15.78,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.34,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hall of Heliod's Generosity",
+   "id": "f08dfd99-59fa-4a6c-bd69-c647f639de4d",
+   "usd": 9.91,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.37,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Sphere of Safety",
+   "id": "5c4e3031-ffc2-4d4d-a9f9-e85820059315",
+   "usd": 4.64,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.35,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+   "large": "https://cards.scryfall.io/large/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+   "png": "https://cards.scryfall.io/png/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.png?1783909663",
+   "art": "https://cards.scryfall.io/art_crop/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+   "border": "https://cards.scryfall.io/border_crop/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663"
+  },
+  "set": "Duskmourn: House of Horror Commander",
+  "artist": "Wisnu Tan"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Duskmourn: House of Horror Commander",
+   "setCode": "dsc",
+   "released": "2024-09-27",
+   "artist": "Wisnu Tan",
+   "illustration": "87413d9f-0470-49ed-90e6-84722439132c",
+   "usd": 2.58,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsc/4/the-master-of-keys?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+     "large": "https://cards.scryfall.io/large/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+     "png": "https://cards.scryfall.io/png/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.png?1783909663",
+     "art": "https://cards.scryfall.io/art_crop/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663",
+     "border": "https://cards.scryfall.io/border_crop/front/3/5/3545341b-dacc-4ac8-976e-39754a62bbc3.jpg?1783909663"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Master of Keys lidera um deck branco, azul e preto (Esper) que traz criaturas poderosas de volta do cemitério, acumulando artefatos e encantamentos. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Master of Keys custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Inquisitive Glimmer, Entity Tracker, Mesa Enchantress."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Inquisitive Glimmer",
+   "Entity Tracker",
+   "Mesa Enchantress",
+   "Starfield Mystic"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 7 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 11
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 8,
+   "wipe": 3,
+   "counter": 2,
+   "ramp": 6,
+   "tutor": 2,
+   "graveyard": 11,
+   "selfmill": 6,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Ao entrar, ganha X marcadores +1/+1 e coloca o dobro de X cartas do topo no cemitério. Encantamentos no cemitério podem ser conjurados de novo, exilando três outras cartas.",
+   "use": "Encha o deck de encantamentos. Jogue Master of Keys grande para encher o cemitério e depois reconjure os encantamentos de lá."
+  }
+ }
+}

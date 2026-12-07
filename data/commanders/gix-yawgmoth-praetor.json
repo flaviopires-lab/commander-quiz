@@ -1,0 +1,884 @@
+{
+ "name": "Gix, Yawgmoth Praetor",
+ "slug": "gix-yawgmoth-praetor",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 3829,
+ "type": "Legendary Creature — Phyrexian Praetor",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.jpg?1783907088",
+  "art": "https://cards.scryfall.io/art_crop/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.jpg?1783907088",
+  "small": "https://cards.scryfall.io/small/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.jpg?1783907088"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 53,
+ "strategies": {
+  "tokens": 0.1,
+  "stompy": 0.05,
+  "aristocrats": 0.14,
+  "burn": 0.32,
+  "control": 0.09,
+  "theft": 0.6,
+  "combo": 0.22,
+  "reanimator": 0.24
+ },
+ "motors": {
+  "draw": 0.54,
+  "lifegain": 0.35
+ },
+ "table": {
+  "aggro": 1,
+  "engine": 0.13,
+  "reactive": 0.09,
+  "politics": 0.31
+ },
+ "tribes": {},
+ "topTags": [
+  "Aggro",
+  "Theft",
+  "Card Draw",
+  "Discard",
+  "Lifegain",
+  "Self-Damage"
+ ],
+ "oracle": "Whenever a creature deals combat damage to one of your opponents, its controller may pay 1 life. If they do, they draw a card.\n{4}{B}{B}{B}, Discard X cards: Exile the top X cards of target opponent's library. You may play lands and cast spells from among cards exiled this way without paying their mana costs.",
+ "manaCost": "{1}{B}{B}",
+ "scryfall": "https://scryfall.com/card/tdc/181/gix-yawgmoth-praetor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/gix-yawgmoth-praetor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Edric, Spymaster of Trest",
+  "Grenzo, Havoc Raiser",
+  "Karazikar, the Eye Tyrant",
+  "Tymna the Weaver",
+  "Rankle, Master of Pranks",
+  "Gonti, Lord of Luxury"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Strixhaven Stadium",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "421674ee-4b85-4942-b166-952598165826"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Reliquary Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.67,
+    "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9"
+   },
+   {
+    "name": "Swamp",
+    "qty": 34,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Ashnod, Flesh Mechanist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "5eb43c15-50a9-488f-b0be-84a5e0a6d10b"
+   },
+   {
+    "name": "Basilica Screecher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "5b28ac31-7ac0-458d-937c-75ff8ecd92cb"
+   },
+   {
+    "name": "Battlefly Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "3c6b4a2d-0bc0-4a54-9c78-712b48ad6be1"
+   },
+   {
+    "name": "Blight Keeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "3bcabe2d-82d2-4c1b-8f28-21dc29c9dbf2"
+   },
+   {
+    "name": "Burrog Banemaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "3e4f9d23-1a17-4188-ac91-f8ddea46a1c4"
+   },
+   {
+    "name": "Changeling Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.37,
+    "id": "ab499df5-ed76-43ad-81b3-70afd0487ccd"
+   },
+   {
+    "name": "Dauthi Ghoul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "0a70778e-8171-4d97-b86c-d4d92b7e7f06"
+   },
+   {
+    "name": "Dauthi Horror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "7c41afe6-7eed-4cf5-9bbb-ccc9f82cb4fa"
+   },
+   {
+    "name": "Dauthi Slayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "c289baab-04ee-4639-bc9b-9f032752fa69"
+   },
+   {
+    "name": "Dauthi Warlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "d7679a92-52a1-4b8f-99e6-564ac14b0cce"
+   },
+   {
+    "name": "Defiler of Flesh",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "61a4dd11-6166-4a54-95c0-728c623d0fbc"
+   },
+   {
+    "name": "Defiling Daemogoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.5,
+    "id": "2cde79eb-91c3-4a42-a2d3-e733e3b56846"
+   },
+   {
+    "name": "Drana, Liberator of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.98,
+    "id": "0850b41d-3589-40cd-ae22-cc5b4ddee1c4"
+   },
+   {
+    "name": "Etherium Pteramander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "3abd093b-c1d6-400e-bc26-1aa045fe47b8"
+   },
+   {
+    "name": "Eye Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "374b02bb-8dc7-45ec-8c6b-4b9dfb52795f"
+   },
+   {
+    "name": "Eyetwitch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4"
+   },
+   {
+    "name": "Faerie Dreamthief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "57ca2ec5-442d-4909-be28-93c50fbc5f7a"
+   },
+   {
+    "name": "Foulmire Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4676c019-886c-4b0d-9849-c044c0e03da3"
+   },
+   {
+    "name": "Gifted Aetherborn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "8644d4d1-8499-40a8-a01f-68172c82bf58"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Gixian Puppeteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.01,
+    "id": "2cc86e18-ffbc-4c5f-a694-922332b146cc"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Gurgling Anointer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "9ce0d139-2bea-48df-a007-cee7c8ce07bd"
+   },
+   {
+    "name": "Hired Poisoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "bf97e572-90d6-46fc-81c3-956a7ef88983"
+   },
+   {
+    "name": "Nighthawk Scavenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3246089d-9540-433b-b845-5bc7c3798f65"
+   },
+   {
+    "name": "Nightshade Stinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "c894372f-7d28-4035-b45a-384c5bf8fd1f"
+   },
+   {
+    "name": "Pilfering Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ec0c3959-9946-4df8-80cc-63b567077f6d"
+   },
+   {
+    "name": "Prickly Boggart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "55121b63-22a6-4923-82e9-c55f66742980"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Qarsi Revenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.11,
+    "id": "8c93a0f6-5e50-4dda-9ff6-da741fb839ff"
+   },
+   {
+    "name": "Shadow Alley Denizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b2bfa6f0-05d9-4a15-b65c-e40eca10fbfa"
+   },
+   {
+    "name": "Snarling Gorehound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "93ab3e11-8584-406f-b9ae-9e1df4396cbc"
+   },
+   {
+    "name": "Stirge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "4b1d59fb-c3ff-4995-a695-51f2a4dae404"
+   },
+   {
+    "name": "Tormented Soul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.56,
+    "id": "63492d71-c891-4c70-b050-ceb361e0844d"
+   },
+   {
+    "name": "Typhoid Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "6c37f680-770b-4d0e-8bf7-44ba3449d419"
+   },
+   {
+    "name": "Vampire Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "954d53f3-ebbe-48e0-9e1a-7019d2b0740c"
+   },
+   {
+    "name": "Vampire Nighthawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7aff07f9-9528-4149-9af0-f4e3c66c9dc5"
+   },
+   {
+    "name": "Vault Skirge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f254239c-c07a-4c41-98f7-8f4de539c73e"
+   },
+   {
+    "name": "Feast of Sanity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "9f71309d-1b62-461d-b939-87f2932937a7"
+   },
+   {
+    "name": "Font of Agonies",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.7,
+    "id": "d7c02aec-4a89-4ccc-8525-6f979c10d799"
+   },
+   {
+    "name": "Kaya's Ghostform",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.23,
+    "id": "98f3be88-24e2-433f-9138-f0cb59d09a0f"
+   },
+   {
+    "name": "Consuming Corruption",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "9068b3a4-9130-42d8-a26b-52010b7daa8b"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Defile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.28,
+    "id": "5bcb4398-edd1-41a7-a496-b12bce22ceb6"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Hero's Downfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "ad2c01d9-8f54-46c0-9dc9-d4d4764ce1c9"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Multiply by Zero",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "90d684a4-9639-4792-8760-2011a7a85370"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Call of the Death-Dweller",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "37e34017-0aeb-4a93-9edf-596bf3597a0e"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Mutilate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.16,
+    "id": "04587192-e5a6-46f6-98b5-3b349d618880"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   }
+  ],
+  "curve": [
+   6,
+   27,
+   15,
+   9,
+   4,
+   2,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 38,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 7
+  },
+  "usd": 53,
+  "priced": 58
+ },
+ "upgrades": [
+  {
+   "name": "Nether Traitor",
+   "id": "fae5d1cb-ead9-41e1-84ce-2f06dc8cf6ba",
+   "usd": 0.97,
+   "cmc": 2,
+   "type": "Creature — Spirit",
+   "synergy": 0.51,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dauthi Voidwalker",
+   "id": "3573b9a2-7911-475c-8ae7-25bd0dbb7159",
+   "usd": 5.57,
+   "cmc": 2,
+   "type": "Creature — Dauthi Rogue",
+   "synergy": 0.47,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Grim Hireling",
+   "id": "38326f48-548c-4b18-9ad2-0b7c23385deb",
+   "usd": 11.66,
+   "cmc": 4,
+   "type": "Creature — Tiefling Rogue",
+   "synergy": 0.44,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "K'rrik, Son of Yawgmoth",
+   "id": "4f087b1c-97e0-4379-a94d-beac53685314",
+   "usd": 1.22,
+   "cmc": 7,
+   "type": "Legendary Creature — Phyrexian Horror Minion",
+   "synergy": 0.29,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Crypt Ghast",
+   "id": "60bebd79-f88c-44ef-8920-e19031bad1d6",
+   "usd": 20.71,
+   "cmc": 4,
+   "type": "Creature — Spirit",
+   "synergy": 0.17,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Vampire of the Dire Moon",
+   "id": "adc8b892-d2d9-49aa-8e3a-4c60fad49496",
+   "usd": 0.42,
+   "cmc": 1,
+   "type": "Creature — Vampire",
+   "synergy": 0.35,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Bubbling Muck",
+   "id": "6ca76614-78a1-4535-9162-70469d1e8a13",
+   "usd": 4.59,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.27,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Whip of Erebos",
+   "id": "b738612f-4e78-4b19-9392-6c074956d6e4",
+   "usd": 9.35,
+   "cmc": 4,
+   "type": "Legendary Enchantment Artifact",
+   "synergy": 0.28,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126",
+   "large": "https://cards.scryfall.io/large/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126",
+   "png": "https://cards.scryfall.io/png/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.png?1794223126",
+   "art": "https://cards.scryfall.io/art_crop/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126",
+   "border": "https://cards.scryfall.io/border_crop/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Mark Riddick"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-11-09",
+   "artist": "Mark Riddick",
+   "illustration": "8629781a-828e-4f80-bfb8-1a7cb2a301e0",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2731/gix-yawgmoth-praetor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126",
+     "large": "https://cards.scryfall.io/large/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126",
+     "png": "https://cards.scryfall.io/png/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.png?1794223126",
+     "art": "https://cards.scryfall.io/art_crop/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126",
+     "border": "https://cards.scryfall.io/border_crop/front/8/9/896212fe-98ed-4981-8305-915c793bef8c.jpg?1794223126"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy: Through the Ages",
+   "setCode": "fca",
+   "released": "2025-06-13",
+   "artist": "SUEMI Jun",
+   "illustration": "c8ead7b3-d78c-4c4b-aa93-2c7f399d0616",
+   "usd": 5.47,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fca/35/gix-yawgmoth-praetor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/1/f1de9d89-4cbf-453b-ab6d-88090bd7a204.jpg?1783906384",
+     "large": "https://cards.scryfall.io/large/front/f/1/f1de9d89-4cbf-453b-ab6d-88090bd7a204.jpg?1783906384",
+     "png": "https://cards.scryfall.io/png/front/f/1/f1de9d89-4cbf-453b-ab6d-88090bd7a204.png?1783906384",
+     "art": "https://cards.scryfall.io/art_crop/front/f/1/f1de9d89-4cbf-453b-ab6d-88090bd7a204.jpg?1783906384",
+     "border": "https://cards.scryfall.io/border_crop/front/f/1/f1de9d89-4cbf-453b-ab6d-88090bd7a204.jpg?1783906384"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "The Brothers' War",
+   "setCode": "bro",
+   "released": "2022-11-18",
+   "artist": "Anna Podedworna",
+   "illustration": "2d68c59a-4694-4637-a3b7-b52c90305295",
+   "usd": 4.65,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/bro/326/gix-yawgmoth-praetor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/b/fb87dbd3-1b80-4c91-b4f7-b13bdd885c3c.jpg?1783919981",
+     "large": "https://cards.scryfall.io/large/front/f/b/fb87dbd3-1b80-4c91-b4f7-b13bdd885c3c.jpg?1783919981",
+     "png": "https://cards.scryfall.io/png/front/f/b/fb87dbd3-1b80-4c91-b4f7-b13bdd885c3c.png?1783919981",
+     "art": "https://cards.scryfall.io/art_crop/front/f/b/fb87dbd3-1b80-4c91-b4f7-b13bdd885c3c.jpg?1783919981",
+     "border": "https://cards.scryfall.io/border_crop/front/f/b/fb87dbd3-1b80-4c91-b4f7-b13bdd885c3c.jpg?1783919981"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Tarkir: Dragonstorm Commander",
+   "setCode": "tdc",
+   "released": "2025-04-11",
+   "artist": "Anna Podedworna",
+   "illustration": "2d68c59a-4694-4637-a3b7-b52c90305295",
+   "usd": 0.95,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tdc/181/gix-yawgmoth-praetor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.jpg?1783907088",
+     "large": "https://cards.scryfall.io/large/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.jpg?1783907088",
+     "png": "https://cards.scryfall.io/png/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.png?1783907088",
+     "art": "https://cards.scryfall.io/art_crop/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.jpg?1783907088",
+     "border": "https://cards.scryfall.io/border_crop/front/1/3/135c5948-4c95-4f24-b648-eda55ab637c8.jpg?1783907088"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster 2",
+   "setCode": "mb2",
+   "released": "2024-08-02",
+   "artist": "Pete Venters",
+   "illustration": "7e58a74a-7017-4fa6-9347-32fe6623fe0b",
+   "usd": 92.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mb2/245/gix-yawgmoth-praetor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/e/7ea211f0-322b-4a78-8853-61eeddccdb3c.jpg?1783910546",
+     "large": "https://cards.scryfall.io/large/front/7/e/7ea211f0-322b-4a78-8853-61eeddccdb3c.jpg?1783910546",
+     "png": "https://cards.scryfall.io/png/front/7/e/7ea211f0-322b-4a78-8853-61eeddccdb3c.png?1783910546",
+     "art": "https://cards.scryfall.io/art_crop/front/7/e/7ea211f0-322b-4a78-8853-61eeddccdb3c.jpg?1783910546",
+     "border": "https://cards.scryfall.io/border_crop/front/7/e/7ea211f0-322b-4a78-8853-61eeddccdb3c.jpg?1783910546"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Gix lidera um deck mono-preto que usa as cartas dos próprios oponentes contra eles, comprando muitas cartas. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Gix custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Changeling Outcast, Tormented Soul, Vault Skirge."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Changeling Outcast",
+   "Tormented Soul",
+   "Vault Skirge",
+   "Battlefly Swarm"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "12 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 12
+  },
+  "ability": {
+   "does": "Quando uma criatura causa dano a um oponente seu, o dono dela pode pagar 1 de vida para comprar uma carta. Pagando 7 e descartando X, exila X cartas de um oponente e você joga de graça.",
+   "use": "Ataque com muitas criaturas. Compre cartas e depois use para roubar o deck de um oponente."
+  }
+ }
+}

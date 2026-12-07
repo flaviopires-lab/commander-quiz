@@ -1,0 +1,793 @@
+{
+ "name": "Ib Halfheart, Goblin Tactician",
+ "slug": "ib-halfheart-goblin-tactician",
+ "colors": [
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1087,
+ "type": "Legendary Creature — Goblin Advisor",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/9/e950415c-2abe-4afe-9ef4-6d63eba2c833.jpg?1783938766",
+  "art": "https://cards.scryfall.io/art_crop/front/e/9/e950415c-2abe-4afe-9ef4-6d63eba2c833.jpg?1783938766",
+  "small": "https://cards.scryfall.io/small/front/e/9/e950415c-2abe-4afe-9ef4-6d63eba2c833.jpg?1783938766"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 53,
+ "strategies": {
+  "tokens": 0.46,
+  "aristocrats": 0.11,
+  "burn": 0.36,
+  "combo": 0.09,
+  "chaos": 0.06
+ },
+ "motors": {
+  "landfall": 0.06
+ },
+ "table": {
+  "aggro": 0.5
+ },
+ "tribes": {
+  "goblins": 1
+ },
+ "topTags": [
+  "Goblins",
+  "Aggro",
+  "Tokens",
+  "Burn",
+  "Sacrifice",
+  "Combo"
+ ],
+ "oracle": "Whenever another Goblin you control becomes blocked, sacrifice it. If you do, it deals 4 damage to each creature blocking it.\nSacrifice two Mountains: Create two 1/1 red Goblin creature tokens.",
+ "manaCost": "{3}{R}",
+ "scryfall": "https://scryfall.com/card/evg/43/ib-halfheart-goblin-tactician?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/ib-halfheart-goblin-tactician",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Pashalik Mons",
+  "Krenko, Mob Boss",
+  "Krenko, Tin Street Kingpin",
+  "Muxus, Goblin Grandee",
+  "Zada, Hedron Grinder",
+  "Grenzo, Havoc Raiser"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Hazoret's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.82,
+    "id": "3c862fc4-e2fe-4fad-8bc1-a53f1fecc4de"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Castle Embereth",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "337f2d97-b317-4c10-b151-7acccf38fca8"
+   },
+   {
+    "name": "Mountain",
+    "qty": 35,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Arms Dealer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "910d3c33-8cda-487b-8b44-87a9d06d6749"
+   },
+   {
+    "name": "Battle Cry Goblin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "ba41ec1b-e631-4882-b897-df26e26ada04"
+   },
+   {
+    "name": "Beetleback Chief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2d19a474-b008-4088-8a31-333c0b2d9d65"
+   },
+   {
+    "name": "Boneclub Berserker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "b3dbbe30-3d6e-46f8-92c1-caee995cba1a"
+   },
+   {
+    "name": "Caterwauling Boggart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "ee8337bf-9fe8-45a0-974c-8911306b19ea"
+   },
+   {
+    "name": "Dark-Dweller Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "bd35664f-b99d-46b6-988e-8f2814b0a854"
+   },
+   {
+    "name": "Gempalm Incinerator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "0ac7667c-2526-4f4b-8886-2516d4a8fbae"
+   },
+   {
+    "name": "Goblin Blast-Runner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "bd77c575-93a4-44ec-8940-adcbfc6e7a84"
+   },
+   {
+    "name": "Goblin Chirurgeon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "6da90318-4db4-4f03-ae2f-b1faeca46f57"
+   },
+   {
+    "name": "Goblin Cratermaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.16,
+    "id": "e37ae38f-ef93-4861-9a3a-49378a4d50b4"
+   },
+   {
+    "name": "Goblin Instigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "b36a1bc7-a080-4fb6-b975-c59bb33a090a"
+   },
+   {
+    "name": "Goblin Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "23bbe84a-8857-467a-a4a1-e57086cc9501"
+   },
+   {
+    "name": "Goblin Matron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "719aedc1-f185-41de-9957-8aec723eba5f"
+   },
+   {
+    "name": "Goblin Traprunner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "36f0fd37-eb34-418d-b136-03d816c93034"
+   },
+   {
+    "name": "Goblin Warchief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.11,
+    "id": "5bac033c-dc4e-40a0-b103-4892e4b50249"
+   },
+   {
+    "name": "Goblin Wardriver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "6fb10750-4037-4630-82d3-bb068c335e48"
+   },
+   {
+    "name": "Grenzo, Havoc Raiser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "aba981f9-ebc6-48ac-b768-557f632b82df"
+   },
+   {
+    "name": "Howlsquad Heavy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.74,
+    "id": "df582f80-7b9a-4f71-95a9-70548ec7d2d7"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Krenko, Mob Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.68,
+    "id": "824b2d73-2151-4e5e-9f05-8f63e2bdcaa9"
+   },
+   {
+    "name": "Krenko, Tin Street Kingpin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.1,
+    "id": "0c7d8714-a0ef-4ae8-909b-60f3319c646c"
+   },
+   {
+    "name": "Legion Warboss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "3d726dff-2904-4a82-adaa-29c57a5c2aed"
+   },
+   {
+    "name": "Mogg War Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "4ebce261-3a53-48f2-a173-0d98c68aff2c"
+   },
+   {
+    "name": "Pashalik Mons",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.91,
+    "id": "ca20a650-65b0-4714-b7ce-0481af3db377"
+   },
+   {
+    "name": "Rummaging Goblin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "254391a3-c12a-4944-9da5-ae166094480f"
+   },
+   {
+    "name": "Searslicer Goblin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d4920402-19c8-4d7f-b212-506c0c7a54e7"
+   },
+   {
+    "name": "Siege-Gang Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "7d67e614-03d2-4034-b82f-25962fc378d4"
+   },
+   {
+    "name": "Skirk Fire Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.31,
+    "id": "aac5a2ff-c9fc-4ae1-8207-69d7fe4fd11f"
+   },
+   {
+    "name": "Skirk Prospector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "7bc508b3-8b38-4cf0-89a7-a2cb247ed083"
+   },
+   {
+    "name": "Swarming Goblins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "623c1d1b-69a4-4bc4-b388-17a7600fd960"
+   },
+   {
+    "name": "Volley Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "7fc914fe-e699-4a21-aa09-f3573d020b87"
+   },
+   {
+    "name": "Boggart Shenanigans",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "b52534b3-5dfe-4019-a518-4e15899988f4"
+   },
+   {
+    "name": "Goblin Assault",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.7,
+    "id": "473fb06e-5c71-4370-a5d7-7753d84d0fd6"
+   },
+   {
+    "name": "Goblin Bombardment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 4.3,
+    "id": "e262f55e-9239-4a97-a19e-9b08fb34502e"
+   },
+   {
+    "name": "Goblin War Drums",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.21,
+    "id": "6d18b250-cbfb-4248-96c6-c1b36f8299b8"
+   },
+   {
+    "name": "Goblin Warrens",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": null,
+    "id": "2d8ce8ad-2bb9-4c53-8e36-9690e8a118f1"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Raid Bombardment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "ca75d458-4947-4075-89b6-e93936c67370"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Battle Hymn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.81,
+    "id": "43b5d46e-7054-44f8-9a14-b412f2f0ab86"
+   },
+   {
+    "name": "Brightstone Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 4.27,
+    "id": "5b08b0a6-c94e-4407-8a24-c8202497b5f2"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Goblin Surprise",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "527dd5d4-5f72-40bb-8a9d-1f5ac3f81e2e"
+   },
+   {
+    "name": "Outnumber",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "a1214fc4-26ac-4a57-b894-6fd634d4d4fd"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "You See a Pair of Goblins",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "b69e7200-96ea-4455-83cc-0a497d56efe5"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Dragon Fodder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f9abe517-f601-4784-8d62-2350bd755146"
+   },
+   {
+    "name": "Empty the Warrens",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.52,
+    "id": "e9116aa0-1993-4f4a-9a1d-0561d0fbcba9"
+   },
+   {
+    "name": "Goblin Grenade",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.52,
+    "id": "b0e0ef27-3db2-4976-b9db-13e3d7cd795d"
+   },
+   {
+    "name": "Goblin Negotiation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "f2016585-e26c-4d13-b09f-af6383c192f7"
+   },
+   {
+    "name": "Goblin Rally",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "34d6a2d0-d855-4b87-9f4c-58dda0b81c82"
+   },
+   {
+    "name": "Goblin War Party",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2b4155d1-0a87-4d2c-a1a0-06b2553eaae4"
+   },
+   {
+    "name": "Goblin War Strike",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 1.41,
+    "id": "dce59945-37a2-4f09-8831-9d44b4a59ea7"
+   },
+   {
+    "name": "Hordeling Outburst",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "e4138531-ef42-4c56-864e-d3525a4f2082"
+   },
+   {
+    "name": "Krenko's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "699295ea-edf4-46f4-972e-82359c80bb2e"
+   }
+  ],
+  "curve": [
+   5,
+   8,
+   17,
+   19,
+   9,
+   4,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 31,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 10
+  },
+  "usd": 53,
+  "priced": 58
+ },
+ "upgrades": [
+  {
+   "name": "Siege-Gang Lieutenant",
+   "id": "76049160-69f7-4114-81f3-dfab8242ac15",
+   "usd": 1.77,
+   "cmc": 4,
+   "type": "Creature — Goblin",
+   "synergy": 0.59,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Goblin Chieftain",
+   "id": "89fcc35b-76fa-4408-8620-a1e11b2caf1f",
+   "usd": 5.19,
+   "cmc": 3,
+   "type": "Creature — Goblin",
+   "synergy": 0.53,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Brazen Cannonade",
+   "id": "bbcbad10-475e-41cf-b3fb-68c1ca6c2caa",
+   "usd": 2.16,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.55,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Nemesis Mask",
+   "id": "d6fc3b76-bc51-49ce-8f3f-2314207be4a7",
+   "usd": 9.45,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.55,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Repercussion",
+   "id": "d0f3c78e-16c0-4fbc-8ef4-fbf610f9d464",
+   "usd": 16.26,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.5,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.44,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "General Kreat, the Boltbringer",
+   "id": "226fc101-abcc-4ed4-8c0b-3677dc8d8f0a",
+   "usd": 7.74,
+   "cmc": 3,
+   "type": "Legendary Creature — Goblin Soldier",
+   "synergy": 0.44,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Invasion Plans",
+   "id": "f52c2f83-9535-4ee5-9964-5cc01e617981",
+   "usd": 1.67,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.46,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Jumpstart 2022",
+   "setCode": "j22",
+   "released": "2022-12-02",
+   "artist": "Wayne Reynolds",
+   "illustration": "ee35870e-f6e7-49c1-8583-652f93a9c8df",
+   "usd": 0.7,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/j22/554/ib-halfheart-goblin-tactician?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/0/d09f9597-c2a9-4c1a-8375-ab06b1a21ee3.jpg?1783918936",
+     "large": "https://cards.scryfall.io/large/front/d/0/d09f9597-c2a9-4c1a-8375-ab06b1a21ee3.jpg?1783918936",
+     "png": "https://cards.scryfall.io/png/front/d/0/d09f9597-c2a9-4c1a-8375-ab06b1a21ee3.png?1783918936",
+     "art": "https://cards.scryfall.io/art_crop/front/d/0/d09f9597-c2a9-4c1a-8375-ab06b1a21ee3.jpg?1783918936",
+     "border": "https://cards.scryfall.io/border_crop/front/d/0/d09f9597-c2a9-4c1a-8375-ab06b1a21ee3.jpg?1783918936"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Ib Halfheart lidera um deck mono-vermelho de Goblins que vence com um exército de criaturas, jogando terrenos que disparam efeitos. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Ib Halfheart custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Krenko, Mob Boss, Goblin Warchief, Pashalik Mons."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Krenko, Mob Boss",
+   "Goblin Warchief",
+   "Pashalik Mons",
+   "Skirk Prospector"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "O próprio comandante faz isso, e mais 2 cartas da lista também. Dá pra recomeçar o jogo quando alguém dispara na frente.",
+    "n": 6
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 24 cartas da lista também. O campo enche rápido.",
+    "n": 28
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 9,
+   "wipe": 6,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 28,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Goblins bloqueados são sacrificados e causam 4 de dano a quem bloqueou. Sacrificando duas montanhas, cria dois goblins.",
+   "use": "Ataque com goblins sem medo de bloqueios."
+  }
+ }
+}

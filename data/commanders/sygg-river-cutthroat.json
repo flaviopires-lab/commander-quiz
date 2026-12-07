@@ -1,0 +1,899 @@
+{
+ "name": "Sygg, River Cutthroat",
+ "slug": "sygg-river-cutthroat",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 2283,
+ "type": "Legendary Creature — Merfolk Rogue",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/b/1b10e23a-7cf5-47dc-9c51-5cbe444a99c7.jpg?1783929454",
+  "art": "https://cards.scryfall.io/art_crop/front/1/b/1b10e23a-7cf5-47dc-9c51-5cbe444a99c7.jpg?1783929454",
+  "small": "https://cards.scryfall.io/small/front/1/b/1b10e23a-7cf5-47dc-9c51-5cbe444a99c7.jpg?1783929454"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "voltron": 0.08,
+  "combat": 0.3,
+  "aristocrats": 0.16,
+  "burn": 0.49,
+  "mill": 0.15,
+  "control": 1,
+  "theft": 0.13,
+  "combo": 0.21,
+  "spells": 0.06,
+  "reanimator": 0.17
+ },
+ "motors": {
+  "draw": 0.28,
+  "permanents": 0.08,
+  "lifegain": 0.16
+ },
+ "table": {
+  "aggro": 0.23,
+  "engine": 0.19,
+  "reactive": 1,
+  "politics": 0.3
+ },
+ "tribes": {},
+ "topTags": [
+  "Control",
+  "Group Slug",
+  "Rogues",
+  "Burn",
+  "Forced Combat",
+  "Card Draw"
+ ],
+ "oracle": "At the beginning of each end step, if an opponent lost 3 or more life this turn, you may draw a card. (Damage causes loss of life.)",
+ "manaCost": "{U/B}{U/B}",
+ "scryfall": "https://scryfall.com/card/znc/103/sygg-river-cutthroat?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sygg-river-cutthroat",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Anowon, the Ruin Thief",
+  "Yuriko, the Tiger's Shadow",
+  "Ludevic, Necro-Alchemist",
+  "Tymna the Weaver",
+  "Edric, Spymaster of Trest",
+  "Gix, Yawgmoth Praetor"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bident of Thassa",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "94751d5e-7693-44af-b1b5-e440677dc7a2"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Mask of Memory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982"
+   },
+   {
+    "name": "Mask of Riddles",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "bf483e4c-4a6e-4b78-8e5d-c8b17f7bb433"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rogue's Gloves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "794fe9d4-2af4-40b0-bbb2-8015b6206972"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Creeping Tar Pit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "1f60e172-fcdc-4699-a212-815201375d47"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.86,
+    "id": "70e8e7e2-e9ea-4358-805e-c5110c8d8443"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Anowon, the Ruin Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.5,
+    "id": "bca84fc4-4710-44c8-b90a-73ef888714d8"
+   },
+   {
+    "name": "Changeling Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.37,
+    "id": "ab499df5-ed76-43ad-81b3-70afd0487ccd"
+   },
+   {
+    "name": "Deathcult Rogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "a4c186d2-e631-4811-83ea-fdb54e730a5d"
+   },
+   {
+    "name": "Earwig Squad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.45,
+    "id": "c12759ab-97c7-406a-bf57-eec74839f8f6"
+   },
+   {
+    "name": "Enigma Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.43,
+    "id": "3536a97f-565b-45c6-a54b-96afd2a268ec"
+   },
+   {
+    "name": "Faerie Vandal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "65c46caf-398f-4051-b589-b67a310d7046"
+   },
+   {
+    "name": "Ghostly Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.05,
+    "id": "2f6a3605-950d-488b-8e4f-e2c339ef48dc"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Inkfathom Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "fe2837c6-8fb8-4ab6-97f3-3602a92374ec"
+   },
+   {
+    "name": "Invisible Stalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "14d265aa-c1d8-4faa-b282-5c273ab725fd"
+   },
+   {
+    "name": "Looter il-Kor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7083c77c-166f-4c6f-a2ca-dd1b877ff5f7"
+   },
+   {
+    "name": "Loyal Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "d827bb89-4e28-4b77-94c0-10f79ec9099a"
+   },
+   {
+    "name": "Loyal Subordinate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7dce1768-41de-439f-a17e-77ffd84cd13f"
+   },
+   {
+    "name": "Lyra, Tolarian Archangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "a5183681-447b-4023-91f7-00e9338f4417"
+   },
+   {
+    "name": "Marang River Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "491a3dc5-d297-47e1-acf9-dda103136519"
+   },
+   {
+    "name": "Merfolk Windrobber",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "112077b8-1514-4320-a70f-b23f3c7ce18a"
+   },
+   {
+    "name": "Nighthawk Scavenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3246089d-9540-433b-b845-5bc7c3798f65"
+   },
+   {
+    "name": "Nightshade Stinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "c894372f-7d28-4035-b45a-384c5bf8fd1f"
+   },
+   {
+    "name": "Notion Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.45,
+    "id": "f675f509-4343-4568-96dd-265626cb6c2b"
+   },
+   {
+    "name": "Oona's Blackguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "4677d5d1-de04-4631-8fcf-5ff754d701b1"
+   },
+   {
+    "name": "Shadowmage Infiltrator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "2ac920d7-013f-40ad-b79f-0bb59062d42a"
+   },
+   {
+    "name": "Siren Stormtamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "073c301e-5bb6-49fa-bf61-2f662030540f"
+   },
+   {
+    "name": "Slither Blade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.17,
+    "id": "859e5ca5-c184-47ee-a2ea-8075847f46d9"
+   },
+   {
+    "name": "Soaring Thought-Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "0d73c9c4-8955-499f-8f87-6500b35b4977"
+   },
+   {
+    "name": "Stinkdrinker Bandit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "dd75155b-a13d-4bed-8014-70f27175aa74"
+   },
+   {
+    "name": "Tetsuko Umezawa, Fugitive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "3983d71e-3c23-4b36-b331-08e0707d8245"
+   },
+   {
+    "name": "Thieving Skydiver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "06996ff1-7f57-4e73-940a-a58c4482cadd"
+   },
+   {
+    "name": "Triton Shorestalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.43,
+    "id": "511bff25-3213-42c4-8abd-9eda49f8dc96"
+   },
+   {
+    "name": "Whirler Rogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "d1054d2b-a424-466d-8ec6-36f014849e43"
+   },
+   {
+    "name": "Zareth San, the Trickster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "9cfe4fbe-277f-410c-9eee-f7617f4cb850"
+   },
+   {
+    "name": "Coastal Piracy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "3c3d9916-76c4-425a-a215-6226d0921f0b"
+   },
+   {
+    "name": "Curiosity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c353b2d-ba5c-4e5d-8936-c8bff002c713"
+   },
+   {
+    "name": "Curious Obsession",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.42,
+    "id": "04cf3030-dc92-45ab-9c26-f2e6aef67e56"
+   },
+   {
+    "name": "Military Intelligence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "28ba3c56-94f2-4bb3-86e2-e84d5b9fb013"
+   },
+   {
+    "name": "Reconnaissance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9fdd83d4-b473-498f-b45e-174f025e1259"
+   },
+   {
+    "name": "Clutch of the Undercity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "24437641-85a1-4fcd-93dc-bd19a7abf969"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Dimir Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "f3f4cfa7-8ee4-4a85-9e6a-65a7541f62c1"
+   },
+   {
+    "name": "Dissolve",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "b4fb87ab-8595-459a-a5f2-087296d9b120"
+   },
+   {
+    "name": "Icy Reception",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "8d754b96-5e44-45af-9c7a-b0da59fbe4c3"
+   },
+   {
+    "name": "Murderous Cut",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "b2dadff2-883f-4134-a881-be145cdcbd84"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Price of Fame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "e9054114-6740-4e2d-ae40-ccfb5e497d67"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Silumgar's Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "6c7cfb9c-58e4-4f4a-9a2c-ba5a7ba34f03"
+   },
+   {
+    "name": "Suspended Sentence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.9,
+    "id": "38c98aa0-bfa1-42f4-b035-a48dac86f0ce"
+   },
+   {
+    "name": "Thieves' Fortune",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "8175ec81-f4e2-45d2-a9d8-e8855e17ff4a"
+   },
+   {
+    "name": "Undermine",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 3.62,
+    "id": "a23735a3-8ec8-48ae-8bd0-3b6b782690c8"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Notorious Throng",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.59,
+    "id": "c8be7edf-807a-4a7b-ab48-78f309997210"
+   },
+   {
+    "name": "Stolen Identity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.55,
+    "id": "2831fe77-ea98-4334-a78e-01580fb002c0"
+   },
+   {
+    "name": "Treasure Cruise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.36,
+    "id": "42c45880-15c7-4259-8066-c04d031d8216"
+   },
+   {
+    "name": "Whispering Madness",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.68,
+    "id": "5a62cda0-34b2-42f0-83bd-c08eecf02fa4"
+   }
+  ],
+  "curve": [
+   6,
+   7,
+   22,
+   8,
+   13,
+   4,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 5
+  },
+  "usd": 45,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Painful Quandary",
+   "id": "05757669-e8a6-4a2f-8479-d4e2ade822ca",
+   "usd": 2.1,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Countersquall",
+   "id": "f99f864e-a10f-47f4-94c5-4571b5c11b3b",
+   "usd": 0.79,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.34,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Vile Consumption",
+   "id": "7f7e5716-77f3-45d2-a40a-f5bf500f6ad7",
+   "usd": 10.36,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dauthi Voidwalker",
+   "id": "3573b9a2-7911-475c-8ae7-25bd0dbb7159",
+   "usd": 5.57,
+   "cmc": 2,
+   "type": "Creature — Dauthi Rogue",
+   "synergy": 0.31,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "True-Name Nemesis",
+   "id": "2da0b45b-0ca9-40c4-bc7f-791039bc1876",
+   "usd": 3.07,
+   "cmc": 3,
+   "type": "Creature — Merfolk Rogue",
+   "synergy": 0.35,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Bloodchief Ascension",
+   "id": "d56d1535-d9de-459f-bc31-0923f621e0e9",
+   "usd": 21.93,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.32,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Parasitic Impetus",
+   "id": "1d312b2e-c529-42ac-ad9e-73573e5f1c34",
+   "usd": 0.36,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Breathstealer's Crypt",
+   "id": "f87ace53-d77c-4df5-b200-4be2ac2b7fdb",
+   "usd": 10.47,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2023-11-17",
+   "artist": "Jeremy Enecio",
+   "illustration": "d2e2fdce-b3c7-413f-b7b0-3bc9e99f5bb2",
+   "usd": 3.1,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/ZNC-103/sygg-river-cutthroat?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/5/15914151-9d55-42b0-b7c6-ea41d37b05da.jpg?1783913657",
+     "large": "https://cards.scryfall.io/large/front/1/5/15914151-9d55-42b0-b7c6-ea41d37b05da.jpg?1783913657",
+     "png": "https://cards.scryfall.io/png/front/1/5/15914151-9d55-42b0-b7c6-ea41d37b05da.png?1783913657",
+     "art": "https://cards.scryfall.io/art_crop/front/1/5/15914151-9d55-42b0-b7c6-ea41d37b05da.jpg?1783913657",
+     "border": "https://cards.scryfall.io/border_crop/front/1/5/15914151-9d55-42b0-b7c6-ea41d37b05da.jpg?1783913657"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sygg lidera um deck azul e preto (Dimir) que controla a mesa e deixa os outros sem saída, comprando muitas cartas. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sygg custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Undermine, Loyal Subordinate, Clutch of the Undercity."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Undermine",
+   "Loyal Subordinate",
+   "Clutch of the Undercity",
+   "Suspended Sentence"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "8 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 8
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 18 cartas da lista também. A mão raramente fica vazia.",
+    "n": 22
+   },
+   {
+    "id": "extraTurn",
+    "title": "Turnos extras",
+    "text": "Uma carta dá turnos a mais pra você.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 22,
+   "removal": 8,
+   "wipe": 0,
+   "counter": 8,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 1,
+   "extraTurn": 1,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 4,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "No fim de cada turno, se um oponente perdeu 3 ou mais de vida, você compra uma carta.",
+   "use": "Ataque todo turno. Cada dano grande compra carta."
+  }
+ }
+}

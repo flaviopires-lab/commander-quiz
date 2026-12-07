@@ -1,0 +1,909 @@
+{
+ "name": "Jorn, God of Winter // Kaldring, the Rimestaff",
+ "slug": "jorn-god-of-winter",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 0,
+ "type": "Legendary Snow Creature — God // Legendary Snow Artifact",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+  "art": "https://cards.scryfall.io/art_crop/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+  "small": "https://cards.scryfall.io/small/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "stompy": 0.1,
+  "control": 0.14
+ },
+ "motors": {
+  "landfall": 0.05
+ },
+ "table": {
+  "engine": 0.1,
+  "reactive": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Snow",
+  "Stax",
+  "Ramp",
+  "Control",
+  "Tap / Untap",
+  "Lands Matter"
+ ],
+ "oracle": "Jorn, God of Winter: Whenever Jorn attacks, untap each snow permanent you control.\n\nKaldring, the Rimestaff: {T}: You may play target snow permanent card from your graveyard this turn. If you do, it enters tapped.",
+ "manaCost": "{2}{G}",
+ "scryfall": "https://scryfall.com/card/khm/179/jorn-god-of-winter-kaldring-the-rimestaff?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/jorn-god-of-winter",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Isu the Abominable",
+  "Moritte of the Frost",
+  "Narfi, Betrayer King",
+  "Svella, Ice Shaper",
+  "Heidar, Rimewind Master",
+  "Archelos, Lagoon Mystic"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Arcum's Astrolabe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "c2462fdf-a594-47d0-8e10-b55901e350d9"
+   },
+   {
+    "name": "Coldsteel Heart",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.51,
+    "id": "b2548ad2-3c62-4ed1-899c-1002b46cdd8f"
+   },
+   {
+    "name": "Icebind Pillar",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "a3152f1f-5d3f-4bc4-9b6f-f2983ab3f691"
+   },
+   {
+    "name": "Replicating Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.27,
+    "id": "f1e6e3a2-5145-4898-990e-150e090f5206"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sunstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.8,
+    "id": "3c1c67fa-ff88-4a61-b8a5-8a872b3dc44f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dark Depths",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 3.69,
+    "id": "3a8b11ad-d077-40b6-988c-0462e118fe3d"
+   },
+   {
+    "name": "Faceless Haven",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "e3cd82e5-6072-4334-a493-01ca4ad6b4eb"
+   },
+   {
+    "name": "Frost Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.76,
+    "id": "e9320033-d8d7-4a01-80db-60de222040e6"
+   },
+   {
+    "name": "Frostwalk Bastion",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "bfb5d83f-2b7c-4c22-ac37-938e7cd1654a"
+   },
+   {
+    "name": "Ice Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.47,
+    "id": "8cff3ef0-4dfb-472e-aa1e-77613dd0f6d8"
+   },
+   {
+    "name": "Mouth of Ronom",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.5,
+    "id": "2d8f7396-23d3-48e2-8686-2b59ccbfc7e5"
+   },
+   {
+    "name": "Rimewood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "da1db084-f235-4e26-8867-5f0835a0d283"
+   },
+   {
+    "name": "Scrying Sheets",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 4.44,
+    "id": "19e95422-c6fe-4750-916b-43bf22ae193a"
+   },
+   {
+    "name": "Shimmerdrift Vale",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "f09d98db-0176-41a7-b99b-ead29876cdab"
+   },
+   {
+    "name": "Snow-Covered Forest",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "ca17acea-f079-4e53-8176-a2f5c5c408a1"
+   },
+   {
+    "name": "Snow-Covered Island",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "3bfa5ebc-5623-4eec-89ea-dc187489ee4a"
+   },
+   {
+    "name": "Snow-Covered Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "6aa85af8-15f5-4620-8aea-0b45c28372ed"
+   },
+   {
+    "name": "Woodland Chasm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "b2dd0b71-5a60-418c-82fc-f13d1b5075d0"
+   },
+   {
+    "name": "Abominable Treefolk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "1eddb834-ea01-44e2-afca-bd9a4ebbdb94"
+   },
+   {
+    "name": "Ascendant Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "ea56de43-c0fd-4627-846d-41a962b95f17"
+   },
+   {
+    "name": "Avalanche Caller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "89cef049-6a47-4264-b2bc-b9d291a09c4c"
+   },
+   {
+    "name": "Berg Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "f3567bdc-450e-4481-9349-a80fe52fe431"
+   },
+   {
+    "name": "Blizzard Specter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "0167df83-3bf4-4442-897d-c4ed06fa05a6"
+   },
+   {
+    "name": "Blizzard Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "217dfa26-d3ad-4fe8-9db4-ddd753a4b679"
+   },
+   {
+    "name": "Boreal Outrider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1811e189-c0fe-4970-ac30-b128fd23dfa9"
+   },
+   {
+    "name": "Chilling Shade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "d050c8b9-2b5a-4025-9886-73c418f4e22f"
+   },
+   {
+    "name": "Conifer Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "84f99d23-5d3e-4f36-b1c7-3a893e4b4c32"
+   },
+   {
+    "name": "Draugr Necromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "76d8e0ff-e720-41ca-af69-35585a2d7ae2"
+   },
+   {
+    "name": "Frost Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "a2ae592f-caf6-445a-970b-f8101998e657"
+   },
+   {
+    "name": "Frostpeak Yeti",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "3f406ce3-dce1-42d3-b76c-8e8c4b2770cb"
+   },
+   {
+    "name": "Grim Draugr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "54340c59-03a9-4d9d-bd27-9aed337ce75a"
+   },
+   {
+    "name": "Hailstorm Valkyrie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "a5a272b3-aaab-4c98-86a8-85c67a5f3d4d"
+   },
+   {
+    "name": "Ice-Fang Coatl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "6a55cfed-e76c-4ade-ac78-a546e05fe8da"
+   },
+   {
+    "name": "Iceberg Cancrix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "d84b1444-a609-4c23-935d-fa25aef16179"
+   },
+   {
+    "name": "Icebreaker Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "06e13ccc-2ee7-401a-8d80-b0b7984d0a9a"
+   },
+   {
+    "name": "Icehide Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "b2671c36-96fa-49e3-90dc-52820b2c8a62"
+   },
+   {
+    "name": "Icehide Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "02f3aaed-a01f-4c6a-b9bb-cd70b0f6ceb1"
+   },
+   {
+    "name": "Moritte of the Frost",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "22fdbe71-abca-4e48-99b2-1cb6b35d930b"
+   },
+   {
+    "name": "Narfi, Betrayer King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "9907d68a-5e27-4761-8f3d-c81c5cfbf490"
+   },
+   {
+    "name": "Ohran Viper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.34,
+    "id": "2dd1d028-0c7c-450b-a1ae-812b1212fef6"
+   },
+   {
+    "name": "Pilfering Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc"
+   },
+   {
+    "name": "Priest of the Haunted Edge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "0cde0f4d-5acc-4a25-a3d6-c6b9b734360c"
+   },
+   {
+    "name": "Rime Tender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "8ce0ab73-4df6-479f-8710-61ef87cce3b4"
+   },
+   {
+    "name": "Rimebound Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "6877469b-f14e-4121-aa5d-6cea92ab7278"
+   },
+   {
+    "name": "Rimefeather Owl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.97,
+    "id": "7e8e3552-a251-4a80-b0bb-a96a9f8a4c56"
+   },
+   {
+    "name": "Sculptor of Winter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "9dab2ca2-0039-4eac-a7dc-68756362737d"
+   },
+   {
+    "name": "Spirit of the Aldergard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "220df551-3820-4910-a206-14501ba02e69"
+   },
+   {
+    "name": "Binding the Old Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "41802f18-7d46-431a-acb3-dbcc82eb415a"
+   },
+   {
+    "name": "Glittering Frost",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "98ffdff8-90f2-4063-b463-17aef9c137ad"
+   },
+   {
+    "name": "Marit Lage's Slumber",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "4f5d2a6e-22cd-4493-9e58-e9c2aa3a31ab"
+   },
+   {
+    "name": "Rime Transfusion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "e18318fe-b429-459f-9b70-d444b48b8dc7"
+   },
+   {
+    "name": "Snow Devil",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "2be3a9a5-2ac5-4ea4-915d-8cff35c0e72f"
+   },
+   {
+    "name": "The Three Seasons",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "48ce03b3-ec7c-46df-b89a-55405f3b5245"
+   },
+   {
+    "name": "Warp Speed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "fdb5b940-9f62-47ad-8e80-5996daad0c9b"
+   },
+   {
+    "name": "Winter's Rest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "1fdaf6b6-aca7-49e5-a4da-bf8c08b4a055"
+   },
+   {
+    "name": "Chill to the Bone",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "312505d7-362e-43cf-bd23-28c248a8b7e1"
+   },
+   {
+    "name": "Graven Lore",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "e4386e5c-32b1-4096-a93f-fedd1a4801fc"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Icy Blast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.59,
+    "id": "b098f029-6b5d-49e4-9a81-f497ebbdb5ce"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Saw It Coming",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "877a1bb9-5eae-453a-bec0-a9de20ea6815"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Blessing of Frost",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "42f01f4d-491e-4f25-a017-a0d9c437ac8c"
+   },
+   {
+    "name": "Blizzard Brawl",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "fcdea3b3-e2ed-473c-a065-ad94b984781b"
+   },
+   {
+    "name": "Blood on the Snow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "d8606f40-0af4-443b-a413-a88dc3e8f32e"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dead of Winter",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "f480df6d-e227-4ccb-ad6d-a4ad48a360ad"
+   },
+   {
+    "name": "Glacial Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "f615a5e9-deec-46cc-9444-de81cb0da9c0"
+   },
+   {
+    "name": "Into the North",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.06,
+    "id": "79cea55d-8ef3-44a5-894e-967f1e97fc02"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Ravenform",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "f2d5e87b-1ee8-47db-9bc3-f5becfe79b37"
+   },
+   {
+    "name": "Villainous Wealth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a467072c-99d9-4013-8d28-607a06cf50fe"
+   }
+  ],
+  "curve": [
+   8,
+   6,
+   18,
+   15,
+   9,
+   5,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 10
+  },
+  "usd": 34,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Boreal Druid",
+   "id": "473d3633-6dc7-4026-a50e-3ea76b9e8c20",
+   "usd": 4.06,
+   "cmc": 1,
+   "type": "Snow Creature — Elf Druid",
+   "synergy": 0.73,
+   "inclusion": 0.75,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ohran Frostfang",
+   "id": "55fb93e6-d057-4b70-ad12-e98291fd4a2c",
+   "usd": 6.93,
+   "cmc": 5,
+   "type": "Snow Creature — Snake",
+   "synergy": 0.71,
+   "inclusion": 0.76,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thespian's Stage",
+   "id": "269a926d-7788-4668-8bd8-7572dbf5f5eb",
+   "usd": 0.44,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.36,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Heidar, Rimewind Master",
+   "id": "39916d65-60a6-4da6-8675-8a8ef9505772",
+   "usd": 0.49,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Horizon Stone",
+   "id": "6affd9c6-f7ab-488e-85fa-2a3a48383414",
+   "usd": 1.16,
+   "cmc": 5,
+   "type": "Artifact",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Kruphix, God of Horizons",
+   "id": "27427233-da58-45af-ade8-e0727929efaa",
+   "usd": 3.76,
+   "cmc": 5,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rimewind Cryomancer",
+   "id": "4433653d-5ba9-4cdb-8a0b-69026301bc6f",
+   "usd": 0.34,
+   "cmc": 4,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Wilderness Reclamation",
+   "id": "5e6c0cb4-f17d-48ae-9bbf-9498505a23b0",
+   "usd": 3.64,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.29,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+   "large": "https://cards.scryfall.io/large/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+   "png": "https://cards.scryfall.io/png/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.png?1783928152",
+   "art": "https://cards.scryfall.io/art_crop/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+   "border": "https://cards.scryfall.io/border_crop/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152"
+  },
+  "set": "Kaldheim",
+  "artist": "WolfSkullJack"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kaldheim",
+   "setCode": "khm",
+   "released": "2021-02-05",
+   "artist": "WolfSkullJack",
+   "illustration": "bef12f57-867d-46fc-9d32-2e1487ed6558",
+   "usd": 0.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/khm/317/jorn-god-of-winter-kaldring-the-rimestaff?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+     "large": "https://cards.scryfall.io/large/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+     "png": "https://cards.scryfall.io/png/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.png?1783928152",
+     "art": "https://cards.scryfall.io/art_crop/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+     "border": "https://cards.scryfall.io/border_crop/front/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+     "large": "https://cards.scryfall.io/large/back/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+     "png": "https://cards.scryfall.io/png/back/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.png?1783928152",
+     "art": "https://cards.scryfall.io/art_crop/back/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152",
+     "border": "https://cards.scryfall.io/border_crop/back/9/5/950ecba7-90b1-42bc-a5f4-ab8d9e9607ee.jpg?1783928152"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Kaldheim",
+   "setCode": "khm",
+   "released": "2021-02-05",
+   "artist": "Magali Villeneuve",
+   "illustration": "8fba6022-6daf-487b-bdab-7bccd482609d",
+   "usd": 0.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/khm/179/jorn-god-of-winter-kaldring-the-rimestaff?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+     "large": "https://cards.scryfall.io/large/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+     "png": "https://cards.scryfall.io/png/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.png?1783928216",
+     "art": "https://cards.scryfall.io/art_crop/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+     "border": "https://cards.scryfall.io/border_crop/front/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+     "large": "https://cards.scryfall.io/large/back/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+     "png": "https://cards.scryfall.io/png/back/c/6/c697548f-925b-405e-970a-4e78067d5c8e.png?1783928216",
+     "art": "https://cards.scryfall.io/art_crop/back/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216",
+     "border": "https://cards.scryfall.io/border_crop/back/c/6/c697548f-925b-405e-970a-4e78067d5c8e.jpg?1783928216"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Jorn lidera um deck azul, preto e verde (Sultai) que controla a mesa e deixa os outros sem saída, jogando terrenos que disparam efeitos. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Jorn custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Dead of Winter, Marit Lage's Slumber, Ice-Fang Coatl."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Dead of Winter",
+   "Marit Lage's Slumber",
+   "Ice-Fang Coatl",
+   "Rime Tender"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 8,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 0,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Quando ataca, desvira suas permanentes de neve. O outro lado reutiliza permanentes de neve do cemitério.",
+   "use": "Use terrenos e cartas de neve."
+  }
+ }
+}

@@ -1,0 +1,863 @@
+{
+ "name": "Purphoros, God of the Forge",
+ "slug": "purphoros-god-of-the-forge",
+ "colors": [
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 4976,
+ "type": "Legendary Enchantment Creature — God",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646",
+  "art": "https://cards.scryfall.io/art_crop/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646",
+  "small": "https://cards.scryfall.io/small/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 66,
+ "strategies": {
+  "tokens": 0.87,
+  "burn": 1,
+  "combo": 0.13
+ },
+ "motors": {
+  "blink": 0.14
+ },
+ "table": {
+  "aggro": 0.4
+ },
+ "tribes": {
+  "goblins": 0.53
+ },
+ "topTags": [
+  "Burn",
+  "Tokens",
+  "Goblins",
+  "Aggro",
+  "Group Slug",
+  "ETB"
+ ],
+ "oracle": "Indestructible\nAs long as your devotion to red is less than five, Purphoros isn't a creature.\nWhenever another creature you control enters, Purphoros deals 2 damage to each opponent.\n{2}{R}: Creatures you control get +1/+0 until end of turn.",
+ "manaCost": "{3}{R}",
+ "scryfall": "https://scryfall.com/card/cmm/246/purphoros-god-of-the-forge?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/purphoros-god-of-the-forge",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Torbran, Thane of Red Fell",
+  "Ojer Axonil, Deepest Might",
+  "Krenko, Mob Boss",
+  "Norin the Wary",
+  "Solphim, Mayhem Dominus",
+  "Neheb, the Eternal"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Hammer of Purphoros",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "900de725-741b-4b25-8e40-78ed7575a83f"
+   },
+   {
+    "name": "Hazoret's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.82,
+    "id": "3c862fc4-e2fe-4fad-8bc1-a53f1fecc4de"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Skullclamp",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 4.35,
+    "id": "e1da8b79-249b-439a-a0ad-c8784bd716df"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Dwarven Mine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "5c83074d-0c9b-4b58-94ca-d75240485579"
+   },
+   {
+    "name": "Kher Keep",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "15ca0b68-33a1-4d25-b622-d3f5ba05b0a5"
+   },
+   {
+    "name": "Mountain",
+    "qty": 34,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Spawning Bed",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "e3a532b2-de88-40af-8961-b01eada05bd3"
+   },
+   {
+    "name": "Anax, Hardened in the Forge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "ad107ae0-2540-46f8-9970-72983b87ba04"
+   },
+   {
+    "name": "Beetleback Chief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2d19a474-b008-4088-8a31-333c0b2d9d65"
+   },
+   {
+    "name": "Elder Auntie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "84678e98-2258-4ea1-aaf0-8ac4cc2ecf8d"
+   },
+   {
+    "name": "Emrakul's Hatcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "35fab29d-1bcc-4ba0-90bf-427d95bf6699"
+   },
+   {
+    "name": "Fanatic of Mogis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "581eaadb-442b-40c9-b8f9-9e19d5eba824"
+   },
+   {
+    "name": "Goblin Instigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "b36a1bc7-a080-4fb6-b975-c59bb33a090a"
+   },
+   {
+    "name": "Goblin Matron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "719aedc1-f185-41de-9957-8aec723eba5f"
+   },
+   {
+    "name": "Goblin Warchief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.11,
+    "id": "5bac033c-dc4e-40a0-b103-4892e4b50249"
+   },
+   {
+    "name": "Grinning Ignus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "cfa04897-6438-45e5-a10b-2e8afaf2b9eb"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Hanweir Garrison",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.43,
+    "id": "1811b4fa-fed6-46ea-a6de-bb7624a5b1de"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Kari Zev, Skyship Raider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "48765efe-bcb5-4a15-acd0-607ead64ae6d"
+   },
+   {
+    "name": "Krenko, Mob Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.68,
+    "id": "824b2d73-2151-4e5e-9f05-8f63e2bdcaa9"
+   },
+   {
+    "name": "Legion Warboss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "3d726dff-2904-4a82-adaa-29c57a5c2aed"
+   },
+   {
+    "name": "Loyal Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d4d469ea-824b-4eff-82e8-2a0b9b4c0e2d"
+   },
+   {
+    "name": "Mogg War Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "4ebce261-3a53-48f2-a173-0d98c68aff2c"
+   },
+   {
+    "name": "Molten Gatekeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "9f5ba065-2806-4e99-a330-168cfe76250f"
+   },
+   {
+    "name": "Norin the Wary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 17.12,
+    "id": "f61ea59a-1db0-4e6b-bcde-19787c76a49b"
+   },
+   {
+    "name": "Pashalik Mons",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.91,
+    "id": "ca20a650-65b0-4714-b7ce-0481af3db377"
+   },
+   {
+    "name": "Prismari Pianist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "7e3e5990-ad48-4be2-af8a-4ff77177758d"
+   },
+   {
+    "name": "Reinforced Ronin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "89a18961-8f0b-4e98-9de4-aba97e91ad9a"
+   },
+   {
+    "name": "Shock Brigade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "66940466-8e9d-4a85-bfb0-e92189b7a121"
+   },
+   {
+    "name": "Siege-Gang Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "7d67e614-03d2-4034-b82f-25962fc378d4"
+   },
+   {
+    "name": "Skirk Prospector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "7bc508b3-8b38-4cf0-89a7-a2cb247ed083"
+   },
+   {
+    "name": "Squee, Dubious Monarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "084bc1c2-acab-441f-9faa-cc63baba16f6"
+   },
+   {
+    "name": "Tilonalli's Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "2b107726-3a44-4b0f-86ef-4dbbf4473e7e"
+   },
+   {
+    "name": "Torbran, Thane of Red Fell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.14,
+    "id": "79f591cd-d277-4ba5-b1bf-1c09cac9cb8a"
+   },
+   {
+    "name": "Witty Roastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "71d13f19-482b-4a2e-9692-b7d7caf2f9f5"
+   },
+   {
+    "name": "Dictate of the Twin Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.41,
+    "id": "69cc93f2-8198-45b1-9193-7cfd1cf7ced4"
+   },
+   {
+    "name": "Goblin Bombardment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 4.3,
+    "id": "e262f55e-9239-4a97-a19e-9b08fb34502e"
+   },
+   {
+    "name": "Goblinslide",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a9d80e96-3956-4408-84fb-5f94a364eb41"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Living History",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "2028792c-fd60-40d4-bff7-3b82dbe1ffb5"
+   },
+   {
+    "name": "Mechanized Warfare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.65,
+    "id": "ba2d026f-bdca-4376-9d70-c81c707598e8"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Battle Hymn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.81,
+    "id": "43b5d46e-7054-44f8-9a14-b412f2f0ab86"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Fall of the Hammer",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "6b40108a-c9b6-4364-9d5a-c87a9cc4e94b"
+   },
+   {
+    "name": "Goblin Surprise",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "527dd5d4-5f72-40bb-8a9d-1f5ac3f81e2e"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "You See a Pair of Goblins",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "b69e7200-96ea-4455-83cc-0a497d56efe5"
+   },
+   {
+    "name": "Chandra, Acolyte of Flame",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "2cabfcfe-012e-4cab-bba2-24052eac0946"
+   },
+   {
+    "name": "Dragon Fodder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f9abe517-f601-4784-8d62-2350bd755146"
+   },
+   {
+    "name": "Empty the Warrens",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.52,
+    "id": "e9116aa0-1993-4f4a-9a1d-0561d0fbcba9"
+   },
+   {
+    "name": "Firecat Blitz",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "d4e1d485-02d5-4a07-bcc6-d2a8d95763e8"
+   },
+   {
+    "name": "Furygale Flocking",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 10,
+    "usd": 0.28,
+    "id": "a967af7a-03ed-4858-9c26-66f2cb706b02"
+   },
+   {
+    "name": "Goblin Rally",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "34d6a2d0-d855-4b87-9f4c-58dda0b81c82"
+   },
+   {
+    "name": "Goblin War Party",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2b4155d1-0a87-4d2c-a1a0-06b2553eaae4"
+   },
+   {
+    "name": "Hordeling Outburst",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "e4138531-ef42-4c56-864e-d3525a4f2082"
+   },
+   {
+    "name": "Krenko's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "699295ea-edf4-46f4-972e-82359c80bb2e"
+   },
+   {
+    "name": "Light Up the Stage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "912b94c9-7200-452d-940f-df0a7cceb377"
+   },
+   {
+    "name": "Song of Totentanz",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 3.85,
+    "id": "940e8bb7-0251-4fac-945c-d83618c10447"
+   },
+   {
+    "name": "Tempt with Vengeance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "44ffb919-7b7c-4b7f-b616-cff8369409f2"
+   },
+   {
+    "name": "Tormenting Voice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "6da46103-a14c-4aa2-92fc-fd758335caf4"
+   }
+  ],
+  "curve": [
+   5,
+   7,
+   18,
+   21,
+   6,
+   4,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 29,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 12
+  },
+  "usd": 66,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.54,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Krenko, Tin Street Kingpin",
+   "id": "0c7d8714-a0ef-4ae8-909b-60f3319c646c",
+   "usd": 3.1,
+   "cmc": 3,
+   "type": "Legendary Creature — Goblin",
+   "synergy": 0.47,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Siege-Gang Lieutenant",
+   "id": "76049160-69f7-4114-81f3-dfab8242ac15",
+   "usd": 1.77,
+   "cmc": 4,
+   "type": "Creature — Goblin",
+   "synergy": 0.41,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ruby Medallion",
+   "id": "630febf5-58ff-4dab-a5a8-575ebc5435a6",
+   "usd": 15.18,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.16,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Agate Instigator",
+   "id": "72de7010-3449-4fe1-bf2a-f4bd8feb74e9",
+   "usd": 7.85,
+   "cmc": 2,
+   "type": "Creature — Lizard Rogue",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "General Kreat, the Boltbringer",
+   "id": "226fc101-abcc-4ed4-8c0b-3677dc8d8f0a",
+   "usd": 7.74,
+   "cmc": 3,
+   "type": "Legendary Creature — Goblin Soldier",
+   "synergy": 0.34,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kiki-Jiki, Mirror Breaker",
+   "id": "a2ff0ee3-9600-4c7d-acec-6ec90595384e",
+   "usd": 17.19,
+   "cmc": 5,
+   "type": "Legendary Creature — Goblin Shaman",
+   "synergy": 0.33,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mogg Infestation",
+   "id": "bfeb1145-3729-481e-a314-c325ed2f2a35",
+   "usd": null,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+   "large": "https://cards.scryfall.io/large/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+   "png": "https://cards.scryfall.io/png/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.png?1783906391",
+   "art": "https://cards.scryfall.io/art_crop/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+   "border": "https://cards.scryfall.io/border_crop/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391"
+  },
+  "set": "Final Fantasy: Through the Ages",
+  "artist": "Yoshitaka Amano"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy: Through the Ages",
+   "setCode": "fca",
+   "released": "2025-06-13",
+   "artist": "Yoshitaka Amano",
+   "illustration": "6628a612-890e-401b-bbe7-38b5541cabe3",
+   "usd": 29.59,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fca/14/purphoros-god-of-the-forge?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+     "large": "https://cards.scryfall.io/large/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+     "png": "https://cards.scryfall.io/png/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.png?1783906391",
+     "art": "https://cards.scryfall.io/art_crop/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+     "border": "https://cards.scryfall.io/border_crop/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-02-14",
+   "artist": "Jason A. Engle",
+   "illustration": "1b165d2e-42b2-4627-ad9f-6e20e927306c",
+   "usd": 56.22,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/77/purphoros-god-of-the-forge?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/2/d2698e2d-16d8-4b76-923f-e18775104de0.jpg?1783931363",
+     "large": "https://cards.scryfall.io/large/front/d/2/d2698e2d-16d8-4b76-923f-e18775104de0.jpg?1783931363",
+     "png": "https://cards.scryfall.io/png/front/d/2/d2698e2d-16d8-4b76-923f-e18775104de0.png?1783931363",
+     "art": "https://cards.scryfall.io/art_crop/front/d/2/d2698e2d-16d8-4b76-923f-e18775104de0.jpg?1783931363",
+     "border": "https://cards.scryfall.io/border_crop/front/d/2/d2698e2d-16d8-4b76-923f-e18775104de0.jpg?1783931363"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Eric Deschamps",
+   "illustration": "ec71ca9d-6a39-483d-938c-d37018b41fb0",
+   "usd": 27.68,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/246/purphoros-god-of-the-forge?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646",
+     "large": "https://cards.scryfall.io/large/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646",
+     "png": "https://cards.scryfall.io/png/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.png?1783915646",
+     "art": "https://cards.scryfall.io/art_crop/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646",
+     "border": "https://cards.scryfall.io/border_crop/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Judge Gift Cards 2022",
+   "setCode": "p22",
+   "released": "2022-10-01",
+   "artist": "Anato Finnstark",
+   "illustration": "a9797a00-af75-49b1-b9c3-0c77d12e564d",
+   "usd": 40.35,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/p22/8/purphoros-god-of-the-forge?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/8/d8969a3c-46eb-463a-b9e5-aaad912a5f15.jpg?1783921000",
+     "large": "https://cards.scryfall.io/large/front/d/8/d8969a3c-46eb-463a-b9e5-aaad912a5f15.jpg?1783921000",
+     "png": "https://cards.scryfall.io/png/front/d/8/d8969a3c-46eb-463a-b9e5-aaad912a5f15.png?1783921000",
+     "art": "https://cards.scryfall.io/art_crop/front/d/8/d8969a3c-46eb-463a-b9e5-aaad912a5f15.jpg?1783921000",
+     "border": "https://cards.scryfall.io/border_crop/front/d/8/d8969a3c-46eb-463a-b9e5-aaad912a5f15.jpg?1783921000"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Purphoros lidera um deck mono-vermelho de Goblins que causa dano a todos os oponentes ao mesmo tempo, fazendo criaturas saírem e voltarem do campo. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Purphoros custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Krenko, Mob Boss, Impact Tremors, Norin the Wary."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Krenko, Mob Boss",
+   "Impact Tremors",
+   "Norin the Wary",
+   "Siege-Gang Commander"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "31 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 31
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 31,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Toda outra criatura que entra sob seu controle causa 2 de dano a cada oponente. Pagando 3, suas criaturas ganham +1/+0.",
+   "use": "Use cartas que criam muitas fichas. Cada uma tira 2 de vida de todos."
+  }
+ }
+}

@@ -1,0 +1,904 @@
+{
+ "name": "Gyome, Master Chef",
+ "slug": "gyome-master-chef",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 3573,
+ "type": "Legendary Creature — Troll Warlock",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.jpg?1783903751",
+  "art": "https://cards.scryfall.io/art_crop/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.jpg?1783903751",
+  "small": "https://cards.scryfall.io/small/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.jpg?1783903751"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 44,
+ "strategies": {
+  "tokens": 1,
+  "aristocrats": 0.55,
+  "control": 0.08,
+  "combo": 0.27,
+  "reanimator": 0.12
+ },
+ "motors": {
+  "counters": 0.14,
+  "permanents": 0.5,
+  "lifegain": 0.54
+ },
+ "table": {
+  "engine": 0.14,
+  "reactive": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "Food",
+  "Sacrifice",
+  "Lifegain",
+  "Artifacts",
+  "Aristocrats"
+ ],
+ "oracle": "Trample\nAt the beginning of your end step, create a number of Food tokens equal to the number of nontoken creatures you had enter the battlefield under your control this turn.\n{1}, Sacrifice a Food: Target creature gains indestructible until end of turn. Tap it.",
+ "manaCost": "{2}{B}{G}",
+ "scryfall": "https://scryfall.com/card/soc/313/gyome-master-chef?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/gyome-master-chef",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Greta, Sweettooth Scourge",
+  "Ygra, Eater of All",
+  "Pippin, Warden of Isengard",
+  "Camellia, the Seedmiser",
+  "Shelob, Child of Ungoliant",
+  "Peregrin Took"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Giant's Skewer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "050c03f9-ccbd-4dcc-9789-8013875ef470"
+   },
+   {
+    "name": "Heaped Harvest",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3b5349db-0e0a-4b15-886e-0db403ef49cb"
+   },
+   {
+    "name": "Inspiring Statuary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "4f7e4c0a-683b-4b22-9ea5-ed6470b8b1d7"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "eff598b0-0b32-41d0-b980-584576e58626"
+   },
+   {
+    "name": "The Underworld Cookbook",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "039d62b0-3309-4424-a2ea-5a0d88d4bd72"
+   },
+   {
+    "name": "Witch's Oven",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "04ef8493-d986-45f8-a718-617b028f7ad4"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Gingerbread Cabin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "3b583cc8-95e6-4772-afe3-d405b65836e0"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Academy Manufactor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 8.21,
+    "id": "76480f4d-ad6d-4ed6-82c6-fa12abc22557"
+   },
+   {
+    "name": "Blossoming Bogbeast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.7,
+    "id": "764054f1-e848-4cee-b623-4861ce15c370"
+   },
+   {
+    "name": "Cauldron Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.73,
+    "id": "32cf273e-b8f7-434b-9d5d-883dfd6f7423"
+   },
+   {
+    "name": "Dina, Soul Steeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "6ae992b6-506b-4667-884f-4f7fc075b71e"
+   },
+   {
+    "name": "Disciple of the Vault",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.92,
+    "id": "4c539843-4e3f-47a7-92e1-412eaaa2d9c5"
+   },
+   {
+    "name": "Dockside Chef",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "d80100c3-c81e-4084-8dfe-f8610637fd91"
+   },
+   {
+    "name": "Fangren Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "f5cf62a2-d03a-495d-924a-bf79524175fa"
+   },
+   {
+    "name": "Feasting Hobbit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "17662301-7284-40d4-af51-45a496c0eac0"
+   },
+   {
+    "name": "Feasting Troll King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.45,
+    "id": "9a6bb435-1205-416a-a5a0-ca6d37b4dcb2"
+   },
+   {
+    "name": "Gilded Goose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "5ea59511-24b1-4925-9948-9d4c0d27d1c5"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Gluttonous Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "56c560ee-ae26-4d52-a5b3-18f247ffcb15"
+   },
+   {
+    "name": "Greta, Sweettooth Scourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "2cfd365e-34d1-4224-b925-119000311934"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Marionette Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.5,
+    "id": "dd21a925-c76f-4c1d-b5b8-8d3352730e5f"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bc9926d7-91b7-4067-b590-a0430bf68d16"
+   },
+   {
+    "name": "Peregrin Took",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15"
+   },
+   {
+    "name": "Rapacious Guest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.18,
+    "id": "ff9dfba4-07d2-4407-a441-88acc7284d43"
+   },
+   {
+    "name": "Ravenous Squirrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "9f44a15c-1bb4-4fb8-88a0-e4d3f2dee1b4"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Sarinth Steelseeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "d96761b2-eb9c-4963-a496-ba53a01f4b17"
+   },
+   {
+    "name": "Savvy Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "15c98441-2b31-4e48-a399-f36dffcfa41d"
+   },
+   {
+    "name": "Silversmote Ghoul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "c50a8053-7e79-4e0f-8e72-8df089377cd1"
+   },
+   {
+    "name": "Sweettooth Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "a6bdb984-06f8-4bca-a943-17fe5db97682"
+   },
+   {
+    "name": "Syr Ginger, the Meal Ender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.39,
+    "id": "7fbdba12-1369-41ae-b0e9-c405c0f0a2e5"
+   },
+   {
+    "name": "Tempting Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "8adbd4a5-3171-495a-a540-0ecf280b77fc"
+   },
+   {
+    "name": "Tireless Provisioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.14,
+    "id": "5dbc2162-238d-492b-b629-94f771230d92"
+   },
+   {
+    "name": "Tough Cookie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "09ffe48f-abfa-4110-805e-35671b42386d"
+   },
+   {
+    "name": "Vinereap Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "29b615ba-45c4-42a1-8525-1535f0b55300"
+   },
+   {
+    "name": "Wicked Wolf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "09476eac-55d2-4955-8951-ae4ce117c98b"
+   },
+   {
+    "name": "Fae Offering",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "9de8307a-7da3-4a4c-98dc-d6624b1f869d"
+   },
+   {
+    "name": "Killer Service",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "8482f9e3-ddcd-4bf0-8f3c-52c2d82d44d1"
+   },
+   {
+    "name": "Midnight Snack",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "c9b7543f-2a45-4db6-b560-d15507a58c91"
+   },
+   {
+    "name": "Night of the Sweets' Revenge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.9,
+    "id": "27f53bed-7075-4303-aa9e-fcca0a266e19"
+   },
+   {
+    "name": "Trail of Crumbs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "198be33b-d6d1-4c96-bdfa-4b4098079042"
+   },
+   {
+    "name": "Welcome to Sweettooth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8e629a31-2e06-4f95-9628-34670dcf68b9"
+   },
+   {
+    "name": "Bake into a Pie",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "2ab0e660-86a3-4b92-82fa-77dcb5db947d"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Mortality Spear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "f6cdff9b-bb09-45b9-aa3c-16a3136d183c"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Rampage of the Clans",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "28ebab7d-d03d-4473-aa9b-485aebb66433"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Deadly Tempest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.93,
+    "id": "5f673d4a-76fa-4e9d-b7f6-299d80c55cb5"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Foreboding Fruit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "c5f79ec4-3722-4fda-824b-e80dc7608d01"
+   },
+   {
+    "name": "Giant Opportunity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d284306-3365-45b4-8539-c2af7b3e16c4"
+   },
+   {
+    "name": "Many Partings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "29267b6b-e0d9-4514-8932-16bf8e6db3bb"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Return from the Wilds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "9597d9ea-d9b2-4009-8e7c-02caa3585bc5"
+   },
+   {
+    "name": "Taste of Death",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.43,
+    "id": "a4e52634-8502-4b72-950d-eb4c2f6b3bc4"
+   }
+  ],
+  "curve": [
+   5,
+   10,
+   15,
+   20,
+   7,
+   1,
+   5,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 32,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 9
+  },
+  "usd": 44,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Jaheira, Friend of the Forest",
+   "id": "feb7ad1b-4466-48f7-b46d-cc83d4e22b51",
+   "usd": 7.48,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Elf Druid",
+   "synergy": 0.57,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Experimental Confectioner",
+   "id": "49aaf5db-9418-4b97-97da-736c674905d4",
+   "usd": 5.55,
+   "cmc": 3,
+   "type": "Creature — Human Peasant",
+   "synergy": 0.57,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ygra, Eater of All",
+   "id": "b9ac7673-eae8-4c4b-889e-5025213a6151",
+   "usd": 11.75,
+   "cmc": 5,
+   "type": "Legendary Creature — Elemental Cat",
+   "synergy": 0.5,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "The Shire",
+   "id": "d5178a1b-588b-4414-a370-ac6eed51187a",
+   "usd": 1.97,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.48,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Pippin, Warden of Isengard",
+   "id": "21597495-8dd8-43a9-8a51-d730c437a753",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mazirek, Kraul Death Priest",
+   "id": "940ae3c2-7ac2-412b-afd0-c8b0099bc3aa",
+   "usd": 0.31,
+   "cmc": 5,
+   "type": "Legendary Creature — Insect Shaman",
+   "synergy": 0.41,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nuka-Cola Vending Machine",
+   "id": "bd5cc052-7175-4bb8-a52c-f1fb80cb731a",
+   "usd": 23.11,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.42,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Elanor Gardner",
+   "id": "3bc3328b-326f-42e8-9544-e0e099f74061",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.41,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477",
+   "large": "https://cards.scryfall.io/large/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477",
+   "png": "https://cards.scryfall.io/png/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.png?1783927477",
+   "art": "https://cards.scryfall.io/art_crop/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477",
+   "border": "https://cards.scryfall.io/border_crop/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477"
+  },
+  "set": "Commander 2021",
+  "artist": "Steve Prescott"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Steve Prescott",
+   "illustration": "15f7d58c-fa67-4c45-a94c-51b4469b4684",
+   "usd": 12.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/332/gyome-master-chef?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477",
+     "large": "https://cards.scryfall.io/large/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477",
+     "png": "https://cards.scryfall.io/png/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.png?1783927477",
+     "art": "https://cards.scryfall.io/art_crop/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477",
+     "border": "https://cards.scryfall.io/border_crop/front/c/4/c48d1586-23e9-4b0e-91ff-01bd6f32427c.jpg?1783927477"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secrets of Strixhaven Commander",
+   "setCode": "soc",
+   "released": "2026-04-24",
+   "artist": "Steve Prescott",
+   "illustration": "15f7d58c-fa67-4c45-a94c-51b4469b4684",
+   "usd": 0.88,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/soc/313/gyome-master-chef?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.jpg?1783903751",
+     "large": "https://cards.scryfall.io/large/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.jpg?1783903751",
+     "png": "https://cards.scryfall.io/png/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.png?1783903751",
+     "art": "https://cards.scryfall.io/art_crop/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.jpg?1783903751",
+     "border": "https://cards.scryfall.io/border_crop/front/8/2/8279d421-dd86-49d1-93f7-65f6046c542d.jpg?1783903751"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Gyome lidera um deck preto e verde (Golgari) que vence com um exército de criaturas, ganhando vida a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Gyome custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Gilded Goose, Savvy Hunter, Academy Manufactor."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Gilded Goose",
+   "Savvy Hunter",
+   "Academy Manufactor",
+   "Cauldron Familiar"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 27 cartas da lista também. O campo enche rápido.",
+    "n": 31
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 6,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 31,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "No fim do turno, cria uma comida para cada criatura que não é ficha que entrou sob seu controle. Pagando 1 e sacrificando comida, uma criatura fica indestrutível.",
+   "use": "Jogue muitas criaturas. As comidas viram vida ou proteção."
+  }
+ }
+}

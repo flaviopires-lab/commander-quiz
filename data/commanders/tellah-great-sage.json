@@ -1,0 +1,914 @@
+{
+ "name": "Tellah, Great Sage",
+ "slug": "tellah-great-sage",
+ "colors": [
+  "R",
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 2489,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.jpg?1783906561",
+  "art": "https://cards.scryfall.io/art_crop/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.jpg?1783906561",
+  "small": "https://cards.scryfall.io/small/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.jpg?1783906561"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 26,
+ "strategies": {
+  "tokens": 0.45,
+  "stompy": 0.45,
+  "burn": 0.37,
+  "control": 0.07,
+  "theft": 0.09,
+  "combo": 0.12,
+  "spells": 1
+ },
+ "motors": {
+  "draw": 0.09,
+  "permanents": 0.14
+ },
+ "table": {
+  "engine": 0.13,
+  "reactive": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "Tokens",
+  "X Spells",
+  "Burn",
+  "Big Mana",
+  "Artifacts"
+ ],
+ "oracle": "Whenever you cast a noncreature spell, create a 1/1 colorless Hero creature token. If four or more mana was spent to cast that spell, draw two cards. If eight or more mana was spent to cast that spell, sacrifice Tellah and it deals that much damage to each opponent.",
+ "manaCost": "{3}{U}{R}",
+ "scryfall": "https://scryfall.com/card/fin/244/tellah-great-sage?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/tellah-great-sage",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Zaffai, Thunder Conductor",
+  "Ovika, Enigma Goliath",
+  "Mizzix of the Izmagnus",
+  "Vadrik, Astral Archmage",
+  "Magnus the Red",
+  "Veyran, Voice of Duality"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Resonating Lute",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.18,
+    "id": "6ef168d6-28f2-4c24-9bfa-82c35663b729"
+   },
+   {
+    "name": "Ring of the Lucii",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "75761f1e-9449-4c58-8265-8abac71dafc1"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Stonespeaker Crystal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2b8879fb-0881-4430-ab43-281eb4e658f2"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Wizard's Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "ac9770b7-b999-461e-89fc-5b8b4a54cad2"
+   },
+   {
+    "name": "Baron, Airship Kingdom",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "6e4bf840-802d-47d5-bffd-8ba495e19cf6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Frostboil Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "a8293bc2-4858-43bc-bb6d-f6bec8304341"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mountain",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Scorched Geyser",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "89427d42-2288-4c27-a995-6ca333e2030c"
+   },
+   {
+    "name": "Shivan Reef",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "9fb3938c-9ecf-46cc-865a-0091455419f9"
+   },
+   {
+    "name": "Sulfur Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "9ea843a3-3bed-4d34-ab23-967d8ff5b584"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Abstract Paintmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "ea008094-d995-4740-9b39-c61049356c55"
+   },
+   {
+    "name": "Ashling, Rekindled",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "392640da-5f83-4577-95c8-f9ac90088989"
+   },
+   {
+    "name": "Balmor, Battlemage Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3bb2e520-1219-4fa9-8f7d-c890ea391025"
+   },
+   {
+    "name": "Blazing Bomb",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "70f47277-ca47-428a-808f-0fb32e820a71"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Molten-Core Maestro",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "326dfe32-3674-4a11-acd8-5ba62371235a"
+   },
+   {
+    "name": "Mysidian Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "6bc39af4-be19-4889-b930-df7ebf7b9481"
+   },
+   {
+    "name": "Ovika, Enigma Goliath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.56,
+    "id": "54819d7a-eec6-49e6-a0bb-d9d07d42b4a6"
+   },
+   {
+    "name": "Prompto Argentum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4c617bcd-05f8-40c2-bb38-489bc863ce6b"
+   },
+   {
+    "name": "Samut, Tyrant of Naktamun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.27,
+    "id": "6d7d8fa7-ce69-4a8c-9af0-55571393a244"
+   },
+   {
+    "name": "Sanar, Unfinished Genius",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "173157aa-712d-44f2-89ba-dd2511a07f26"
+   },
+   {
+    "name": "Shantotto, Tactician Magician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "eff984b2-6ea9-4471-91c5-99c47f87f10b"
+   },
+   {
+    "name": "The Emperor of Palamecia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "9b491159-5ac0-4376-8344-33e01c64cda7"
+   },
+   {
+    "name": "Ultros, Obnoxious Octopus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "14379198-9a0a-4853-9d51-fb074a24b1c0"
+   },
+   {
+    "name": "Variable Chaser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "e3afedb1-bf9d-4e31-9700-433514cc29b1"
+   },
+   {
+    "name": "Winter, Team Player",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "df8713cd-3f4b-43ef-adbd-e37c2617c617"
+   },
+   {
+    "name": "Efficient Construction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "af4d2f70-816c-4410-b3a3-9b9a4b69df52"
+   },
+   {
+    "name": "Roaring Furnace // Steaming Sauna",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "94352ffb-d716-484d-b018-4e1c033ef2f3"
+   },
+   {
+    "name": "Stuck in Summoner's Sanctum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "6678501e-6349-4e37-ab4c-a31a3d408d52"
+   },
+   {
+    "name": "Way of the Pyromancer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "c1a00020-7c14-4503-a057-5763704bb83e"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Clash of Elements",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "b61bcef7-5832-45e6-a2bc-26d4f23707fc"
+   },
+   {
+    "name": "Dig Through Time",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "020939d6-72f0-4aa0-9ac2-d16cc896cd7f"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Eject",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "aec83c9a-8ec4-4a5a-b27f-0e74a2b3d21e"
+   },
+   {
+    "name": "Haste Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "3af9d100-70ee-4c6c-a762-11a0c4f3ef6f"
+   },
+   {
+    "name": "Ice Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "9dabd626-7ec3-4913-babb-d5d3fd5e32d5"
+   },
+   {
+    "name": "Magic Damper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "44921b2e-5938-4f63-92b9-0b719a2f8c68"
+   },
+   {
+    "name": "Mystic Confluence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.81,
+    "id": "62e5d409-c0b6-4123-802d-eb32f223bd1a"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Rewind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "b832abcc-9ffd-47bf-827a-01b303c610ee"
+   },
+   {
+    "name": "Syncopate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "83e1cd8d-5b97-427a-be75-2a1947f9c59b"
+   },
+   {
+    "name": "Thunder Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "9f2b202c-91da-40ec-8324-6b6be7cb3bc8"
+   },
+   {
+    "name": "Traumatic Critique",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "2a812fa7-4599-4e25-97db-20ffc6bc0b26"
+   },
+   {
+    "name": "Command the Stage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "f3307da2-6dad-4ef2-9614-a7d34f38088e"
+   },
+   {
+    "name": "Curse of the Swine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "91eb9067-0bc7-4497-ba9c-c1ea41e5a379"
+   },
+   {
+    "name": "Finale of Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "0a77e063-e8f6-4cb2-954e-74cf41ce73da"
+   },
+   {
+    "name": "Fireball",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "df45a43e-a5b7-4fd4-873b-7b3c021be198"
+   },
+   {
+    "name": "Hell to Pay",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.96,
+    "id": "84ad8ed7-1429-432e-8217-a4db3b97675c"
+   },
+   {
+    "name": "Mana Geyser",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.21,
+    "id": "dfbda387-3c7d-4c80-97c3-60c9d4757244"
+   },
+   {
+    "name": "Memories Returning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "a753abfc-35d3-4faf-ab35-3b51aa778174"
+   },
+   {
+    "name": "Rapturous Moment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "21afe19d-881a-48cb-863e-22942bea5ebe"
+   },
+   {
+    "name": "Relm's Sketching",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "6aedac12-3714-4a81-bd4d-1d2555c66f78"
+   },
+   {
+    "name": "Sorceress's Schemes",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8e2bfb1-5a6a-4e49-a0ad-b7fae84890d1"
+   },
+   {
+    "name": "Splatter Technique",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "969b6657-c3b9-47e1-a42e-95bbcccf452d"
+   },
+   {
+    "name": "Treasure Cruise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.36,
+    "id": "42c45880-15c7-4259-8066-c04d031d8216"
+   }
+  ],
+  "curve": [
+   9,
+   8,
+   18,
+   8,
+   10,
+   4,
+   1,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 12,
+   "Terrenos": 37,
+   "Criaturas": 16,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 18,
+   "Feitiços": 12
+  },
+  "usd": 26,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Thran Dynamo",
+   "id": "7ce5f12e-fc02-42f8-a5ca-b523050d4650",
+   "usd": 4.44,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.49,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Harmonic Prodigy",
+   "id": "63a565e3-d7a8-469d-898f-49fef634c107",
+   "usd": 6,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.4,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Crackle with Power",
+   "id": "df752caa-1dc8-4036-8e76-caa41b5e60b8",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.41,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Jaya's Immolating Inferno",
+   "id": "365336b4-92ee-429d-8f18-4624cba5469d",
+   "usd": 1.53,
+   "cmc": 2,
+   "type": "Legendary Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Unexpected Windfall",
+   "id": "bae6a5fb-39f5-4cf8-85f7-661cb4570507",
+   "usd": 1.92,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.38,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Comet Storm",
+   "id": "bb5f586d-6bf0-4590-ad73-2d46b2a45b1a",
+   "usd": 2.43,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.39,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Thought Vessel",
+   "id": "df44b703-e025-480d-9c7b-55873407bdf4",
+   "usd": 1.95,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.26,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Veyran, Voice of Duality",
+   "id": "1cb06c70-7ff2-4c88-9931-1bfe8a3226d9",
+   "usd": 2.37,
+   "cmc": 3,
+   "type": "Legendary Creature — Efreet Wizard",
+   "synergy": 0.3,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Intruder Alarm",
+    "Harmonized Trio // Brainstorm",
+    "Tellah, Great Sage"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "1636-7373-7542"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523",
+   "large": "https://cards.scryfall.io/large/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523",
+   "png": "https://cards.scryfall.io/png/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.png?1783906523",
+   "art": "https://cards.scryfall.io/art_crop/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523",
+   "border": "https://cards.scryfall.io/border_crop/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523"
+  },
+  "set": "Final Fantasy",
+  "artist": "Ono Tako"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Ono Tako",
+   "illustration": "4884d937-f51f-4b3e-8b82-52d262635a36",
+   "usd": 1.37,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/349/tellah-great-sage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523",
+     "large": "https://cards.scryfall.io/large/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523",
+     "png": "https://cards.scryfall.io/png/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.png?1783906523",
+     "art": "https://cards.scryfall.io/art_crop/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523",
+     "border": "https://cards.scryfall.io/border_crop/front/0/d/0dcb6a53-ad1b-465b-8d4c-f2c8b2b29e25.jpg?1783906523"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Yumi Yaoshida",
+   "illustration": "2dbdc398-63e8-4dfa-858a-af76ba58bbc4",
+   "usd": 1.06,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/510/tellah-great-sage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/0/e0c5f3d5-ca17-4d4c-8de4-3559d6c6fe94.jpg?1783906456",
+     "large": "https://cards.scryfall.io/large/front/e/0/e0c5f3d5-ca17-4d4c-8de4-3559d6c6fe94.jpg?1783906456",
+     "png": "https://cards.scryfall.io/png/front/e/0/e0c5f3d5-ca17-4d4c-8de4-3559d6c6fe94.png?1783906456",
+     "art": "https://cards.scryfall.io/art_crop/front/e/0/e0c5f3d5-ca17-4d4c-8de4-3559d6c6fe94.jpg?1783906456",
+     "border": "https://cards.scryfall.io/border_crop/front/e/0/e0c5f3d5-ca17-4d4c-8de4-3559d6c6fe94.jpg?1783906456"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Yumi Yaoshida",
+   "illustration": "2dbdc398-63e8-4dfa-858a-af76ba58bbc4",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/244/tellah-great-sage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.jpg?1783906561",
+     "large": "https://cards.scryfall.io/large/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.jpg?1783906561",
+     "png": "https://cards.scryfall.io/png/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.png?1783906561",
+     "art": "https://cards.scryfall.io/art_crop/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.jpg?1783906561",
+     "border": "https://cards.scryfall.io/border_crop/front/a/6/a67793ef-ef80-4434-9c54-e3fd8a270bbe.jpg?1783906561"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Tellah lidera um deck azul e vermelho (Izzet) que conjura uma tempestade de mágicas, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Tellah custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: The Emperor of Palamecia, Rewind, Prompto Argentum."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "The Emperor of Palamecia",
+   "Rewind",
+   "Prompto Argentum",
+   "Mana Geyser"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. O campo enche rápido.",
+    "n": 13
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 17 cartas da lista também. A mão raramente fica vazia.",
+    "n": 21
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 21,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 4,
+   "ramp": 13,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 13,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Toda mágica que não é criatura cria um herói 1/1. Pagando 4 ou mais, compra duas cartas; 8 ou mais, Tellah é sacrificado e causa esse dano a cada oponente.",
+   "use": "Use mágicas caras para comprar e finalizar com uma enorme."
+  }
+ }
+}

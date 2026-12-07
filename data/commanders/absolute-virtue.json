@@ -1,0 +1,860 @@
+{
+ "name": "Absolute Virtue",
+ "slug": "absolute-virtue",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 2618,
+ "type": "Legendary Creature — Avatar Warrior",
+ "cmc": 8,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.jpg?1783906576",
+  "art": "https://cards.scryfall.io/art_crop/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.jpg?1783906576",
+  "small": "https://cards.scryfall.io/small/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.jpg?1783906576"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 53,
+ "strategies": {
+  "tokens": 0.07,
+  "voltron": 0.39,
+  "stompy": 0.09,
+  "control": 1,
+  "combo": 0.11,
+  "spells": 0.06
+ },
+ "motors": {
+  "counters": 0.07,
+  "permanents": 0.18,
+  "lifegain": 0.1
+ },
+ "table": {
+  "engine": 0.09,
+  "reactive": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Pillow Fort",
+  "Control",
+  "Stax",
+  "Voltron",
+  "Artifacts",
+  "Equipment"
+ ],
+ "oracle": "This spell can't be countered.\nFlying\nYou have protection from each of your opponents. (You can't be dealt damage, enchanted, or targeted by anything controlled by your opponents.)",
+ "manaCost": "{6}{W}{U}",
+ "scryfall": "https://scryfall.com/card/fin/212/absolute-virtue?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/absolute-virtue",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Dragonlord Dromoka",
+  "Shalai, Voice of Plenty",
+  "Avacyn, Angel of Hope",
+  "Dragonlord Ojutai",
+  "Isperia, Supreme Judge",
+  "Chromium, the Mutable"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arc Reactor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.62,
+    "id": "339acb17-4b8e-4836-9cc5-8a0a946ebc73"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Gilded Lotus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.72,
+    "id": "28e619e6-ecc1-49c3-8fa9-ce42becdb9ba"
+   },
+   {
+    "name": "Heart-Shaped Herb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "1725b91a-bac4-4f91-b2b5-bb66086b54a3"
+   },
+   {
+    "name": "Kimoyo Beads",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "1138096a-0d7c-461b-af83-3c90f681722d"
+   },
+   {
+    "name": "King Solomon's Frogs",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "6908808f-e47e-4acb-a405-41b8018a5729"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Torpor Orb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 5.35,
+    "id": "dbf02a38-d10d-463e-ab99-e7fd848a1bd3"
+   },
+   {
+    "name": "Unstable Molecule Suit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "5e24bfd5-1bc1-4c4b-9268-8e3b9829784d"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Aang, Swift Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.52,
+    "id": "82866a0e-485a-4f7e-8c49-f7d9ff3f4ad4"
+   },
+   {
+    "name": "Armasaur Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "c80fc380-0499-4499-8a60-c43844c02c9b"
+   },
+   {
+    "name": "Bard's Company",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "d14aa2ff-7bbd-47a6-8e36-481e56302a62"
+   },
+   {
+    "name": "Bastion Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1582488a-ad15-487e-9271-6d9330b46fb4"
+   },
+   {
+    "name": "Dirgur Island Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "b1d21a9a-6b0c-4fbc-a427-81be885d326b"
+   },
+   {
+    "name": "Dragoon's Wyvern",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "d92bce20-308e-4841-aaf8-8e20698292e7"
+   },
+   {
+    "name": "Drownyard Amalgam",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "71b05d44-d987-45e1-bbd9-842dbe58c2b5"
+   },
+   {
+    "name": "Empyrean Eagle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "577e99a7-4a55-4314-8f08-2ae0c33b85c7"
+   },
+   {
+    "name": "Errant and Giada",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "54aa2d03-7713-44d4-8fca-45c6f77b174b"
+   },
+   {
+    "name": "Keeper of Keys",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.47,
+    "id": "990b343b-70a6-46d0-abae-f5faae75816a"
+   },
+   {
+    "name": "Keeper of the Accord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "08788504-17b9-47b1-b928-f395d0057eed"
+   },
+   {
+    "name": "Maze Glider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.04,
+    "id": "d1d20281-49c0-4fd0-91f2-390506ac33f6"
+   },
+   {
+    "name": "Merrow Skyswimmer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "075b419a-fd44-4a9a-8c40-474562b7e11a"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Piper Wright, Publick Reporter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "916bf331-455a-4694-93d3-15dcf6971072"
+   },
+   {
+    "name": "Pippin, Guard of the Citadel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6b88c947-5aac-4931-ab9e-63447c26f3b2"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spider-Woman, Stunning Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.94,
+    "id": "bc9b2a76-3cce-4fd0-a4ef-932747cb11b2"
+   },
+   {
+    "name": "Summon: Shiva",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "a80511f8-7cb1-4974-afde-8a5cebe13ad7"
+   },
+   {
+    "name": "Teo, Spirited Glider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "66906ed4-baac-4be0-9359-34f453d1a04a"
+   },
+   {
+    "name": "Wardscale Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "d4290215-3aec-40b8-aac5-e5c39c035cfe"
+   },
+   {
+    "name": "Windborn Muse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.2,
+    "id": "3ce8b722-7bc0-4053-8627-7846f9d17eda"
+   },
+   {
+    "name": "Air Nomad Legacy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "10874416-fa4c-4aa3-b885-4351d011d208"
+   },
+   {
+    "name": "Grasp of Fate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "43787574-7700-47ab-b57c-98ef968cce71"
+   },
+   {
+    "name": "Mesmerizing Dose",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "dac28e27-78aa-48b1-96fa-edca1fbcfb77"
+   },
+   {
+    "name": "One with the Stars",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "98b7070d-4b09-4390-aa21-1bc0aa2b629c"
+   },
+   {
+    "name": "Reconnaissance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9fdd83d4-b473-498f-b45e-174f025e1259"
+   },
+   {
+    "name": "Sandskin",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "80b59844-c9d4-4bc1-86e6-4cc596d9165d"
+   },
+   {
+    "name": "Teferi's Ageless Insight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 5.75,
+    "id": "b4077e58-a497-4c8f-8e58-919c3204ad52"
+   },
+   {
+    "name": "Waterbender Ascension",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.59,
+    "id": "3f57e0f9-e232-489c-b991-d0d23f75d8dd"
+   },
+   {
+    "name": "Absorb",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "21892cbc-1af2-4ea1-8907-cec514b53004"
+   },
+   {
+    "name": "Amazing Acrobatics",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "9a2f6d84-3d83-4f48-9906-11f681171930"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Dovin's Veto",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 4.43,
+    "id": "5d6b5054-2224-4f68-9d82-3ed17c5dacc4"
+   },
+   {
+    "name": "Harmonized Crescendo",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.68,
+    "id": "2715e0c0-9913-4bea-9a42-ad1164f6130a"
+   },
+   {
+    "name": "Hindering Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "98e43870-4bed-4d76-a633-a6326c736d22"
+   },
+   {
+    "name": "Loran's Escape",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.28,
+    "id": "3765610d-a0c1-4de9-a81b-ffa3eb06454b"
+   },
+   {
+    "name": "Moogles' Valor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.76,
+    "id": "caa838a7-60a9-4791-af5b-194f7574c4c8"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Restoration Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 2.53,
+    "id": "494e68e9-ecba-4482-82bc-207ad59144c1"
+   },
+   {
+    "name": "Sublime Epiphany",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "0f7d3839-0bc3-402b-b9ea-c903f82d39da"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Dovin, Grand Arbiter",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "677c7b08-e80c-49ac-acfd-8feb9cde3c5d"
+   },
+   {
+    "name": "Retrieve the Esper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "ebd733f0-8883-434a-b36c-ef76b091fe8e"
+   },
+   {
+    "name": "Spirit Water Revival",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.7,
+    "id": "0c019e76-c88e-4d1b-a546-0f4e462ef44a"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   },
+   {
+    "name": "Traverse Eternity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "f6570c23-f135-4e81-9a4c-934c298a51ad"
+   },
+   {
+    "name": "Wanderwine Farewell",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.13,
+    "id": "473123a0-1366-406b-9b9e-154c0e9c224f"
+   }
+  ],
+  "curve": [
+   4,
+   4,
+   13,
+   13,
+   13,
+   9,
+   5,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 13,
+   "Terrenos": 37,
+   "Criaturas": 22,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 13,
+   "Planeswalkers": 1,
+   "Feitiços": 5
+  },
+  "usd": 53,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Vexilus Praetor",
+   "id": "6584cc58-c88e-4cf6-9983-5e08fd8609c3",
+   "usd": 9.47,
+   "cmc": 4,
+   "type": "Creature — Custodes Warrior",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Propaganda",
+   "id": "ac943e31-26bc-4b54-b73f-460e6e402d86",
+   "usd": 3.01,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.35,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ghostly Prison",
+   "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e",
+   "usd": 7.27,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.34,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mithril Coat",
+   "id": "0fd1fc09-a09d-45e6-8a07-3a8a83b4e6ec",
+   "usd": 20.99,
+   "cmc": 3,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.4,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Lightning Greaves",
+   "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78",
+   "usd": 3.43,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.32,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Avacyn, Angel of Hope",
+   "id": "74e5dcec-ef1d-4461-bb23-61d98ff082dd",
+   "usd": 42.48,
+   "cmc": 8,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Crystal Barricade",
+   "id": "905d3e02-ea06-45e7-9adb-c8e7583323a2",
+   "usd": 2.65,
+   "cmc": 2,
+   "type": "Artifact Creature — Wall",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Mother of Runes",
+   "id": "a5e19147-e459-43a6-8ef0-e37968a462e3",
+   "usd": 11.76,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.37,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470",
+   "large": "https://cards.scryfall.io/large/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470",
+   "png": "https://cards.scryfall.io/png/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.png?1783906470",
+   "art": "https://cards.scryfall.io/art_crop/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470",
+   "border": "https://cards.scryfall.io/border_crop/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470"
+  },
+  "set": "Final Fantasy",
+  "artist": "Toni Infante"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Toni Infante",
+   "illustration": "64707873-239f-4862-ba84-fcd3ecada763",
+   "usd": 15.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/476/absolute-virtue?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470",
+     "large": "https://cards.scryfall.io/large/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470",
+     "png": "https://cards.scryfall.io/png/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.png?1783906470",
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470",
+     "border": "https://cards.scryfall.io/border_crop/front/5/0/50716867-4370-4c2f-aae5-9d791a5d5a2e.jpg?1783906470"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Toni Infante",
+   "illustration": "64707873-239f-4862-ba84-fcd3ecada763",
+   "usd": 7.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/212/absolute-virtue?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.jpg?1783906576",
+     "large": "https://cards.scryfall.io/large/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.jpg?1783906576",
+     "png": "https://cards.scryfall.io/png/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.png?1783906576",
+     "art": "https://cards.scryfall.io/art_crop/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.jpg?1783906576",
+     "border": "https://cards.scryfall.io/border_crop/front/a/a/aa192912-c9ee-403f-8a46-a338c9edb4b9.jpg?1783906576"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Absolute Virtue lidera um deck branco e azul (Azorius) que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Absolute Virtue custa 8 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Bastion Protector, Windborn Muse, Pippin, Guard of the Citadel."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Bastion Protector",
+   "Windborn Muse",
+   "Pippin, Guard of the Citadel",
+   "Gilded Lotus"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "7 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 7
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 14,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 7,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Você tem proteção contra cada oponente: eles não podem causar dano a você nem mirar você. Não pode ser anulada e voa.",
+   "use": "Jogue com controle e mantenha Absolute Virtue em campo. Os oponentes não conseguem atacar você."
+  }
+ }
+}

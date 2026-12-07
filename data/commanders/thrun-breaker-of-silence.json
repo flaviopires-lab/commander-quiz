@@ -1,0 +1,811 @@
+{
+ "name": "Thrun, Breaker of Silence",
+ "slug": "thrun-breaker-of-silence",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 3142,
+ "type": "Legendary Creature — Troll Shaman",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.jpg?1783918008",
+  "art": "https://cards.scryfall.io/art_crop/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.jpg?1783918008",
+  "small": "https://cards.scryfall.io/small/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.jpg?1783918008"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 44,
+ "strategies": {
+  "voltron": 1,
+  "stompy": 0.12
+ },
+ "motors": {
+  "counters": 0.21,
+  "permanents": 0.83
+ },
+ "table": {
+  "aggro": 0.1,
+  "engine": 0.12
+ },
+ "tribes": {},
+ "topTags": [
+  "Voltron",
+  "Auras",
+  "Enchantress",
+  "Equipment",
+  "+1/+1 Counters",
+  "Ramp"
+ ],
+ "oracle": "This spell can't be countered.\nTrample\nThrun can't be the target of nongreen spells your opponents control or abilities from nongreen sources your opponents control.\nDuring your turn, Thrun has indestructible.",
+ "manaCost": "{3}{G}{G}",
+ "scryfall": "https://scryfall.com/card/one/186/thrun-breaker-of-silence?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/thrun-breaker-of-silence",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Thrun, the Last Troll",
+  "Questing Beast",
+  "Rhonas the Indomitable",
+  "Toski, Bearer of Secrets",
+  "Silvos, Rogue Elemental",
+  "Ghalta, Primal Hunger"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Fireshrieker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "484fbce6-71bd-40eb-a71b-86958a094708"
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e"
+   },
+   {
+    "name": "Loxodon Warhammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.32,
+    "id": "13eeff85-9e4a-46c9-841f-f3b1c556ef18"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Strata Scythe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "4d623951-3896-494d-bcc5-6caf3cc74bc6"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Thran Power Suit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "17bfb8c5-9105-41e4-a58f-9c9eee32b18a"
+   },
+   {
+    "name": "Forest",
+    "qty": 34,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Roiling Canopy",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.88,
+    "id": "db61361b-bd12-453e-abc2-bbe09b66e3d9"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Arbor Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "4b81165e-f091-4211-8b47-5ea6868b0d4c"
+   },
+   {
+    "name": "Eidolon of Blossoms",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.73,
+    "id": "f882aa63-d43c-4359-9de6-77231500a08e"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Forgotten Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479"
+   },
+   {
+    "name": "Generous Visitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "d1066ccd-a932-4d05-98da-11ae4675364e"
+   },
+   {
+    "name": "Kami of Transience",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "7d038a59-e589-45f4-b5ef-6d2f9875d560"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Nyxborn Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "902a969e-9f22-4e92-93eb-9d4536ca82e5"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Setessan Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.7,
+    "id": "7680a8e1-cd59-43c5-8f06-426b918692c8"
+   },
+   {
+    "name": "Tanglespan Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "3bc5c32d-be0a-4a5f-a8c7-9767a895bc76"
+   },
+   {
+    "name": "Tanuki Transplanter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.29,
+    "id": "45ea5ead-9fd8-4909-96aa-d4e970891c93"
+   },
+   {
+    "name": "Verduran Enchantress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.06,
+    "id": "722a73a1-9497-4d8d-850c-ec6c6ab1b8d3"
+   },
+   {
+    "name": "Yavimaya Enchantress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "e7255a92-12eb-4506-a3fa-996cd38ca836"
+   },
+   {
+    "name": "Ancestral Mask",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.14,
+    "id": "c7a19fc5-20f3-48d2-8c12-e012d3b302e7"
+   },
+   {
+    "name": "Audacity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "e51ed531-13bf-4c88-8a7c-e133038e65fb"
+   },
+   {
+    "name": "Blanchwood Armor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "1fd7ec1a-dafa-42ca-bc25-f6848fb03f60"
+   },
+   {
+    "name": "Boar Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a8ce72b-605c-4a05-93d2-64fa65308d96"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Colossification",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.92,
+    "id": "c2cad902-ffd2-4bab-b114-b4b6df2ac6b3"
+   },
+   {
+    "name": "Enchantress's Presence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.47,
+    "id": "3f50538b-f866-4e75-8856-2ad8af635011"
+   },
+   {
+    "name": "Fertile Ground",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "83778d03-6196-4994-8f78-4db6cec823fb"
+   },
+   {
+    "name": "Indomitable Might",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.58,
+    "id": "063b156b-7e05-4b49-a40a-54d713004ebf"
+   },
+   {
+    "name": "Lion Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "89d58e9b-b1d9-4174-a30d-426d2e0ace07"
+   },
+   {
+    "name": "Lure",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "72c8336d-54cf-45af-a9ef-a1428facf91b"
+   },
+   {
+    "name": "Ordeal of Nylea",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "1a70424d-86a7-44a3-acda-4463d7ac503b"
+   },
+   {
+    "name": "Overgrowth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "e2e1694b-4d69-4961-b189-a7ba25a11836"
+   },
+   {
+    "name": "Prodigious Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "ba2b0966-4e9e-44dc-9145-3c1e644578bc"
+   },
+   {
+    "name": "Rancor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.85,
+    "id": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b"
+   },
+   {
+    "name": "Season of Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "65b9a718-01b9-46b2-85eb-55f6206ee5e4"
+   },
+   {
+    "name": "Sixth Sense",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "e564db6b-0b8b-4c67-9135-5da76d2225fe"
+   },
+   {
+    "name": "Snake Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.47,
+    "id": "106d17d6-5ef2-4634-8dd6-790b12574042"
+   },
+   {
+    "name": "Spider Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "762b8d61-53c9-41e1-aaa7-098b91d9b938"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Ancient Animus",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "5ee76006-5272-400d-b6b2-e1548bca9dbf"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Gift of the Viper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "17fa0b62-d474-4dc7-9631-9d0a9d99e5e2"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Primal Bellow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "23b0c6a9-a7c0-4518-8580-653712062265"
+   },
+   {
+    "name": "Ram Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "44063a90-e4cf-4bcd-a128-792de15371a7"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Tyvar's Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf772a24-350a-4010-aa8f-38a090a03696"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Primal Might",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "69b3f7b9-9499-4883-b5c5-c5474e470b21"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Regrowth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "d771fc5d-b9a1-4637-8241-3f54616b64af"
+   },
+   {
+    "name": "Rofellos's Gift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "a41347ba-b2e3-4d7e-8018-e6fd30243559"
+   },
+   {
+    "name": "Troll Negotiations",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "ca0f7bf4-b8a2-4ec4-ad7e-b639de9fa76a"
+   }
+  ],
+  "curve": [
+   5,
+   15,
+   15,
+   19,
+   5,
+   1,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 37,
+   "Criaturas": 16,
+   "Encantamentos": 20,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 8
+  },
+  "usd": 44,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Bear Umbra",
+   "id": "5a195fb1-f2e9-4e05-8a04-c335e1afbef6",
+   "usd": 12.01,
+   "cmc": 4,
+   "type": "Enchantment — Aura",
+   "synergy": 0.5,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Sanctum Weaver",
+   "id": "3c9ac089-6962-48fd-bf67-f041ece27fa9",
+   "usd": 4.34,
+   "cmc": 2,
+   "type": "Enchantment Creature — Dryad",
+   "synergy": 0.53,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Hydra's Growth",
+   "id": "5112ee2a-a6f3-4280-a915-000a97a9cdef",
+   "usd": 1.43,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Strong Back",
+   "id": "3f65afa5-e4f7-49c2-97f9-47ad5dbcacfa",
+   "usd": 1.24,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Kenrith's Transformation",
+   "id": "44d60a41-3f5e-4559-b18c-22c0fe15235e",
+   "usd": 1.06,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.37,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Keen Sense",
+   "id": "d16e927d-0f23-4fac-9b35-3cfcb22ebc26",
+   "usd": 3.11,
+   "cmc": 1,
+   "type": "Enchantment — Aura",
+   "synergy": 0.44,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Alpha Authority",
+   "id": "fbc42ca6-db90-41d0-8a4b-3217fb2c114c",
+   "usd": 1.59,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Basilisk Collar",
+   "id": "7b36fba7-71f7-4b7f-bde5-b3a9752ad21c",
+   "usd": 3.19,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.37,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948",
+   "large": "https://cards.scryfall.io/large/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948",
+   "png": "https://cards.scryfall.io/png/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.png?1783917948",
+   "art": "https://cards.scryfall.io/art_crop/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948",
+   "border": "https://cards.scryfall.io/border_crop/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948"
+  },
+  "set": "Phyrexia: All Will Be One",
+  "artist": "Yuki Fujisawa"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Yuki Fujisawa",
+   "illustration": "f5c2b44d-0dd1-49da-a772-1abc24dd1924",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/331/thrun-breaker-of-silence?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948",
+     "large": "https://cards.scryfall.io/large/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948",
+     "png": "https://cards.scryfall.io/png/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.png?1783917948",
+     "art": "https://cards.scryfall.io/art_crop/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948",
+     "border": "https://cards.scryfall.io/border_crop/front/3/7/374b5642-8fd2-414b-b634-9a9cba801846.jpg?1783917948"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Simon Dominic",
+   "illustration": "ad513ed7-b651-493f-95d1-a03b0f0a2e72",
+   "usd": 0.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/186/thrun-breaker-of-silence?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.jpg?1783918008",
+     "large": "https://cards.scryfall.io/large/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.jpg?1783918008",
+     "png": "https://cards.scryfall.io/png/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.png?1783918008",
+     "art": "https://cards.scryfall.io/art_crop/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.jpg?1783918008",
+     "border": "https://cards.scryfall.io/border_crop/front/6/d/6d9f51dd-0393-4b3c-bea5-8f74634ab0e5.jpg?1783918008"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Thrun lidera um deck mono-verde que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Thrun custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Blanchwood Armor, Snake Umbra, Ancestral Mask."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Blanchwood Armor",
+   "Snake Umbra",
+   "Ancestral Mask",
+   "Enchantress's Presence"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 7,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 0,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Não pode ser anulado, tem atropelar e só pode ser alvo de coisas verdes dos oponentes. É indestrutível no seu turno.",
+   "use": "Deixe Thrun forte com equipamentos e auras. Ele é muito difícil de parar."
+  }
+ }
+}

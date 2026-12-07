@@ -1,0 +1,950 @@
+{
+ "name": "Zurgo and Ojutai",
+ "slug": "zurgo-and-ojutai",
+ "colors": [
+  "R",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1879,
+ "type": "Legendary Creature — Orc Dragon",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.jpg?1783916936",
+  "art": "https://cards.scryfall.io/art_crop/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.jpg?1783916936",
+  "small": "https://cards.scryfall.io/small/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.jpg?1783916936"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "burn": 0.08,
+  "control": 0.31,
+  "theft": 0.1,
+  "combo": 0.11,
+  "spells": 0.08
+ },
+ "motors": {
+  "draw": 0.07,
+  "blink": 0.26,
+  "permanents": 0.22
+ },
+ "table": {
+  "aggro": 0.19,
+  "engine": 0.25,
+  "reactive": 0.31
+ },
+ "tribes": {
+  "dragons": 1
+ },
+ "topTags": [
+  "Dragons",
+  "Flying",
+  "Control",
+  "Blink",
+  "Midrange",
+  "Treasure"
+ ],
+ "oracle": "Flying, haste\nZurgo and Ojutai has hexproof as long as it entered this turn.\nWhenever one or more Dragons you control deal combat damage to a player or battle, look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. You may return one of those Dragons to its owner's hand.",
+ "manaCost": "{2}{U}{R}{W}",
+ "scryfall": "https://scryfall.com/card/mom/258/zurgo-and-ojutai?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zurgo-and-ojutai",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Dragonlord Ojutai",
+  "Numot, the Devastator",
+  "Ojutai, Soul of Winter",
+  "The Ur-Dragon",
+  "Miirym, Sentinel Wyrm",
+  "Scion of the Ur-Dragon"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Carnelian Orb of Dragonkind",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "6db2741d-2722-4eb7-b09d-0d81649c7ca2"
+   },
+   {
+    "name": "Dragonstorm Globe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "7f50aa6e-ce6a-4479-9725-202926245f2c"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Lapis Orb of Dragonkind",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "26ed684b-e3a1-421d-8cfd-c5eee673a3a1"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Andoria",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "0e9e72ef-3e34-4d19-aec0-b5e1ba84d244"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mountain",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Mystic Monastery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "df73f8dd-5b01-4602-83f2-d336f75871d4"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Shivan Reef",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "9fb3938c-9ecf-46cc-865a-0091455419f9"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Temple of Epiphany",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "cc63cd97-de9e-4d31-babb-aaad1277169e"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Invasion of Tarkir",
+    "qty": 1,
+    "cat": "Batalhas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0b290b7a-e5c4-4887-9a69-46cb006c93a3"
+   },
+   {
+    "name": "Adult Gold Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8e9805e0-4aad-4303-92c6-f1b3f02f3f38"
+   },
+   {
+    "name": "Backdraft Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "4fb3f1cb-7180-4c5f-8e04-58bb9bf45733"
+   },
+   {
+    "name": "Dragonlord Ojutai",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.54,
+    "id": "a9f39d28-08eb-4eff-ae55-abd377877a27"
+   },
+   {
+    "name": "Dragonlord's Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "be6fa0dc-74e7-4fad-9bdd-8e986612577a"
+   },
+   {
+    "name": "Dragonmaster Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "a485edea-07cd-48dd-97e7-daeba85553d6"
+   },
+   {
+    "name": "Dragonologist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "8810ebb4-9e51-46f0-a54a-a0b4d77b762a"
+   },
+   {
+    "name": "Dragonspeaker Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.12,
+    "id": "7b0a2799-197e-4d61-ab23-67d974458a05"
+   },
+   {
+    "name": "Firespitter Whelp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ddcc3c1b-b564-4444-9a1a-0f62f8e6b8bb"
+   },
+   {
+    "name": "Ganax, Astral Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 4.35,
+    "id": "9f5bb319-29b2-4a7c-82e9-f8b5e47909a1"
+   },
+   {
+    "name": "Glorybringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "06f90d62-6d21-47b1-a427-eb25a42f4dcb"
+   },
+   {
+    "name": "Jeskai Shrinekeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "6ec8fa0b-c695-4326-aebd-042cb1974925"
+   },
+   {
+    "name": "Kolaghan Warmonger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "8361d9e2-b9fc-4d46-a1ba-a24139157f26"
+   },
+   {
+    "name": "Lathliss, Dragon Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.43,
+    "id": "0cb48015-627b-49cd-8dc3-d446e82b8172"
+   },
+   {
+    "name": "Lozhan, Dragons' Legacy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "27840ad5-44b0-41d7-b398-0462a92296be"
+   },
+   {
+    "name": "Nadaar, Selfless Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "878a0d8c-11c1-4c65-9051-78e036ac496f"
+   },
+   {
+    "name": "Ojutai, Soul of Winter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.46,
+    "id": "7eb90a6b-da46-44ab-88b8-31aaffdee75b"
+   },
+   {
+    "name": "Red Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "7cf57369-b8e2-481c-89d4-c83c617499a3"
+   },
+   {
+    "name": "Renari, Merchant of Marvels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f7b6b78d-4f4a-4eca-ac57-465c93e1fca4"
+   },
+   {
+    "name": "Runescale Stormbrood",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "317744d1-ed78-4b53-a4d8-8c7ecfd9c4ae"
+   },
+   {
+    "name": "Sarkhan, Soul Aflame",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "49d64e6b-563f-486c-ba04-4a254a9a971d"
+   },
+   {
+    "name": "Scourge of the Throne",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.43,
+    "id": "cd44f295-c4c8-4f47-9d51-d5ba578f7f8d"
+   },
+   {
+    "name": "Sprite Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "361385d8-d9c7-4de8-a5c8-683e682779f4"
+   },
+   {
+    "name": "Steel Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "548cbc66-d915-4b94-86da-4c909a1ce645"
+   },
+   {
+    "name": "Sunscorch Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "da6b530c-5a56-4dc1-8d36-6ed8d2c158a9"
+   },
+   {
+    "name": "Swashbuckler Extraordinaire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "b06604f3-c70c-44d6-b1b9-e915552084e0"
+   },
+   {
+    "name": "Taigam, Ojutai Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.57,
+    "id": "b47e2781-544f-442c-98d0-43b9d91bab03"
+   },
+   {
+    "name": "Vengeful Ancestor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "bcaa3213-6fc9-43c7-9819-657e16a578f1"
+   },
+   {
+    "name": "Breaching Dragonstorm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "e2c2a069-7553-4879-abfb-b2aa3349e4b8"
+   },
+   {
+    "name": "Crucible of Fire",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.66,
+    "id": "d7a6f4dd-29c9-4084-a622-098b197a6eb7"
+   },
+   {
+    "name": "Feywild Visitor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "88e833a9-d82f-4942-a488-67d9c02817db"
+   },
+   {
+    "name": "Roiling Dragonstorm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "455f4c96-684b-4b14-bd21-6799da2e1fa7"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Disdainful Stroke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e5d04dc3-854d-4e32-a53e-546e133b7f0b"
+   },
+   {
+    "name": "Dispelling Exhale",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "1c9af3f1-711e-42ae-803a-1100eba3fb13"
+   },
+   {
+    "name": "Dragon's Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "3a06bf6c-1b18-4b00-84a4-d7e36b7ae0c1"
+   },
+   {
+    "name": "Emergency Eject",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "fc98b2d4-86fc-4c47-b2a7-1f3c89463607"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Magmaquake",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.65,
+    "id": "8a8945b4-d2e1-4779-9c33-a8b062637fa6"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Desolation of Smaug",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.58,
+    "id": "2462358b-52c8-49b2-8d97-d65a9188f8f7"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Kindred Judgment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.77,
+    "id": "6f9f814b-8249-4e48-a05e-4c84060fe6fb"
+   },
+   {
+    "name": "Molten Exhale",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "0ab95aab-a4bf-4131-83a0-2c138b6f20c3"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   10,
+   5,
+   15,
+   13,
+   5,
+   8,
+   5,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 36,
+   "Batalhas": 1,
+   "Criaturas": 27,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 6
+  },
+  "usd": 34,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Dragon Tempest",
+   "id": "39ac7ad0-e570-4209-988c-7c0f9b9d2004",
+   "usd": 2.52,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.67,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dragon's Hoard",
+   "id": "3ee80876-6e87-46c4-a6fd-ff6752db3032",
+   "usd": 0.44,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.52,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "id": "13c86e8e-44cb-4884-b8b7-11d438983a2a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.49,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sneak Attack",
+   "id": "a45b4ca9-4355-4690-84c3-a7d44c367dbf",
+   "usd": 11.09,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.5,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Haven of the Spirit Dragon",
+   "id": "d0c552da-874e-49eb-b221-47220b8b7786",
+   "usd": 0.46,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.46,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Scourge of Valkas",
+   "id": "e6bd7225-b39f-4b3b-8c36-dbc2c09f6e50",
+   "usd": 2.94,
+   "cmc": 5,
+   "type": "Creature — Dragon",
+   "synergy": 0.46,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Terror of the Peaks",
+   "id": "904ff94a-4db4-44a6-8593-89c32905b3fc",
+   "usd": 32.51,
+   "cmc": 5,
+   "type": "Creature — Dragon",
+   "synergy": 0.45,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Firkraag, Cunning Instigator",
+   "id": "b55e624b-6f6a-42ae-89aa-0cc62ee55a31",
+   "usd": 4.07,
+   "cmc": 5,
+   "type": "Legendary Creature — Dragon",
+   "synergy": 0.4,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908",
+   "large": "https://cards.scryfall.io/large/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908",
+   "png": "https://cards.scryfall.io/png/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.png?1783916908",
+   "art": "https://cards.scryfall.io/art_crop/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908",
+   "border": "https://cards.scryfall.io/border_crop/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908"
+  },
+  "set": "March of the Machine",
+  "artist": "Adrian Smith"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "March of the Machine",
+   "setCode": "mom",
+   "released": "2023-04-21",
+   "artist": "Adrian Smith",
+   "illustration": "7fe5374b-d28a-4e0c-97d1-8f7f6790a5f8",
+   "usd": 0.88,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mom/319/zurgo-and-ojutai?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908",
+     "large": "https://cards.scryfall.io/large/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908",
+     "png": "https://cards.scryfall.io/png/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.png?1783916908",
+     "art": "https://cards.scryfall.io/art_crop/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908",
+     "border": "https://cards.scryfall.io/border_crop/front/e/2/e26911a0-447a-41d6-96e5-c93353778a2c.jpg?1783916908"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "March of the Machine",
+   "setCode": "mom",
+   "released": "2023-04-21",
+   "artist": "Daarken",
+   "illustration": "913d51ad-d095-457c-ac03-fe7ac2092dd0",
+   "usd": 0.81,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mom/258/zurgo-and-ojutai?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.jpg?1783916936",
+     "large": "https://cards.scryfall.io/large/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.jpg?1783916936",
+     "png": "https://cards.scryfall.io/png/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.png?1783916936",
+     "art": "https://cards.scryfall.io/art_crop/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.jpg?1783916936",
+     "border": "https://cards.scryfall.io/border_crop/front/e/a/eacbcd82-36e6-424c-bd4e-ec3a584836c5.jpg?1783916936"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zurgo and Ojutai lidera um deck branco, azul e vermelho (Jeskai) de Dragões que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zurgo and Ojutai custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Sarkhan, Soul Aflame, Lathliss, Dragon Queen, Dragonspeaker Shaman."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Sarkhan, Soul Aflame",
+   "Lathliss, Dragon Queen",
+   "Dragonspeaker Shaman",
+   "Dragonlord's Servant"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 7,
+   "wipe": 4,
+   "counter": 3,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Voa e tem ímpeto. Dragões que causam dano a jogadores olham três cartas e pegam uma. Pode devolver um dragão à mão.",
+   "use": "Ataque com dragões. Cada ataque compra cartas."
+  }
+ }
+}

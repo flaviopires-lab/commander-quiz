@@ -1,0 +1,912 @@
+{
+ "name": "Treva, the Renewer",
+ "slug": "treva-the-renewer",
+ "colors": [
+  "G",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 473,
+ "type": "Legendary Creature — Dragon",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.jpg?1783942020",
+  "art": "https://cards.scryfall.io/art_crop/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.jpg?1783942020",
+  "small": "https://cards.scryfall.io/small/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.jpg?1783942020"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 49,
+ "strategies": {
+  "tokens": 0.23,
+  "control": 0.17,
+  "combo": 0.09
+ },
+ "motors": {
+  "landfall": 0.06,
+  "counters": 0.28,
+  "permanents": 0.11,
+  "lifegain": 1
+ },
+ "table": {
+  "engine": 0.06,
+  "reactive": 0.17
+ },
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "+1/+1 Counters",
+  "Tokens",
+  "Control",
+  "Enchantress",
+  "Combo"
+ ],
+ "oracle": "Flying\nWhenever Treva deals combat damage to a player, you may pay {2}{W}. If you do, choose a color, then you gain 1 life for each permanent of that color.",
+ "manaCost": "{3}{G}{W}{U}",
+ "scryfall": "https://scryfall.com/card/dde/49/treva-the-renewer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/treva-the-renewer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Amareth, the Lustrous",
+  "Rith, the Awakener",
+  "Dromar, the Banisher",
+  "Crosis, the Purger",
+  "Darigaaz, the Igniter",
+  "Arcades, the Strategist"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Chalice of Life",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "e432b156-baf0-48a1-b8fb-1aa18bfbf7de"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Elixir of Immortality",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.93,
+    "id": "6741ab27-9e1f-4aa5-96b9-b450eda7c5c2"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Seaside Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "3a2bb545-87c2-4c09-b56d-8f2a2bf9f9e5"
+   },
+   {
+    "name": "Seraph Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.3,
+    "id": "e1c1fa29-362f-40b4-b67f-513f6592fb3b"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Sunpetal Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "10133c76-755c-413d-a515-f1c31c053eae"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Zoetic Cavern",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "37f10035-bf05-460d-9390-433caa2570f4"
+   },
+   {
+    "name": "Accomplished Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "0d7b7830-b65e-4c53-98e8-152026764e4b"
+   },
+   {
+    "name": "Ageless Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "8fefd7d1-8c70-4d54-be0a-f45833340670"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Angel of Vitality",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "c279947e-168f-4af5-902b-aba724f52b8a"
+   },
+   {
+    "name": "Angelic Arbiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 4.01,
+    "id": "8637d263-5d7e-45bc-aad3-d97f57e6898e"
+   },
+   {
+    "name": "Angelic Field Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.46,
+    "id": "496e9fe2-843c-4dfe-b94a-b542a2ddaae4"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Den Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "c22d8b77-4274-48ae-a36f-5739d785b599"
+   },
+   {
+    "name": "Drogskol Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "c0a4450c-8dfd-4d05-adb9-e84ec6066c7d"
+   },
+   {
+    "name": "Echo Tracer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "e856fbd5-0e8b-4f28-bfea-0ad73418d140"
+   },
+   {
+    "name": "Felidar Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 5.15,
+    "id": "842884e7-c16f-4e17-86e3-dd60bc6c4149"
+   },
+   {
+    "name": "Glorious Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c3edda09-b3a6-41b0-b379-2ef61507e461"
+   },
+   {
+    "name": "Hooded Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "828f752e-cf94-4d0e-913d-aa425a005849"
+   },
+   {
+    "name": "Horizon Chimera",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "7022506d-8685-41e0-bd1a-2c27c964128b"
+   },
+   {
+    "name": "Impassioned Orator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "696d6c4b-69d7-498b-87d4-0a03b16cc971"
+   },
+   {
+    "name": "Lathiel, the Bounteous Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "29d3484f-abd1-43fe-99f8-e0fa0a7b6692"
+   },
+   {
+    "name": "Lyra, Archangel of Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "86a3866e-68a8-402c-baf0-1908e98e3995"
+   },
+   {
+    "name": "Mischievous Quanar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.99,
+    "id": "dc48c2db-f5b4-4c24-a5fa-00750b7ff56f"
+   },
+   {
+    "name": "Nantuko Vigilante",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "ec33d7d5-08f4-4737-bc5f-0be4b595395a"
+   },
+   {
+    "name": "Nykthos Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "8885ac9f-5dfd-4a3b-847e-90252a2ef631"
+   },
+   {
+    "name": "Pine Walker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "93a49d9c-8fe7-494b-9a26-cf4bde71e420"
+   },
+   {
+    "name": "Ruination Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "f0bdbe64-d985-4bc5-bb1d-4cbf12ef60b2"
+   },
+   {
+    "name": "Serra Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.71,
+    "id": "5041dcfd-c1af-448c-91f7-75fd1d34e93e"
+   },
+   {
+    "name": "Silumgar Spell-Eater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "20a99655-34b2-4756-bf12-b344eb71ad37"
+   },
+   {
+    "name": "Soul Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 5.1,
+    "id": "d96266b3-a7cb-40ce-a328-ac13719fe5f0"
+   },
+   {
+    "name": "Stratus Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "82fb8b0c-b86e-4915-b72d-9a6b5c1368c7"
+   },
+   {
+    "name": "Suture Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.14,
+    "id": "430b96aa-7bb0-4d2b-b265-9c4987db28a2"
+   },
+   {
+    "name": "Tide Drifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "4c590579-e0ef-4839-8f67-f52813cd9fe7"
+   },
+   {
+    "name": "Trelasarra, Moon Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f6a4b54c-a8fa-464e-a3dd-f3f3a08606f5"
+   },
+   {
+    "name": "Will, Scion of Peace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b2153c73-99fd-468a-abf7-f312458f9137"
+   },
+   {
+    "name": "Angelic Accord",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 2.41,
+    "id": "349e8190-15fd-44ed-a821-9a5f3615d2d9"
+   },
+   {
+    "name": "Cloudform",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "00e3ff89-9901-48ba-900c-5778cdd1b112"
+   },
+   {
+    "name": "Cradle of Vitality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "4caae1f4-dfb0-466f-9fa6-eb014767e3c8"
+   },
+   {
+    "name": "Griffin Aerie",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6ea1ee60-5644-4f78-913d-32c36065957f"
+   },
+   {
+    "name": "Lumithread Field",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "772bf1a3-ab2d-4fe6-830b-1c5ef8f5dc07"
+   },
+   {
+    "name": "Shifting Sky",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "fed441d0-b8c8-4d63-80ff-cc4fb47d0b26"
+   },
+   {
+    "name": "Unflinching Courage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a1201875-b3d8-4f95-801e-bf18ee77919b"
+   },
+   {
+    "name": "Bant Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "7906b1e8-3049-4f4e-b1fd-b2547e7079f0"
+   },
+   {
+    "name": "Congregate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "1e73f893-b8ab-4c1f-821a-c7dc8de99351"
+   },
+   {
+    "name": "Dismantling Blow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "70edc5da-4477-49f6-bbcc-f208fdaae0d3"
+   },
+   {
+    "name": "Flurry of Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.87,
+    "id": "dbabaf1d-0220-438d-8263-e23d8010fe24"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Treva's Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "f63c6e81-8d78-4f20-b572-6015385e03ba"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Final Judgment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.75,
+    "id": "2503e136-031f-498a-b042-4077baebe8f8"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Phyrexian Rebirth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.41,
+    "id": "5516854d-ace3-4e02-a2d1-f780c3b15e37"
+   },
+   {
+    "name": "Storm Herd",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 10,
+    "usd": 1.1,
+    "id": "2345331c-a14f-4b4b-a9a4-88c5beb48242"
+   }
+  ],
+  "curve": [
+   6,
+   4,
+   14,
+   15,
+   8,
+   4,
+   4,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 40,
+   "Criaturas": 30,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 8
+  },
+  "usd": 49,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Shanna, Purifying Blade",
+   "id": "771263b8-e3aa-457e-9c66-62ed08fcb152",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Aetherflux Reservoir",
+   "id": "96b6b2e1-c3e6-464c-8a13-b15deb34e862",
+   "usd": 19.04,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.42,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Essence Warden",
+   "id": "31ca84d1-30a6-432b-966c-089fb6652a89",
+   "usd": 9.61,
+   "cmc": 1,
+   "type": "Creature — Elf Shaman",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Well of Lost Dreams",
+   "id": "a8c10535-c77e-4a40-b19f-23f7cb691230",
+   "usd": 5.2,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Rhox Faithmender",
+   "id": "c79a8938-aae6-42ff-888c-2783e11a8d4f",
+   "usd": 2.19,
+   "cmc": 4,
+   "type": "Creature — Rhino Monk",
+   "synergy": 0.37,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rampant Growth",
+   "id": "099c081d-06ae-4ca5-ab3b-f70d01509258",
+   "usd": 0.4,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.26,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Treva's Ruins",
+   "id": "4f39366c-00df-4528-a324-6a89d0c53f0a",
+   "usd": 0.25,
+   "cmc": 0,
+   "type": "Land — Lair",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Painter's Servant",
+   "id": "29e7e04b-2993-416f-b279-732ead8d3c07",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.35,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Invasion",
+   "setCode": "inv",
+   "released": "2000-10-02",
+   "artist": "Ciruelo",
+   "illustration": "fcf48ceb-cd48-4e06-8a58-2253b60d6b20",
+   "usd": 1.76,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/inv/280/treva-the-renewer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/e/4ee67039-6cee-4a2d-b973-570f5060f550.jpg?1783945655",
+     "large": "https://cards.scryfall.io/large/front/4/e/4ee67039-6cee-4a2d-b973-570f5060f550.jpg?1783945655",
+     "png": "https://cards.scryfall.io/png/front/4/e/4ee67039-6cee-4a2d-b973-570f5060f550.png?1783945655",
+     "art": "https://cards.scryfall.io/art_crop/front/4/e/4ee67039-6cee-4a2d-b973-570f5060f550.jpg?1783945655",
+     "border": "https://cards.scryfall.io/border_crop/front/4/e/4ee67039-6cee-4a2d-b973-570f5060f550.jpg?1783945655"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Duel Decks: Phyrexia vs. the Coalition",
+   "setCode": "dde",
+   "released": "2010-03-19",
+   "artist": "Ciruelo",
+   "illustration": "fcf48ceb-cd48-4e06-8a58-2253b60d6b20",
+   "usd": 0.53,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dde/49/treva-the-renewer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.jpg?1783942020",
+     "large": "https://cards.scryfall.io/large/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.jpg?1783942020",
+     "png": "https://cards.scryfall.io/png/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.png?1783942020",
+     "art": "https://cards.scryfall.io/art_crop/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.jpg?1783942020",
+     "border": "https://cards.scryfall.io/border_crop/front/7/4/74ee66b2-5b69-461b-9590-1143adc692af.jpg?1783942020"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Pro Tour Promos",
+   "setCode": "ppro",
+   "released": "2009-01-01",
+   "artist": "Jean-Sébastien Rossbach",
+   "illustration": "d31484f3-5c53-47ed-ac56-3b05f3301c6c",
+   "usd": 36.45,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/ppro/2009/treva-the-renewer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/9/39bfa133-81cd-4254-883d-bf7f3f23e903.jpg?1783942495",
+     "large": "https://cards.scryfall.io/large/front/3/9/39bfa133-81cd-4254-883d-bf7f3f23e903.jpg?1783942495",
+     "png": "https://cards.scryfall.io/png/front/3/9/39bfa133-81cd-4254-883d-bf7f3f23e903.png?1783942495",
+     "art": "https://cards.scryfall.io/art_crop/front/3/9/39bfa133-81cd-4254-883d-bf7f3f23e903.jpg?1783942495",
+     "border": "https://cards.scryfall.io/border_crop/front/3/9/39bfa133-81cd-4254-883d-bf7f3f23e903.jpg?1783942495"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Treva lidera um deck branco, azul e verde (Bant) que vence com um exército de criaturas, ganhando vida a cada turno. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Treva custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Shifting Sky, Lathiel, the Bounteous Dawn, Soul Warden."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Shifting Sky",
+   "Lathiel, the Bounteous Dawn",
+   "Soul Warden",
+   "Accomplished Alchemist"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 15
+   },
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 6,
+   "wipe": 3,
+   "counter": 4,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 15
+  },
+  "ability": {
+   "does": "Dragão voador. Quando causa dano, pagando 3, ganha vida por permanente de uma cor.",
+   "use": "Ataque com Treva e escolha a cor mais comum na mesa para ganhar muita vida."
+  }
+ }
+}

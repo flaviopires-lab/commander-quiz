@@ -1,0 +1,906 @@
+{
+ "name": "Far Fortune, End Boss",
+ "slug": "far-fortune-end-boss",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1589,
+ "type": "Legendary Creature — Human Mercenary",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/5/f523e96d-9df1-4854-accb-9876aef787e5.jpg?1783907858",
+  "art": "https://cards.scryfall.io/art_crop/front/f/5/f523e96d-9df1-4854-accb-9876aef787e5.jpg?1783907858",
+  "small": "https://cards.scryfall.io/small/front/f/5/f523e96d-9df1-4854-accb-9876aef787e5.jpg?1783907858"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 17,
+ "strategies": {
+  "tokens": 0.11,
+  "combat": 0.05,
+  "burn": 1,
+  "spells": 0.06
+ },
+ "motors": {
+  "permanents": 0.19
+ },
+ "table": {
+  "aggro": 0.53,
+  "engine": 0.09
+ },
+ "tribes": {},
+ "topTags": [
+  "Burn",
+  "Aggro",
+  "Group Slug",
+  "Vehicles",
+  "Speed",
+  "Pingers"
+ ],
+ "oracle": "Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)\nWhenever you attack, Far Fortune deals 1 damage to each opponent.\nMax speed — If a source you control would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 1 instead.",
+ "manaCost": "{2}{B}{R}",
+ "scryfall": "https://scryfall.com/card/dft/203/far-fortune-end-boss?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/far-fortune-end-boss",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Obosh, the Preypiercer",
+  "Torbran, Thane of Red Fell",
+  "Ojer Axonil, Deepest Might",
+  "Solphim, Mayhem Dominus",
+  "Judith, the Scourge Diva",
+  "Florian, Voldaren Scion"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Apocalypse Runner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "971286f5-77ea-4824-91de-f0ac88c46238"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Burner Rocket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cc8411ca-aaed-4e19-8c9e-e067100aff06"
+   },
+   {
+    "name": "Clamorous Ironclad",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "4701da52-b9c8-4ce9-9d57-53e10899f19d"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Hawkeye's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+   },
+   {
+    "name": "Medic's Kitesail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "8b07409a-1dce-461d-95e4-1130521ff4c4"
+   },
+   {
+    "name": "Racers' Scoreboard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "50bae2ba-a6a0-4a6a-96e9-0e0372e55108"
+   },
+   {
+    "name": "Ripclaw Wrangler",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "d4981a4a-6eca-4f84-8715-8e2672507b59"
+   },
+   {
+    "name": "Starting Column",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "0530b343-98c2-440a-b32e-d1566d318c3b"
+   },
+   {
+    "name": "Amonkhet Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "4f312807-ea2a-4385-8774-4e23b4a5d4a6"
+   },
+   {
+    "name": "Avishkar Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "08a6b378-c7fa-4226-a310-4ee7e550b4d6"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Foul Roads",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "a37c026a-c89f-41f3-8812-424124dd3760"
+   },
+   {
+    "name": "Mountain",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Muraganda Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.52,
+    "id": "5041ae16-29ff-4ad5-8a37-4736e9409294"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Adrenaline Jockey",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "c8655373-320d-440d-b700-d03413f743fd"
+   },
+   {
+    "name": "Ares, God of War",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "3e121d65-d341-40b9-bebc-1e7d1b83905c"
+   },
+   {
+    "name": "Burnout Bashtronaut",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "4db66e7b-cb7a-4d86-a563-d570946aeb0d"
+   },
+   {
+    "name": "Captain Michael Burnham",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "e10d6d71-9360-4ecf-97c8-22afb22aaeb7"
+   },
+   {
+    "name": "Danitha, Spear of Agony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "6489814b-3d10-423e-988c-324740d36748"
+   },
+   {
+    "name": "Dynamite Diver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "5a4f96f6-dd91-4357-ae19-1c35db2c2bcb"
+   },
+   {
+    "name": "Endrider Catalyzer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "55a5a67b-d969-4ba4-9dcc-32d0c2e5c04a"
+   },
+   {
+    "name": "Endrider Spikespitter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "4e58cb18-f216-4248-8f0d-65b0263c5c28"
+   },
+   {
+    "name": "Gas Guzzler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "4db3a28c-e4b4-4b18-8d56-e3842184d105"
+   },
+   {
+    "name": "Gastal Blockbuster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cce854ba-01ed-48cc-9f85-d81925012ce6"
+   },
+   {
+    "name": "Gastal Raider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "6e4877b5-4ce5-466a-810f-6501f2a0f217"
+   },
+   {
+    "name": "Gastal Thrillseeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "a8e5205d-d734-4292-a3c8-70cf5f131289"
+   },
+   {
+    "name": "Gev, Scaled Scorch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "131ea976-289e-4f32-896d-27bbfd423ba9"
+   },
+   {
+    "name": "Gideon the Oathless",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "c985b0d1-25bd-4069-aab7-a566ff27a8f6"
+   },
+   {
+    "name": "Hawkeye, Young Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "3cebccbb-dde2-41fe-bfdc-0a46ee185749"
+   },
+   {
+    "name": "Master of Barbs",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "4404d9d4-9cdd-4dad-a4f6-574d90db5052"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Mysidian Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "6bc39af4-be19-4889-b930-df7ebf7b9481"
+   },
+   {
+    "name": "Pactdoll Terror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "70226354-47b7-4f9d-a5a8-559d17f07720"
+   },
+   {
+    "name": "Sabotender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "12df1295-8b08-4c8e-bac9-55b4f514c0be"
+   },
+   {
+    "name": "Streaking Oilgorger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.13,
+    "id": "6ff120a2-e2bb-42a2-bcb7-a48eb7a6d9b2"
+   },
+   {
+    "name": "Tetsuko Umezawa, Pursuer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "df818900-ce5e-4b0d-a927-c975cbef7eda"
+   },
+   {
+    "name": "Thor, Asgard's Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "3513c041-7147-467d-845d-3d1c83fb3328"
+   },
+   {
+    "name": "Tomik, Izzet Sparkmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5c5afd5f-6f37-4c3e-83f0-68fdcea98810"
+   },
+   {
+    "name": "Tor Wauki the Younger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.52,
+    "id": "adea296b-b320-4588-9d6e-cbb5db7c39e3"
+   },
+   {
+    "name": "Whiplash Wordsmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "8096bc9a-a610-448f-bef2-7230e17e9777"
+   },
+   {
+    "name": "Hour of Victory",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "9192abc8-05a3-4e72-a634-fc5acbe97b26"
+   },
+   {
+    "name": "Kickoff Celebrations",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "4e5590e1-0ac0-4bdd-815b-136bf24ced03"
+   },
+   {
+    "name": "Momentum Breaker",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "38513b53-384f-45e7-9905-80dd2c3c4918"
+   },
+   {
+    "name": "Outpace Oblivion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6b181a92-e9b0-4b71-aadc-a0fd759cd62e"
+   },
+   {
+    "name": "Way of the Pyromancer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "c1a00020-7c14-4503-a057-5763704bb83e"
+   },
+   {
+    "name": "Way of the Warlord",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "0e22605e-2ccb-4d7b-9ebb-fbb35fbae349"
+   },
+   {
+    "name": "Crash and Burn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "339a41a1-b36f-4b81-b74c-220d279c0e26"
+   },
+   {
+    "name": "Fuel the Flames",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "624335fb-8a0b-4fa9-aefb-60ac641a7934"
+   },
+   {
+    "name": "Lightning Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+   },
+   {
+    "name": "Maximum Overdrive",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "5f6e5bb2-cfe9-48e5-86f9-e21f3d328327"
+   },
+   {
+    "name": "Multiply by Zero",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "90d684a4-9639-4792-8760-2011a7a85370"
+   },
+   {
+    "name": "Pedal to the Metal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "75d07295-78b7-4f90-82c7-e7a639db9993"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Shock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b23900fb-efe9-43ab-9f67-4545dd01fb9c"
+   },
+   {
+    "name": "Spin Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "be722ac5-e8c4-4180-aed0-7c28895afc0d"
+   },
+   {
+    "name": "Stingerquill Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "81733ff7-e611-43ee-bf38-6bb700676017"
+   },
+   {
+    "name": "Syphon Fuel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "4af17ae0-1035-4cb2-8974-98b377bfaa48"
+   },
+   {
+    "name": "Terminal Criticism",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "7ebd7e38-b27c-4c6e-aaea-e8ee5ba5e5df"
+   },
+   {
+    "name": "Back on Track",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "884c0032-9c62-4028-a55f-6a3da2545654"
+   },
+   {
+    "name": "Cornered by Black Mages",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "688fcf8a-0a44-416a-8086-83acf9a6fe69"
+   },
+   {
+    "name": "No Admittance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "11ba4fdd-cc03-4bb6-a493-91a9785771d0"
+   },
+   {
+    "name": "Push the Limit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.32,
+    "id": "21de84a2-2654-4e1a-a569-bf385bb43685"
+   },
+   {
+    "name": "Risky Shortcut",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "c80aa587-4445-43d7-abc0-654d94ff4cda"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Silence the Echo",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "f1d274db-751b-4414-a38d-762198168e91"
+   },
+   {
+    "name": "Suplex",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f61693a2-7042-44e0-85ba-9bf12ab94e7e"
+   }
+  ],
+  "curve": [
+   6,
+   6,
+   20,
+   14,
+   11,
+   4,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 37,
+   "Criaturas": 26,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 8
+  },
+  "usd": 17,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "The Speed Demon",
+   "id": "62242a80-0444-4a0e-a868-97eabcc77648",
+   "usd": 0.8,
+   "cmc": 5,
+   "type": "Legendary Creature — Demon",
+   "synergy": 0.5,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hazoret, Godseeker",
+   "id": "e2f66043-0872-4334-a91f-0e9bbbdddf66",
+   "usd": 0.48,
+   "cmc": 2,
+   "type": "Legendary Creature — God",
+   "synergy": 0.5,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Grab the Prize",
+   "id": "50895202-f1a1-4840-a11a-55b78b8b5929",
+   "usd": 0.43,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Impact Tremors",
+   "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07",
+   "usd": 3.84,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Howlsquad Heavy",
+   "id": "df582f80-7b9a-4f71-95a9-70548ec7d2d7",
+   "usd": 2.74,
+   "cmc": 3,
+   "type": "Creature — Goblin Mercenary",
+   "synergy": 0.35,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Razorkin Needlehead",
+   "id": "77cca794-a7ca-490b-a342-4d28605441dd",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.32,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Garna, Bloodfist of Keld",
+   "id": "e7fe2e22-ce4e-4406-b03c-efc28e561c81",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Alesha, Who Laughs at Fate",
+   "id": "6ba5466c-6a3f-4daf-9d6e-834ede28ba07",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Walking Ballista",
+    "Unspeakable Symbol",
+    "The Rollercrusher Ride",
+    "Far Fortune, End Boss"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite lifegain triggers",
+    "Infinite lifegain"
+   ],
+   "id": "791-3693-5934-6257"
+  },
+  {
+   "cards": [
+    "Walking Ballista",
+    "Unspeakable Symbol",
+    "Tor Wauki the Younger",
+    "Far Fortune, End Boss"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite lifegain triggers"
+   ],
+   "id": "791-3693-5427-6257"
+  },
+  {
+   "cards": [
+    "Walking Ballista",
+    "Unspeakable Symbol",
+    "Furnace of Rath",
+    "Far Fortune, End Boss"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite lifegain triggers",
+    "Infinite lifegain"
+   ],
+   "id": "331-791-3693-6257"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808",
+   "large": "https://cards.scryfall.io/large/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808",
+   "png": "https://cards.scryfall.io/png/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.png?1783907808",
+   "art": "https://cards.scryfall.io/art_crop/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808",
+   "border": "https://cards.scryfall.io/border_crop/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808"
+  },
+  "set": "Aetherdrift",
+  "artist": "Justine Jones"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Justine Jones",
+   "illustration": "5cd03caf-06f1-4a00-9f31-630066aa590a",
+   "usd": 0.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/363/far-fortune-end-boss?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808",
+     "large": "https://cards.scryfall.io/large/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808",
+     "png": "https://cards.scryfall.io/png/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.png?1783907808",
+     "art": "https://cards.scryfall.io/art_crop/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808",
+     "border": "https://cards.scryfall.io/border_crop/front/a/e/ae0bd239-25ae-496e-9be2-c2d968dc9346.jpg?1783907808"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Javier Charro",
+   "illustration": "e0e9f49e-9a91-41ee-adce-50b2ad083bed",
+   "usd": 0.98,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/480/far-fortune-end-boss?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/6/3655e0a5-af3e-4720-b4cf-c93ae9c10cac.jpg?1783907775",
+     "large": "https://cards.scryfall.io/large/front/3/6/3655e0a5-af3e-4720-b4cf-c93ae9c10cac.jpg?1783907775",
+     "png": "https://cards.scryfall.io/png/front/3/6/3655e0a5-af3e-4720-b4cf-c93ae9c10cac.png?1783907775",
+     "art": "https://cards.scryfall.io/art_crop/front/3/6/3655e0a5-af3e-4720-b4cf-c93ae9c10cac.jpg?1783907775",
+     "border": "https://cards.scryfall.io/border_crop/front/3/6/3655e0a5-af3e-4720-b4cf-c93ae9c10cac.jpg?1783907775"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Far Fortune lidera um deck preto e vermelho (Rakdos) que causa dano a todos os oponentes ao mesmo tempo, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Far Fortune custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Endrider Catalyzer, Gastal Thrillseeker, Gas Guzzler."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Endrider Catalyzer",
+   "Gastal Thrillseeker",
+   "Gas Guzzler",
+   "Burnout Bashtronaut"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "13 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 13,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 9
+  },
+  "ability": {
+   "does": "Sempre que você ataca, causa 1 de dano a cada oponente. Na velocidade máxima, todo dano aumenta em 1.",
+   "use": "Ataque todo turno para subir a velocidade."
+  }
+ }
+}

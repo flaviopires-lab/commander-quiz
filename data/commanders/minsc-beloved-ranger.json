@@ -1,0 +1,943 @@
+{
+ "name": "Minsc, Beloved Ranger",
+ "slug": "minsc-beloved-ranger",
+ "colors": [
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1279,
+ "type": "Legendary Creature — Human Ranger",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/2/72405607-a60e-42af-b523-64008d3f89b9.jpg?1783926446",
+  "art": "https://cards.scryfall.io/art_crop/front/7/2/72405607-a60e-42af-b523-64008d3f89b9.jpg?1783926446",
+  "small": "https://cards.scryfall.io/small/front/7/2/72405607-a60e-42af-b523-64008d3f89b9.jpg?1783926446"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 29,
+ "strategies": {
+  "tokens": 0.38,
+  "voltron": 0.39,
+  "stompy": 0.18,
+  "aristocrats": 0.16,
+  "burn": 0.05,
+  "control": 0.38,
+  "theft": 0.09,
+  "combo": 1,
+  "spells": 0.07
+ },
+ "motors": {
+  "blink": 0.11,
+  "counters": 0.43,
+  "permanents": 0.39
+ },
+ "table": {
+  "aggro": 0.36,
+  "engine": 0.2,
+  "reactive": 0.38
+ },
+ "tribes": {},
+ "topTags": [
+  "Birthing Pod",
+  "Combo",
+  "+1/+1 Counters",
+  "Equipment",
+  "Stax",
+  "Tokens"
+ ],
+ "oracle": "When Minsc enters, create Boo, a legendary 1/1 red Hamster creature token with trample and haste.\n{X}: Until end of turn, target creature you control has base power and toughness X/X and becomes a Giant in addition to its other types. Activate only as a sorcery.",
+ "manaCost": "{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/afr/227/minsc-beloved-ranger?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/minsc-beloved-ranger",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Marath, Will of the Wild",
+  "Ghired, Conclave Exile",
+  "Jetmir, Nexus of Revels",
+  "Jinnie Fay, Jetmir's Second",
+  "Obuun, Mul Daya Ancestor",
+  "Jared Carthalion, True Heir"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Captain America's Shield",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.2,
+    "id": "4b5433ac-0d36-4472-bf8b-d22f0ffd367b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Hawkeye's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+   },
+   {
+    "name": "Rogue's Gloves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "794fe9d4-2af4-40b0-bbb2-8015b6206972"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Cabaretti Courtyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "c54ddd4e-f668-4ec8-b123-59afa977eba4"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rootbound Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "42d174e5-b8c2-45eb-8e08-1b94fc27cbee"
+   },
+   {
+    "name": "Sheltering Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "0fe070f4-8877-4280-b8fd-869f3ac34ab6"
+   },
+   {
+    "name": "Sunpetal Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "10133c76-755c-413d-a515-f1c31c053eae"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.1,
+    "id": "123cd67f-7226-4e69-8637-382380fb213e"
+   },
+   {
+    "name": "Aurora Awakener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "61f16fea-0237-45bc-aee7-bcdf5546d87b"
+   },
+   {
+    "name": "Bofur, Reliable Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "6b8e6435-7de4-41d5-bc7d-8e24c11897d0"
+   },
+   {
+    "name": "Boldwyr Aggressor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "76bbccd2-8a90-49a7-921a-6565b495efdf"
+   },
+   {
+    "name": "Brambleback Brute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "5ebb8365-c6e1-46e8-a242-6aa27b21e68a"
+   },
+   {
+    "name": "Bre of Clan Stoutarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "013cefb7-a059-45c2-81b0-187f35aac4a2"
+   },
+   {
+    "name": "Calamity Bearer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "a15edad1-ff68-4f20-95f6-99fe549bea98"
+   },
+   {
+    "name": "Catti-brie of Mithral Hall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "d3626ede-6c69-4fd5-8de1-cf85f50cd435"
+   },
+   {
+    "name": "Dawnbringer Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "201f06ef-c180-4ce3-afaf-bec3b14c0222"
+   },
+   {
+    "name": "Dogmeat, Ever Loyal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "86b45e3e-8460-4678-87d1-d74479936c83"
+   },
+   {
+    "name": "Dragon's Disciple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "9e5e6b78-3e99-49f5-9eaf-bbb2e9789fbe"
+   },
+   {
+    "name": "Drizzt Do'Urden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fd7f58b2-c99f-4e81-90c8-13f9fc415293"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Firebird, Blazing Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "11dc3b30-b130-4558-ab37-9c32792641ea"
+   },
+   {
+    "name": "Flumph",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.24,
+    "id": "cdc86e78-8911-4a0d-ba3a-7802f8d991ef"
+   },
+   {
+    "name": "Halana and Alena, Partners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "b649f459-c9dc-495d-8703-b685996bb80c"
+   },
+   {
+    "name": "Hawkeye, Bowslinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "ec6889e2-14ad-4193-9272-c1c758f61724"
+   },
+   {
+    "name": "Hawkeye, Master Marksman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "9991b684-0ae0-4aa4-8f22-a9c473f5d69c"
+   },
+   {
+    "name": "Hawkeye, Young Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "3cebccbb-dde2-41fe-bfdc-0a46ee185749"
+   },
+   {
+    "name": "Hovel Hurler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.09,
+    "id": "adc6a4c5-4e92-43ee-8d0c-204042965eb7"
+   },
+   {
+    "name": "Kíli the Resourceful",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.98,
+    "id": "1805532f-6d99-47d0-9529-5f5831a7fdc8"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Loyal Warhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "f408c5e4-e18d-4e4d-959a-f41df4c3019c"
+   },
+   {
+    "name": "Neverwinter Dryad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6f42d14c-7d6c-4219-b131-a875d368956c"
+   },
+   {
+    "name": "Owlbear Shepherd",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "0a4813b2-3fd7-4a2b-b87a-9ce5bb18bdd4"
+   },
+   {
+    "name": "Realm-Cloaked Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.15,
+    "id": "d6fc6ed9-740a-4726-8f2c-5d662636f687"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Scaled Herbalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "6cb05274-5a94-44e3-889a-667cba1da033"
+   },
+   {
+    "name": "Surtland Flinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "4a628052-8175-495f-bfab-eeb3a0388e4e"
+   },
+   {
+    "name": "Varis, Silverymoon Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.62,
+    "id": "e3bd3ea9-f06d-4df7-8b8d-ac6a0e591b09"
+   },
+   {
+    "name": "Wildvine Pummeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.08,
+    "id": "11bad5c7-fe9a-4d89-a531-8d4f03d5a0e4"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Bard Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.91,
+    "id": "37d6343a-c514-4ca6-a415-62d1a473ae20"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Druid Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.49,
+    "id": "09278e95-eaae-4cd4-a0d8-a2d15b0abb58"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Ranger Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "7ca392ca-3219-4694-9a74-aa079c76b91e"
+   },
+   {
+    "name": "Charge Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "ed16926f-feb0-481a-8c5e-88ea119752cd"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Giantfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "1ac52728-adb3-4220-8392-73f7bd379ab4"
+   },
+   {
+    "name": "Naya Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "ce1d6f9b-2ca8-48b8-b4a6-46a61c7c3905"
+   },
+   {
+    "name": "Ranger's Guile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "02392840-f0c4-462e-84ce-9a7cdd9f5efb"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Tweeze",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "3ceab0e6-1bb8-487d-ab4b-2da8457b970a"
+   },
+   {
+    "name": "Unexpected Windfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "bae6a5fb-39f5-4cf8-85f7-661cb4570507"
+   },
+   {
+    "name": "You Hear Something on Watch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "76e939ab-9d0c-4685-805c-c8bc4e6af163"
+   },
+   {
+    "name": "Minsc & Boo, Timeless Heroes",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "806134c8-2f14-4ea8-a4d8-aaf90b7a474c"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Nature's Lore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.87,
+    "id": "6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Sevinne's Reclamation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0"
+   },
+   {
+    "name": "Stump Stomp",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "49974246-0a3b-4ec9-b5ea-2a89df9bb0b5"
+   },
+   {
+    "name": "You Meet in a Tavern",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "1a56de52-356b-4a22-84bd-f21cf853246e"
+   }
+  ],
+  "curve": [
+   11,
+   7,
+   22,
+   12,
+   6,
+   3,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 31,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 10
+  },
+  "usd": 29,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Avacyn's Pilgrim",
+   "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e",
+   "usd": 0.53,
+   "cmc": 1,
+   "type": "Creature — Human Monk",
+   "synergy": 0.34,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Pattern of Rebirth",
+   "id": "c0e34219-9fd9-4f11-a244-670fb75ef938",
+   "usd": 4.01,
+   "cmc": 4,
+   "type": "Enchantment — Aura",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Protean Hulk",
+   "id": "69bf0bb7-3076-4dbf-a72e-4d91560be2fe",
+   "usd": 7.98,
+   "cmc": 7,
+   "type": "Creature — Beast",
+   "synergy": 0.37,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Karmic Guide",
+   "id": "b26d50dd-54a1-43ce-9884-3999f698d97b",
+   "usd": 0.38,
+   "cmc": 5,
+   "type": "Creature — Angel Spirit",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Felidar Guardian",
+   "id": "44bdbed8-5d21-4bf5-8a32-9623b1139c85",
+   "usd": 2.53,
+   "cmc": 4,
+   "type": "Creature — Cat Beast",
+   "synergy": 0.32,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Birds of Paradise",
+   "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
+   "usd": 9.2,
+   "cmc": 1,
+   "type": "Creature — Bird",
+   "synergy": 0.23,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kiki-Jiki, Mirror Breaker",
+   "id": "a2ff0ee3-9600-4c7d-acec-6ec90595384e",
+   "usd": 17.19,
+   "cmc": 5,
+   "type": "Legendary Creature — Goblin Shaman",
+   "synergy": 0.3,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Saffi Eriksdotter",
+   "id": "4176dda4-ec5c-4734-bb48-0876304aa219",
+   "usd": 1.01,
+   "cmc": 2,
+   "type": "Legendary Creature — Human Scout",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Minsc, Beloved Ranger",
+    "Nim Deathmantle",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "2034-3837-5003"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402",
+   "large": "https://cards.scryfall.io/large/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402",
+   "png": "https://cards.scryfall.io/png/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.png?1783926402",
+   "art": "https://cards.scryfall.io/art_crop/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402",
+   "border": "https://cards.scryfall.io/border_crop/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402"
+  },
+  "set": "Adventures in the Forgotten Realms",
+  "artist": "Phil Stone"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Adventures in the Forgotten Realms",
+   "setCode": "afr",
+   "released": "2021-07-23",
+   "artist": "Phil Stone",
+   "illustration": "a81a75cb-83df-4e63-ad47-7ef1310311a8",
+   "usd": 0.46,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/afr/344/minsc-beloved-ranger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402",
+     "large": "https://cards.scryfall.io/large/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402",
+     "png": "https://cards.scryfall.io/png/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.png?1783926402",
+     "art": "https://cards.scryfall.io/art_crop/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402",
+     "border": "https://cards.scryfall.io/border_crop/front/0/3/034f75c7-bb57-426a-8e3f-4b7f0110f02b.jpg?1783926402"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2022-06-10",
+   "artist": "Howard Lyon",
+   "illustration": "02db4c22-f5c6-422f-81f0-234c03024b98",
+   "usd": 0.4,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/AFR-227/minsc-beloved-ranger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/7/672ac4b4-1378-43cd-80fa-9e25ea5d2772.jpg?1783922333",
+     "large": "https://cards.scryfall.io/large/front/6/7/672ac4b4-1378-43cd-80fa-9e25ea5d2772.jpg?1783922333",
+     "png": "https://cards.scryfall.io/png/front/6/7/672ac4b4-1378-43cd-80fa-9e25ea5d2772.png?1783922333",
+     "art": "https://cards.scryfall.io/art_crop/front/6/7/672ac4b4-1378-43cd-80fa-9e25ea5d2772.jpg?1783922333",
+     "border": "https://cards.scryfall.io/border_crop/front/6/7/672ac4b4-1378-43cd-80fa-9e25ea5d2772.jpg?1783922333"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Minsc lidera um deck branco, vermelho e verde (Naya) que monta uma combinação de cartas que vence de uma vez, fazendo as criaturas crescerem a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Minsc custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Minsc & Boo, Timeless Heroes, Llanowar Elves, Elvish Mystic."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Minsc & Boo, Timeless Heroes",
+   "Llanowar Elves",
+   "Elvish Mystic",
+   "Calamity Bearer"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 13,
+   "tutor": 2,
+   "graveyard": 3,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Ao entrar, cria Boo, um hamster 1/1 com atropelar e ímpeto. Pagando X, uma criatura vira X/X.",
+   "use": "Use mana sobrando para transformar Boo em gigante."
+  }
+ }
+}

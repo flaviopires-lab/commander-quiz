@@ -1,0 +1,836 @@
+{
+ "name": "Vincent, Vengeful Atoner",
+ "slug": "vincent-vengeful-atoner",
+ "colors": [
+  "R"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1839,
+ "type": "Legendary Creature — Assassin",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.jpg?1783906353",
+  "art": "https://cards.scryfall.io/art_crop/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.jpg?1783906353",
+  "small": "https://cards.scryfall.io/small/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.jpg?1783906353"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 31,
+ "strategies": {
+  "voltron": 0.9,
+  "combat": 0.28,
+  "burn": 0.29,
+  "chaos": 0.07
+ },
+ "motors": {
+  "counters": 0.3,
+  "permanents": 0.53
+ },
+ "table": {
+  "aggro": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Aggro",
+  "Voltron",
+  "Equipment",
+  "+1/+1 Counters",
+  "Burn",
+  "Extra Combats"
+ ],
+ "oracle": "Menace\nWhenever one or more creatures you control deal combat damage to a player, put a +1/+1 counter on Vincent.\nChaos — Whenever Vincent deals combat damage to an opponent, it deals that much damage to each other opponent if Vincent's power is 7 or greater.",
+ "manaCost": "{2}{R}",
+ "scryfall": "https://scryfall.com/card/fic/64/vincent-vengeful-atoner?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vincent-vengeful-atoner",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kediss, Emberclaw Familiar",
+  "Krenko, Tin Street Kingpin",
+  "Laelia, the Blade Reforged",
+  "Ashling the Pilgrim",
+  "Neheb, the Eternal",
+  "Heartless Hidetsugu"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Beamtown Beatstick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "2443cb94-b27e-4a96-93cb-ac7880149bcc"
+   },
+   {
+    "name": "Champion's Helm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "91485ae9-f2bc-4c6a-8325-cb88632416f8"
+   },
+   {
+    "name": "Diamond Pick-Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "4ae30fa7-3d1d-417f-80d7-a668236cb2c1"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Gilded Pinions",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "dca8554a-f74c-4d2d-95b6-ef6e74431d7c"
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e"
+   },
+   {
+    "name": "Hero's Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6f2fa911-5735-4ee2-828f-59dea6927b20"
+   },
+   {
+    "name": "Mask of Memory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rogue's Gloves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "794fe9d4-2af4-40b0-bbb2-8015b6206972"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Wings of Hubris",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "e3ef8f96-3e3c-4b1b-8180-3b38c7deaaff"
+   },
+   {
+    "name": "Wrecking Ball Arm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "e1f16620-08d6-49bd-9f75-d89ae46bfd1f"
+   },
+   {
+    "name": "Zephyr Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "4d0566fd-3775-48f1-ba22-6e659558c3d3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Fire Nation Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.26,
+    "id": "c91ac3f2-9fcd-4b41-a168-ae7f70b67d3c"
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "def316dd-0fed-4595-9c8d-23a0123d8d20"
+   },
+   {
+    "name": "Mountain",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Armory Automaton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "cc0be4ff-c346-4c22-8357-9a2383a53469"
+   },
+   {
+    "name": "Brass Squire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.29,
+    "id": "48010648-6f68-41aa-93ae-e02a7de6abb8"
+   },
+   {
+    "name": "Cait Sith, Fortune Teller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "3e0f6c53-6bbf-4d4c-bbbf-4dab22297527"
+   },
+   {
+    "name": "Chandra's Emberling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "3a64c5f4-9cfc-4d19-bd99-13d619b1aa9d"
+   },
+   {
+    "name": "Freya Crescent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "9921f646-e893-44db-ac89-0633c1009788"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Goldhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "c059e4b4-1542-4b5c-810a-9f0abac5792b"
+   },
+   {
+    "name": "Impetuous Sunchaser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "e6d4c13b-95ef-49df-b349-26e0fec109ad"
+   },
+   {
+    "name": "Jiang Yanggu, Alone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "e8c1ce21-b77d-40bf-9ed1-478604e71f5f"
+   },
+   {
+    "name": "Lizard Blades",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.09,
+    "id": "a747e6cf-c687-4c4f-8e07-d51165d6cb62"
+   },
+   {
+    "name": "Loyal Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d4d469ea-824b-4eff-82e8-2a0b9b4c0e2d"
+   },
+   {
+    "name": "Phoenix Chick",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "76bdc912-61da-428d-b0d7-3a38676a402a"
+   },
+   {
+    "name": "Phoenix of Ash",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "7010ce26-16de-44cb-ba7e-3d904175b429"
+   },
+   {
+    "name": "Pyre Rhymer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "2b0ebea0-86de-4da4-9fe8-dacc1e75c161"
+   },
+   {
+    "name": "Rabbit Battery",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "5d33a5b7-797b-4079-8d62-edd124c0fb5a"
+   },
+   {
+    "name": "Seifer Almasy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "9c776984-99ea-4181-ac95-78c41ba9d54f"
+   },
+   {
+    "name": "Shock Brigade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "66940466-8e9d-4a85-bfb0-e92189b7a121"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Sunset Strikemaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "f8f1a2f2-526d-4b2c-985b-0acfdc21a2ee"
+   },
+   {
+    "name": "Tin Street Dodger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "82be3087-0dcb-4236-90a6-b6d4ab4c0bc4"
+   },
+   {
+    "name": "Winter, Team Player",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "df8713cd-3f4b-43ef-adbd-e37c2617c617"
+   },
+   {
+    "name": "Ajani's Anguish",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d8e22864-a05a-4ec0-806f-3569db27cf20"
+   },
+   {
+    "name": "Collective Inferno",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.48,
+    "id": "1ec084cc-997d-4079-b445-8f701ec3c277"
+   },
+   {
+    "name": "Granite Grip",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "908c8414-5eff-4887-9007-43050058c2d0"
+   },
+   {
+    "name": "Gratuitous Violence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "e89024c5-eef5-468c-92b4-e53dd212909c"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Brute Force",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "89db7256-3bd0-4c1d-9c6f-de81f7d3c1a2"
+   },
+   {
+    "name": "Bulk Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "977dcc50-da10-4281-b522-9240c1204f5d"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Downhill Charge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "8d7ef860-f248-4b14-8080-592121983d83"
+   },
+   {
+    "name": "Dreadmaw's Ire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "062e00a1-f1dc-4089-b640-800ab781c590"
+   },
+   {
+    "name": "Infuriate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "fcf1c8b3-5504-477a-8cf0-5a30dbf54075"
+   },
+   {
+    "name": "Return the Favor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.63,
+    "id": "a9cc02d1-799d-42aa-9bc2-4c05452b63b4"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Titan's Strength",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "7dd51475-2fdb-4be8-a661-892592eaf190"
+   },
+   {
+    "name": "Twinferno",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cee71274-4386-4920-a28b-579b88797533"
+   },
+   {
+    "name": "Unleash Fury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "e2957a81-f6f8-4515-804c-57a2957f0bc8"
+   },
+   {
+    "name": "Awaken the Inferno",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.08,
+    "id": "c596c4ec-8480-4be9-a45d-700398a126f6"
+   },
+   {
+    "name": "Distemper of the Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "d0ad2acb-073b-4a98-be8c-2ea39ca85496"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Reckless Charge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "1754a8db-060e-470f-94c0-37f12d82978a"
+   },
+   {
+    "name": "Tormenting Voice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "6da46103-a14c-4aa2-92fc-fd758335caf4"
+   },
+   {
+    "name": "Vandalblast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 2.13,
+    "id": "71067239-d46f-4201-a91c-6aa4c41fa8b1"
+   }
+  ],
+  "curve": [
+   7,
+   17,
+   21,
+   9,
+   4,
+   5,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 17,
+   "Terrenos": 36,
+   "Criaturas": 21,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 15,
+   "Feitiços": 6
+  },
+  "usd": 31,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Kediss, Emberclaw Familiar",
+   "id": "f606ebf1-483d-4331-b16a-9fb6f591a39f",
+   "usd": 5.63,
+   "cmc": 2,
+   "type": "Legendary Creature — Elemental Lizard",
+   "synergy": 0.63,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Overpowering Attack",
+   "id": "e4ad338e-88ee-4919-aec4-320071a7cfb5",
+   "usd": 1.6,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.46,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Brotherhood Regalia",
+   "id": "8a6439a6-288d-427e-b14b-a99e8ef8c5cd",
+   "usd": 10.84,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.42,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Inti, Seneschal of the Sun",
+   "id": "b1e225fd-e26e-4ad9-a304-6ecd24bd9588",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.41,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Bolt Bend",
+   "id": "771b9f25-76f8-4da9-b3ab-ee51f4ad32d9",
+   "usd": 7.11,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.35,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Trailblazer's Boots",
+   "id": "aa05985b-e2cb-412f-a2ad-b8d723d9f451",
+   "usd": 2.61,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "id": "17d48e42-dbc7-4253-8279-0f7b85e0a688",
+   "usd": 2.35,
+   "cmc": 3,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.31,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Untimely Malfunction",
+   "id": "857bfb0e-17dc-4dda-bc37-3df927a9eae6",
+   "usd": 7.59,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.24,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320",
+   "large": "https://cards.scryfall.io/large/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320",
+   "png": "https://cards.scryfall.io/png/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.png?1783906320",
+   "art": "https://cards.scryfall.io/art_crop/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320",
+   "border": "https://cards.scryfall.io/border_crop/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320"
+  },
+  "set": "Final Fantasy Commander",
+  "artist": "Lius Lasahido"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Lius Lasahido",
+   "illustration": "4e0e7a49-28b7-4eb7-8f76-c01dec397d23",
+   "usd": 1.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/157/vincent-vengeful-atoner?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320",
+     "large": "https://cards.scryfall.io/large/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320",
+     "png": "https://cards.scryfall.io/png/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.png?1783906320",
+     "art": "https://cards.scryfall.io/art_crop/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320",
+     "border": "https://cards.scryfall.io/border_crop/front/9/6/96c957b1-ef31-4575-9003-fe4a649d303b.jpg?1783906320"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Lius Lasahido",
+   "illustration": "4e0e7a49-28b7-4eb7-8f76-c01dec397d23",
+   "usd": 0.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/64/vincent-vengeful-atoner?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.jpg?1783906353",
+     "large": "https://cards.scryfall.io/large/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.jpg?1783906353",
+     "png": "https://cards.scryfall.io/png/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.png?1783906353",
+     "art": "https://cards.scryfall.io/art_crop/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.jpg?1783906353",
+     "border": "https://cards.scryfall.io/border_crop/front/9/e/9e53d0b2-eeb0-4d54-86e5-723e05aaf6da.jpg?1783906353"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vincent lidera um deck mono-vermelho que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vincent custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Freya Crescent, Bulk Up, Temur Battle Rage."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Freya Crescent",
+   "Bulk Up",
+   "Temur Battle Rage",
+   "Unleash Fury"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Tem ameaça. Suas criaturas que causam dano dão marcador a Vincent. Com poder 7 ou mais, o dano dele vai para todos os oponentes.",
+   "use": "Ataque todo turno. Vincent cresce e bate em todos."
+  }
+ }
+}

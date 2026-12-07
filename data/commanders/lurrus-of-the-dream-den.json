@@ -1,0 +1,928 @@
+{
+ "name": "Lurrus of the Dream-Den",
+ "slug": "lurrus-of-the-dream-den",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2916,
+ "type": "Legendary Creature — Cat Nightmare",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/a/5ad36fb2-c44e-4085-ba0d-54277841ad3a.jpg?1783931010",
+  "art": "https://cards.scryfall.io/art_crop/front/5/a/5ad36fb2-c44e-4085-ba0d-54277841ad3a.jpg?1783931010",
+  "small": "https://cards.scryfall.io/small/front/5/a/5ad36fb2-c44e-4085-ba0d-54277841ad3a.jpg?1783931010"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "tokens": 0.1,
+  "voltron": 0.1,
+  "aristocrats": 0.97,
+  "mill": 0.08,
+  "control": 0.22,
+  "combo": 0.48,
+  "reanimator": 1
+ },
+ "motors": {
+  "permanents": 0.17,
+  "lifegain": 0.46
+ },
+ "table": {
+  "aggro": 0.11,
+  "engine": 0.1,
+  "reactive": 0.22
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Aristocrats",
+  "Combo",
+  "Lifegain",
+  "Sacrifice",
+  "Graveyard"
+ ],
+ "oracle": "Companion — Each permanent card in your starting deck has mana value 2 or less. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nLifelink\nOnce during each of your turns, you may cast a permanent spell with mana value 2 or less from your graveyard.",
+ "manaCost": "{1}{W/B}{W/B}",
+ "scryfall": "https://scryfall.com/card/iko/226/lurrus-of-the-dream-den?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/lurrus-of-the-dream-den",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tayam, Luminous Enigma",
+  "Teshar, Ancestor's Apostle",
+  "Alesha, Who Smiles at Death",
+  "Athreos, God of Passage",
+  "Ravos, Soultender",
+  "Orah, Skyclave Hierophant"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Dispeller's Capsule",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "ebecd3d1-15ed-4501-89af-4718a212332d"
+   },
+   {
+    "name": "Executioner's Capsule",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "032ea333-96e1-4ad8-8947-21d6bc3a9f91"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Soul-Guide Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1402754e-f314-4909-a7bd-bfb7555c6c5a"
+   },
+   {
+    "name": "Spare Supplies",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a53baf25-1782-427b-a9dd-fc9b8dc6444f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Orzhov Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "a917be03-0c17-4454-b044-c4375e5c8085"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Alseid of Life's Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "36c8c075-9597-412e-9fc4-9d73b4405d12"
+   },
+   {
+    "name": "Bartolomé del Presidio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "690ccdc7-6c43-4902-9d11-2f07b7a36b11"
+   },
+   {
+    "name": "Benalish Sleeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "f96089ea-20cf-496d-84a6-9b660c2ef672"
+   },
+   {
+    "name": "Bounty Agent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1542ad81-169e-4ac8-bd85-038494489594"
+   },
+   {
+    "name": "Burglar Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "de1c8758-ce3d-49cf-8173-c0eb46f5e7bc"
+   },
+   {
+    "name": "Carrion Feeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.08,
+    "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Cruel Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.41,
+    "id": "b3f8be99-a398-4664-beb6-3e98d6e62a32"
+   },
+   {
+    "name": "Dockside Chef",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "d80100c3-c81e-4084-8dfe-f8610637fd91"
+   },
+   {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.17,
+    "id": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019"
+   },
+   {
+    "name": "Fleshtaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c1e32608-5803-4904-b646-a09742f9f6d9"
+   },
+   {
+    "name": "Kami of False Hope",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.07,
+    "id": "44e4f5e6-935e-429f-89b4-4571376f442e"
+   },
+   {
+    "name": "Knight of the White Orchid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.32,
+    "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d"
+   },
+   {
+    "name": "Mire Triton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "a070b7af-7c85-4129-81ca-e2ec0540085e"
+   },
+   {
+    "name": "Priest of Forgotten Gods",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "363f8761-91a7-47e8-9e15-3b73d59bc020"
+   },
+   {
+    "name": "Selfless Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6911759c-7177-402c-a95a-f9f46efaf521"
+   },
+   {
+    "name": "Serrated Scorpion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "78509763-4bb8-4030-b205-76917de75c57"
+   },
+   {
+    "name": "Snarling Gorehound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "93ab3e11-8584-406f-b9ae-9e1df4396cbc"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Syr Vondam, Sunstar Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "49554198-549b-4066-86ce-77a03fda0a2f"
+   },
+   {
+    "name": "Triarch Praetorian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.2,
+    "id": "5ad67a79-cb13-44b8-adac-36cfd211f2d3"
+   },
+   {
+    "name": "Vengeful Bloodwitch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bd0c12dd-f138-45c0-9614-d83a1d8e8399"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Westfold Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "fa7d2ec1-b6b7-4f37-a749-750e52c92e87"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Angelic Renewal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "a03fc1f1-31f6-4e52-87d0-e3d18ea60d3b"
+   },
+   {
+    "name": "Feast of the Victorious Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8a90d613-a327-4dc7-b0c1-0003fe0171ef"
+   },
+   {
+    "name": "Fungal Fortitude",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "9d2bd0ca-521c-45d9-85ed-2f36f583408e"
+   },
+   {
+    "name": "Hyena Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "f6cc0f1f-191a-4141-965f-8d159bf54732"
+   },
+   {
+    "name": "Kaya's Ghostform",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.23,
+    "id": "98f3be88-24e2-433f-9138-f0cb59d09a0f"
+   },
+   {
+    "name": "Mire's Grasp",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "0ae0c536-612d-4916-a8da-5aaaf14218b1"
+   },
+   {
+    "name": "Seal of Cleansing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "22a6673b-1528-4e0f-b316-bd482c7ed8aa"
+   },
+   {
+    "name": "Soul Snare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "18f3a850-b2e1-4970-9971-5f662fb3df31"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Altar's Reap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1db55625-25a5-46eb-9d9c-9b3ed219359f"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Rally the Ancestors",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "6d9efacb-9d7c-41f4-9b11-59df1be50e11"
+   },
+   {
+    "name": "Stomped by the Foot",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "3fdec16f-77f5-4792-9698-b9099a204028"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Eaten Alive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "143d278d-d99b-42da-9fbd-9ab70526d53a"
+   },
+   {
+    "name": "Immortal Servitude",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "88366762-4be0-422a-a0ff-ed046d30afe1"
+   },
+   {
+    "name": "Patch Up",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "2ce30c92-c5f2-45d2-819e-177390bc26f5"
+   },
+   {
+    "name": "Rite of Oblivion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "a3f5ef77-84c2-46c9-a457-27d2e04bda28"
+   },
+   {
+    "name": "Scout for Survivors",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "ebf3a6dd-a447-46f9-8b10-091ac8cbaa18"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   }
+  ],
+  "curve": [
+   4,
+   20,
+   33,
+   4,
+   0,
+   0,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 7
+  },
+  "usd": 36,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.44,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mishra's Bauble",
+   "id": "45bbbf9b-8fee-4c32-a513-02dac6ac8a39",
+   "usd": 2.43,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.3,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Selfless Spirit",
+   "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5",
+   "usd": 0.6,
+   "cmc": 2,
+   "type": "Creature — Spirit Cleric",
+   "synergy": 0.35,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dauthi Voidwalker",
+   "id": "3573b9a2-7911-475c-8ae7-25bd0dbb7159",
+   "usd": 5.57,
+   "cmc": 2,
+   "type": "Creature — Dauthi Rogue",
+   "synergy": 0.33,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Blood Artist",
+   "id": "ca71a9fb-f169-4804-8275-985d941bbb97",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.23,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dark Confidant",
+   "id": "2520ab23-a068-4462-b261-2754409b4108",
+   "usd": 3.93,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.27,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Leonin Relic-Warder",
+   "id": "c938a21a-ea74-4cc1-a175-08b9b98b2e4e",
+   "usd": 0.35,
+   "cmc": 2,
+   "type": "Creature — Cat Cleric",
+   "synergy": 0.28,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Lurrus of the Dream-Den",
+    "Kaya's Ghostform",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "2730-4050-5006"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788",
+   "large": "https://cards.scryfall.io/large/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788",
+   "png": "https://cards.scryfall.io/png/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.png?1783916788",
+   "art": "https://cards.scryfall.io/art_crop/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788",
+   "border": "https://cards.scryfall.io/border_crop/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Steve Ellis"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Steve Ellis",
+   "illustration": "3ae62020-51a3-4244-ab41-4fe857282387",
+   "usd": 42.06,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/181/lurrus-of-the-dream-den?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788",
+     "large": "https://cards.scryfall.io/large/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788",
+     "png": "https://cards.scryfall.io/png/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.png?1783916788",
+     "art": "https://cards.scryfall.io/art_crop/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788",
+     "border": "https://cards.scryfall.io/border_crop/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Ikoria: Lair of Behemoths",
+   "setCode": "iko",
+   "released": "2020-04-24",
+   "artist": "Slawomir Maniak",
+   "illustration": "f715763e-13f5-4f16-87b6-466bf5dbffba",
+   "usd": 4.61,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/iko/355/lurrus-of-the-dream-den?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/c/2c89beb2-3467-4be0-a066-919f54331942.jpg?1783930961",
+     "large": "https://cards.scryfall.io/large/front/2/c/2c89beb2-3467-4be0-a066-919f54331942.jpg?1783930961",
+     "png": "https://cards.scryfall.io/png/front/2/c/2c89beb2-3467-4be0-a066-919f54331942.png?1783930961",
+     "art": "https://cards.scryfall.io/art_crop/front/2/c/2c89beb2-3467-4be0-a066-919f54331942.jpg?1783930961",
+     "border": "https://cards.scryfall.io/border_crop/front/2/c/2c89beb2-3467-4be0-a066-919f54331942.jpg?1783930961"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Slawomir Maniak",
+   "illustration": "f715763e-13f5-4f16-87b6-466bf5dbffba",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/116/lurrus-of-the-dream-den?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/9/59aeb2ae-4adc-4e14-97c4-148afcc9f44d.jpg?1783916834",
+     "large": "https://cards.scryfall.io/large/front/5/9/59aeb2ae-4adc-4e14-97c4-148afcc9f44d.jpg?1783916834",
+     "png": "https://cards.scryfall.io/png/front/5/9/59aeb2ae-4adc-4e14-97c4-148afcc9f44d.png?1783916834",
+     "art": "https://cards.scryfall.io/art_crop/front/5/9/59aeb2ae-4adc-4e14-97c4-148afcc9f44d.jpg?1783916834",
+     "border": "https://cards.scryfall.io/border_crop/front/5/9/59aeb2ae-4adc-4e14-97c4-148afcc9f44d.jpg?1783916834"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Lurrus of the Dream-Den lidera um deck branco e preto (Orzhov) que traz criaturas poderosas de volta do cemitério, ganhando vida a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Lurrus of the Dream-Den custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Seal of Cleansing, Accursed Marauder, Cathar Commando."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Seal of Cleansing",
+   "Accursed Marauder",
+   "Cathar Commando",
+   "Kaya's Ghostform"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 14
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "8 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 8
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 12,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 1,
+   "graveyard": 8,
+   "selfmill": 3,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 14
+  },
+  "ability": {
+   "does": "Uma vez por turno, você pode conjurar do cemitério uma permanente de custo 2 ou menos.",
+   "use": "Encha o deck de permanentes baratas e úteis. Uma volta todo turno."
+  }
+ }
+}

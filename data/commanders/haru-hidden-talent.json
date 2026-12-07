@@ -1,0 +1,827 @@
+{
+ "name": "Haru, Hidden Talent",
+ "slug": "haru-hidden-talent",
+ "colors": [
+  "G"
+ ],
+ "universe": "avatar",
+ "popularity": 172,
+ "type": "Legendary Creature — Human Peasant Ally",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.jpg?1783904942",
+  "art": "https://cards.scryfall.io/art_crop/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.jpg?1783904942",
+  "small": "https://cards.scryfall.io/small/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.jpg?1783904942"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 43,
+ "strategies": {
+  "stompy": 0.42,
+  "control": 0.08,
+  "reanimator": 0.08
+ },
+ "motors": {
+  "landfall": 1,
+  "counters": 0.58
+ },
+ "table": {
+  "aggro": 0.17,
+  "engine": 0.42
+ },
+ "tribes": {
+  "allies": 0.6
+ },
+ "topTags": [
+  "Lands Matter",
+  "+1/+1 Counters",
+  "Allies",
+  "Earthbending",
+  "Ramp",
+  "Landfall"
+ ],
+ "oracle": "Whenever another Ally you control enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)",
+ "manaCost": "{1}{G}",
+ "scryfall": "https://scryfall.com/card/tla/182/haru-hidden-talent?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/haru-hidden-talent",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jolrael, Empress of Beasts",
+  "Titania, Protector of Argoth",
+  "Yedora, Grave Gardener",
+  "Kamahl, Fist of Krosa",
+  "Anthousa, Setessan Hero",
+  "Ashaya, Soul of the Wild"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Captain's Claws",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "521ee576-5a51-4353-af38-c461f05d66ce"
+   },
+   {
+    "name": "Firdoch Core",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "8e45cd37-bf97-4742-978d-96f96ed653cd"
+   },
+   {
+    "name": "Kyoshi Battle Fan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "257e6862-96fe-4312-aff2-509d0696843a"
+   },
+   {
+    "name": "Maskwood Nexus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.6,
+    "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Ally Encampment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.61,
+    "id": "bcb7124c-ba69-4da8-ad81-58f00fd0181d"
+   },
+   {
+    "name": "Ba Sing Se",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 6,
+    "id": "bdf3b2be-d0cd-4a3c-a10e-82d32c12d3bd"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 30,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Jasmine Dragon Tea Shop",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "da2c83d4-a95f-47ff-a08f-694eb78d6b9b"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Rumble Arena",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "3f5d2c38-663c-4f64-8cfc-c102462e82ef"
+   },
+   {
+    "name": "Secret Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.33,
+    "id": "2d39a0e1-6484-409c-ab05-5b276925a949"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Badgermole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "27fb30f0-c5df-4cea-a586-1b6222eee418"
+   },
+   {
+    "name": "Beastcaller Savant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "cca9f5da-986c-43ab-a2ec-efb8b098c17c"
+   },
+   {
+    "name": "Bumi, King of Three Trials",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "012766da-2057-4f81-a749-c601fd20eb67"
+   },
+   {
+    "name": "Changeling Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "6c6061aa-a4da-4115-85b6-d0aa22f2386c"
+   },
+   {
+    "name": "Chomping Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.71,
+    "id": "e187dcc6-19ad-4cf6-94b4-daf07f5144e5"
+   },
+   {
+    "name": "Diligent Zookeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "21f52564-9820-42dc-a08d-459d51afc397"
+   },
+   {
+    "name": "Earth Kingdom General",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "8688fce5-74b1-41e1-a59a-05a3878a75cb"
+   },
+   {
+    "name": "Foggy Swamp Vinebender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "78a75317-94f7-47a4-b4da-5a027fa73248"
+   },
+   {
+    "name": "Graypelt Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "b93b6f18-87f1-4b7c-bfdd-1b2a6384b00d"
+   },
+   {
+    "name": "Great Divide Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "cc3063ec-5ea6-46c1-8331-c740cbaf6c76"
+   },
+   {
+    "name": "Guardian Gladewalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "587eed42-5111-4161-9af5-bf76556c542a"
+   },
+   {
+    "name": "Joraga Bard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "b903472f-bd9b-4d7e-9820-34b7dd601ecb"
+   },
+   {
+    "name": "Kyoshi Warrior Exemplars",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "052c27d2-1aa4-44be-b0eb-39f413a7205d"
+   },
+   {
+    "name": "Metallic Mimic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.03,
+    "id": "2623640e-51bb-4aba-a31f-1b6d170f58f6"
+   },
+   {
+    "name": "Oran-Rief Survivalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0d598220-bddd-48a4-8c80-eb149c6292a3"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Realmwalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.65,
+    "id": "52733829-27b7-40ec-a897-cabab35b3729"
+   },
+   {
+    "name": "Rebellious Captives",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "e64a4a8b-323c-4c8b-92af-1a3295799e65"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Sylvan Advocate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7f5ac7ee-52e0-4c30-83cd-d27c29c19dbc"
+   },
+   {
+    "name": "Tajuru Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "557b2178-2778-4596-9c50-28212616c56c"
+   },
+   {
+    "name": "Tajuru Beastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.04,
+    "id": "3447b4af-2eb2-48ae-a12e-2fdf83d4cb70"
+   },
+   {
+    "name": "Tajuru Pathwarden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "da20a0d3-2022-4dea-84c8-85adc5a974f8"
+   },
+   {
+    "name": "Tajuru Warcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "762501fe-5102-4c21-8ad5-430590a59830"
+   },
+   {
+    "name": "The Boulder, Ready to Rumble",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "ec27a466-5457-44c6-a842-1de7d3788d66"
+   },
+   {
+    "name": "The Earth King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.64,
+    "id": "a8d5dca6-381a-4361-b265-27de8d04335c"
+   },
+   {
+    "name": "Toph, the Blind Bandit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "ff68fa7b-8065-407b-a8b4-bfbb14f1c99c"
+   },
+   {
+    "name": "Turntimber Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.41,
+    "id": "a24bba56-3256-489b-82a2-22748388e110"
+   },
+   {
+    "name": "Universal Automaton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "53c682e2-c90f-4f4b-9010-00b099e85518"
+   },
+   {
+    "name": "Vastwood Animist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "d5cc40e7-fb31-4540-81a1-d0c0f514c8a8"
+   },
+   {
+    "name": "Walltop Sentries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "e55f1c63-58f6-4e2b-aaeb-f2d5faca47a2"
+   },
+   {
+    "name": "Woodland Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "aa41edf8-88a1-46dd-8315-b0afe7e14b7e"
+   },
+   {
+    "name": "Druid Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.49,
+    "id": "09278e95-eaae-4cd4-a0d8-a2d15b0abb58"
+   },
+   {
+    "name": "Earthbender Ascension",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.67,
+    "id": "590a58ab-5e98-4031-8aa6-ce396dc1429f"
+   },
+   {
+    "name": "Hardened Scales",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.61,
+    "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55"
+   },
+   {
+    "name": "Invasion Tactics",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "27c6330d-49f6-4707-b4d4-d1411fa422eb"
+   },
+   {
+    "name": "Part in Friendship",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "b4ff1eac-6d97-40ab-9b7c-c2fdca0917d9"
+   },
+   {
+    "name": "Solid Ground",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.74,
+    "id": "bea7b199-0b4f-4ae3-8432-7511de794b76"
+   },
+   {
+    "name": "Allies at Last",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "11a77897-2aba-4a9b-bbe6-1768ca9f12cb"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Cycle of Renewal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "233f4a05-057b-48f4-8f56-8d4a060a40e4"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Origin of Metalbending",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "25749f9a-260d-4bdc-bd28-429c12faa4a5"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Rocky Rebuke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "52fd910f-6d42-41f5-a4be-f375aa254ea2"
+   },
+   {
+    "name": "Roiling Regrowth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "2c446dbb-b883-47e9-aab3-ac921ff218f8"
+   },
+   {
+    "name": "Bumi's Feast Lecture",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "f29ba4cb-112a-4065-883b-94d1e154b83f"
+   },
+   {
+    "name": "Cracked Earth Technique",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "cfcd77b0-0081-4146-880f-71c51e78bfad"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Earth Rumble",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "62730505-56f1-4043-a8b9-4fb7bc508b47"
+   },
+   {
+    "name": "Earthbending Lesson",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "eccd63b3-3a3a-4661-9d6e-fb8152429bdb"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Match the Odds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "28494ff6-efb7-4d3b-a7b3-21425df80490"
+   },
+   {
+    "name": "Rockalanche",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "52b213d3-6f68-43e6-91e9-435d8fe1f34c"
+   },
+   {
+    "name": "Seismic Sense",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "a7b93c2a-c478-4734-8aca-03f3e9c11b20"
+   }
+  ],
+  "curve": [
+   3,
+   3,
+   16,
+   19,
+   12,
+   6,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 38,
+   "Criaturas": 32,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 9
+  },
+  "usd": 43,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Earthbending Student",
+   "id": "1f068ce9-f4c2-4d40-bfa3-7f21f6d3b0b7",
+   "usd": 22.62,
+   "cmc": 3,
+   "type": "Creature — Human Warrior Ally",
+   "synergy": 0.72,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Bumi, Eclectic Earthbender",
+   "id": "f324a384-7380-4f6e-bbba-fac1f2a01b5d",
+   "usd": 9.04,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Noble Ally",
+   "synergy": 0.72,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Harabaz Druid",
+   "id": "78a538cf-2291-49aa-8429-17d97d454479",
+   "usd": 7.27,
+   "cmc": 2,
+   "type": "Creature — Human Druid Ally",
+   "synergy": 0.73,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Toph, Earthbending Master",
+   "id": "22d1b078-9175-45ab-8fbe-ed4af2abde1f",
+   "usd": 38.26,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Warrior Ally",
+   "synergy": 0.63,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Badgermole Cub",
+   "id": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+   "usd": 41.06,
+   "cmc": 2,
+   "type": "Creature — Badger Mole",
+   "synergy": 0.42,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Evolution Sage",
+   "id": "1d58d08d-cd62-416d-8d8e-7d9c56d5c4da",
+   "usd": 2.83,
+   "cmc": 3,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.39,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Masked Vandal",
+   "id": "8cae2f45-cc81-4473-bd6e-755faa08173a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.42,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "The Legend of Kyoshi",
+   "id": "4887ce64-7c98-4bd7-95db-0c43ab71cc6e",
+   "usd": 5.76,
+   "cmc": 6,
+   "type": "Enchantment — Saga // Legendary Creature — Avatar",
+   "synergy": 0.38,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Mitori",
+   "illustration": "d1086a82-0cbb-4dd6-b388-77c97a1bea9b",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/182/haru-hidden-talent?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.jpg?1783904942",
+     "large": "https://cards.scryfall.io/large/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.jpg?1783904942",
+     "png": "https://cards.scryfall.io/png/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.png?1783904942",
+     "art": "https://cards.scryfall.io/art_crop/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.jpg?1783904942",
+     "border": "https://cards.scryfall.io/border_crop/front/9/6/9657a0c0-2c26-4331-8e62-f032265a01af.jpg?1783904942"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Haru lidera um deck mono-verde de Aliados que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Haru custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Toph, the Blind Bandit, Earth Kingdom General, Sylvan Advocate."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Toph, the Blind Bandit",
+   "Earth Kingdom General",
+   "Sylvan Advocate",
+   "Great Divide Guide"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Cada aliado que entra transforma um terreno em criatura com um marcador e ímpeto.",
+   "use": "Jogue muitos aliados. Seus terrenos viram atacantes."
+  }
+ }
+}

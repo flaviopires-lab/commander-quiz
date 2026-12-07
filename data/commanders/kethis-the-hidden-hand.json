@@ -1,0 +1,904 @@
+{
+ "name": "Kethis, the Hidden Hand",
+ "slug": "kethis-the-hidden-hand",
+ "colors": [
+  "B",
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2468,
+ "type": "Legendary Creature — Elf Advisor",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/e/fe28de73-76f3-4a9e-a020-dbe5921b9be5.jpg?1783932951",
+  "art": "https://cards.scryfall.io/art_crop/front/f/e/fe28de73-76f3-4a9e-a020-dbe5921b9be5.jpg?1783932951",
+  "small": "https://cards.scryfall.io/small/front/f/e/fe28de73-76f3-4a9e-a020-dbe5921b9be5.jpg?1783932951"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 65,
+ "strategies": {
+  "tokens": 0.08,
+  "mill": 0.07,
+  "combo": 0.08,
+  "reanimator": 0.3
+ },
+ "motors": {
+  "counters": 0.07,
+  "permanents": 0.24
+ },
+ "table": {
+  "engine": 0.09
+ },
+ "tribes": {},
+ "topTags": [
+  "Legends",
+  "Reanimator",
+  "Historic",
+  "Graveyard",
+  "Planeswalkers",
+  "Midrange"
+ ],
+ "oracle": "Legendary spells you cast cost {1} less to cast.\nExile two legendary cards from your graveyard: Until end of turn, each legendary card in your graveyard gains \"You may play this card from your graveyard.\"",
+ "manaCost": "{W}{B}{G}",
+ "scryfall": "https://scryfall.com/card/m20/211/kethis-the-hidden-hand?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kethis-the-hidden-hand",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Karador, Ghost Chieftain",
+  "Ratadrabik of Urborg",
+  "Captain Sisay",
+  "Jodah, the Unifier",
+  "Sisay, Weatherlight Captain",
+  "Shanid, Sleepers' Scourge"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Heroes' Podium",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.57,
+    "id": "1b2bee5c-7ea0-4713-a60b-dccaf89c5d48"
+   },
+   {
+    "name": "Mirror of Galadriel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "bc95036f-98f2-4ea7-93bb-542ad7064540"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Relic of Legends",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.72,
+    "id": "89691cda-e38b-4f53-bee6-4c234186e6ad"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "The Seriema",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.26,
+    "id": "dec91ec3-42d3-4922-96f0-dbb50a576084"
+   },
+   {
+    "name": "Barad-dûr",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "e9c1ec25-8b75-40ed-8d9e-1a785bee86fd"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Geier Reach Sanitarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.05,
+    "id": "4b9c92f0-4242-4a3e-9ede-6a4935f5c75d"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Great Hall of the Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "219c7b57-b62b-42d1-85d9-4b57624a3f54"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sandsteppe Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "e7482def-e87e-4a7f-9c18-7859483b2a66"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "The Grey Havens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "dd698f10-b0fc-42fc-84ec-f5a0d96bfa1d"
+   },
+   {
+    "name": "Ardbert, Warrior of Darkness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "9fc1ac8a-bbd4-4d17-81d9-fd04876084b1"
+   },
+   {
+    "name": "Arvad the Cursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "475d3d3a-8df7-42e8-adeb-5810e48ddaa7"
+   },
+   {
+    "name": "Baird, Steward of Argive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "91bbe20b-0d39-46fc-a09a-fc8c676f1fe7"
+   },
+   {
+    "name": "Drizzt Do'Urden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fd7f58b2-c99f-4e81-90c8-13f9fc415293"
+   },
+   {
+    "name": "Frodo Baggins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "de1c0399-9db8-4901-b72e-0010eb9b92b0"
+   },
+   {
+    "name": "Glissa Sunslayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "403f76f9-054b-49ad-86e8-a87c77a8e7d0"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Honest Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "259ddf66-76af-4857-83c3-c812327a6e23"
+   },
+   {
+    "name": "Jhoira's Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.19,
+    "id": "7b89a074-9aca-4f7f-953a-b401199be1cb"
+   },
+   {
+    "name": "Kagha, Shadow Archdruid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "6351adc8-2e44-4e5c-ae58-975b7332155e"
+   },
+   {
+    "name": "Karador, Ghost Chieftain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.35,
+    "id": "8d128887-13fb-4e54-90f2-d3c46b7b29d7"
+   },
+   {
+    "name": "Kolvori, God of Kinship",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "311992f6-2db5-4c96-8c88-8eb72a20f613"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Mangara, the Diplomat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "49d0d7ec-4bee-47d3-91a6-43510be65402"
+   },
+   {
+    "name": "Massacre Girl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "59957c45-4672-4650-80b1-70e4a60b429e"
+   },
+   {
+    "name": "Old Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "625b8023-2ef1-4b7b-9e48-4f774fee14e0"
+   },
+   {
+    "name": "Old Stickfingers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1226b247-97f3-4afa-9698-0be701ff71b8"
+   },
+   {
+    "name": "Ratadrabik of Urborg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.16,
+    "id": "9315812d-03e8-4eb4-a693-e7adf281f7fb"
+   },
+   {
+    "name": "Reki, the History of Kamigawa",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 16.66,
+    "id": "86317339-5a39-41eb-8aee-5ea926da8cd4"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Saffi Eriksdotter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.01,
+    "id": "4176dda4-ec5c-4734-bb48-0876304aa219"
+   },
+   {
+    "name": "Selvala, Explorer Returned",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "28c1b84a-a21b-4df1-9fc9-5b387fb56810"
+   },
+   {
+    "name": "Serah Farron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "62fa74c0-43ae-445c-8039-ca9d00e9709a"
+   },
+   {
+    "name": "Shalai, Voice of Plenty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.28,
+    "id": "53876046-cdb8-4157-96cd-7832d3ad2549"
+   },
+   {
+    "name": "Shigeki, Jukai Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "ed8ea0da-c9d4-4158-aaa7-ebe2fe2b1e15"
+   },
+   {
+    "name": "Storrev, Devkarin Lich",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "59c906bd-f443-4f4b-b40b-9218e71f1196"
+   },
+   {
+    "name": "Super-Adaptoid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fbbd8609-5a00-4188-96fe-77251579b88d"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Teshar, Ancestor's Apostle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "6e80198c-cfae-46f9-84cb-584d091014c5"
+   },
+   {
+    "name": "The Master of Lake-town",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.71,
+    "id": "3788ada6-34a9-41af-a31c-2d090550e503"
+   },
+   {
+    "name": "The Sackville-Bagginses",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.05,
+    "id": "ed87b471-79f9-45ec-9188-69e970f6121e"
+   },
+   {
+    "name": "The Warring Triad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "99fd1cd5-4740-4a0f-b773-3d3b66861d77"
+   },
+   {
+    "name": "Venat, Heart of Hydaelyn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.4,
+    "id": "2625c00d-0a51-4481-bf36-cf13a2546242"
+   },
+   {
+    "name": "Abzan Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "80b722d9-be9d-463c-929e-78f7156af9c6"
+   },
+   {
+    "name": "Day of Destiny",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "56b27e0c-bf8e-43d6-b99d-3e25d4954d34"
+   },
+   {
+    "name": "The Kenriths' Royal Funeral",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "4569fb73-3555-4eb8-933a-130770dd56d1"
+   },
+   {
+    "name": "Tinybones Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.11,
+    "id": "5724a15f-0ba0-421a-9cd4-a2b701e6141f"
+   },
+   {
+    "name": "Vraska Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.89,
+    "id": "06e546c2-737e-4b17-bf60-3069b1ccdf31"
+   },
+   {
+    "name": "Abzan Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "bd5b386e-e71e-492d-8456-6cd178ef5b3d"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Ajani, the Greathearted",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.18,
+    "id": "6cc78151-8cb0-4521-9674-fb0c67e24a17"
+   },
+   {
+    "name": "Kaya the Inexorable",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "33c35ac5-0c95-4e51-a4ac-0a15f9c4269f"
+   },
+   {
+    "name": "The Wanderer",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "c6ec3686-cecd-4dee-8a68-c3e4baec25ca"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Eerie Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 2.39,
+    "id": "3a9fb2db-228f-4d48-acdf-6330baf356c7"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Kamahl's Druidic Vow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "bf95ef60-e67b-466d-a6cb-d487ffa88b72"
+   },
+   {
+    "name": "Primevals' Glorious Rebirth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.87,
+    "id": "e11471f9-6bf4-4b31-8eb6-f5f9e8abd797"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "The Ring Goes South",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "3c8a4c7d-527c-49ea-a115-a9e747c0fd03"
+   },
+   {
+    "name": "Urza's Ruinous Blast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.89,
+    "id": "76b10977-64eb-4a50-a481-d67cc2950f56"
+   },
+   {
+    "name": "Yawgmoth's Vile Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "31825ceb-d795-4ad7-81d8-77ab34c272f9"
+   }
+  ],
+  "curve": [
+   8,
+   3,
+   14,
+   16,
+   14,
+   6,
+   0,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 35,
+   "Criaturas": 33,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 6,
+   "Planeswalkers": 3,
+   "Feitiços": 9
+  },
+  "usd": 65,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Takenuma, Abandoned Mire",
+   "id": "499037cc-a577-41cb-8ca2-5e117945634f",
+   "usd": 12.64,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.44,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Flowering of the White Tree",
+   "id": "cd8375e5-b3ff-457f-bf66-77fbf1c4e164",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Captain Sisay",
+   "id": "d24d441c-f37f-44fe-8a93-f5c89df807e4",
+   "usd": 12.96,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Soldier",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Minas Tirith",
+   "id": "f5563054-0d71-4fa5-acfc-59d019fce86f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Mox Amber",
+   "id": "4d899084-3530-472b-86d0-90a40e2176cf",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Delighted Halfling",
+   "id": "71384418-173a-4f77-adab-56e52fa23692",
+   "usd": 22.26,
+   "cmc": 1,
+   "type": "Creature — Halfling Citizen",
+   "synergy": 0.27,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Boromir, Warden of the Tower",
+   "id": "37799e29-ae53-462e-93a0-209e88c96a71",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Yongjae Choi",
+   "illustration": "fb57923b-a7ba-4e6d-b8f4-e819671f5448",
+   "usd": 1.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/M20-211/kethis-the-hidden-hand?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/e/feb4d1dd-0c4a-4e1d-a9d7-2edb84072d95.jpg?1787681588",
+     "large": "https://cards.scryfall.io/large/front/f/e/feb4d1dd-0c4a-4e1d-a9d7-2edb84072d95.jpg?1787681588",
+     "png": "https://cards.scryfall.io/png/front/f/e/feb4d1dd-0c4a-4e1d-a9d7-2edb84072d95.png?1787681588",
+     "art": "https://cards.scryfall.io/art_crop/front/f/e/feb4d1dd-0c4a-4e1d-a9d7-2edb84072d95.jpg?1787681588",
+     "border": "https://cards.scryfall.io/border_crop/front/f/e/feb4d1dd-0c4a-4e1d-a9d7-2edb84072d95.jpg?1787681588"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kethis lidera um deck branco, preto e verde (Abzan) que traz criaturas poderosas de volta do cemitério, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kethis custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Urza's Ruinous Blast, Primevals' Glorious Rebirth, Kamahl's Druidic Vow."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Urza's Ruinous Blast",
+   "Primevals' Glorious Rebirth",
+   "Kamahl's Druidic Vow",
+   "Reki, the History of Kamigawa"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "7 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 7
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 10,
+   "removal": 10,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 7,
+   "selfmill": 4,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Lendárias custam 1 a menos. Exilando duas lendárias do cemitério, todas as outras podem ser jogadas de lá no turno.",
+   "use": "Encha o deck de lendárias. O cemitério vira mão extra."
+  }
+ }
+}

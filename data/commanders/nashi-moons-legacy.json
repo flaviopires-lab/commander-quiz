@@ -1,0 +1,943 @@
+{
+ "name": "Nashi, Moon's Legacy",
+ "slug": "nashi-moons-legacy",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1388,
+ "type": "Legendary Creature — Rat Shaman",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/e/8ebd7ce4-550d-41ab-8559-97efb234a0a1.jpg?1783916512",
+  "art": "https://cards.scryfall.io/art_crop/front/8/e/8ebd7ce4-550d-41ab-8559-97efb234a0a1.jpg?1783916512",
+  "small": "https://cards.scryfall.io/small/front/8/e/8ebd7ce4-550d-41ab-8559-97efb234a0a1.jpg?1783916512"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 26,
+ "strategies": {
+  "tokens": 0.19,
+  "poison": 0.08,
+  "mill": 0.24,
+  "control": 0.08,
+  "theft": 0.08,
+  "reanimator": 0.69
+ },
+ "motors": {
+  "counters": 0.06,
+  "permanents": 0.24
+ },
+ "table": {
+  "aggro": 0.09,
+  "engine": 0.07,
+  "reactive": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "Legends",
+  "Reanimator",
+  "Rats",
+  "Graveyard",
+  "Self-Mill",
+  "Rat Colony"
+ ],
+ "oracle": "Menace, ward {1}\nWhenever Nashi attacks, exile up to one target legendary or Rat card from your graveyard and copy it. You may cast the copy. (You still pay its costs. A copy of a permanent spell becomes a token.)",
+ "manaCost": "{B}{G}{U}",
+ "scryfall": "https://scryfall.com/card/mat/39/nashi-moons-legacy?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/nashi-moons-legacy",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Muldrotha, the Gravetide",
+  "Kethis, the Hidden Hand",
+  "Marrow-Gnawer",
+  "Karumonix, the Rat King",
+  "Ashcoat of the Shadow Swarm",
+  "Sidisi, Brood Tyrant"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Lilypad Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "7e95a7cc-ed77-4ca4-80db-61c0fc68bf50"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Swamp",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Akawalli, the Seething Tower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "3ee62dd1-97d0-4e5d-8937-26c9e51e9414"
+   },
+   {
+    "name": "Burglar Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "de1c8758-ce3d-49cf-8173-c0eb46f5e7bc"
+   },
+   {
+    "name": "Daggerfang Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "cea2bb34-e328-44fb-918a-72208c9457e4"
+   },
+   {
+    "name": "Gyruda, Doom of Depths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.54,
+    "id": "97eb1804-6fd8-4917-af36-87fdfce39d3a"
+   },
+   {
+    "name": "Honest Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "259ddf66-76af-4857-83c3-c812327a6e23"
+   },
+   {
+    "name": "Karumonix, the Rat King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.83,
+    "id": "f16e282d-8941-46c7-a974-c05b6f73c964"
+   },
+   {
+    "name": "Krydle of Baldur's Gate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "75f4d622-2d50-4e6e-87a5-5a1cc65d6919"
+   },
+   {
+    "name": "Lord Skitter's Butcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "21b31d2b-ef66-4e16-a75e-4e27eb5ebfe9"
+   },
+   {
+    "name": "Massacre Girl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "59957c45-4672-4650-80b1-70e4a60b429e"
+   },
+   {
+    "name": "Mind Drill Assailant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "507ba708-ca9b-453e-b4c2-23b6650eb5a8"
+   },
+   {
+    "name": "Mindwhisker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "aaa10f34-5bfd-4d87-8f07-58de3b0f5663"
+   },
+   {
+    "name": "Mukotai Ambusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "0adf3293-c1e0-447c-8231-26fa9476a262"
+   },
+   {
+    "name": "Nashi, Searcher in the Dark",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "0fbf9e1e-43f2-499e-844d-22fc10dbad06"
+   },
+   {
+    "name": "Nezumi Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ca911e9a-bd04-4531-a81e-3485e9cbe89e"
+   },
+   {
+    "name": "Ogre Slumlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "76995067-81a3-41c5-bc95-bfa5a953700d"
+   },
+   {
+    "name": "Old Stickfingers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1226b247-97f3-4afa-9698-0be701ff71b8"
+   },
+   {
+    "name": "Persistent Marshstalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "8b900c71-713b-4b7e-b4be-ad9f4aa0c139"
+   },
+   {
+    "name": "Pestilence Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "bff7f6a6-0e90-4eb4-b76e-d98454975fb6"
+   },
+   {
+    "name": "Piper of the Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.52,
+    "id": "b4810704-beb8-499c-a921-26f672fd33b2"
+   },
+   {
+    "name": "Shoreline Looter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d5bf8cf0-419a-4dc9-9342-aad55c1af05a"
+   },
+   {
+    "name": "Sidisi, Brood Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f0da173f-24ba-4afa-8b9b-652d8dc29277"
+   },
+   {
+    "name": "Silver-Fur Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "cacc36d9-4c4b-43b2-a8b4-d265deb1e6b2"
+   },
+   {
+    "name": "Super-Adaptoid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fbbd8609-5a00-4188-96fe-77251579b88d"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Tam, Mindful First-Year",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "6cb0f825-b75b-4f2a-803c-08142ca07e76"
+   },
+   {
+    "name": "Tangled Colony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.75,
+    "id": "77111ce8-6469-4bf7-882a-4ded1e5d7cad"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Thornplate Intimidator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "42f66c4a-feaa-4ba6-aa56-955b43329a9e"
+   },
+   {
+    "name": "Tidecaller Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "fa10ffac-7cc2-41ef-b8a0-9431923c0542"
+   },
+   {
+    "name": "Typhoid Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "6c37f680-770b-4d0e-8bf7-44ba3449d419"
+   },
+   {
+    "name": "Viv Vision, Teen Synthezoid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "85cc170a-ecd2-4870-b675-7ece88813995"
+   },
+   {
+    "name": "Voracious Vermin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "8059be65-3c73-49bb-a3b6-c346ce2f9fa4"
+   },
+   {
+    "name": "Awaken the Honored Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "14078a49-2230-4ad7-aea0-0c253813c646"
+   },
+   {
+    "name": "Raised by Giants",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "11c93414-935e-462b-ad89-27ca21d01bf9"
+   },
+   {
+    "name": "Sultai Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "3314d77a-039f-43e4-a457-6ceba20c0ffe"
+   },
+   {
+    "name": "Sword Coast Sailor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "704f8ab7-63fd-4963-bacd-0076fffb34a1"
+   },
+   {
+    "name": "The Tale of Tamiyo",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "aaeba193-05d3-4c2d-a304-bbe7114c2eef"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Disdainful Stroke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e5d04dc3-854d-4e32-a53e-546e133b7f0b"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Midnight Tilling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "c5112bbf-752c-41e7-9c61-4c81e6a77463"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Rakshasa's Bargain",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "5c409f4f-3b2c-4c33-b850-55b2a46f51ca"
+   },
+   {
+    "name": "Sultai Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "72af6c1f-33a0-4e02-95b7-74ecaa6a6d87"
+   },
+   {
+    "name": "Tamiyo, Collector of Tales",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "76776b24-a2e1-4590-88e7-8a421baf2fc4"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Kamahl's Druidic Vow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "bf95ef60-e67b-466d-a6cb-d487ffa88b72"
+   },
+   {
+    "name": "Psychic Whorl",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "2026b14c-ef60-4167-ae3b-a9b8fe2399a4"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Revenge of the Rats",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "1f463c55-39a0-4f2f-aae3-0c5540bde5b7"
+   },
+   {
+    "name": "Roamer's Routine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "fb8c2d5c-ba0c-4d50-8898-5c6574b1e974"
+   },
+   {
+    "name": "Yawgmoth's Vile Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "31825ceb-d795-4ad7-81d8-77ab34c272f9"
+   }
+  ],
+  "curve": [
+   8,
+   1,
+   21,
+   19,
+   5,
+   5,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 32,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 26,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Vren, the Relentless",
+   "id": "6506277d-f031-4db5-9d16-bf2389094785",
+   "usd": 0.59,
+   "cmc": 4,
+   "type": "Legendary Creature — Rat Rogue",
+   "synergy": 0.51,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Marrow-Gnawer",
+   "id": "72e4548b-c171-4f10-b896-af37543dcf0f",
+   "usd": 30.91,
+   "cmc": 5,
+   "type": "Legendary Creature — Rat Rogue",
+   "synergy": 0.48,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lord Skitter, Sewer King",
+   "id": "729877be-4894-4ef5-9e60-de8a8fb2bdc0",
+   "usd": 3.98,
+   "cmc": 3,
+   "type": "Legendary Creature — Rat Noble",
+   "synergy": 0.45,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nashi, Moon Sage's Scion",
+   "id": "ab898e72-b1bf-4be6-8b28-d5498a30cd7d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.43,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Swarmyard",
+   "id": "b89329f2-d386-40a7-9098-6d80beeb8843",
+   "usd": 5.43,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Ashcoat of the Shadow Swarm",
+   "id": "2fce5989-a2a0-4825-b90a-a1f78659b6e0",
+   "usd": 33.85,
+   "cmc": 4,
+   "type": "Legendary Creature — Rat Warlock",
+   "synergy": 0.39,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Pack Rat",
+   "id": "170693f5-13db-4191-99b1-e527ffb5b88e",
+   "usd": 3.03,
+   "cmc": 2,
+   "type": "Creature — Rat",
+   "synergy": 0.39,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ink-Eyes, Servant of Oni",
+   "id": "1a8fc556-ad65-4b66-b17d-045a87779847",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419",
+   "large": "https://cards.scryfall.io/large/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419",
+   "png": "https://cards.scryfall.io/png/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.png?1783916419",
+   "art": "https://cards.scryfall.io/art_crop/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419",
+   "border": "https://cards.scryfall.io/border_crop/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419"
+  },
+  "set": "March of the Machine: The Aftermath",
+  "artist": "TAPIOCA"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "TAPIOCA",
+   "illustration": "382a0afc-072f-4977-b7b5-87f10fc86bbb",
+   "usd": 6.49,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/218/nashi-moons-legacy?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419",
+     "large": "https://cards.scryfall.io/large/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419",
+     "png": "https://cards.scryfall.io/png/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.png?1783916419",
+     "art": "https://cards.scryfall.io/art_crop/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419",
+     "border": "https://cards.scryfall.io/border_crop/front/2/6/263a2fea-e6b6-48f1-bff8-e556dd1daae5.jpg?1783916419"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Patrik Hell",
+   "illustration": "e8d2f64c-020e-4de4-9655-965dc883a6ef",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/174/nashi-moons-legacy?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/2/7275cea3-01ba-41ea-9665-a07a57ecfe50.jpg?1783916440",
+     "large": "https://cards.scryfall.io/large/front/7/2/7275cea3-01ba-41ea-9665-a07a57ecfe50.jpg?1783916440",
+     "png": "https://cards.scryfall.io/png/front/7/2/7275cea3-01ba-41ea-9665-a07a57ecfe50.png?1783916440",
+     "art": "https://cards.scryfall.io/art_crop/front/7/2/7275cea3-01ba-41ea-9665-a07a57ecfe50.jpg?1783916440",
+     "border": "https://cards.scryfall.io/border_crop/front/7/2/7275cea3-01ba-41ea-9665-a07a57ecfe50.jpg?1783916440"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Patrik Hell",
+   "illustration": "e8d2f64c-020e-4de4-9655-965dc883a6ef",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/139/nashi-moons-legacy?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/6/16d56cd5-f038-4653-987e-d1a5485ac86e.jpg?1783916459",
+     "large": "https://cards.scryfall.io/large/front/1/6/16d56cd5-f038-4653-987e-d1a5485ac86e.jpg?1783916459",
+     "png": "https://cards.scryfall.io/png/front/1/6/16d56cd5-f038-4653-987e-d1a5485ac86e.png?1783916459",
+     "art": "https://cards.scryfall.io/art_crop/front/1/6/16d56cd5-f038-4653-987e-d1a5485ac86e.jpg?1783916459",
+     "border": "https://cards.scryfall.io/border_crop/front/1/6/16d56cd5-f038-4653-987e-d1a5485ac86e.jpg?1783916459"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Nashi lidera um deck azul, preto e verde (Sultai) que traz criaturas poderosas de volta do cemitério, acumulando artefatos e encantamentos. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Nashi custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Nashi, Searcher in the Dark, Karumonix, the Rat King, Piper of the Swarm."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Nashi, Searcher in the Dark",
+   "Karumonix, the Rat King",
+   "Piper of the Swarm",
+   "Shoreline Looter"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 7,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 6,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Ameaça e proteção. Quando ataca, exila uma lendária ou rato do cemitério e pode conjurar uma cópia.",
+   "use": "Encha o cemitério de lendárias e ratos."
+  }
+ }
+}

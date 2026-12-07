@@ -1,0 +1,915 @@
+{
+ "name": "Mr. Orfeo, the Boulder",
+ "slug": "mr-orfeo-the-boulder",
+ "colors": [
+  "B",
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 2582,
+ "type": "Legendary Creature — Rhino Warrior",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079",
+  "art": "https://cards.scryfall.io/art_crop/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079",
+  "small": "https://cards.scryfall.io/small/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 18,
+ "strategies": {
+  "voltron": 0.14,
+  "stompy": 0.65,
+  "combat": 0.21,
+  "poison": 0.15,
+  "aristocrats": 0.15,
+  "burn": 0.13,
+  "spells": 0.09,
+  "reanimator": 0.11
+ },
+ "motors": {
+  "landfall": 0.05,
+  "counters": 0.2,
+  "permanents": 0.05
+ },
+ "table": {
+  "aggro": 1,
+  "engine": 0.15
+ },
+ "tribes": {},
+ "topTags": [
+  "Aggro",
+  "Power",
+  "Power Matters",
+  "Fling",
+  "Stompy",
+  "Attack Triggers"
+ ],
+ "oracle": "Whenever you attack, double target creature's power until end of turn.",
+ "manaCost": "{1}{B}{R}{G}",
+ "scryfall": "https://scryfall.com/card/snc/204/mr-orfeo-the-boulder?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/mr-orfeo-the-boulder",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Xenagos, God of Revels",
+  "Halana and Alena, Partners",
+  "Ziatora, the Incinerator",
+  "Henzie \"Toolbox\" Torre",
+  "Kresh the Bloodbraided",
+  "Tuya Bearclaw"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fiendlash",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "7ff6fab0-7872-445d-a514-774ecccd2355"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Mountain",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Racers' Ring",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "2a11bdb2-a269-4038-85f3-69fbd02982e9"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Savage Lands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "428df1ff-e13e-48a3-bcc9-301bdc9470fb"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Twisted Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2"
+   },
+   {
+    "name": "Ares, God of War",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "3e121d65-d341-40b9-bebc-1e7d1b83905c"
+   },
+   {
+    "name": "Ashroot Animist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "dece147f-d71a-4c95-9fe5-f5c862ef14ac"
+   },
+   {
+    "name": "Beorn, Reluctant Host",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "804589b7-3ef9-473d-97cc-c61a2d41f70d"
+   },
+   {
+    "name": "Crew Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "99806615-2f4a-4fe4-82f8-83445ae93a97"
+   },
+   {
+    "name": "Disciple of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "01ea8333-38a8-4b7b-9f03-c5534df28353"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Freelance Muscle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "570f7c90-109b-4d6d-8205-d158753719e8"
+   },
+   {
+    "name": "Ghalta, Primal Hunger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 12,
+    "usd": 1.19,
+    "id": "6a9c39e4-a8cf-42dd-8d0e-45634b335546"
+   },
+   {
+    "name": "Gigantic Big Bear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "7d6ece3d-8e7a-41ad-974f-3c9748de4825"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Greater Tanuki",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "65a193bb-22f3-4732-93cd-877cd8c8417c"
+   },
+   {
+    "name": "Honest Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "259ddf66-76af-4857-83c3-c812327a6e23"
+   },
+   {
+    "name": "Jewel Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "736e498e-1245-40c1-96a4-c9bcfd1cfe1f"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Masked Bandits",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fbafadab-cf5e-4950-9632-466823acb2e1"
+   },
+   {
+    "name": "Molten Monstrosity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.24,
+    "id": "240957e5-ab0a-443f-92de-ae999b08c44f"
+   },
+   {
+    "name": "Nylea's Forerunner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "2cf2b6be-80a8-4464-a909-8cc658196a14"
+   },
+   {
+    "name": "Oliphaunt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.65,
+    "id": "28b60f0b-6dd5-4e57-98ff-28effe8fcd55"
+   },
+   {
+    "name": "Perforating Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "72980409-53f0-43c1-965e-06f22e7bb608"
+   },
+   {
+    "name": "Quakestrider Ceratops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "067f72c2-ead6-4879-bc9d-696c9f87c0b2"
+   },
+   {
+    "name": "Rubblebelt Rioters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "9bf8df62-eca1-4a45-84af-fd7c88245a42"
+   },
+   {
+    "name": "Security Rhox",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "0050dd40-9a18-41e4-97e6-fce5bf220ccf"
+   },
+   {
+    "name": "Stalking Vengeance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "22ab5c53-932e-465d-84b7-2c8263c835e9"
+   },
+   {
+    "name": "Tuya Bearclaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "e146e10c-3104-442d-9383-0f670960180d"
+   },
+   {
+    "name": "Two-Headed Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "70c12e75-7e65-4706-b976-e47835910928"
+   },
+   {
+    "name": "Undercover Skrull",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "90b9a3c0-3fd6-403e-9d6c-201342fea0ad"
+   },
+   {
+    "name": "Wose Pathfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "6589b339-9067-4e9b-bfdb-c49f8b3ef2d4"
+   },
+   {
+    "name": "Yargle, Glutton of Urborg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "04c816fb-5951-4db1-8834-ed3f0b36bfe1"
+   },
+   {
+    "name": "Ziatora's Envoy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "ba39154c-aace-4d55-a3ad-7c9eb717ed2b"
+   },
+   {
+    "name": "Ziatora, the Incinerator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "876a2f2c-104b-46ea-94ba-6861ff1bf6ba"
+   },
+   {
+    "name": "Blood Mist",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "2c01ef93-f41a-406f-91fc-f015b6014575"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Hunter's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "e9a31863-9649-4a4f-99e4-c93729938bd7"
+   },
+   {
+    "name": "Sticky Fingers",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3678fa3d-d41f-4b7a-b25e-6fc5f78876c7"
+   },
+   {
+    "name": "Unnatural Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dee1f36-a81c-4608-b166-36de5b8dc041"
+   },
+   {
+    "name": "Bulk Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "977dcc50-da10-4281-b522-9240c1204f5d"
+   },
+   {
+    "name": "Fling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a8beb929-b502-4ed5-940a-d6de233c09a6"
+   },
+   {
+    "name": "Giant Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "fd1f95bf-48ea-455a-8a6c-0249b11c8900"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Riveteers Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "784a5915-bc42-49d6-8a1b-45da7749f03a"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Soul's Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "239a9f2e-145b-4f31-8128-4d376af1079d"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Titanic Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "46917de3-5e98-4dd6-8950-fc10338515df"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Cost of Brilliance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "3a46816b-9f75-4c72-9ec6-cded6a4a0d01"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Essence Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "7c3fac03-a019-4faa-bc1c-09e3a394fff7"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Restorative Technique",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "dbe9102d-b92b-4c32-93f6-5b6dc0fa08e6"
+   },
+   {
+    "name": "Thud",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "11bed78a-c579-424a-8fcc-322ce2630dbc"
+   }
+  ],
+  "curve": [
+   10,
+   5,
+   13,
+   16,
+   6,
+   5,
+   3,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 30,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 10
+  },
+  "usd": 18,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Yargle and Multani",
+   "id": "9c15e244-14cc-46a5-abd4-66a58d1c0dd0",
+   "usd": 1.94,
+   "cmc": 6,
+   "type": "Legendary Creature — Frog Spirit Elemental",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Xenagos, God of Revels",
+   "id": "6f1bc3bb-46da-492a-850c-f1f588ad8d18",
+   "usd": 8.26,
+   "cmc": 5,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.34,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Unleash Fury",
+   "id": "e2957a81-f6f8-4515-804c-57a2957f0bc8",
+   "usd": 0.44,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Mage Slayer",
+   "id": "e3226808-493e-4df2-9446-cb7cb47aaf2c",
+   "usd": 1.61,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.33,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Kazuul's Fury",
+   "id": "75240bbc-adc7-48ff-9523-c79776d710d3",
+   "usd": 0.68,
+   "cmc": 3,
+   "type": "Instant // Land",
+   "synergy": 0.3,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Ram Through",
+   "id": "44063a90-e4cf-4bcd-a128-792de15371a7",
+   "usd": 0.48,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.3,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Goreclaw, Terror of Qal Sisma",
+   "id": "ee47f23a-3ba9-4615-b170-c89d8ab99d78",
+   "usd": 2.05,
+   "cmc": 4,
+   "type": "Legendary Creature — Bear",
+   "synergy": 0.28,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "id": "960f45a3-f9cf-41e6-b813-f3dee620a944",
+   "usd": 4.63,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.26,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Mr. Orfeo, the Boulder",
+    "Malignus",
+    "Chandra's Ignition"
+   ],
+   "results": [
+    "Each opponent loses the game",
+    "Near-infinite damage"
+   ],
+   "id": "2560-3059-7501"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+   "large": "https://cards.scryfall.io/large/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+   "png": "https://cards.scryfall.io/png/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.png?1783923026",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+   "border": "https://cards.scryfall.io/border_crop/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026"
+  },
+  "set": "Streets of New Capenna",
+  "artist": "Justin Hernandez & Alexis Hernandez"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Justin Hernandez & Alexis Hernandez",
+   "illustration": "331cef05-c5e2-461a-a4bd-947bbacafe1d",
+   "usd": 0.17,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/320/mr-orfeo-the-boulder?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+     "large": "https://cards.scryfall.io/large/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+     "png": "https://cards.scryfall.io/png/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.png?1783923026",
+     "art": "https://cards.scryfall.io/art_crop/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+     "border": "https://cards.scryfall.io/border_crop/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Daarken",
+   "illustration": "98bf6144-febb-4fe7-abda-79fbaea85e46",
+   "usd": 0.2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/204/mr-orfeo-the-boulder?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079",
+     "large": "https://cards.scryfall.io/large/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079",
+     "png": "https://cards.scryfall.io/png/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.png?1783923079",
+     "art": "https://cards.scryfall.io/art_crop/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079",
+     "border": "https://cards.scryfall.io/border_crop/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Mr. Orfeo lidera um deck preto, vermelho e verde (Jund) que coloca em campo monstros que ninguém segura, fazendo as criaturas crescerem a cada turno. Também pode atacar mais de uma vez por turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Mr. Orfeo custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Fling, Garruk's Uprising, Soul's Fire."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Fling",
+   "Garruk's Uprising",
+   "Soul's Fire",
+   "Ghalta, Primal Hunger"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 2,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Quando você ataca, uma criatura dobra o poder no turno.",
+   "use": "Use criaturas grandes ou com atropelar. Dobrar o poder fecha jogos."
+  }
+ }
+}

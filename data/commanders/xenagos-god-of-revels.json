@@ -1,0 +1,932 @@
+{
+ "name": "Xenagos, God of Revels",
+ "slug": "xenagos-god-of-revels",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 9012,
+ "type": "Legendary Enchantment Creature — God",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.jpg?1783913842",
+  "art": "https://cards.scryfall.io/art_crop/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.jpg?1783913842",
+  "small": "https://cards.scryfall.io/small/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.jpg?1783913842"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 59,
+ "strategies": {
+  "stompy": 0.46,
+  "combat": 0.9,
+  "combo": 0.08
+ },
+ "motors": {
+  "counters": 0.1
+ },
+ "table": {
+  "aggro": 1,
+  "engine": 0.46
+ },
+ "tribes": {},
+ "topTags": [
+  "Aggro",
+  "Extra Combats",
+  "Ramp",
+  "Stompy",
+  "Midrange",
+  "Power Matters"
+ ],
+ "oracle": "Indestructible\nAs long as your devotion to red and green is less than seven, Xenagos isn't a creature.\nAt the beginning of combat on your turn, another target creature you control gains haste and gets +X/+X until end of turn, where X is that creature's power.",
+ "manaCost": "{3}{R}{G}",
+ "scryfall": "https://scryfall.com/card/lcc/295/xenagos-god-of-revels?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/xenagos-god-of-revels",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Halana and Alena, Partners",
+  "Mr. Orfeo, the Boulder",
+  "Karlach, Fury of Avernus",
+  "Minsc & Boo, Timeless Heroes",
+  "Neyith of the Dire Hunt",
+  "Wulfgar of Icewind Dale"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Lifecrafter's Bestiary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "cfb90c0c-50e7-4602-a64b-eeba9ec32e17"
+   },
+   {
+    "name": "Rhonas's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.82,
+    "id": "7d24b200-5cab-406a-a0e6-71a4d33b26fb"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Kessig Wolf Run",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "32da0d6c-64dd-4aec-b63e-953e96164603"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Aggressive Mammoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "7724b978-999b-4654-96f3-58e28aa7cb34"
+   },
+   {
+    "name": "Arbor Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "4b81165e-f091-4211-8b47-5ea6868b0d4c"
+   },
+   {
+    "name": "Archetype of Aggression",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.31,
+    "id": "13946413-c76d-41a8-a699-404fd56b2067"
+   },
+   {
+    "name": "Ashroot Animist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "dece147f-d71a-4c95-9fe5-f5c862ef14ac"
+   },
+   {
+    "name": "Atarka, World Render",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "c569fab1-6901-40ab-b958-001698819585"
+   },
+   {
+    "name": "Battle Mammoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "df70dc42-a28c-41f3-8d3b-5a0375aab326"
+   },
+   {
+    "name": "Drakuseth, Maw of Flames",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.56,
+    "id": "9e9b40f5-3dd0-4607-a78d-b004d57fa4ea"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Evercoat Ursine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "b299d768-b171-47e5-b69d-82ce13917c43"
+   },
+   {
+    "name": "Fierce Empath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "28a1dd7f-2e42-4062-a941-b489b98a49fc"
+   },
+   {
+    "name": "Garruk's Packleader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "8054d748-c0e0-4715-9d1e-2cdfd4cf56e5"
+   },
+   {
+    "name": "Ghalta, Primal Hunger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 12,
+    "usd": 1.19,
+    "id": "6a9c39e4-a8cf-42dd-8d0e-45634b335546"
+   },
+   {
+    "name": "Giant Adephage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.57,
+    "id": "893b22a7-b46c-4473-8d88-11ddf4406af1"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Goreclaw, Terror of Qal Sisma",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.05,
+    "id": "ee47f23a-3ba9-4615-b170-c89d8ab99d78"
+   },
+   {
+    "name": "Hydra Omnivore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.35,
+    "id": "a6abde7a-da2a-4631-9db6-9d0ffe1e1105"
+   },
+   {
+    "name": "Ilysian Caryatid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "3db65137-c9d6-4352-b7a0-f3968b167233"
+   },
+   {
+    "name": "Inferno Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 8.31,
+    "id": "f839aadb-084e-4ddc-ba62-d654a695cc6b"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Quartzwood Crasher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.23,
+    "id": "d39e00aa-9af9-4e53-8540-3fb56009c9b4"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Ruby, Daring Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "fe3e7dd2-b66d-4218-9fde-f84bec26b7bf"
+   },
+   {
+    "name": "Ruric Thar, the Unbowed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.1,
+    "id": "aa828bdc-221e-4e81-9e71-6f288690ddcd"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Savage Ventmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "50027d69-8bb0-444c-8e9b-4c9afd91cbda"
+   },
+   {
+    "name": "Scourge of the Throne",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.43,
+    "id": "cd44f295-c4c8-4f47-9d51-d5ba578f7f8d"
+   },
+   {
+    "name": "Somberwald Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "9d8dfef3-4c87-4eb8-b0d4-8f8485de792c"
+   },
+   {
+    "name": "Soul of the Harvest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.52,
+    "id": "d7ce9104-0ad3-4d3d-bb2c-c456c25030f6"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Thunderfoot Baloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.64,
+    "id": "80c1b1ea-2459-4986-8846-4db916d6b771"
+   },
+   {
+    "name": "Zhur-Taa Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b82d8359-4841-478c-851b-13a1a0f94737"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Rhythm of the Wild",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 4.42,
+    "id": "c2a6453e-a373-44ec-807a-15c0c8b1af57"
+   },
+   {
+    "name": "Unnatural Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dee1f36-a81c-4608-b166-36de5b8dc041"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Fling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a8beb929-b502-4ed5-940a-d6de233c09a6"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Ram Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "44063a90-e4cf-4bcd-a128-792de15371a7"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Soul's Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "239a9f2e-145b-4f31-8128-4d376af1079d"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Domri, Anarch of Bolas",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.79,
+    "id": "c1af9881-e35b-4be2-8716-ea7c6664e22c"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Decimate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "cf0e68bc-8de8-4ff8-a39a-8da95f71d843"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Hunter's Prowess",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "64e0f9db-fd82-44d0-9d98-12275e2f05e8"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rishkar's Expertise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 3.59,
+    "id": "efa9d2dc-b3b8-4475-bbfc-2db457ee4ffd"
+   }
+  ],
+  "curve": [
+   6,
+   3,
+   11,
+   15,
+   4,
+   6,
+   12,
+   6
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 34,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 59,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Anzrag, the Quake-Mole",
+   "id": "70e9d8b8-4b32-4414-b32f-1f47523239c5",
+   "usd": 5.28,
+   "cmc": 4,
+   "type": "Legendary Creature — Mole God",
+   "synergy": 0.49,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Selvala, Heart of the Wilds",
+   "id": "812856be-cf51-42de-96d2-4ac91e71d442",
+   "usd": 6.61,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Scout",
+   "synergy": 0.4,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ilharg, the Raze-Boar",
+   "id": "3d397fc3-fd4e-45ad-ad40-0f8a585c15fd",
+   "usd": 9.58,
+   "cmc": 5,
+   "type": "Legendary Creature — Boar God",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Ojer Kaslem, Deepest Growth",
+   "id": "0cbc43a3-8cba-4988-9de1-c89aedd79ada",
+   "usd": 6.51,
+   "cmc": 5,
+   "type": "Legendary Creature — God // Land",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "id": "960f45a3-f9cf-41e6-b813-f3dee620a944",
+   "usd": 4.63,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.37,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Bloodthirster",
+   "id": "ccbb3a6d-7e75-46c7-a91f-db4cf8d003af",
+   "usd": 22.93,
+   "cmc": 6,
+   "type": "Creature — Demon",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Pathbreaker Ibex",
+   "id": "4608ea44-e1b2-42de-a0a2-e6d6d24d89d0",
+   "usd": 18.81,
+   "cmc": 6,
+   "type": "Creature — Goat",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Moraug, Fury of Akoum",
+   "id": "64213cc2-e8f3-431c-841b-3686e08cada2",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Xenagos, God of Revels",
+    "Malignus",
+    "Chandra's Ignition"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Each opponent loses the game"
+   ],
+   "id": "2560-2863-3059"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569",
+   "large": "https://cards.scryfall.io/large/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569",
+   "png": "https://cards.scryfall.io/png/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.png?1791086569",
+   "art": "https://cards.scryfall.io/art_crop/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569",
+   "border": "https://cards.scryfall.io/border_crop/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Alexis Ziritt"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2025-06-16",
+   "artist": "Alexis Ziritt",
+   "illustration": "b5fa6734-b2c2-42ea-b196-c98fabbb761a",
+   "usd": 10.53,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2061/xenagos-god-of-revels?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569",
+     "large": "https://cards.scryfall.io/large/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569",
+     "png": "https://cards.scryfall.io/png/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.png?1791086569",
+     "art": "https://cards.scryfall.io/art_crop/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569",
+     "border": "https://cards.scryfall.io/border_crop/front/6/6/66581b3b-4e5b-4580-8fec-9684f0168cdb.jpg?1791086569"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-02-14",
+   "artist": "Jason A. Engle",
+   "illustration": "20e72d4e-7e37-41e5-9b48-ae6e5f7d0e6d",
+   "usd": 25.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/81/xenagos-god-of-revels?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/1/e144aa4d-3ea7-44fb-b1cb-ad51cf84bba2.jpg?1783931360",
+     "large": "https://cards.scryfall.io/large/front/e/1/e144aa4d-3ea7-44fb-b1cb-ad51cf84bba2.jpg?1783931360",
+     "png": "https://cards.scryfall.io/png/front/e/1/e144aa4d-3ea7-44fb-b1cb-ad51cf84bba2.png?1783931360",
+     "art": "https://cards.scryfall.io/art_crop/front/e/1/e144aa4d-3ea7-44fb-b1cb-ad51cf84bba2.jpg?1783931360",
+     "border": "https://cards.scryfall.io/border_crop/front/e/1/e144aa4d-3ea7-44fb-b1cb-ad51cf84bba2.jpg?1783931360"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The Lost Caverns of Ixalan Commander",
+   "setCode": "lcc",
+   "released": "2023-11-17",
+   "artist": "Jason Chan",
+   "illustration": "178abc00-cb65-461b-9739-9cf5397a3464",
+   "usd": 8.26,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lcc/295/xenagos-god-of-revels?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.jpg?1783913842",
+     "large": "https://cards.scryfall.io/large/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.jpg?1783913842",
+     "png": "https://cards.scryfall.io/png/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.png?1783913842",
+     "art": "https://cards.scryfall.io/art_crop/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.jpg?1783913842",
+     "border": "https://cards.scryfall.io/border_crop/front/6/f/6f1bc3bb-46da-492a-850c-f1f588ad8d18.jpg?1783913842"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Xenagos lidera um deck vermelho e verde (Gruul) que ganha valor a cada ataque e ataca mais de uma vez por turno, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Xenagos custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Monte um time que ganha recompensas toda vez que ataca. Cartas que brilham aqui: Goreclaw, Terror of Qal Sisma, Ghalta, Primal Hunger, Quartzwood Crasher."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ganhe fases de combate extras e ataque várias vezes no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Goreclaw, Terror of Qal Sisma",
+   "Ghalta, Primal Hunger",
+   "Quartzwood Crasher",
+   "Scourge of the Throne"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 13,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "No início do combate, outra criatura sua ganha ímpeto e dobra o poder até o fim do turno. Xenagos é indestrutível.",
+   "use": "Jogue criaturas grandes. Cada uma pode atacar no turno em que entra com o dobro de poder."
+  }
+ }
+}

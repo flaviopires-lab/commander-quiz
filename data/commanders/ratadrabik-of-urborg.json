@@ -1,0 +1,946 @@
+{
+ "name": "Ratadrabik of Urborg",
+ "slug": "ratadrabik-of-urborg",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 6388,
+ "type": "Legendary Creature — Zombie Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/3/9315812d-03e8-4eb4-a693-e7adf281f7fb.jpg?1783921278",
+  "art": "https://cards.scryfall.io/art_crop/front/9/3/9315812d-03e8-4eb4-a693-e7adf281f7fb.jpg?1783921278",
+  "small": "https://cards.scryfall.io/small/front/9/3/9315812d-03e8-4eb4-a693-e7adf281f7fb.jpg?1783921278"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 47,
+ "strategies": {
+  "tokens": 0.51,
+  "aristocrats": 0.76,
+  "theft": 0.11,
+  "combo": 0.37,
+  "reanimator": 0.48
+ },
+ "motors": {
+  "permanents": 0.13,
+  "lifegain": 0.06
+ },
+ "table": {},
+ "tribes": {
+  "zombies": 0.6
+ },
+ "topTags": [
+  "Legends",
+  "Aristocrats",
+  "Tokens",
+  "Reanimator",
+  "Combo",
+  "Sacrifice"
+ ],
+ "oracle": "Vigilance, ward {2}\nOther Zombies you control have vigilance.\nWhenever another legendary creature you control dies, create a token that's a copy of that creature, except it's not legendary and it's a 2/2 black Zombie in addition to its other colors and types.",
+ "manaCost": "{2}{W}{B}",
+ "scryfall": "https://scryfall.com/card/dmu/213/ratadrabik-of-urborg?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/ratadrabik-of-urborg",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Teysa Karlov",
+  "Liesa, Forgotten Archangel",
+  "Athreos, God of Passage",
+  "Moira and Teshar",
+  "Arvad the Cursed",
+  "Kethis, the Hidden Hand"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Relic of Legends",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.72,
+    "id": "89691cda-e38b-4f53-bee6-4c234186e6ad"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Ao, the Dawn Sky",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8db8d7b-c61d-4a6f-9497-198b6d330e40"
+   },
+   {
+    "name": "Aron, Benalia's Ruin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "721cd840-5f2e-40b7-8b33-ea2d6343d390"
+   },
+   {
+    "name": "Arvad the Cursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "475d3d3a-8df7-42e8-adeb-5810e48ddaa7"
+   },
+   {
+    "name": "Athreos, Shroud-Veiled",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.32,
+    "id": "f50ffa76-f704-4d53-a15c-8316b07c1d12"
+   },
+   {
+    "name": "Ayli, Eternal Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "06969031-2c13-4b5a-bb4e-86eed025e614"
+   },
+   {
+    "name": "Bartolomé del Presidio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "690ccdc7-6c43-4902-9d11-2f07b7a36b11"
+   },
+   {
+    "name": "Carmen, Cruel Skymarcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 5.25,
+    "id": "c0e07f8a-5290-47c4-a93d-0c3a14afebd3"
+   },
+   {
+    "name": "Colonel Autumn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ca0c3e5a-64f3-40b5-8080-1c53be45aa40"
+   },
+   {
+    "name": "Daxos, Blessed by the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63"
+   },
+   {
+    "name": "Drivnod, Carnage Dominus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3dd68d0e-f0ce-4d0b-8ab9-a06dc2c97f9b"
+   },
+   {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.17,
+    "id": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019"
+   },
+   {
+    "name": "God-Eternal Bontu",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "142b0860-8a82-4830-a4ff-2bbfc102437e"
+   },
+   {
+    "name": "Gollum, Patient Plotter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "4ddda7d4-0226-404f-8418-f1f5720dcef8"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Gothmog, Morgul Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "a1c10e93-88eb-46b9-8adc-583661807990"
+   },
+   {
+    "name": "Junji, the Midnight Sky",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.52,
+    "id": "e9ff50c0-915e-4055-a595-3df6be8f1e1b"
+   },
+   {
+    "name": "Liesa, Forgotten Archangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.26,
+    "id": "106b6b43-1881-417b-97f5-f5b050eb98fd"
+   },
+   {
+    "name": "Minthara, Merciless Soul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "0c9e944b-98fa-4aea-825d-b8b8a9d7ed47"
+   },
+   {
+    "name": "Moira, Urborg Haunt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0a5c9d99-8fbc-4a74-99a5-32ba71eb2b62"
+   },
+   {
+    "name": "Samwise the Stouthearted",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "214c270e-29ca-4d69-bea6-9252ae7707ad"
+   },
+   {
+    "name": "Shadowheart, Dark Justiciar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.91,
+    "id": "13a0913d-776b-4ef8-adef-8861349df2b5"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Syr Vondam, Sunstar Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "49554198-549b-4066-86ce-77a03fda0a2f"
+   },
+   {
+    "name": "Teshar, Ancestor's Apostle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "6e80198c-cfae-46f9-84cb-584d091014c5"
+   },
+   {
+    "name": "Teysa Karlov",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7935ab49-5fdd-4e81-aae3-b25da6d007b9"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Vraan, Executioner Thane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "4c4a3119-c70a-46ff-8ede-6356f2b7bc13"
+   },
+   {
+    "name": "Whisper, Blood Liturgist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "82ce13b0-372d-4664-a888-85f4c72e030d"
+   },
+   {
+    "name": "Yahenni, Undying Partisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "518b155a-cb84-48d3-9aba-07577f60f091"
+   },
+   {
+    "name": "Zahur, Glory's Past",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "31944ea5-045d-481d-9aff-3c7ed663813a"
+   },
+   {
+    "name": "Endless Ranks of the Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 4.57,
+    "id": "155ae16c-f32b-421d-a92a-bf13d9f32891"
+   },
+   {
+    "name": "Muster the Departed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "a37510bb-245c-47bc-bbf3-2b202b67d383"
+   },
+   {
+    "name": "Necromancer's Covenant",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.97,
+    "id": "3559d8f2-eed2-425f-b9de-a18ad6fddcb5"
+   },
+   {
+    "name": "Promise of Aclazotz",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "b88a3b40-bf04-4017-be97-08ab86e331d1"
+   },
+   {
+    "name": "The Kenriths' Royal Funeral",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "4569fb73-3555-4eb8-933a-130770dd56d1"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "War of the Last Alliance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1,
+    "id": "60ddf2cd-5b33-4c8a-a610-8e6a15404dde"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Nasty End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "c34f88d7-15a1-434f-88d7-3d4fcf406d54"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Rootborn Defenses",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "50f1b7ba-7888-4f0d-a515-23dcf96bf87e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Undying Malice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "97b3cf11-e352-4ee1-8c03-13898f576ef9"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Liliana, Death's Majesty",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.67,
+    "id": "69264ed3-b31f-4b92-aec1-e46f91b2068d"
+   },
+   {
+    "name": "Come Back Wrong",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "72ee3b45-aa4e-4c5b-a9e6-608bfbd93f8b"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Primevals' Glorious Rebirth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.87,
+    "id": "e11471f9-6bf4-4b31-8eb6-f5f9e8abd797"
+   },
+   {
+    "name": "Rite of Oblivion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "a3f5ef77-84c2-46c9-a457-27d2e04bda28"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Urza's Ruinous Blast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.89,
+    "id": "76b10977-64eb-4a50-a481-d67cc2950f56"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   },
+   {
+    "name": "Yawgmoth's Vile Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "31825ceb-d795-4ad7-81d8-77ab34c272f9"
+   }
+  ],
+  "curve": [
+   7,
+   8,
+   17,
+   10,
+   9,
+   9,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 47,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Boromir, Warden of the Tower",
+   "id": "37799e29-ae53-462e-93a0-209e88c96a71",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.55,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Gandalf the White",
+   "id": "fea88ee7-5d5a-4e56-ac1c-05578379b22d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.53,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Braids, Arisen Nightmare",
+   "id": "f96223d0-04c4-40c2-87a9-0c6bc74adddb",
+   "usd": 4.22,
+   "cmc": 3,
+   "type": "Legendary Creature — Nightmare",
+   "synergy": 0.47,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kambal, Profiteering Mayor",
+   "id": "d53a775d-5898-41a8-b404-9b7d4721c6ba",
+   "usd": 5.36,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Advisor",
+   "synergy": 0.46,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.44,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ayara, First of Locthwain",
+   "id": "ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1",
+   "usd": 5.18,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Noble",
+   "synergy": 0.45,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mondrak, Glory Dominus",
+   "id": "8296a455-21d5-498e-9029-2bdf0da855a8",
+   "usd": 46.22,
+   "cmc": 4,
+   "type": "Legendary Creature — Phyrexian Horror",
+   "synergy": 0.41,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Ratadrabik of Urborg",
+    "Boromir, Warden of the Tower"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "2523-3213"
+  },
+  {
+   "cards": [
+    "Ratadrabik of Urborg",
+    "Samwise the Stouthearted",
+    "Bartolomé del Presidio"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "942-2523-2921"
+  },
+  {
+   "cards": [
+    "Ratadrabik of Urborg",
+    "Relic of Legends",
+    "Samwise the Stouthearted"
+   ],
+   "results": [
+    "Infinite creature tokens",
+    "Infinite death triggers",
+    "Infinite storm count"
+   ],
+   "id": "942-2523-4549"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229",
+   "large": "https://cards.scryfall.io/large/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229",
+   "png": "https://cards.scryfall.io/png/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.png?1783921229",
+   "art": "https://cards.scryfall.io/art_crop/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229",
+   "border": "https://cards.scryfall.io/border_crop/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229"
+  },
+  "set": "Dominaria United",
+  "artist": "Nino Vecia"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Dominaria United",
+   "setCode": "dmu",
+   "released": "2022-09-09",
+   "artist": "Nino Vecia",
+   "illustration": "4cd5db44-2892-427c-af37-2afa30a5831e",
+   "usd": 0.75,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmu/312/ratadrabik-of-urborg?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229",
+     "large": "https://cards.scryfall.io/large/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229",
+     "png": "https://cards.scryfall.io/png/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.png?1783921229",
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229",
+     "border": "https://cards.scryfall.io/border_crop/front/5/0/50ebcd93-672f-404a-8e4d-28713e9e611b.jpg?1783921229"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Anna Pavleeva",
+   "illustration": "2c36e972-58e5-4c5e-b25e-bdfdc7da9bbd",
+   "usd": 0.87,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/DMU-213/ratadrabik-of-urborg?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/1/517a2fa0-1f95-4509-ad56-bcba463e625d.jpg?1787679798",
+     "large": "https://cards.scryfall.io/large/front/5/1/517a2fa0-1f95-4509-ad56-bcba463e625d.jpg?1787679798",
+     "png": "https://cards.scryfall.io/png/front/5/1/517a2fa0-1f95-4509-ad56-bcba463e625d.png?1787679798",
+     "art": "https://cards.scryfall.io/art_crop/front/5/1/517a2fa0-1f95-4509-ad56-bcba463e625d.jpg?1787679798",
+     "border": "https://cards.scryfall.io/border_crop/front/5/1/517a2fa0-1f95-4509-ad56-bcba463e625d.jpg?1787679798"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Ratadrabik of Urborg lidera um deck branco e preto (Orzhov) de Zumbis que sacrifica as próprias criaturas pra drenar a vida dos outros, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Ratadrabik of Urborg custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Teysa Karlov, Relic of Legends, Nasty End."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Teysa Karlov",
+   "Relic of Legends",
+   "Nasty End",
+   "Samwise the Stouthearted"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "9 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 9
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "11 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 11
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. O campo enche rápido.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 10,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 1,
+   "graveyard": 9,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 12,
+   "lifegain": 11
+  },
+  "ability": {
+   "does": "Quando outra criatura lendária sua morre, você cria uma cópia dela que não é lendária e é um zumbi 2/2.",
+   "use": "Use criaturas lendárias com efeitos fortes. Quando morrem, voltam como cópias."
+  }
+ }
+}

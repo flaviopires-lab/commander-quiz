@@ -1,0 +1,923 @@
+{
+ "name": "Lord of Tresserhorn",
+ "slug": "lord-of-tresserhorn",
+ "colors": [
+  "B",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1236,
+ "type": "Legendary Creature — Zombie",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/d/1d9d8732-9ff2-42e4-bdfc-723cb6a76969.jpg?1783942931",
+  "art": "https://cards.scryfall.io/art_crop/front/1/d/1d9d8732-9ff2-42e4-bdfc-723cb6a76969.jpg?1783942931",
+  "small": "https://cards.scryfall.io/small/front/1/d/1d9d8732-9ff2-42e4-bdfc-723cb6a76969.jpg?1783942931"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 50,
+ "strategies": {
+  "tokens": 0.2,
+  "voltron": 1,
+  "poison": 0.35,
+  "aristocrats": 0.2,
+  "burn": 0.14,
+  "combo": 0.21,
+  "reanimator": 0.2
+ },
+ "motors": {
+  "permanents": 0.2
+ },
+ "table": {
+  "aggro": 0.19,
+  "engine": 0.14
+ },
+ "tribes": {
+  "zombies": 0.39
+ },
+ "topTags": [
+  "Voltron",
+  "Zombies",
+  "Infect",
+  "Combo",
+  "Aristocrats",
+  "Equipment"
+ ],
+ "oracle": "When Lord of Tresserhorn enters, you lose 2 life, you sacrifice two creatures, and target opponent draws two cards.\n{B}: Regenerate Lord of Tresserhorn.",
+ "manaCost": "{1}{U}{B}{R}",
+ "scryfall": "https://scryfall.com/card/me1/149/lord-of-tresserhorn?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/lord-of-tresserhorn",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Greven, Predator Captain",
+  "Thraximundar",
+  "Rakdos the Defiler",
+  "Obeka, Brute Chronologist",
+  "Kroxa, Titan of Death's Hunger",
+  "Nekusar, the Mindrazer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Mask of Griselbrand",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "a8c36e65-395c-4800-bd0a-c444940a9b36"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Talisman of Indulgence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "7e8c867f-172f-4c17-9ca6-6b4aa853f525"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rakdos Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e1f01964-c610-4d0f-a2b4-f52e46dc50d2"
+   },
+   {
+    "name": "Seething Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "661fc907-7003-45c6-820c-9616e9a71c30"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Shivan Reef",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "9fb3938c-9ecf-46cc-865a-0091455419f9"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Temple of Epiphany",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "cc63cd97-de9e-4d31-babb-aaad1277169e"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Callous Bloodmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "81358736-65cf-44d8-819e-d0268d14cc76"
+   },
+   {
+    "name": "Death Baron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.44,
+    "id": "34a27142-cf45-4164-9e10-373e5c8bf7c6"
+   },
+   {
+    "name": "Eternal Student",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "97c0d4bc-7be4-4c8f-9f7e-616889d8c141"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Gallia, Tragic Host",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "498fa810-8522-4020-b773-52ad404c9f65"
+   },
+   {
+    "name": "Gisa and Geralf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "bce9bf8d-4d22-4967-bd9e-27fe444ef3f6"
+   },
+   {
+    "name": "Gravecrawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.03,
+    "id": "6987d609-ba0f-42bf-9b61-bdfb943c03b5"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Grim Haruspex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.86,
+    "id": "f5c19b87-e114-46d4-9f6c-c02e838a08dd"
+   },
+   {
+    "name": "Grim Initiate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "29b6ec9d-3861-48bf-a198-dc7efba5d89c"
+   },
+   {
+    "name": "Iron Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "5bd0a588-b695-4060-b5d5-c6a74710ff0f"
+   },
+   {
+    "name": "Lazotep Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "594bbe43-a8aa-42aa-bc49-cb4f3bc05cad"
+   },
+   {
+    "name": "Leaden Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "3a709559-fec3-44f4-a2bf-3396989b9189"
+   },
+   {
+    "name": "Liliana's Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "fa9396f3-a93c-47ee-91da-78af864c86c3"
+   },
+   {
+    "name": "Lord of the Accursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "20bfecb3-2dc8-4549-9297-413131de8fdc"
+   },
+   {
+    "name": "Midnight Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f229b0e6-1ffd-410e-b04b-a0afc179c58c"
+   },
+   {
+    "name": "Murderous Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "80fffad3-2486-4350-8dff-54a215ebfc28"
+   },
+   {
+    "name": "Nightscape Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "4cf1918f-ad58-4f62-bd8c-649919de0e75"
+   },
+   {
+    "name": "Obeka, Brute Chronologist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "dbdb335d-3e45-4dd5-9e3e-c50ca0a4dfb6"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Shambling Ghast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "856e95de-792d-478a-91cf-fe0df549abdb"
+   },
+   {
+    "name": "Silver Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "3ebcc053-21c6-4708-b9fc-532e3749962f"
+   },
+   {
+    "name": "Slash, Reptile Rampager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.67,
+    "id": "025aafbc-5b24-4f5b-9b4a-81f6b9cb5ef3"
+   },
+   {
+    "name": "Tragedy Feaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3b932a33-c593-4dce-803a-2c0e6db4b73d"
+   },
+   {
+    "name": "Unbreathing Horde",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "dd119aa8-8414-4942-9a28-3e68a9a52a8e"
+   },
+   {
+    "name": "Undead Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "9c3baad6-d087-436f-a9f4-c138639e3422"
+   },
+   {
+    "name": "Wonder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.28,
+    "id": "567abd78-d4a3-4a33-9b5b-b5ca361059cc"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Berserkers' Onslaught",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.63,
+    "id": "ee571a78-16b2-40ba-92b2-87c1bf4b39bc"
+   },
+   {
+    "name": "Changing Loyalty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.2,
+    "id": "5c2e30d4-98ab-46a7-87ab-1c36c43ab34a"
+   },
+   {
+    "name": "Dreadhorde Invasion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "9bbfad2d-a3b5-4119-aea4-0793b7a9da88"
+   },
+   {
+    "name": "Liliana's Mastery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "a92ee6ec-eebf-40b4-9dd9-c0551e33f5ff"
+   },
+   {
+    "name": "Military Intelligence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "28ba3c56-94f2-4bb3-86e2-e84d5b9fb013"
+   },
+   {
+    "name": "Phyresis",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "0059d21b-0725-4806-8691-2451db36787f"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Consider",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "4f28e706-c488-4525-ad8a-977a5fa77f80"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Defabricate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2746b0a1-b2af-4f68-af10-94752b477e2c"
+   },
+   {
+    "name": "Lazotep Plating",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f03b5405-6016-405b-a504-a454731b9276"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Psychotic Fury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.59,
+    "id": "4f626c70-1ede-4b00-bd95-d6ee26371131"
+   },
+   {
+    "name": "Team Tactics",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ae8e3640-9f62-4ca5-a07c-c41b80a03a82"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Traumatic Critique",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "2a812fa7-4599-4e25-97db-20ffc6bc0b26"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Krenko's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "699295ea-edf4-46f4-972e-82359c80bb2e"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Soul Immolation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 2.4,
+    "id": "234b70df-8c34-4da7-946e-b8b55a8df390"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   8,
+   7,
+   25,
+   12,
+   4,
+   5,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 37,
+   "Criaturas": 28,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 7
+  },
+  "usd": 50,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Tainted Strike",
+   "id": "d0f82007-99f6-4c6c-8182-ee631c33531f",
+   "usd": 3.4,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Torpor Orb",
+   "id": "dbf02a38-d10d-463e-ab99-e7fd848a1bd3",
+   "usd": 5.35,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.49,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kediss, Emberclaw Familiar",
+   "id": "f606ebf1-483d-4331-b16a-9fb6f591a39f",
+   "usd": 5.63,
+   "cmc": 2,
+   "type": "Legendary Creature — Elemental Lizard",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "id": "960f45a3-f9cf-41e6-b813-f3dee620a944",
+   "usd": 4.63,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.39,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Rogue's Passage",
+   "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+   "usd": 0.4,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.28,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.25,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Anger",
+   "id": "e886a604-e3ce-4c6a-b63e-2c7f910a177a",
+   "usd": 0.4,
+   "cmc": 4,
+   "type": "Creature — Incarnation",
+   "synergy": 0.29,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Distortion Strike",
+   "id": "57556595-8ede-4a35-b3a4-0e6f8bfc4d9d",
+   "usd": 0.6,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.32,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Lord of Tresserhorn",
+    "Tainted Strike"
+   ],
+   "results": [
+    "Target opponent loses the game"
+   ],
+   "id": "264-1218"
+  },
+  {
+   "cards": [
+    "Lord of Tresserhorn",
+    "Phyresis"
+   ],
+   "results": [
+    "Target opponent loses the game"
+   ],
+   "id": "264-4651"
+  },
+  {
+   "cards": [
+    "Lord of Tresserhorn",
+    "Grafted Exoskeleton"
+   ],
+   "results": [
+    "Target opponent loses the game"
+   ],
+   "id": "264-3681"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Alliances",
+   "setCode": "all",
+   "released": "1996-06-10",
+   "artist": "Anson Maddocks",
+   "illustration": "6c28954f-bf26-4ee0-b81b-3693c9bfae7d",
+   "usd": 3.22,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/all/112/lord-of-tresserhorn?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/f/5fc9497a-42bf-4d78-afaf-67645514ade4.jpg?1783947165",
+     "large": "https://cards.scryfall.io/large/front/5/f/5fc9497a-42bf-4d78-afaf-67645514ade4.jpg?1783947165",
+     "png": "https://cards.scryfall.io/png/front/5/f/5fc9497a-42bf-4d78-afaf-67645514ade4.png?1783947165",
+     "art": "https://cards.scryfall.io/art_crop/front/5/f/5fc9497a-42bf-4d78-afaf-67645514ade4.jpg?1783947165",
+     "border": "https://cards.scryfall.io/border_crop/front/5/f/5fc9497a-42bf-4d78-afaf-67645514ade4.jpg?1783947165"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Lord of Tresserhorn lidera um deck azul, preto e vermelho (Grixis) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode envenenar os oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Lord of Tresserhorn custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Gravecrawler, Temur Battle Rage, Phyresis."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Gravecrawler",
+   "Temur Battle Rage",
+   "Phyresis",
+   "Psychotic Fury"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. A mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 15,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Ao entrar, você perde 2 de vida, sacrifica duas criaturas e um oponente compra duas. Pagando 1, se regenera.",
+   "use": "Sacrifique fichas e use Lord como ameaça difícil de matar."
+  }
+ }
+}

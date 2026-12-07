@@ -1,0 +1,944 @@
+{
+ "name": "Rigo, Streetwise Mentor",
+ "slug": "rigo-streetwise-mentor",
+ "colors": [
+  "G",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1672,
+ "type": "Legendary Creature — Cat Citizen",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg?1783923073",
+  "art": "https://cards.scryfall.io/art_crop/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg?1783923073",
+  "small": "https://cards.scryfall.io/small/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg?1783923073"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.97,
+  "poison": 0.34,
+  "control": 0.3,
+  "combo": 0.17,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "draw": 0.45,
+  "blink": 0.11,
+  "lifegain": 0.09
+ },
+ "table": {
+  "aggro": 1,
+  "engine": 0.17,
+  "reactive": 0.3
+ },
+ "tribes": {},
+ "topTags": [
+  "Aggro",
+  "Tokens",
+  "Weenies",
+  "Card Draw",
+  "Infect",
+  "Control"
+ ],
+ "oracle": "Rigo enters with a shield counter on it. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)\nWhenever you attack a player or planeswalker with one or more creatures with power 1 or less, draw a card.",
+ "manaCost": "{G/W}{W}{W/U}",
+ "scryfall": "https://scryfall.com/card/snc/215/rigo-streetwise-mentor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/rigo-streetwise-mentor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Edric, Spymaster of Trest",
+  "Derevi, Empyrial Tactician",
+  "Ezuri, Claw of Progress",
+  "Sidar Kondo of Jamuraa",
+  "Tetsuko Umezawa, Fugitive",
+  "Tymna the Weaver"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bident of Thassa",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "94751d5e-7693-44af-b1b5-e440677dc7a2"
+   },
+   {
+    "name": "Brokers Hideout",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.58,
+    "id": "989b299b-daa9-4bda-94e2-9a2f0e8f2bce"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Seaside Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "3a2bb545-87c2-4c09-b56d-8f2a2bf9f9e5"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Tranquil Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "228a8488-f2f2-4a60-b9ec-60cb5649c15c"
+   },
+   {
+    "name": "Aegis Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "c7f2014a-fbc9-447c-a440-e06d01066bb9"
+   },
+   {
+    "name": "Arboreal Grazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "9eb7b2ae-a364-485b-ae75-10dbb0af5541"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Baldin, Century Herdmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "fc018483-69a7-4c4c-adfe-44071f53a7de"
+   },
+   {
+    "name": "Caelorna, Coral Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "e8654e38-4230-4094-b815-778bfb5d06f2"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Esior, Wardwing Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "86958821-76eb-43a5-974b-7c945e826a66"
+   },
+   {
+    "name": "Faerie Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.44,
+    "id": "f0b96dc7-d046-4b64-b3a8-8bf5ac7c8f9b"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Gold-Forged Thopteryx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "6917d51b-eb61-4e7e-8336-8b4adf8d1e39"
+   },
+   {
+    "name": "Gudul Lurker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "c84d5344-2d15-43da-b536-27e0d308606b"
+   },
+   {
+    "name": "Healer's Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "069cfaa5-bba4-4503-b54e-b98fa9f0a0fc"
+   },
+   {
+    "name": "Insidious Fungus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.5,
+    "id": "d60d2e62-06da-410a-81ed-6cebb2632fb6"
+   },
+   {
+    "name": "Invisible Stalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "14d265aa-c1d8-4faa-b282-5c273ab725fd"
+   },
+   {
+    "name": "Jazal Goldmane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "616d54a1-33f7-47c9-852f-4f3a07309f27"
+   },
+   {
+    "name": "Jolrael, Mwonvuli Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "188f9016-275f-4060-8b11-9cdeef3759bd"
+   },
+   {
+    "name": "Judge's Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ed363208-cf66-4205-8512-b999b67227d3"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Looter il-Kor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7083c77c-166f-4c6f-a2ca-dd1b877ff5f7"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Mirror Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4"
+   },
+   {
+    "name": "Mischievous Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "20d89cec-528b-4b2a-87db-e11ce0000622"
+   },
+   {
+    "name": "Mist-Cloaked Herald",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.44,
+    "id": "1e19ed76-26fe-4e39-8d65-959ae5675d5e"
+   },
+   {
+    "name": "Ornithopter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "305078a5-ac18-4721-bba2-3434eba5b1cf"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Shoreline Looter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d5bf8cf0-419a-4dc9-9342-aad55c1af05a"
+   },
+   {
+    "name": "Sidar Kondo of Jamuraa",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "755cf134-e91e-4aa4-be44-b7a53a7f9e20"
+   },
+   {
+    "name": "Signal Pest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "be065962-f2ed-4ab9-be6b-bfc66d63ff4e"
+   },
+   {
+    "name": "Siren Stormtamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "073c301e-5bb6-49fa-bf61-2f662030540f"
+   },
+   {
+    "name": "Slither Blade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.17,
+    "id": "859e5ca5-c184-47ee-a2ea-8075847f46d9"
+   },
+   {
+    "name": "Soltari Foot Soldier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "bdf295dc-72df-4097-b767-d89ab807bf2e"
+   },
+   {
+    "name": "Spectral Sailor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "5ef30b6c-0806-4bf6-9a84-c2aea8d84cf1"
+   },
+   {
+    "name": "Studious First-Year",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "24f888dd-785c-4089-a89c-03f9080130ed"
+   },
+   {
+    "name": "Swooping Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b62c740d-260d-4dfa-b6b3-9a1527538f89"
+   },
+   {
+    "name": "Tetsuko Umezawa, Fugitive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "3983d71e-3c23-4b36-b331-08e0707d8245"
+   },
+   {
+    "name": "Triton Shorestalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.43,
+    "id": "511bff25-3213-42c4-8abd-9eda49f8dc96"
+   },
+   {
+    "name": "Assault Formation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "40452217-9d8c-48e7-b5b4-2740b97bea2a"
+   },
+   {
+    "name": "Assemble the Players",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f5bcb21a-8559-4791-8cd0-482e7b8dcfd2"
+   },
+   {
+    "name": "Feywild Visitor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "88e833a9-d82f-4942-a488-67d9c02817db"
+   },
+   {
+    "name": "Military Intelligence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "28ba3c56-94f2-4bb3-86e2-e84d5b9fb013"
+   },
+   {
+    "name": "Reconnaissance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9fdd83d4-b473-498f-b45e-174f025e1259"
+   },
+   {
+    "name": "Biomass Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "9894bed2-c5dc-4569-9ed9-1d40df906f58"
+   },
+   {
+    "name": "Disdainful Stroke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e5d04dc3-854d-4e32-a53e-546e133b7f0b"
+   },
+   {
+    "name": "Exotic Pets",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "902f1ed8-5c10-45e4-8f2f-182e800faab4"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Protect the Negotiators",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "bb6db604-8bbe-4719-88bd-f3cad8c4725d"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Tower Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "adacc68a-0bc5-49ee-b5f8-d61024952ce9"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Citywide Bust",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "33d1a51a-abf0-458c-98ae-98fcf4063fd9"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Expel the Interlopers",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "bbdf088c-3067-4df2-92f7-95fed5b304b8"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Patch Up",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "2ce30c92-c5f2-45d2-819e-177390bc26f5"
+   },
+   {
+    "name": "Slaughter the Strong",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "9b4a42d9-4568-414d-8caf-9a7c33073059"
+   }
+  ],
+  "curve": [
+   7,
+   19,
+   19,
+   10,
+   4,
+   2,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 2,
+   "Terrenos": 36,
+   "Criaturas": 38,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 7
+  },
+  "usd": 34,
+  "priced": 72
+ },
+ "upgrades": [
+  {
+   "name": "Toski, Bearer of Secrets",
+   "id": "e82e61d1-488d-4627-a54c-d8496a967814",
+   "usd": 6.58,
+   "cmc": 4,
+   "type": "Legendary Creature — Squirrel",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Battle of Bywater",
+   "id": "9bae7a4d-9117-43c5-a048-80a0ddadc034",
+   "usd": 2.21,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Delney, Streetwise Lookout",
+   "id": "be219928-3d0e-4d00-b124-152ce8a8c13b",
+   "usd": 37.14,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Scout",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Azure Beastbinder",
+   "id": "211af1bf-910b-41a5-b928-f378188d1871",
+   "usd": 0.61,
+   "cmc": 2,
+   "type": "Creature — Rat Rogue",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Raise the Past",
+   "id": "6c6be129-56da-4fe7-a6bd-6a1d402c09e1",
+   "usd": 0.65,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.29,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Prince Imrahil the Fair",
+   "id": "7d486def-7c3f-41e9-bb28-4582450a7b9e",
+   "usd": 0.24,
+   "cmc": 2,
+   "type": "Legendary Creature — Human Noble",
+   "synergy": 0.29,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Haywire Mite",
+   "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7",
+   "usd": 0.52,
+   "cmc": 1,
+   "type": "Artifact Creature — Insect",
+   "synergy": 0.26,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Swords to Plowshares",
+   "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0",
+   "usd": 1.42,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996",
+   "large": "https://cards.scryfall.io/large/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996",
+   "png": "https://cards.scryfall.io/png/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.png?1783922996",
+   "art": "https://cards.scryfall.io/art_crop/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996",
+   "border": "https://cards.scryfall.io/border_crop/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996"
+  },
+  "set": "Streets of New Capenna",
+  "artist": "Meel Tamphanon"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Meel Tamphanon",
+   "illustration": "ec8fcbd4-b272-4baa-9f3c-34f3928042c7",
+   "usd": 1.41,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/394/rigo-streetwise-mentor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996",
+     "large": "https://cards.scryfall.io/large/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996",
+     "png": "https://cards.scryfall.io/png/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.png?1783922996",
+     "art": "https://cards.scryfall.io/art_crop/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996",
+     "border": "https://cards.scryfall.io/border_crop/front/6/2/62ad3b18-1666-4cd8-ad7f-ddf021522dfb.jpg?1783922996"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Scott Murphy",
+   "illustration": "6ff75be7-3814-4e07-8a1b-17cea3406996",
+   "usd": 0.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/215/rigo-streetwise-mentor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg?1783923073",
+     "large": "https://cards.scryfall.io/large/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg?1783923073",
+     "png": "https://cards.scryfall.io/png/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.png?1783923073",
+     "art": "https://cards.scryfall.io/art_crop/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg?1783923073",
+     "border": "https://cards.scryfall.io/border_crop/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg?1783923073"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Rigo lidera um deck branco, azul e verde (Bant) que vence com um exército de criaturas, comprando muitas cartas. Também pode envenenar os oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Rigo custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Tetsuko Umezawa, Fugitive, Dusk // Dawn, Siren Stormtamer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Tetsuko Umezawa, Fugitive",
+   "Dusk // Dawn",
+   "Siren Stormtamer",
+   "Mirror Entity"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 3,
+   "wipe": 4,
+   "counter": 4,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Entra com escudo. Atacando com criaturas de poder 1 ou menos, compra uma carta.",
+   "use": "Jogue criaturas pequenas e ataque todo turno."
+  }
+ }
+}

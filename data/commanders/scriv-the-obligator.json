@@ -1,0 +1,938 @@
+{
+ "name": "Scriv, the Obligator",
+ "slug": "scriv-the-obligator",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2436,
+ "type": "Legendary Creature — Inkling Bird",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+  "art": "https://cards.scryfall.io/art_crop/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+  "small": "https://cards.scryfall.io/small/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 60,
+ "strategies": {
+  "tokens": 0.35,
+  "voltron": 0.89,
+  "combat": 0.4,
+  "burn": 0.07,
+  "control": 0.23
+ },
+ "motors": {
+  "blink": 0.5,
+  "permanents": 1
+ },
+ "table": {
+  "reactive": 0.23,
+  "politics": 0.4
+ },
+ "tribes": {},
+ "topTags": [
+  "Enchantress",
+  "Auras",
+  "Blink",
+  "Forced Combat",
+  "Tokens",
+  "Pillow Fort"
+ ],
+ "oracle": "Flying, deathtouch\nWhenever Scriv enters or attacks, create a white Aura enchantment token named Contract attached to target creature an opponent controls. The token has enchant creature and \"Whenever enchanted creature attacks, it gets +2/+0 until end of turn if it's attacking one of your opponents. Otherwise, its controller loses 2 life.\"",
+ "manaCost": "{2}{W}{B}",
+ "scryfall": "https://scryfall.com/card/soc/9/scriv-the-obligator?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/scriv-the-obligator",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Eriette of the Charmed Apple",
+  "Breena, the Demagogue",
+  "Mathas, Fiend Seeker",
+  "Killian, Ink Duelist",
+  "Shadrix Silverquill",
+  "Queen Marchesa"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Arcane Lighthouse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.98,
+    "id": "e2384e42-2442-4b40-9bae-8db470d2fb8c"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Desolate Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6a261c7d-38a4-4000-97b2-76e7ab9989c5"
+   },
+   {
+    "name": "Eclipsed Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.51,
+    "id": "3f5519be-1990-49f5-a71e-03816310eb14"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Fabled Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1661f505-a459-4fae-9fc0-d9e0ee9aaddb"
+   },
+   {
+    "name": "Fetid Heath",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "ae07ff9f-d5a8-4220-b08f-fe8fad5adcb7"
+   },
+   {
+    "name": "Forum of Amity",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.12,
+    "id": "1de6c6cc-0c55-4997-8623-d7f796bd9ab8"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Silverquill Campus",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "354efff0-aea5-4274-94d6-9fce02430255"
+   },
+   {
+    "name": "Sunlit Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "fa447616-db24-4729-bf66-7f72aba0272d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Turbulent Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 10.13,
+    "id": "da54562d-8c09-4728-bb2b-ae8d464106b8"
+   },
+   {
+    "name": "Umbral Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aed490b7-471c-48ae-bfe0-d07721e26ef8"
+   },
+   {
+    "name": "Ajani's Chosen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "bc20cca0-303f-4463-85ae-26b80ff26211"
+   },
+   {
+    "name": "Archon of Sun's Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "0d3af89d-d22c-45e8-9fec-170ac9bb0a34"
+   },
+   {
+    "name": "Armored Skyhunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "707e9d2e-3934-4b90-878d-4699ac1cbe89"
+   },
+   {
+    "name": "Breena, the Demagogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.75,
+    "id": "599f87c8-643e-4224-93a5-853c0bd4e497"
+   },
+   {
+    "name": "Combat Calligrapher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "3c154814-72e4-4cca-a927-66c58602ae80"
+   },
+   {
+    "name": "Defacing Duskmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "c35a1c6f-1656-4619-9ab8-40044c857a7f"
+   },
+   {
+    "name": "Doomwake Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "0be3f848-ba01-4890-a3a1-ed0dfb564632"
+   },
+   {
+    "name": "Eidolon of Countless Battles",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "4ad6fcb1-7c35-4111-8f1e-d18a2fae5638"
+   },
+   {
+    "name": "Eiganjo Dynastorian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.58,
+    "id": "09d1f048-f411-4677-a0dc-dbddd06fe694"
+   },
+   {
+    "name": "Eriette of the Charmed Apple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "baf256c5-1b4c-4fbe-94e4-1538d2577f8f"
+   },
+   {
+    "name": "Firemane Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.72,
+    "id": "c86269cc-bf4d-44b4-ad4b-8356857c532f"
+   },
+   {
+    "name": "Hateful Eidolon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ff028d0b-066a-4769-89bc-f267d15eb707"
+   },
+   {
+    "name": "Herald of Amity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "0a36fe06-225f-44c6-b608-452344e3585a"
+   },
+   {
+    "name": "Keen Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "0446a3df-6f77-4b86-b694-ce99feb3d9ab"
+   },
+   {
+    "name": "Killian, Decisive Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "76b6c35a-bb92-4ad3-8f85-88b9bafc6266"
+   },
+   {
+    "name": "Killian, Ink Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9f51c115-dc9b-40a4-849d-3fc0c26e5a39"
+   },
+   {
+    "name": "Kor Spiritdancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "48da45bd-ed72-4239-af02-e848703a1d02"
+   },
+   {
+    "name": "Mangara, the Diplomat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "49d0d7ec-4bee-47d3-91a6-43510be65402"
+   },
+   {
+    "name": "Nils, Discipline Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "c34cff04-01b0-4849-85bf-9e0b034be0e6"
+   },
+   {
+    "name": "Pearl-Ear, Imperial Advisor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7766331f-d167-42e2-9b29-96f957afc317"
+   },
+   {
+    "name": "Shadrix Silverquill",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "13da3956-c0f3-4131-be76-5f7683eeb814"
+   },
+   {
+    "name": "Sram, Senior Edificer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.75,
+    "id": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207"
+   },
+   {
+    "name": "Starfield Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "e8f2fcb4-8d06-49ac-9c70-9c54d77c6d86"
+   },
+   {
+    "name": "Tomik, Wielder of Law",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "8a7fc460-fc49-480f-8ee2-28a173509f0b"
+   },
+   {
+    "name": "Transcendent Envoy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "363a88de-c9ae-41b8-a8d8-321a1b95a427"
+   },
+   {
+    "name": "Angelic Destiny",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "a588b610-86bb-4a18-b54e-a12f7d7d15c8"
+   },
+   {
+    "name": "Animate Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 7.4,
+    "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8"
+   },
+   {
+    "name": "Chains of Custody",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "3484b0bb-f305-404b-b4a9-430296061365"
+   },
+   {
+    "name": "Changing Loyalty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.2,
+    "id": "5c2e30d4-98ab-46a7-87ab-1c36c43ab34a"
+   },
+   {
+    "name": "Coercive Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "f98ca390-d2ea-41c8-93ed-57fcd22737d8"
+   },
+   {
+    "name": "Darksteel Mutation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "94ab0a75-96ab-4254-a8ec-99d543648431"
+   },
+   {
+    "name": "Eldrazi Conscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 1.62,
+    "id": "33965c48-a7ce-4a04-8251-8eeb2d908c0b"
+   },
+   {
+    "name": "Ethereal Armor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "fd0e8a82-0201-483e-a976-5f29764b35a4"
+   },
+   {
+    "name": "Fallen Ideal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "f54acc9f-d128-49d4-b1a9-47a7ece13833"
+   },
+   {
+    "name": "Flickering Ward",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "23fcd6a8-be83-4304-ae32-d3dfc855f596"
+   },
+   {
+    "name": "Forum Filibuster",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "1c2fcf3e-63ce-45bd-afc4-2c11f54c70c4"
+   },
+   {
+    "name": "Ghoulish Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "f6fab24d-0174-4248-8481-52194e05d6f9"
+   },
+   {
+    "name": "Gift of Immortality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "4ae22015-073a-4666-9e3b-15dcf61f50ce"
+   },
+   {
+    "name": "Intermediate Chirography",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "d60c64aa-57a9-4082-82f4-af0d89c1a52d"
+   },
+   {
+    "name": "Martial Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "41ccc31c-9377-4e8a-aede-248d16cd5264"
+   },
+   {
+    "name": "Parasitic Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "1d312b2e-c529-42ac-ad9e-73573e5f1c34"
+   },
+   {
+    "name": "Redemption Arc",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.58,
+    "id": "49326de1-d3b0-4f2b-95bc-5f2878e14a89"
+   },
+   {
+    "name": "Sage's Reverie",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "5515393a-7d4d-454f-a550-156862ab02f1"
+   },
+   {
+    "name": "Screams from Within",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "27e2a759-971d-455b-845c-2e9b471950bb"
+   },
+   {
+    "name": "Sentinel's Eyes",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9f50278a-06fc-4b11-a1d2-d28cd213ff8f"
+   },
+   {
+    "name": "Sheltered by Ghosts",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.17,
+    "id": "8e8a5cfe-1b3f-4414-b9a4-078bdb4072a7"
+   },
+   {
+    "name": "Shielded by Faith",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "681149f2-0802-4ab7-9521-3b3c7281f55d"
+   },
+   {
+    "name": "Songbirds' Blessing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "4d1e229a-ed04-4d8d-90a9-5a451ca81470"
+   },
+   {
+    "name": "Spirit Mantle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "8ac5a048-e8aa-48e8-b51b-b4e9a5b63ea6"
+   },
+   {
+    "name": "Anguished Unmaking",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.62,
+    "id": "8a6357d2-f77c-4df7-90cd-6e416e6405cc"
+   },
+   {
+    "name": "Cloudshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.44,
+    "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d"
+   },
+   {
+    "name": "Flicker of Fate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "59e19bac-176c-4e37-bfc8-27c00de7c37f"
+   },
+   {
+    "name": "Fracture",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "cba33bf7-0919-408c-8eb0-0bb9fe920c81"
+   },
+   {
+    "name": "Inkshield",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 5.18,
+    "id": "3362ade8-d585-40be-8486-382cad6efaf8"
+   },
+   {
+    "name": "Vanishing Verse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "32bae5ce-50e5-4908-b3d7-6b43050bf769"
+   },
+   {
+    "name": "Promise of Loyalty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "ab7e2cfa-9c5f-4594-bdcd-2dcd2fb3340b"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   },
+   {
+    "name": "Winds of Rath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "8dee155b-1f06-4d74-afa8-a1244c254978"
+   }
+  ],
+  "curve": [
+   6,
+   5,
+   17,
+   19,
+   10,
+   5,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 25,
+   "Encantamentos": 24,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 3
+  },
+  "usd": 60,
+  "priced": 75
+ },
+ "upgrades": [
+  {
+   "name": "Ghostly Prison",
+   "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e",
+   "usd": 7.27,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Sphere of Safety",
+   "id": "5c4e3031-ffc2-4d4d-a9f9-e85820059315",
+   "usd": 4.64,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.5,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ephemerate",
+   "id": "dfde3f35-7993-45cd-9e08-4246cae3885a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.47,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Ondu Spiritdancer",
+   "id": "ee1c6432-54d7-4b57-a554-f7194d74e03c",
+   "usd": 7.15,
+   "cmc": 5,
+   "type": "Creature — Kor Cleric",
+   "synergy": 0.48,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Teleportation Circle",
+   "id": "90140bc0-4a9c-4422-b07c-3400c7ccde56",
+   "usd": 11.26,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Land Tax",
+   "id": "c70d3706-9d28-49ac-8718-4a516413e727",
+   "usd": 16.6,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.43,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Grim Guardian",
+   "id": "732b5444-0410-430b-87ca-cf2d9f165bd7",
+   "usd": 0.26,
+   "cmc": 3,
+   "type": "Enchantment Creature — Zombie",
+   "synergy": 0.41,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "All That Glitters",
+   "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd",
+   "usd": 0.6,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.39,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+   "large": "https://cards.scryfall.io/large/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+   "png": "https://cards.scryfall.io/png/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.png?1783903867",
+   "art": "https://cards.scryfall.io/art_crop/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+   "border": "https://cards.scryfall.io/border_crop/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867"
+  },
+  "set": "Secrets of Strixhaven Commander",
+  "artist": "Brian Valeza"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secrets of Strixhaven Commander",
+   "setCode": "soc",
+   "released": "2026-04-24",
+   "artist": "Brian Valeza",
+   "illustration": "1164ada0-758a-4fdd-8fd0-fbc5d86a950b",
+   "usd": 0.71,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/soc/9/scriv-the-obligator?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+     "large": "https://cards.scryfall.io/large/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+     "png": "https://cards.scryfall.io/png/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.png?1783903867",
+     "art": "https://cards.scryfall.io/art_crop/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867",
+     "border": "https://cards.scryfall.io/border_crop/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg?1783903867"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Scriv lidera um deck branco e preto (Orzhov) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode atacar mais de uma vez por turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Scriv custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Eriette of the Charmed Apple, Killian, Decisive Mentor, Hateful Eidolon."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Eriette of the Charmed Apple",
+   "Killian, Decisive Mentor",
+   "Hateful Eidolon",
+   "Ghoulish Impetus"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "4 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 4,
+   "theft": 0,
+   "tokens": 9,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Voa e tem toque mortífero. Quando entra ou ataca, coloca um contrato numa criatura de oponente: se ela atacar outro oponente, ganha +2/+0; se atacar você, o dono perde 2 de vida.",
+   "use": "Espalhe contratos e incentive a mesa a brigar entre si, longe de você."
+  }
+ }
+}

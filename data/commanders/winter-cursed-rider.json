@@ -1,0 +1,877 @@
+{
+ "name": "Winter, Cursed Rider",
+ "slug": "winter-cursed-rider",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1027,
+ "type": "Legendary Creature — Human Warlock",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.jpg?1783907852",
+  "art": "https://cards.scryfall.io/art_crop/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.jpg?1783907852",
+  "small": "https://cards.scryfall.io/small/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.jpg?1783907852"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 25,
+ "strategies": {
+  "tokens": 0.09,
+  "control": 0.11,
+  "combo": 0.1,
+  "reanimator": 0.08
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "reactive": 0.11
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Vehicles",
+  "Control",
+  "Combo",
+  "Affinity",
+  "Tokens"
+ ],
+ "oracle": "Ward—Pay 2 life.\nArtifacts you control have \"Ward—Pay 2 life.\"\nExhaust — {2}{U}{B}, {T}, Exile X artifact cards from your graveyard: Each other nonartifact creature gets -X/-X until end of turn. (Activate each exhaust ability only once.)",
+ "manaCost": "{U}{B}",
+ "scryfall": "https://scryfall.com/card/dft/228/winter-cursed-rider?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/winter-cursed-rider",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Armix, Filigree Thrasher",
+  "Silas Renn, Seeker Adept",
+  "Padeem, Consul of Innovation",
+  "Trazyn the Infinite",
+  "Imotekh the Stormlord",
+  "Eloise, Nephalia Sleuth"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Aether Syphon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "d7033739-4cd8-4727-b9b5-099fb597006b"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Carrion Cruiser",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "dc00fdee-3d24-4360-a4d2-ffd3c08a462d"
+   },
+   {
+    "name": "Cryogen Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75"
+   },
+   {
+    "name": "Demonic Junker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "554cd1fd-144d-4b32-a6e9-42e66fd6224d"
+   },
+   {
+    "name": "Grim Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "9bfdf60a-6f67-4872-8961-d63776b192c3"
+   },
+   {
+    "name": "Guidelight Matrix",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "cccf7fb5-c043-4a1f-ad2f-edb280cb5037"
+   },
+   {
+    "name": "Haunted Hellride",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "e2ce0d37-d5d7-49dd-885e-9998bb8abede"
+   },
+   {
+    "name": "Hulldrifter",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "402666f8-c9cc-4e8f-abaa-6c38be90cdd2"
+   },
+   {
+    "name": "Midnight Mangler",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "237568e3-7331-4bbb-a091-a766723134fc"
+   },
+   {
+    "name": "Murmuring Volume",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "d68eab2e-89dd-4377-b7af-01512b1804a0"
+   },
+   {
+    "name": "Possession Engine",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "f206b0a1-50d8-4d53-850d-fb15fd328267"
+   },
+   {
+    "name": "Rangers' Refueler",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "67d2d713-8acb-4e3d-bd1d-0416fe9b9ef6"
+   },
+   {
+    "name": "Repurposing Bay",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.69,
+    "id": "0cf1ace1-b7f5-4bd9-a494-ee7cb6c1f854"
+   },
+   {
+    "name": "Ripclaw Wrangler",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "d4981a4a-6eca-4f84-8715-8e2672507b59"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "The Last Ride",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "9cbb7b4e-bd32-44a0-9396-16738c5e4381"
+   },
+   {
+    "name": "Amonkhet Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "4f312807-ea2a-4385-8774-4e23b4a5d4a6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Murky Sewer",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "6098d8be-4e3f-455d-8799-91435bf45a1c"
+   },
+   {
+    "name": "Night Market",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "a8c1dce3-6136-4294-9d2b-5ef8527d733b"
+   },
+   {
+    "name": "Serpent's Pass",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "ad87bff5-9b8c-44e4-a6d3-8cc71be9640a"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Theorix Annex",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "97bbbd23-ecb1-4407-ac14-dede08532a1e"
+   },
+   {
+    "name": "Bilbo, Luckwearer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "8bff0aa6-16d9-4c83-b598-ef00a3b33d2c"
+   },
+   {
+    "name": "Chief of the Foundry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "39e20660-c7f6-4326-928d-cc71cc72a20c"
+   },
+   {
+    "name": "Deathless Pilot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "e704fb95-17b7-432a-831c-18abe7d9cc73"
+   },
+   {
+    "name": "Diversion Unit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "e04d4fa6-1fa3-4bfd-a462-47c23ccf9124"
+   },
+   {
+    "name": "Engine Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "949d6137-98d3-4f46-ab1e-08d7492af307"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Gearseeker Serpent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.19,
+    "id": "3dca0007-42d3-4ee2-8e88-361d80a7103c"
+   },
+   {
+    "name": "Geist of Saint Thalia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.07,
+    "id": "9c334530-0880-46b5-a358-9603eee3cecf"
+   },
+   {
+    "name": "Guidelight Optimizer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "e9fc07dd-05b1-49ed-a3ee-46c31b8e0a3d"
+   },
+   {
+    "name": "Harmonized Trio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.77,
+    "id": "617208ff-dd9b-44fd-a740-d3188081e5cc"
+   },
+   {
+    "name": "Hullcarver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "817b5b18-beb5-48c8-aa45-0515ff9ca5da"
+   },
+   {
+    "name": "Machine Man, Model X-51",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "b15fcd0a-ad2a-4265-a4f6-c11d361ad686"
+   },
+   {
+    "name": "Memory Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "6b199ce2-0ea0-47e5-a36c-36373be53fec"
+   },
+   {
+    "name": "Mutant Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "7cec5105-3907-40d2-8e46-95acfaaaa0cc"
+   },
+   {
+    "name": "Oildeep Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.75,
+    "id": "a5e2d09e-b9f5-4a0d-96d3-984b5c2c387d"
+   },
+   {
+    "name": "Pactdoll Terror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "70226354-47b7-4f9d-a5a8-559d17f07720"
+   },
+   {
+    "name": "Shuri, Wakandan Inventor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "65005522-555e-4479-939c-be16e0262f6f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spikeshell Harrier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "8f1ece22-ca32-45bb-b5f4-480f9b366cb5"
+   },
+   {
+    "name": "The Speed Demon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.8,
+    "id": "62242a80-0444-4a0e-a868-97eabcc77648"
+   },
+   {
+    "name": "Transit Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6727169f-c33a-4ca5-889d-a63bcfc5a3f0"
+   },
+   {
+    "name": "Viv Vision, Teen Synthezoid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "85cc170a-ecd2-4870-b675-7ece88813995"
+   },
+   {
+    "name": "Waxen Shapethief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "412aaa30-b9cd-4cf8-beb8-1c1229667b31"
+   },
+   {
+    "name": "Wreck Remover",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "e3151960-cc0c-47b5-b476-295d7a17ae14"
+   },
+   {
+    "name": "Wreckage Wickerfolk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "aeff3db7-81ac-4c51-9954-bc1dbcb8c4e3"
+   },
+   {
+    "name": "Wretched Doll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "4983177d-fbf4-47fa-997f-9d08294870f2"
+   },
+   {
+    "name": "Yuriko, Hope from the Shadows",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "45e81487-8b8c-480b-922a-eaa9edc7201d"
+   },
+   {
+    "name": "Fateful Discovery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.64,
+    "id": "a1142fa1-b861-4876-aa48-402af35aaa63"
+   },
+   {
+    "name": "Flood the Engine",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "57402f7c-5d4c-4f1e-8bce-a2328a297111"
+   },
+   {
+    "name": "Unstoppable Plan",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.2,
+    "id": "aaeb5981-7e6a-4ffd-bb02-4757b2e92f08"
+   },
+   {
+    "name": "Bounce Off",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "7b3c8dda-2405-4879-8dd1-e790a833c42d"
+   },
+   {
+    "name": "Maximum Overdrive",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "5f6e5bb2-cfe9-48e5-86f9-e21f3d328327"
+   },
+   {
+    "name": "Multiply by Zero",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "90d684a4-9639-4792-8760-2011a7a85370"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Spectral Interference",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "860cb8af-a5f6-47e7-a34b-7b9f11ddc8c6"
+   },
+   {
+    "name": "Spin Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "be722ac5-e8c4-4180-aed0-7c28895afc0d"
+   },
+   {
+    "name": "Trip Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "273061f3-7aa7-4cb0-afd6-616252b88948"
+   },
+   {
+    "name": "Wander Off",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "3d409512-50b9-4a38-91b0-19ba25227992"
+   },
+   {
+    "name": "Back on Track",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "884c0032-9c62-4028-a55f-6a3da2545654"
+   },
+   {
+    "name": "Cruel Alliance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "d895d5a1-d382-438b-8551-e142bb5142af"
+   },
+   {
+    "name": "Haunt the Network",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "478d236c-9778-435a-ac21-bd0017a17d5b"
+   },
+   {
+    "name": "Hellish Sideswipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "7a9db650-47f9-46d7-ac17-8d19fef6d6b0"
+   },
+   {
+    "name": "One with the Machine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "17f2aaf5-6c1f-4663-865f-6cdd5640485a"
+   },
+   {
+    "name": "Risky Shortcut",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "c80aa587-4445-43d7-abc0-654d94ff4cda"
+   },
+   {
+    "name": "Stall Out",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "4ea0e0d3-833f-4353-b648-57b0b657cc1c"
+   }
+  ],
+  "curve": [
+   4,
+   8,
+   17,
+   14,
+   10,
+   8,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 17,
+   "Terrenos": 37,
+   "Criaturas": 27,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 7
+  },
+  "usd": 25,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Sai, Master Thopterist",
+   "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08",
+   "usd": 0.38,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.52,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Thopter Spy Network",
+   "id": "babc5799-31f3-452e-a61d-5c11f9f81bf9",
+   "usd": 0.44,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.52,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Etherium Sculptor",
+   "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b",
+   "usd": 0.8,
+   "cmc": 2,
+   "type": "Artifact Creature — Vedalken Artificer",
+   "synergy": 0.51,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Seat of the Synod",
+   "id": "57a194b3-2899-4dee-977a-c77df0b94dfe",
+   "usd": 1.43,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.49,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Emry, Lurker of the Loch",
+   "id": "c977d89a-bfd1-4e98-9d95-3e41c53dd188",
+   "usd": 0.94,
+   "cmc": 3,
+   "type": "Legendary Creature — Merfolk Wizard",
+   "synergy": 0.49,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kappa Cannoneer",
+   "id": "99cd996f-be74-4dbb-9460-6d650cedfca6",
+   "usd": 0.54,
+   "cmc": 6,
+   "type": "Artifact Creature — Turtle Warrior",
+   "synergy": 0.47,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thought Monitor",
+   "id": "18a6ea89-417c-4ee0-a410-8a0067b92967",
+   "usd": 0.41,
+   "cmc": 7,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.39,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mistvault Bridge",
+   "id": "0f8f73a1-a888-48fc-b4ba-0d87c9af389e",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Lands"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806",
+   "large": "https://cards.scryfall.io/large/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806",
+   "png": "https://cards.scryfall.io/png/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.png?1783907806",
+   "art": "https://cards.scryfall.io/art_crop/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806",
+   "border": "https://cards.scryfall.io/border_crop/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806"
+  },
+  "set": "Aetherdrift",
+  "artist": "Ovidio Cartagena"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Ovidio Cartagena",
+   "illustration": "8c87d3e2-6644-46dd-9c92-9b7fba2f7201",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/369/winter-cursed-rider?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806",
+     "large": "https://cards.scryfall.io/large/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806",
+     "png": "https://cards.scryfall.io/png/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.png?1783907806",
+     "art": "https://cards.scryfall.io/art_crop/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806",
+     "border": "https://cards.scryfall.io/border_crop/front/6/1/61aa759b-a940-4071-9373-13e6aef62fe4.jpg?1783907806"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Daren Bader",
+   "illustration": "0dba5bde-c441-45e7-93a4-aa0d9baedace",
+   "usd": 0.2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/228/winter-cursed-rider?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.jpg?1783907852",
+     "large": "https://cards.scryfall.io/large/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.jpg?1783907852",
+     "png": "https://cards.scryfall.io/png/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.png?1783907852",
+     "art": "https://cards.scryfall.io/art_crop/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.jpg?1783907852",
+     "border": "https://cards.scryfall.io/border_crop/front/0/2/02d46d0e-3161-45b5-a49e-5cd592c67ddd.jpg?1783907852"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Winter lidera um deck azul e preto (Dimir) que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Winter custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Haunt the Network, Pactdoll Terror, Foundry Inspector."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Haunt the Network",
+   "Pactdoll Terror",
+   "Foundry Inspector",
+   "Demonic Junker"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "17 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 17,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 3,
+   "tutor": 2,
+   "graveyard": 3,
+   "selfmill": 5,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 2,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Mirar Winter ou seus artefatos custa 2 de vida. Uma vez, exilando X artefatos do cemitério, todas as outras criaturas não artefato ganham -X/-X.",
+   "use": "Encha o cemitério de artefatos para limpar a mesa."
+  }
+ }
+}

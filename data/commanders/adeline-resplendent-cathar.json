@@ -1,0 +1,916 @@
+{
+ "name": "Adeline, Resplendent Cathar",
+ "slug": "adeline-resplendent-cathar",
+ "colors": [
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3823,
+ "type": "Legendary Creature — Human Knight",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/d/1de30c12-2011-495a-be25-f7a46b23e142.jpg?1783907131",
+  "art": "https://cards.scryfall.io/art_crop/front/1/d/1de30c12-2011-495a-be25-f7a46b23e142.jpg?1783907131",
+  "small": "https://cards.scryfall.io/small/front/1/d/1de30c12-2011-495a-be25-f7a46b23e142.jpg?1783907131"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 44,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.05,
+  "control": 0.13
+ },
+ "motors": {
+  "counters": 0.14,
+  "lifegain": 0.09
+ },
+ "table": {
+  "aggro": 0.59,
+  "reactive": 0.13
+ },
+ "tribes": {
+  "humans": 0.6
+ },
+ "topTags": [
+  "Tokens",
+  "Aggro",
+  "Humans",
+  "+1/+1 Counters",
+  "Stax",
+  "Hatebears"
+ ],
+ "oracle": "Vigilance\nAdeline's power is equal to the number of creatures you control.\nWhenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control.",
+ "manaCost": "{1}{W}{W}",
+ "scryfall": "https://scryfall.com/card/tdc/108/adeline-resplendent-cathar?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/adeline-resplendent-cathar",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Brimaz, King of Oreskos",
+  "Myrel, Shield of Argive",
+  "Anim Pakal, Thousandth Moon",
+  "Darien, King of Kjeldor",
+  "God-Eternal Oketra",
+  "Prava of the Steel Legion"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Horn of Gondor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.93,
+    "id": "b14eaeec-d7ce-462a-90d3-2ae5ff605fdb"
+   },
+   {
+    "name": "Idol of Oblivion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.6,
+    "id": "cbc25725-1485-4d98-abe1-906520f868d8"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Castle Ardenvale",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "65e4de2e-47d2-4967-be31-9df0057a9c74"
+   },
+   {
+    "name": "Plains",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Windbrisk Heights",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "df441bae-3b9c-46a9-8287-870c00d58a64"
+   },
+   {
+    "name": "Bastion Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1582488a-ad15-487e-9271-6d9330b46fb4"
+   },
+   {
+    "name": "Benalish Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.69,
+    "id": "fc395215-a2ec-49e1-9b1b-f8fcfe73e361"
+   },
+   {
+    "name": "Beregond of the Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "6aad41a6-e894-43f8-a4b5-abc206836306"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Champion of the Parish",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.02,
+    "id": "ec2120ff-a6d4-4192-96c0-33c139155ddf"
+   },
+   {
+    "name": "Coppercoat Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d786f05d-78a2-41b6-a185-111e8c1b216b"
+   },
+   {
+    "name": "Court Street Denizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "c45b1d32-5a3a-4ec3-af11-d0ba947de175"
+   },
+   {
+    "name": "Daxos, Blessed by the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63"
+   },
+   {
+    "name": "Devout Chaplain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "4be0f70c-6bee-4208-8111-735b2fa31b4d"
+   },
+   {
+    "name": "Frontline Medic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "3e9ad9ce-f862-4663-9a36-caf0844eb416"
+   },
+   {
+    "name": "Goldnight Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "854ee15f-bf36-4b80-9717-6e6f02da790e"
+   },
+   {
+    "name": "Haazda Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "5c561d89-b02d-4f1a-b49a-cdf2def3404d"
+   },
+   {
+    "name": "Hanweir Militia Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7e137566-5033-48e8-88ba-65e3821b3cec"
+   },
+   {
+    "name": "Intrepid Adversary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.57,
+    "id": "773199f9-c83b-4a77-8342-9f1552ecf595"
+   },
+   {
+    "name": "Keeper of the Accord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "08788504-17b9-47b1-b928-f395d0057eed"
+   },
+   {
+    "name": "Knight of the White Orchid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.32,
+    "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d"
+   },
+   {
+    "name": "Lossarnach Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "08b78cd2-7c52-4dcd-b063-1ac5e96420d4"
+   },
+   {
+    "name": "Loyal Warhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "f408c5e4-e18d-4e4d-959a-f41df4c3019c"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Mirror Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4"
+   },
+   {
+    "name": "Odric, Master Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "13bfcec9-a789-41f1-aa3d-4e4cdd7555b2"
+   },
+   {
+    "name": "Prava of the Steel Legion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "e9e40e2a-e447-4754-a98b-5521e546781f"
+   },
+   {
+    "name": "Resolute Reinforcements",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "940f3989-77cc-49a9-92e0-095a75d80f0f"
+   },
+   {
+    "name": "Reverent Hoplite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "54153b9c-483e-4e5c-a1ab-b1c8a7a657d4"
+   },
+   {
+    "name": "Rumor Gatherer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5402543-0f0b-4301-8784-473b54aae4b3"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Thalia's Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.75,
+    "id": "9c2000ef-3e6b-4f44-8bd6-ed8119336d5a"
+   },
+   {
+    "name": "Thalia, Guardian of Thraben",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "c9f8b8fb-1cd8-450e-a1fe-892e7a323479"
+   },
+   {
+    "name": "Thraben Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e37a6777-6c93-4ea7-80e8-136326cb5e32"
+   },
+   {
+    "name": "Welcoming Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.74,
+    "id": "35a69bb5-b8e6-4558-9563-10c7a3662f93"
+   },
+   {
+    "name": "Glorious Anthem",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "17d154d3-7ae5-43ff-9978-d974285e2c89"
+   },
+   {
+    "name": "Honor of the Pure",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.79,
+    "id": "650a6831-c352-4ca7-9f8f-43ea99a1cf33"
+   },
+   {
+    "name": "Inspiring Leader",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "fc6eb9f3-0f7b-4623-806e-5e604a05d470"
+   },
+   {
+    "name": "Intangible Virtue",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77"
+   },
+   {
+    "name": "Paladin Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "5bf81fb1-7992-4ae9-b1a8-80c31579a2bf"
+   },
+   {
+    "name": "Rally the Ranks",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "03595195-3be2-4d18-b5c0-43b2dcc1c0f5"
+   },
+   {
+    "name": "Tocasia's Welcome",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "a267b031-467b-49bb-b371-31a0a00aeb94"
+   },
+   {
+    "name": "Valor in Akros",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "7e7428ad-4bd4-401d-a45c-3900bb05a3f7"
+   },
+   {
+    "name": "Brave the Elements",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "4c8ff6cd-e3ac-4024-aacb-86f7e1f43ba0"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Make a Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "9c26415d-9e98-480b-9e30-b3aed00d5f3d"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Raise the Alarm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "81d3e5c5-6531-48e7-9dd6-2db519dd61b1"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Valorous Stance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2565ab55-e89c-49bb-b03d-1e0cd3a0561e"
+   },
+   {
+    "name": "Elspeth, Sun's Champion",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "23dd121c-0e00-47a1-a722-a5257e2a6abb"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Cut a Deal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "088388a6-1cc3-4782-91af-504e70f40a97"
+   },
+   {
+    "name": "Hour of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "14d60131-8715-477d-8a67-5f1f99a906a8"
+   },
+   {
+    "name": "Increasing Devotion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0c786c28-1085-4b3e-9164-5fa3adfa5010"
+   },
+   {
+    "name": "Martial Coup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "41fa0230-e04f-4c10-8afa-a49dcb973e21"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   },
+   {
+    "name": "Visions of Glory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "11675d8a-cd81-4055-bdbd-2e709e12ba66"
+   }
+  ],
+  "curve": [
+   10,
+   6,
+   20,
+   18,
+   6,
+   3,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 34,
+   "Criaturas": 30,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 44,
+  "priced": 59
+ },
+ "upgrades": [
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.38,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cathars' Crusade",
+   "id": "5296e353-2efc-4d72-a877-7957eff630b9",
+   "usd": 8.51,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.37,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Belladonna Took",
+   "id": "388884fc-37c1-4021-bd83-7e8530fd10fa",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Hero of Bladehold",
+   "id": "8ca58965-1dfa-40ac-b6c8-f957167ff066",
+   "usd": 0.84,
+   "cmc": 4,
+   "type": "Creature — Human Knight",
+   "synergy": 0.32,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mother of Runes",
+   "id": "a5e19147-e459-43a6-8ef0-e37968a462e3",
+   "usd": 11.76,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.24,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Flowering of the White Tree",
+   "id": "cd8375e5-b3ff-457f-bf66-77fbf1c4e164",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.27,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Guide of Souls",
+   "id": "76c3cad2-1e25-4abe-878d-9194de6fcc27",
+   "usd": 3.72,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.27,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Akroma's Will",
+   "id": "608cdbdb-6f7e-438a-bab0-0e7782435f0f",
+   "usd": 19.4,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.18,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395",
+   "large": "https://cards.scryfall.io/large/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395",
+   "png": "https://cards.scryfall.io/png/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.png?1783906395",
+   "art": "https://cards.scryfall.io/art_crop/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395",
+   "border": "https://cards.scryfall.io/border_crop/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395"
+  },
+  "set": "Final Fantasy: Through the Ages",
+  "artist": "Yoshitaka Amano"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy: Through the Ages",
+   "setCode": "fca",
+   "released": "2025-06-13",
+   "artist": "Yoshitaka Amano",
+   "illustration": "e9c79478-ef92-4fe5-94c2-141732a6f411",
+   "usd": 4.58,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fca/1/adeline-resplendent-cathar?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395",
+     "large": "https://cards.scryfall.io/large/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395",
+     "png": "https://cards.scryfall.io/png/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.png?1783906395",
+     "art": "https://cards.scryfall.io/art_crop/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395",
+     "border": "https://cards.scryfall.io/border_crop/front/0/b/0b9579d8-bc8f-4d74-bfc1-dcdd42568f79.jpg?1783906395"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "rishxxv",
+   "illustration": "64790b39-fbc5-4517-94ea-133a9a098c93",
+   "usd": 2.89,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/312/adeline-resplendent-cathar?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/f/2f71585a-3ea8-40f8-8e02-e155477fd8b5.jpg?1783925516",
+     "large": "https://cards.scryfall.io/large/front/2/f/2f71585a-3ea8-40f8-8e02-e155477fd8b5.jpg?1783925516",
+     "png": "https://cards.scryfall.io/png/front/2/f/2f71585a-3ea8-40f8-8e02-e155477fd8b5.png?1783925516",
+     "art": "https://cards.scryfall.io/art_crop/front/2/f/2f71585a-3ea8-40f8-8e02-e155477fd8b5.jpg?1783925516",
+     "border": "https://cards.scryfall.io/border_crop/front/2/f/2f71585a-3ea8-40f8-8e02-e155477fd8b5.jpg?1783925516"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Bryan Sola",
+   "illustration": "16897819-930c-47ba-acab-6a07940f077d",
+   "usd": 2.58,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/MID-1/adeline-resplendent-cathar?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/b/0b883558-b550-4654-ad1e-dc363b88dc6e.jpg?1787682156",
+     "large": "https://cards.scryfall.io/large/front/0/b/0b883558-b550-4654-ad1e-dc363b88dc6e.jpg?1787682156",
+     "png": "https://cards.scryfall.io/png/front/0/b/0b883558-b550-4654-ad1e-dc363b88dc6e.png?1787682156",
+     "art": "https://cards.scryfall.io/art_crop/front/0/b/0b883558-b550-4654-ad1e-dc363b88dc6e.jpg?1787682156",
+     "border": "https://cards.scryfall.io/border_crop/front/0/b/0b883558-b550-4654-ad1e-dc363b88dc6e.jpg?1787682156"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Foundations Jumpstart",
+   "setCode": "j25",
+   "released": "2024-11-15",
+   "artist": "Susumu Kuroi",
+   "illustration": "91ac35f7-48f8-48ab-b59e-0af085f94395",
+   "usd": 4.06,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/j25/57/adeline-resplendent-cathar?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/1/21a0e852-7855-4a6b-8eca-191a8e83023a.jpg?1783908852",
+     "large": "https://cards.scryfall.io/large/front/2/1/21a0e852-7855-4a6b-8eca-191a8e83023a.jpg?1783908852",
+     "png": "https://cards.scryfall.io/png/front/2/1/21a0e852-7855-4a6b-8eca-191a8e83023a.png?1783908852",
+     "art": "https://cards.scryfall.io/art_crop/front/2/1/21a0e852-7855-4a6b-8eca-191a8e83023a.jpg?1783908852",
+     "border": "https://cards.scryfall.io/border_crop/front/2/1/21a0e852-7855-4a6b-8eca-191a8e83023a.jpg?1783908852"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Double Feature",
+   "setCode": "dbl",
+   "released": "2022-01-28",
+   "artist": "Bryan Sola",
+   "illustration": "a9cc5386-b22a-419f-8f60-79d8c3cda965",
+   "usd": 7.15,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dbl/1/adeline-resplendent-cathar?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/c/9c5743e9-7fae-483a-b591-496afdd905f2.jpg?1783924477",
+     "large": "https://cards.scryfall.io/large/front/9/c/9c5743e9-7fae-483a-b591-496afdd905f2.jpg?1783924477",
+     "png": "https://cards.scryfall.io/png/front/9/c/9c5743e9-7fae-483a-b591-496afdd905f2.png?1783924477",
+     "art": "https://cards.scryfall.io/art_crop/front/9/c/9c5743e9-7fae-483a-b591-496afdd905f2.jpg?1783924477",
+     "border": "https://cards.scryfall.io/border_crop/front/9/c/9c5743e9-7fae-483a-b591-496afdd905f2.jpg?1783924477"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Adeline lidera um deck mono-branco de Humanos que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Adeline custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Goldnight Commander, Coppercoat Vanguard, Champion of the Parish."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Goldnight Commander",
+   "Coppercoat Vanguard",
+   "Champion of the Parish",
+   "Court Street Denizen"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "4 cartas deixam seu time difícil de destruir.",
+    "n": 4
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. O campo enche rápido.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 6,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 4,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 16,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "O poder de Adeline é o número de criaturas que você tem. Quando você ataca, cria um humano 1/1 atacando cada oponente.",
+   "use": "Ataque todo turno. O exército cresce sozinho e Adeline fica cada vez maior."
+  }
+ }
+}

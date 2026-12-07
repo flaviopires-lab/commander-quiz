@@ -1,0 +1,991 @@
+{
+ "name": "Rafiq of the Many",
+ "slug": "rafiq-of-the-many",
+ "colors": [
+  "G",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4994,
+ "type": "Legendary Creature — Human Knight",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/b/ebdd967d-b364-47ad-a1c2-49b155f72c5b.jpg?1783915611",
+  "art": "https://cards.scryfall.io/art_crop/front/e/b/ebdd967d-b364-47ad-a1c2-49b155f72c5b.jpg?1783915611",
+  "small": "https://cards.scryfall.io/small/front/e/b/ebdd967d-b364-47ad-a1c2-49b155f72c5b.jpg?1783915611"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "voltron": 1,
+  "combat": 0.12,
+  "poison": 0.06
+ },
+ "motors": {
+  "counters": 0.07,
+  "permanents": 0.74
+ },
+ "table": {
+  "aggro": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Voltron",
+  "Auras",
+  "Exalted",
+  "Equipment",
+  "Enchantress",
+  "Aggro"
+ ],
+ "oracle": "Exalted (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)\nWhenever a creature you control attacks alone, it gains double strike until end of turn.",
+ "manaCost": "{1}{G}{W}{U}",
+ "scryfall": "https://scryfall.com/card/cmm/352/rafiq-of-the-many?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/rafiq-of-the-many",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Galea, Kindler of Hope",
+  "Tuvasa the Sunlit",
+  "Shu Yun, the Silent Tempest",
+  "Jenara, Asura of War",
+  "Kestia, the Cultivator",
+  "Sigarda, Host of Herons"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Behemoth Sledge",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "179461b8-0a6b-48c5-9d1f-db8bcfecc6f9"
+   },
+   {
+    "name": "Obelisk of Bant",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "0cefe6ab-c018-4b87-8948-295a28f63cb1"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sigil of Valor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "f134f242-cbb5-4a3d-bfd4-46e8b8669b4b"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Bant Panorama",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "dc506497-4ecd-41d3-9042-f92f498251b0"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Cathedral of War",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.43,
+    "id": "dd222c07-0b28-41cb-9237-ad7991ab078f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Seaside Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "3a2bb545-87c2-4c09-b56d-8f2a2bf9f9e5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Tranquil Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "228a8488-f2f2-4a60-b9ec-60cb5649c15c"
+   },
+   {
+    "name": "Akrasan Squire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "59fdc045-b938-4321-aec3-51685cbbaa52"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Aven Squire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "e60a0c43-9f47-404a-8acf-508173e7062f"
+   },
+   {
+    "name": "Bant Battlemage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "2c597b1d-d8b5-4922-a3f2-1f173a73ea2a"
+   },
+   {
+    "name": "Battlegrace Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.3,
+    "id": "1cf72b23-a951-4e88-a52b-b3abe8f16bf4"
+   },
+   {
+    "name": "Cold-Eyed Selkie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "8c39dc54-611e-48a8-adba-9cc31afa87d0"
+   },
+   {
+    "name": "Court Archers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "a3776b1c-4a3f-43b9-962e-64010f286ba5"
+   },
+   {
+    "name": "Danitha, New Benalia's Light",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.1,
+    "id": "039e43f2-cf3b-4c60-ac55-d2aafb20eb34"
+   },
+   {
+    "name": "Dawnray Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "86c1ff65-8ad5-42e0-9e4c-1caf83ab86e0"
+   },
+   {
+    "name": "Ethercaste Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "125126e1-1e48-42ed-ac94-02f62ab13d05"
+   },
+   {
+    "name": "Frontline Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "46acbabc-9d0a-4fba-9604-7d131c22cdeb"
+   },
+   {
+    "name": "Giltspire Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.73,
+    "id": "5f1a67fd-6736-4f2b-8ed3-57a0a6afb98f"
+   },
+   {
+    "name": "Guardians of Akrasa",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "383c9aa5-30ad-4a2a-8b64-65d4b333c613"
+   },
+   {
+    "name": "Knight of Glory",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "1646cb67-e0ac-4f2d-af21-618ff3613d69"
+   },
+   {
+    "name": "Knotvine Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "4ed9e062-f9aa-4f89-bfb4-cfecae426b27"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Outrider of Jhess",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "d3b681c8-6d20-4e43-95f8-e83d34626145"
+   },
+   {
+    "name": "Qasali Pridemage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "a103646d-b363-4896-a48f-0527d746587e"
+   },
+   {
+    "name": "Rhox Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "8aaae6a3-ae3c-4b7e-82e8-69147f61ee18"
+   },
+   {
+    "name": "Sighted-Caste Sorcerer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "d07e2d4c-a33b-42b1-9576-2269d137a868"
+   },
+   {
+    "name": "Sigiled Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "4b22520d-c495-4528-9b24-4aa19e046a9e"
+   },
+   {
+    "name": "Sovereigns of Lost Alara",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.96,
+    "id": "9d68ea02-66d3-4cca-ba0c-96f4340f683c"
+   },
+   {
+    "name": "Steward of Valeron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "237c62b7-7c0e-44bb-b420-d41aad2792a0"
+   },
+   {
+    "name": "Stoic Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.57,
+    "id": "37fd303a-0a51-4931-9735-704ce8179a98"
+   },
+   {
+    "name": "Sublime Archangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.3,
+    "id": "95e53129-c49b-4bb8-a816-629fc87e58bb"
+   },
+   {
+    "name": "Waveskimmer Aven",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.13,
+    "id": "e75ebcb4-5db8-4c72-9f65-8ee8f2c893ea"
+   },
+   {
+    "name": "Angelic Benediction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "a2a782a3-cc30-47c2-aab3-18abcda3df0a"
+   },
+   {
+    "name": "Angelic Exaltation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "e03dac86-63a0-4957-95bb-1b228003bc13"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Ardent Plea",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.83,
+    "id": "9d521737-ee07-4387-bc07-5ced53db374d"
+   },
+   {
+    "name": "Armadillo Cloak",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.47,
+    "id": "fa232c65-dbb4-4414-bd95-b3bbd321c653"
+   },
+   {
+    "name": "Favor of the Overbeing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "9bf061f8-3aec-429a-bde7-7c110f872416"
+   },
+   {
+    "name": "Finest Hour",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.66,
+    "id": "ad89ace6-b872-4a56-8128-795119ceb972"
+   },
+   {
+    "name": "Rancor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.85,
+    "id": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b"
+   },
+   {
+    "name": "Shield of the Oversoul",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.67,
+    "id": "54040bc6-dd7c-4933-bfac-d0d6d2c78157"
+   },
+   {
+    "name": "Sigil of the Nayan Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "a856dec4-fe4f-477c-9300-e9de86d3cc95"
+   },
+   {
+    "name": "Staggering Insight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "125b8be1-76b9-434e-a505-5099d950767c"
+   },
+   {
+    "name": "Steel of the Godhead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.18,
+    "id": "0d3c9145-14d0-4731-bc07-eb4c3f71d7e4"
+   },
+   {
+    "name": "Unflinching Courage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a1201875-b3d8-4f95-801e-bf18ee77919b"
+   },
+   {
+    "name": "Bant Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "7906b1e8-3049-4f4e-b1fd-b2547e7079f0"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Hindering Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "98e43870-4bed-4d76-a633-a6326c736d22"
+   },
+   {
+    "name": "Naturalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "390c40ba-2464-44ae-8d67-93c72ab3c425"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Simic Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.79,
+    "id": "3384ee4e-738f-4442-bccd-4f96022b7219"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   }
+  ],
+  "curve": [
+   3,
+   6,
+   22,
+   20,
+   7,
+   3,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 37,
+   "Criaturas": 26,
+   "Encantamentos": 13,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 5
+  },
+  "usd": 45,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Noble Hierarch",
+   "id": "400382a4-aea2-4827-b06a-1b0b3745908b",
+   "usd": 10.94,
+   "cmc": 1,
+   "type": "Creature — Human Druid",
+   "synergy": 0.48,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Silent Arbiter",
+   "id": "14f42cc9-8b7f-4f8a-8d68-8480e668c239",
+   "usd": 11.64,
+   "cmc": 4,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.45,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Spirit Mantle",
+   "id": "8ac5a048-e8aa-48e8-b51b-b4e9a5b63ea6",
+   "usd": 0.33,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.38,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Open the Armory",
+   "id": "6db45698-9da9-4cea-b9bf-0f84ab276b51",
+   "usd": 2.39,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.37,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Sram, Senior Edificer",
+   "id": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207",
+   "usd": 1.75,
+   "cmc": 2,
+   "type": "Legendary Creature — Dwarf Advisor",
+   "synergy": 0.35,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Idolized",
+   "id": "be21dd2e-64a9-440e-ac53-1827c39aee6d",
+   "usd": null,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "All That Glitters",
+   "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd",
+   "usd": 0.6,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.31,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Rashel, Fist of Torm",
+   "id": "12401fc7-3332-48e5-b38a-efaae29b3ee1",
+   "usd": 15.01,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Knight",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Rafiq of the Many",
+    "Eldrazi Conscription"
+   ],
+   "results": [
+    "Target opponent loses the game"
+   ],
+   "id": "297-1994"
+  },
+  {
+   "cards": [
+    "Rafiq of the Many",
+    "Colossus Hammer"
+   ],
+   "results": [
+    "Target opponent loses the game"
+   ],
+   "id": "297-764"
+  },
+  {
+   "cards": [
+    "Rafiq of the Many",
+    "Belt of Giant Strength"
+   ],
+   "results": [
+    "Target opponent loses the game"
+   ],
+   "id": "297-4969"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276",
+   "large": "https://cards.scryfall.io/large/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276",
+   "png": "https://cards.scryfall.io/png/front/3/e/3e402676-d699-4674-b411-0c55dade3261.png?1790411276",
+   "art": "https://cards.scryfall.io/art_crop/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276",
+   "border": "https://cards.scryfall.io/border_crop/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276"
+  },
+  "set": "The List",
+  "artist": "Meel Tamphanon"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Meel Tamphanon",
+   "illustration": "0147ed7d-7f4b-4dc3-bc30-2ffb45dbd554",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/ALA-250/rafiq-of-the-many?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276",
+     "large": "https://cards.scryfall.io/large/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276",
+     "png": "https://cards.scryfall.io/png/front/3/e/3e402676-d699-4674-b411-0c55dade3261.png?1790411276",
+     "art": "https://cards.scryfall.io/art_crop/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276",
+     "border": "https://cards.scryfall.io/border_crop/front/3/e/3e402676-d699-4674-b411-0c55dade3261.jpg?1790411276"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Michael Komarck",
+   "illustration": "aa0ad3ca-3e63-47fb-a88d-ccde3e067ec8",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/589/rafiq-of-the-many?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/6/361087ea-16f9-4d93-b720-1ebaa05bc281.jpg?1783915529",
+     "large": "https://cards.scryfall.io/large/front/3/6/361087ea-16f9-4d93-b720-1ebaa05bc281.jpg?1783915529",
+     "png": "https://cards.scryfall.io/png/front/3/6/361087ea-16f9-4d93-b720-1ebaa05bc281.png?1783915529",
+     "art": "https://cards.scryfall.io/art_crop/front/3/6/361087ea-16f9-4d93-b720-1ebaa05bc281.jpg?1783915529",
+     "border": "https://cards.scryfall.io/border_crop/front/3/6/361087ea-16f9-4d93-b720-1ebaa05bc281.jpg?1783915529"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "From the Vault: Legends",
+   "setCode": "v11",
+   "released": "2011-08-26",
+   "artist": "Wayne Reynolds",
+   "illustration": "5dc21367-a96a-4d7e-81f7-8b23cc46b2e5",
+   "usd": 2.62,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/v11/10/rafiq-of-the-many?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/d/bd1206d4-ce7d-4504-addc-8182a586087e.jpg?1783941033",
+     "large": "https://cards.scryfall.io/large/front/b/d/bd1206d4-ce7d-4504-addc-8182a586087e.jpg?1783941033",
+     "png": "https://cards.scryfall.io/png/front/b/d/bd1206d4-ce7d-4504-addc-8182a586087e.png?1783941033",
+     "art": "https://cards.scryfall.io/art_crop/front/b/d/bd1206d4-ce7d-4504-addc-8182a586087e.jpg?1783941033",
+     "border": "https://cards.scryfall.io/border_crop/front/b/d/bd1206d4-ce7d-4504-addc-8182a586087e.jpg?1783941033"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Rafiq of the Many lidera um deck branco, azul e verde (Bant) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode atacar mais de uma vez por turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Rafiq of the Many custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Finest Hour, Qasali Pridemage, Sublime Archangel."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Finest Hour",
+   "Qasali Pridemage",
+   "Sublime Archangel",
+   "Sovereigns of Lost Alara"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 9,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 10,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 0,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Quando uma criatura sua ataca sozinha, ganha +1/+1 e golpe duplo.",
+   "use": "Ataque com uma só criatura bem forte e equipada. Ela causa o dobro de dano."
+  }
+ }
+}

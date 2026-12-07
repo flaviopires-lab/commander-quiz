@@ -1,0 +1,834 @@
+{
+ "name": "Lin Sivvi, Defiant Hero",
+ "slug": "lin-sivvi-defiant-hero",
+ "colors": [
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 826,
+ "type": "Legendary Creature — Human Rebel",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.jpg?1783945846",
+  "art": "https://cards.scryfall.io/art_crop/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.jpg?1783945846",
+  "small": "https://cards.scryfall.io/small/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.jpg?1783945846"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 27,
+ "strategies": {
+  "tokens": 0.11,
+  "burn": 0.06,
+  "control": 0.14,
+  "combo": 0.41
+ },
+ "motors": {
+  "permanents": 0.06,
+  "lifegain": 0.36
+ },
+ "table": {
+  "aggro": 0.1,
+  "engine": 0.27,
+  "reactive": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Rebels",
+  "Combo",
+  "Lifegain",
+  "Toolbox",
+  "Control",
+  "Anthems"
+ ],
+ "oracle": "{X}, {T}: Search your library for a Rebel permanent card with mana value X or less, put it onto the battlefield, then shuffle.\n{3}: Put target Rebel card from your graveyard on the bottom of your library.",
+ "manaCost": "{1}{W}{W}",
+ "scryfall": "https://scryfall.com/card/nem/12/lin-sivvi-defiant-hero?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/lin-sivvi-defiant-hero",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Cho-Manno, Revolutionary",
+  "Yisan, the Wanderer Bard",
+  "Captain Sisay",
+  "Oswald Fiddlebender",
+  "Teshar, Ancestor's Apostle",
+  "Zirilan of the Claw"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Firdoch Core",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "8e45cd37-bf97-4742-978d-96f96ed653cd"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Icon of Ancestry",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Spear of Heliod",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.95,
+    "id": "34ef01da-d311-4d4f-9f7b-328e7bb17db4"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Mistveil Plains",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "c53028dd-efb5-486c-a7d3-45f2f6050c1d"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Amrou Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "da2b6d3a-15e7-4305-9384-3635159cb421"
+   },
+   {
+    "name": "Amrou Seekers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "379c3c08-a91d-48cc-8837-993614b6a32e"
+   },
+   {
+    "name": "Aven Riftwatcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.05,
+    "id": "261691c8-371d-49b6-9c9b-50ece5984aa2"
+   },
+   {
+    "name": "Ballista Squad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "a4d17394-b9c4-43f6-9a6d-2c7c7ecb1d74"
+   },
+   {
+    "name": "Blade of the Sixth Pride",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "d8b1b493-2dec-4816-a427-4813a00ca3e9"
+   },
+   {
+    "name": "Children of Korlis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "1a6cbece-f9d8-4c40-b72b-dfdb86430ff2"
+   },
+   {
+    "name": "Cho-Arrim Bruiser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.45,
+    "id": "26e98f06-ad8d-4a93-8ae6-3da42b63b5b5"
+   },
+   {
+    "name": "Defiant Falcon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "4c80032b-daeb-4661-9a66-61abe9d12ddd"
+   },
+   {
+    "name": "Defiant Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "a37acadc-0e58-4f44-93f4-dd465b9ee06f"
+   },
+   {
+    "name": "Fresh Volunteers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "e070ea4a-c417-405f-b788-78fb7ca2eaa5"
+   },
+   {
+    "name": "Jet, Rebel Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "79d4b68c-36b9-4597-83f8-a869c5cf4b93"
+   },
+   {
+    "name": "Knight of the Holy Nimbus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "d4ac76c0-54ce-41b2-9000-e21eecaf7e99"
+   },
+   {
+    "name": "Lawbringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "2d76b7e3-6890-4120-8575-732909c8bdff"
+   },
+   {
+    "name": "Lightbringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "19451993-7a53-4a50-bfca-ddc9cdfbe168"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Mirror Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4"
+   },
+   {
+    "name": "Nightwind Glider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "0968401d-522f-4def-92a1-d504471ac54e"
+   },
+   {
+    "name": "Outrider en-Kor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "de9b2506-ead4-49ff-a733-66f3f13dbe17"
+   },
+   {
+    "name": "Pious Warrior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "bc20c1f0-9883-484c-88d8-1cab08d0b210"
+   },
+   {
+    "name": "Ramosian Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "0e9d2e2a-c608-4787-bbd9-e1871f681b58"
+   },
+   {
+    "name": "Ramosian Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "867f5d82-71c2-455f-ab16-5a32bba46986"
+   },
+   {
+    "name": "Ramosian Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "debe840a-ebc9-43c4-9bf7-7eb292b65bf9"
+   },
+   {
+    "name": "Ramosian Revivalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "250ee8d2-6f03-44a5-8f4c-ced4eaa4cdea"
+   },
+   {
+    "name": "Ramosian Sergeant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ef2b036d-5721-4a6e-bf43-69148b90da10"
+   },
+   {
+    "name": "Ramosian Sky Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "16638976-8a78-4233-8ebc-42ea9bb49e0a"
+   },
+   {
+    "name": "Rappelling Scouts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "113b8366-e6d0-423e-af4b-52c1e08ed446"
+   },
+   {
+    "name": "Reveille Squad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "8f6385bb-18f9-461b-b541-3c2a5e59189b"
+   },
+   {
+    "name": "Sally Pride, Lioness Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "bcd8ee6b-7142-4548-8b7a-691a36411851"
+   },
+   {
+    "name": "Saltfield Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.04,
+    "id": "ecb21c04-d3f7-4960-9b9b-2354e98becb7"
+   },
+   {
+    "name": "Shield Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "1d885360-1ce1-4b80-8928-29437731993f"
+   },
+   {
+    "name": "Snow Villiers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "399bb699-e61d-4b41-b6e9-e594cbad6194"
+   },
+   {
+    "name": "Task Force",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "17a58c5b-28c2-4261-992c-2ecadb721880"
+   },
+   {
+    "name": "Thermal Glider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fd909c26-930d-4af0-b19a-c899847338b4"
+   },
+   {
+    "name": "Whipcorder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "3bf6987e-a6e4-4a88-af0b-cf3b2d2b80c7"
+   },
+   {
+    "name": "Zealot il-Vec",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "3a2a2740-68cb-48c9-9716-081d369075e0"
+   },
+   {
+    "name": "Animal Boneyard",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "e3379317-be18-4252-84ad-b7ebb6e557ff"
+   },
+   {
+    "name": "Bound in Silence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "41a0a78e-08cc-4eb0-8891-6c3eec5b595b"
+   },
+   {
+    "name": "Dictate of Heliod",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.5,
+    "id": "f964c561-96ac-4558-b46e-ba2c472d5807"
+   },
+   {
+    "name": "Glorious Anthem",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "17d154d3-7ae5-43ff-9978-d974285e2c89"
+   },
+   {
+    "name": "Paladin Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "5bf81fb1-7992-4ae9-b1a8-80c31579a2bf"
+   },
+   {
+    "name": "Rally the Ranks",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "03595195-3be2-4d18-b5c0-43b2dcc1c0f5"
+   },
+   {
+    "name": "Condemn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "0c93201b-7664-4bfd-a462-f1c684ebedf6"
+   },
+   {
+    "name": "Crib Swap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "8f2fb3c6-af75-47a3-9f97-521872c32890"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Kabira Takedown",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "366e9845-019d-47cc-adb8-8fbbaad35b6d"
+   },
+   {
+    "name": "Razorgrass Ambush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "57065dca-f90e-4184-bbc4-95d726a4160b"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Cut a Deal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "088388a6-1cc3-4782-91af-504e70f40a97"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Ravnica at War",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "e0f83824-43c6-4101-88fd-9109958b23e2"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   }
+  ],
+  "curve": [
+   4,
+   6,
+   12,
+   28,
+   8,
+   3,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 35,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 5
+  },
+  "usd": 27,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Cho-Manno, Revolutionary",
+   "id": "fe04dfe7-6376-4c12-9404-0e1ae0942917",
+   "usd": 0.43,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Rebel",
+   "synergy": 0.71,
+   "inclusion": 0.71,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Heartstone",
+   "id": "0ed17325-6d2f-404e-b13f-d2d419d522b7",
+   "usd": 3.31,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "The Duke, Rebel Sentry",
+   "id": "cd9d91a8-7315-4355-af99-941f3cf7398c",
+   "usd": 0.27,
+   "cmc": 1,
+   "type": "Legendary Creature — Human Rebel Ally",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Maskwood Nexus",
+   "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b",
+   "usd": 2.6,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Ashe, Princess of Dalmasca",
+   "id": "ffe0596f-ef99-4862-9386-0fe455259995",
+   "usd": 0.21,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Rebel Noble",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rinoa, Angel Wing",
+   "id": "6d3909f0-1bd4-476c-af64-cf346eeaab0c",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Worthy Cause",
+   "id": "1f610d8b-1782-43a4-bfb3-40887bdedba0",
+   "usd": 0.4,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.29,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Weathered Wayfarer",
+   "id": "09656d96-c366-49ec-b687-cad903de1385",
+   "usd": 2.49,
+   "cmc": 1,
+   "type": "Creature — Human Nomad Cleric",
+   "synergy": 0.22,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231",
+   "large": "https://cards.scryfall.io/large/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231",
+   "png": "https://cards.scryfall.io/png/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.png?1783920231",
+   "art": "https://cards.scryfall.io/art_crop/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231",
+   "border": "https://cards.scryfall.io/border_crop/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231"
+  },
+  "set": "Secret Lair Countdown",
+  "artist": "AlbaBG"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Countdown",
+   "setCode": "slc",
+   "released": "2022-11-01",
+   "artist": "AlbaBG",
+   "illustration": "3566d216-6495-462b-8412-df095b709819",
+   "usd": 1.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slc/2000/lin-sivvi-defiant-hero?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231",
+     "large": "https://cards.scryfall.io/large/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231",
+     "png": "https://cards.scryfall.io/png/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.png?1783920231",
+     "art": "https://cards.scryfall.io/art_crop/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231",
+     "border": "https://cards.scryfall.io/border_crop/front/4/d/4d8dd50e-576a-4e19-9ac2-a3d444a759f1.jpg?1783920231"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Nemesis",
+   "setCode": "nem",
+   "released": "2000-02-14",
+   "artist": "rk post",
+   "illustration": "87853877-8741-4b00-b4b0-5d9399248633",
+   "usd": 2.13,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/nem/12/lin-sivvi-defiant-hero?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.jpg?1783945846",
+     "large": "https://cards.scryfall.io/large/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.jpg?1783945846",
+     "png": "https://cards.scryfall.io/png/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.png?1783945846",
+     "art": "https://cards.scryfall.io/art_crop/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.jpg?1783945846",
+     "border": "https://cards.scryfall.io/border_crop/front/e/5/e574e522-2632-4cd4-8545-c582ac3b641f.jpg?1783945846"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Lin Sivvi lidera um deck mono-branco que monta uma combinação de cartas que vence de uma vez, ganhando vida a cada turno. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Lin Sivvi custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Defiant Falcon, Children of Korlis, Defiant Vanguard."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Defiant Falcon",
+   "Children of Korlis",
+   "Defiant Vanguard",
+   "Bound in Silence"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Pagando X e virando, busca um rebelde de custo X ou menos. Pagando 3, devolve rebelde do cemitério ao deck.",
+   "use": "Jogue rebeldes e busque um por turno."
+  }
+ }
+}

@@ -1,0 +1,890 @@
+{
+ "name": "Yasharn, Implacable Earth",
+ "slug": "yasharn-implacable-earth",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1234,
+ "type": "Legendary Creature — Elemental Boar",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.jpg?1783929317",
+  "art": "https://cards.scryfall.io/art_crop/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.jpg?1783929317",
+  "small": "https://cards.scryfall.io/small/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.jpg?1783929317"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.25,
+  "stompy": 0.3,
+  "control": 1,
+  "combo": 0.16
+ },
+ "motors": {
+  "landfall": 0.54,
+  "blink": 0.65,
+  "counters": 0.13,
+  "permanents": 0.1
+ },
+ "table": {
+  "engine": 0.3,
+  "reactive": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Stax",
+  "Hatebears",
+  "Blink",
+  "Lands Matter",
+  "Ramp",
+  "Tokens"
+ ],
+ "oracle": "When Yasharn enters, search your library for a basic Forest card and a basic Plains card, reveal those cards, put them into your hand, then shuffle.\nPlayers can't pay life or sacrifice nonland permanents to cast spells or activate abilities.",
+ "manaCost": "{2}{G}{W}",
+ "scryfall": "https://scryfall.com/card/znr/240/yasharn-implacable-earth?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/yasharn-implacable-earth",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Gaddock Teeg",
+  "Sigarda, Host of Herons",
+  "Karametra, God of Harvests",
+  "Dragonlord Dromoka",
+  "Shalai, Voice of Plenty",
+  "Thalia and The Gitrog Monster"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Explorer's Scope",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "be120499-fe2f-4c21-982c-566d0dbbddff"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Thrór's Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ad0dba36-d056-4bc1-987a-391da26ad267"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Hobbit Hole",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "0365c439-30bf-4d32-a791-166751bdb996"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scattered Groves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "51fda0ad-4495-4d1c-8de6-ade0b62f4d8a"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Agent Bishop, Man in Black",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "9c769202-178c-442a-a9e2-aa08b5ae5c9a"
+   },
+   {
+    "name": "Archon of Valor's Reach",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "7f51e677-1278-401e-a892-33cd8ffed6fe"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Aven Mindcensor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.07,
+    "id": "d4cf468f-4e9d-4551-a0ed-10bd6a2316ad"
+   },
+   {
+    "name": "Canyon Jerboa",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "26b3938e-ebd7-4668-be3a-422c02ff5b08"
+   },
+   {
+    "name": "Containment Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a24e8dba-5c86-4e32-8a52-61402f7fe9f0"
+   },
+   {
+    "name": "Doc Samson, Super Psychiatrist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "19dc5fcc-d05d-41a0-84c5-2dec996f3e4f"
+   },
+   {
+    "name": "Eidolon of Rhetoric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "c3bc8b9e-4d22-41ba-b593-d383fd301ef9"
+   },
+   {
+    "name": "Emeria Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "2406ab7c-c6be-421a-a92c-048441a01acd"
+   },
+   {
+    "name": "End-Raze Forerunners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.76,
+    "id": "47a74813-6d8b-4b11-8a5e-5b83d2d98c34"
+   },
+   {
+    "name": "Garruk's Packleader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "8054d748-c0e0-4715-9d1e-2cdfd4cf56e5"
+   },
+   {
+    "name": "Knight of Autumn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "c9cd7448-6f8b-4ce4-bde5-2c17271dcef7"
+   },
+   {
+    "name": "Knight of Wundagore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.93,
+    "id": "f3003766-9383-44e0-8b51-35ccbed137ed"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Maja, Bretagard Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "aa4fafb2-761c-4c41-9ed2-32a1b338b798"
+   },
+   {
+    "name": "Manglehorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.18,
+    "id": "0aa3a844-97e6-4f5d-a36f-56fea4e06932"
+   },
+   {
+    "name": "Mona Lisa, Science Geek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "c2164204-120c-4dff-86ac-46ca9012ccd9"
+   },
+   {
+    "name": "Murasa Rootgrazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "e70b3b78-9bdc-449b-82a9-c2fc3dd7f120"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Reidane, God of the Worthy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "dfa039da-1328-494e-849c-b2f92b7ca9fc"
+   },
+   {
+    "name": "Rocksteady, Crash Courser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.09,
+    "id": "ebbb5756-80fa-406f-8daa-be1f5a6c3c80"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Serpent Specialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "72727c2a-08a9-47bc-a5eb-cda52e21684b"
+   },
+   {
+    "name": "Spider-Man, To the Rescue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "e5db6968-1ca3-46bd-8cf9-e2c411ab29c1"
+   },
+   {
+    "name": "Sporemound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "90594c9c-95a5-4d3c-9005-863fa710cdbd"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Thalia, Guardian of Thraben",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "c9f8b8fb-1cd8-450e-a1fe-892e7a323479"
+   },
+   {
+    "name": "Troop of Ponies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+   },
+   {
+    "name": "Vryn Wingmare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "17b59819-4746-4c67-b6e5-4157d498a065"
+   },
+   {
+    "name": "Wakandan Royal Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "9bf0b1e9-32b5-4591-8dd2-6b5f9768c72d"
+   },
+   {
+    "name": "Windborn Muse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.2,
+    "id": "3ce8b722-7bc0-4053-8627-7846f9d17eda"
+   },
+   {
+    "name": "Beorn's Hospitality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "153ca57e-30f0-4ad7-ae9d-c55cbf0fd4c9"
+   },
+   {
+    "name": "Colossification",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.92,
+    "id": "c2cad902-ffd2-4bab-b114-b4b6df2ac6b3"
+   },
+   {
+    "name": "Felidar Retreat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.96,
+    "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74"
+   },
+   {
+    "name": "Rule of Law",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "a1f4e79b-b103-4380-afa0-61a2b1773c9e"
+   },
+   {
+    "name": "The Mountain-king's Return",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "68f4893d-e9a5-4f89-ade3-9ab78a834ad5"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Cosmic Rebirth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "7fcb225c-d18f-4b84-b2fc-91ed84ec30aa"
+   },
+   {
+    "name": "Krosan Grip",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.49,
+    "id": "d3571dee-7b90-4c0c-abc7-59b515ffa129"
+   },
+   {
+    "name": "Make Your Move",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "05fa34df-99b0-4121-b2f1-d41afe97b200"
+   },
+   {
+    "name": "Mana Tithe",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.02,
+    "id": "9ae707d5-d81d-4320-b947-6016dc188898"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Stone by Sunlight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "c5752731-253c-4b41-bdd8-94c26d715206"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Sylvan Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "f51c70bf-cae2-49e1-988e-c9fb3ea5f370"
+   },
+   {
+    "name": "Thraben Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "dd28a646-f38f-4cdf-948c-969cd979e5e6"
+   },
+   {
+    "name": "Unwanted Remake",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "7b54447f-1daf-4352-b5c3-3c0ec8b8f4d0"
+   },
+   {
+    "name": "Call Damage Control",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "de1ed886-c33b-4cfd-8442-944cec654a8b"
+   },
+   {
+    "name": "Go Nuts!",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "152a7b5b-2d95-45d3-8fd9-0ca1d5a79f8b"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Moment of Glory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.08,
+    "id": "0a6a6ff0-b1cd-4b06-bd31-612690094e0e"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Restorative Technique",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "dbe9102d-b92b-4c32-93f6-5b6dc0fa08e6"
+   },
+   {
+    "name": "Troll Negotiations",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "ca0f7bf4-b8a2-4ec4-ad7e-b639de9fa76a"
+   }
+  ],
+  "curve": [
+   5,
+   11,
+   12,
+   17,
+   5,
+   5,
+   4,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 38,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 7
+  },
+  "usd": 28,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Archon of Emeria",
+   "id": "228c1650-da3c-4099-91b6-18e3873c9cdb",
+   "usd": 2.24,
+   "cmc": 3,
+   "type": "Creature — Archon",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Collector Ouphe",
+   "id": "085107a2-c1ec-473c-81d8-23e5a7197776",
+   "usd": 2.31,
+   "cmc": 2,
+   "type": "Creature — Ouphe",
+   "synergy": 0.38,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Deafening Silence",
+   "id": "6072d9b0-d3c7-46f4-bd24-095bb13c4dea",
+   "usd": 1.81,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.37,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Drannith Magistrate",
+   "id": "98b0a4a8-9319-451b-9b79-b0bca7a41e91",
+   "usd": 12.55,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.34,
+   "inclusion": 0.38,
+   "gameChanger": true,
+   "list": "Creatures"
+  },
+  {
+   "name": "Elesh Norn, Grand Cenobite",
+   "id": "78c2bfef-06a5-4c7f-8283-ea3fb673b7a1",
+   "usd": 20.14,
+   "cmc": 7,
+   "type": "Legendary Creature — Phyrexian Praetor",
+   "synergy": 0.31,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Esper Sentinel",
+   "id": "f3537373-ef54-4578-9d05-6216420ee349",
+   "usd": 54.7,
+   "cmc": 1,
+   "type": "Artifact Creature — Human Soldier",
+   "synergy": 0.25,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Rest in Peace",
+   "id": "d108c2b1-236e-4b8d-8445-d9749ccc4fea",
+   "usd": 1.14,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Linvala, Keeper of Silence",
+   "id": "dded98c3-17cb-4a43-a209-289ceb11df39",
+   "usd": 20.67,
+   "cmc": 4,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.29,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256",
+   "large": "https://cards.scryfall.io/large/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256",
+   "png": "https://cards.scryfall.io/png/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.png?1783929256",
+   "art": "https://cards.scryfall.io/art_crop/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256",
+   "border": "https://cards.scryfall.io/border_crop/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256"
+  },
+  "set": "Zendikar Rising",
+  "artist": "G-host Lee"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Zendikar Rising",
+   "setCode": "znr",
+   "released": "2020-09-25",
+   "artist": "G-host Lee",
+   "illustration": "f9646c22-a7fd-43b3-9669-8fa463cccb60",
+   "usd": 0.85,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/znr/371/yasharn-implacable-earth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256",
+     "large": "https://cards.scryfall.io/large/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256",
+     "png": "https://cards.scryfall.io/png/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.png?1783929256",
+     "art": "https://cards.scryfall.io/art_crop/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256",
+     "border": "https://cards.scryfall.io/border_crop/front/0/c/0c59fa96-9bf1-41e2-b687-87704d2ec3a7.jpg?1783929256"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Zendikar Rising",
+   "setCode": "znr",
+   "released": "2020-09-25",
+   "artist": "G-host Lee",
+   "illustration": "f9646c22-a7fd-43b3-9669-8fa463cccb60",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/znr/240/yasharn-implacable-earth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.jpg?1783929317",
+     "large": "https://cards.scryfall.io/large/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.jpg?1783929317",
+     "png": "https://cards.scryfall.io/png/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.png?1783929317",
+     "art": "https://cards.scryfall.io/art_crop/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.jpg?1783929317",
+     "border": "https://cards.scryfall.io/border_crop/front/1/2/12878fbd-dbe5-44bc-9f34-38fd374ec10a.jpg?1783929317"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Yasharn lidera um deck branco e verde (Selesnya) que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Yasharn custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Aven Mindcensor, Manglehorn, Thalia, Guardian of Thraben."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Aven Mindcensor",
+   "Manglehorn",
+   "Thalia, Guardian of Thraben",
+   "Archon of Valor's Reach"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "6 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 6
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "13 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 13
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 13,
+   "wipe": 0,
+   "counter": 1,
+   "ramp": 13,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 6,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Ao entrar, busca uma floresta e uma planície. Ninguém pode pagar vida ou sacrificar permanentes para mágicas e habilidades.",
+   "use": "Trave decks de sacrifício e pagamento de vida."
+  }
+ }
+}

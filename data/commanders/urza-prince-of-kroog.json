@@ -1,0 +1,947 @@
+{
+ "name": "Urza, Prince of Kroog",
+ "slug": "urza-prince-of-kroog",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2427,
+ "type": "Legendary Creature — Human Artificer",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.jpg?1783920026",
+  "art": "https://cards.scryfall.io/art_crop/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.jpg?1783920026",
+  "small": "https://cards.scryfall.io/small/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.jpg?1783920026"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 31,
+ "strategies": {
+  "tokens": 0.25,
+  "control": 0.06,
+  "theft": 0.24,
+  "combo": 0.15
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "reactive": 0.06
+ },
+ "tribes": {
+  "soldiers": 0.6
+ },
+ "topTags": [
+  "Artifacts",
+  "Tokens",
+  "Clones",
+  "Combo",
+  "Control",
+  "Affinity"
+ ],
+ "oracle": "Artifact creatures you control get +2/+2.\n{6}: Create a token that's a copy of target artifact you control, except it's a 1/1 Soldier creature in addition to its other types.",
+ "manaCost": "{2}{W}{U}",
+ "scryfall": "https://scryfall.com/card/bro/226/urza-prince-of-kroog?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/urza-prince-of-kroog",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tawnos, Solemn Survivor",
+  "Sydri, Galvanic Genius",
+  "Shorikai, Genesis Engine",
+  "Urza, Lord High Artificer",
+  "Urza, Lord Protector",
+  "Katsumasa, the Animator"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Assimilation Aegis",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "014bf3c6-e46f-48f8-902f-82deeba260b2"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Bender's Waterskin",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "6d4a1712-d19e-4475-9614-a0b1af4da610"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cryogen Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75"
+   },
+   {
+    "name": "Darksteel Ingot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f279fcf1-e4f5-4873-9d73-8d62e0343b81"
+   },
+   {
+    "name": "Dreamstone Hedron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "d0a27816-7ee9-4fa1-aa01-78796ad62337"
+   },
+   {
+    "name": "Liquimetal Coating",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.91,
+    "id": "f631447c-36e3-4d82-a658-19c9767a216b"
+   },
+   {
+    "name": "Liquimetal Torque",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.44,
+    "id": "13c6101a-da40-4785-8ccb-4e779bbbdb55"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Spine of Ish Sah",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "fe28640d-a030-4da4-882d-87b6e1678bbd"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "Worn Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "ace686ad-9e3f-41b3-b8eb-d1b6d45eb4e1"
+   },
+   {
+    "name": "Buried Ruin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "7ab1a074-9d92-4125-9200-84cd035f8f53"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mishra's Factory",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "6e9fec20-a52c-42c0-9928-c572d9e1b21f"
+   },
+   {
+    "name": "Plains",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Razortide Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "0bbd24cd-48f7-40d7-9741-f30108f04b84"
+   },
+   {
+    "name": "Seat of the Synod",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.43,
+    "id": "57a194b3-2899-4dee-977a-c77df0b94dfe"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Bronze Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.18,
+    "id": "8cd5cc66-2ade-4142-9269-7d9905b029e5"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Cephalopod Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "30c22eb9-5056-4c0b-a5d8-41e09161eb40"
+   },
+   {
+    "name": "Chief of the Foundry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "39e20660-c7f6-4326-928d-cc71cc72a20c"
+   },
+   {
+    "name": "Combat Courier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.07,
+    "id": "171edf80-ffc1-4894-9be5-c3e93a96f734"
+   },
+   {
+    "name": "Emry, Lurker of the Loch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.94,
+    "id": "c977d89a-bfd1-4e98-9d95-3e41c53dd188"
+   },
+   {
+    "name": "Etherium Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b"
+   },
+   {
+    "name": "Filigree Attendant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "599baa0b-57bd-4d26-8404-355b1ec187e7"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Gold Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "12331b1d-a561-4a8c-8e85-ed3a607ce508"
+   },
+   {
+    "name": "Gold-Forged Thopteryx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "6917d51b-eb61-4e7e-8336-8b4adf8d1e39"
+   },
+   {
+    "name": "Malcator, Purity Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "36bda977-e5d1-4813-a5f5-265023965142"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Mm'menon, the Right Hand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "82add0a0-e402-4b31-b101-81c0bf332015"
+   },
+   {
+    "name": "Myr Battlesphere",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Padeem, Consul of Innovation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb60b54d-e4b1-4c0a-ae45-b11059934e65"
+   },
+   {
+    "name": "Palladium Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "f7c6aba3-38c3-45d1-83e1-40829eb07862"
+   },
+   {
+    "name": "Sai, Master Thopterist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08"
+   },
+   {
+    "name": "Scrapwork Cohort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "91b0f17e-603a-4840-b2c3-381ec6f102f3"
+   },
+   {
+    "name": "Sharding Sphinx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "1d93d905-cc36-4a78-b07c-07f8bbf39a47"
+   },
+   {
+    "name": "Shimmer Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "4f61479b-05e1-4c89-bf11-b79c06ace5e2"
+   },
+   {
+    "name": "Silver Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "3ebcc053-21c6-4708-b9fc-532e3749962f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Steel Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "7601fbf2-916f-44b2-837a-201fd8304613"
+   },
+   {
+    "name": "Thought Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "18a6ea89-417c-4ee0-a410-8a0067b92967"
+   },
+   {
+    "name": "Threefold Thunderhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "699d1222-f150-46aa-9004-87b45f07eb42"
+   },
+   {
+    "name": "Unctus, Grand Metatect",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "164b07e6-48ba-4789-bd8f-7cada1fec8a9"
+   },
+   {
+    "name": "Whirler Rogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "d1054d2b-a424-466d-8ec6-36f014849e43"
+   },
+   {
+    "name": "Efficient Construction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "af4d2f70-816c-4410-b3a3-9b9a4b69df52"
+   },
+   {
+    "name": "Imprisoned in the Moon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "0d150547-09f5-45ce-a825-89944b066bd4"
+   },
+   {
+    "name": "Thopter Spy Network",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "babc5799-31f3-452e-a61d-5c11f9f81bf9"
+   },
+   {
+    "name": "Blacksmith's Skill",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "31506792-d0ab-4c13-9ab8-6fa433220dbf"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Dispatch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77"
+   },
+   {
+    "name": "Scour for Scrap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "517d1b00-7ec4-489a-ac52-657da24a6379"
+   },
+   {
+    "name": "Stern Lesson",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "3151caa2-10ed-4f30-83eb-cd1bd3f642ce"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Thirst for Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "34577b57-06d6-4182-b29f-12c00bf22de1"
+   },
+   {
+    "name": "Urza's Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "b9b4a02c-e57f-4287-943e-6bc859ac149e"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Dance of the Manse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.92,
+    "id": "4b32891f-ea17-4543-92ea-54097996a3cb"
+   },
+   {
+    "name": "One with the Machine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "17f2aaf5-6c1f-4663-865f-6cdd5640485a"
+   },
+   {
+    "name": "Organic Extinction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 10,
+    "usd": 0.42,
+    "id": "daaa7b7e-76fc-47a0-a58d-1169be1aa335"
+   }
+  ],
+  "curve": [
+   6,
+   3,
+   16,
+   16,
+   11,
+   2,
+   2,
+   7
+  ],
+  "typeCounts": {
+   "Artefatos": 18,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 4
+  },
+  "usd": 31,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Training Grounds",
+   "id": "991c27ed-f53c-48c6-8c12-282f44b8d441",
+   "usd": 7.61,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.55,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ancient Den",
+   "id": "d9a7b0f6-97f9-4937-865c-e25c142c3ed7",
+   "usd": 2.81,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.45,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Unwinding Clock",
+   "id": "0f7e3e63-32f4-451a-9abd-6ba47c7d3ba1",
+   "usd": 10.77,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Thran Dynamo",
+   "id": "7ce5f12e-fc02-42f8-a5ca-b523050d4650",
+   "usd": 4.44,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.39,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Sculpting Steel",
+   "id": "d1958f01-77e9-4976-b7f8-f9b62aa78edc",
+   "usd": 2.96,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Heartstone",
+   "id": "0ed17325-6d2f-404e-b13f-d2d419d522b7",
+   "usd": 3.31,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Mechanized Production",
+   "id": "eaf86997-68e8-4c37-99f1-db10ac08f54c",
+   "usd": 3.55,
+   "cmc": 4,
+   "type": "Enchantment — Aura",
+   "synergy": 0.33,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Phyrexian Metamorph",
+   "id": "a564c2e8-f49f-4ed7-850f-7c8bc92e4926",
+   "usd": 2.53,
+   "cmc": 4,
+   "type": "Artifact Creature — Phyrexian Shapeshifter",
+   "synergy": 0.31,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Urza, Prince of Kroog",
+    "Myr Battlesphere",
+    "Mechanized Production"
+   ],
+   "results": [
+    "Win the game at the beginning of your next upkeep"
+   ],
+   "id": "2043-2047-4840"
+  },
+  {
+   "cards": [
+    "Urza, Lord High Artificer",
+    "Worldwalker Helm",
+    "Urza, Prince of Kroog"
+   ],
+   "results": [
+    "Infinite artifact tokens",
+    "Infinite creature ETB",
+    "Infinite creature tokens"
+   ],
+   "id": "457-2043-5491"
+  },
+  {
+   "cards": [
+    "Urza, Prince of Kroog",
+    "Triplicate Titan",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite copies of artifacts you control",
+    "Infinite creature tokens"
+   ],
+   "id": "1608-2034-2043"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992",
+   "large": "https://cards.scryfall.io/large/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992",
+   "png": "https://cards.scryfall.io/png/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.png?1783919992",
+   "art": "https://cards.scryfall.io/art_crop/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992",
+   "border": "https://cards.scryfall.io/border_crop/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992"
+  },
+  "set": "The Brothers' War",
+  "artist": "Cosmin Podar"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "The Brothers' War",
+   "setCode": "bro",
+   "released": "2022-11-18",
+   "artist": "Cosmin Podar",
+   "illustration": "0283e6dc-6bab-4585-a953-e8e229820449",
+   "usd": 0.54,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/bro/296/urza-prince-of-kroog?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992",
+     "large": "https://cards.scryfall.io/large/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992",
+     "png": "https://cards.scryfall.io/png/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.png?1783919992",
+     "art": "https://cards.scryfall.io/art_crop/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992",
+     "border": "https://cards.scryfall.io/border_crop/front/8/f/8f944c2f-c84f-4986-9e6f-ec8e171298c6.jpg?1783919992"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "30th Anniversary Play Promos",
+   "setCode": "p30a",
+   "released": "2022-09-02",
+   "artist": "Joshua Raphael",
+   "illustration": "7092c250-9581-4374-b557-5b059acd00f9",
+   "usd": 8.88,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/p30a/30/urza-prince-of-kroog?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/a/aaa010b4-5dd6-4e5b-954e-04e205a851b2.jpg?1783921542",
+     "large": "https://cards.scryfall.io/large/front/a/a/aaa010b4-5dd6-4e5b-954e-04e205a851b2.jpg?1783921542",
+     "png": "https://cards.scryfall.io/png/front/a/a/aaa010b4-5dd6-4e5b-954e-04e205a851b2.png?1783921542",
+     "art": "https://cards.scryfall.io/art_crop/front/a/a/aaa010b4-5dd6-4e5b-954e-04e205a851b2.jpg?1783921542",
+     "border": "https://cards.scryfall.io/border_crop/front/a/a/aaa010b4-5dd6-4e5b-954e-04e205a851b2.jpg?1783921542"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The Brothers' War",
+   "setCode": "bro",
+   "released": "2022-11-18",
+   "artist": "Joshua Raphael",
+   "illustration": "7092c250-9581-4374-b557-5b059acd00f9",
+   "usd": 0.67,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/bro/226/urza-prince-of-kroog?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.jpg?1783920026",
+     "large": "https://cards.scryfall.io/large/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.jpg?1783920026",
+     "png": "https://cards.scryfall.io/png/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.png?1783920026",
+     "art": "https://cards.scryfall.io/art_crop/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.jpg?1783920026",
+     "border": "https://cards.scryfall.io/border_crop/front/5/a/5a7329cd-95af-4d71-984f-f5f28982520c.jpg?1783920026"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Urza lidera um deck branco e azul (Azorius) de Soldados que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Urza custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Foundry Inspector, Etherium Sculptor, Thought Monitor."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Foundry Inspector",
+   "Etherium Sculptor",
+   "Thought Monitor",
+   "Liquimetal Torque"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. O campo enche rápido.",
+    "n": 15
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "19 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 12,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 19,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 15,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Suas criaturas-artefato ganham +2/+2. Pagando 6, copia um artefato seu como um soldado 1/1.",
+   "use": "Jogue muitos artefatos. Copie os melhores e o exército cresce com o bônus."
+  }
+ }
+}

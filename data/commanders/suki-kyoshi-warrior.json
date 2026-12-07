@@ -1,0 +1,865 @@
+{
+ "name": "Suki, Kyoshi Warrior",
+ "slug": "suki-kyoshi-warrior",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "avatar",
+ "popularity": 1362,
+ "type": "Legendary Creature — Human Warrior Ally",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.jpg?1783904920",
+  "art": "https://cards.scryfall.io/art_crop/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.jpg?1783904920",
+  "small": "https://cards.scryfall.io/small/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.jpg?1783904920"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 23,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.07,
+  "stompy": 0.06
+ },
+ "motors": {
+  "counters": 0.55
+ },
+ "table": {
+  "aggro": 0.16,
+  "engine": 0.06
+ },
+ "tribes": {
+  "allies": 0.6
+ },
+ "topTags": [
+  "Tokens",
+  "+1/+1 Counters",
+  "Allies",
+  "Aggro",
+  "Earthbending",
+  "Populate"
+ ],
+ "oracle": "Suki's power is equal to the number of creatures you control.\nWhenever Suki attacks, create a 1/1 white Ally creature token that's tapped and attacking.",
+ "manaCost": "{2}{G/W}{G/W}",
+ "scryfall": "https://scryfall.com/card/tla/243/suki-kyoshi-warrior?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/suki-kyoshi-warrior",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Adeline, Resplendent Cathar",
+  "Myrel, Shield of Argive",
+  "Rhys the Redeemed",
+  "Emmara, Soul of the Accord",
+  "Cadira, Caller of the Small",
+  "Maja, Bretagard Protector"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Barrels of Blasting Jelly",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "4fd83083-3779-41f0-90a0-a00e3270e4e6"
+   },
+   {
+    "name": "Bender's Waterskin",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "6d4a1712-d19e-4475-9614-a0b1af4da610"
+   },
+   {
+    "name": "Kyoshi Battle Fan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "257e6862-96fe-4312-aff2-509d0696843a"
+   },
+   {
+    "name": "Mechanical Glider",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "9deda16b-ce26-4228-9bc2-28b7358d3f7c"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Kyoshi Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8d5f3008-2af8-4e81-8847-1c91f524e747"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Selesnya Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6718d4e7-768e-473f-8064-a68422e977f6"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Thriving Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "eef65ebc-12d6-4438-a908-2a0c28329124"
+   },
+   {
+    "name": "Thriving Heath",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "bb089097-1eed-4e72-a715-579ddd8307a0"
+   },
+   {
+    "name": "Aang, Air Nomad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.36,
+    "id": "f369827d-e4cd-4bc7-8c5e-72882eff0908"
+   },
+   {
+    "name": "Aang, the Last Airbender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "bfa22ebc-7020-45c0-9614-5c52d8cdb43f"
+   },
+   {
+    "name": "Appa, Aang's Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.8,
+    "id": "1c5ae0d3-26e4-4d10-85ae-0578cf90eead"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Avatar Enthusiasts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "7292e5f2-d5a1-4e39-8f75-eba471819f04"
+   },
+   {
+    "name": "Badgermole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "27fb30f0-c5df-4cea-a586-1b6222eee418"
+   },
+   {
+    "name": "Compassionate Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "88d5f8fd-d4de-4e64-9b74-e53719ffbcdc"
+   },
+   {
+    "name": "Earth Kingdom Protectors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "d263472e-1d75-4cb9-8f7b-986fa22bc841"
+   },
+   {
+    "name": "Earth Kingdom Soldier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.08,
+    "id": "2d543d35-945a-4ffa-beb7-7c5d4f894f79"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Flopsie, Bumi's Buddy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "082f4abc-c09f-42cf-977f-060875dfd411"
+   },
+   {
+    "name": "Frog Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "d1a72d09-9cfc-463a-a9ec-3359003d54da"
+   },
+   {
+    "name": "Glider Kids",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "0613afb5-4cee-4132-8adf-404767ed8d07"
+   },
+   {
+    "name": "Graypelt Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "b93b6f18-87f1-4b7c-bfdd-1b2a6384b00d"
+   },
+   {
+    "name": "Haru, Hidden Talent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "9657a0c0-2c26-4331-8e62-f032265a01af"
+   },
+   {
+    "name": "Invasion Reinforcements",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "b8845bba-d116-43cd-8ae0-e553f3324d66"
+   },
+   {
+    "name": "Jeong Jeong's Deserters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "060966f9-5e56-4512-9ef3-2b216daf093c"
+   },
+   {
+    "name": "Katara, Heroic Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.17,
+    "id": "bc2ec498-54eb-41a7-bdf2-8772430e177f"
+   },
+   {
+    "name": "Kyoshi Warrior Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "7a2acb28-c0e2-492b-a227-ef49e905e0fb"
+   },
+   {
+    "name": "Kyoshi Warriors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "211045e1-85c7-4088-b830-a2afa0fe520b"
+   },
+   {
+    "name": "Leonardo, Big Brother",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "e802838f-cc8c-4313-8c3b-32a6a7248e64"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Lunarch Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "438e3302-daf9-436b-8b08-24b3f33295f6"
+   },
+   {
+    "name": "Master Piandao",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "3e4a042c-f2a6-45e7-9444-acd1ca838b87"
+   },
+   {
+    "name": "Momo, Rambunctious Rascal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "1ce491a2-bb43-48fc-acc7-273bc7f418d5"
+   },
+   {
+    "name": "Ondu Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "ced43447-fefc-482a-b8fa-33b9616aa532"
+   },
+   {
+    "name": "Oran-Rief Survivalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0d598220-bddd-48a4-8c80-eb149c6292a3"
+   },
+   {
+    "name": "Rabaroo Troop",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "62a983b4-ac73-4949-9317-05a75a8ce164"
+   },
+   {
+    "name": "Raucous Audience",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "ccd03ec3-0fae-48b2-9f04-9c57d2f94267"
+   },
+   {
+    "name": "Rebellious Captives",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "e64a4a8b-323c-4c8b-92af-1a3295799e65"
+   },
+   {
+    "name": "Sokka, Wolf Cove's Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "039cb105-f8f7-4d04-a137-34b13491ee9a"
+   },
+   {
+    "name": "Tundra Wall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "49ae7f36-4b37-415e-ab39-5fa1e3f2e3e9"
+   },
+   {
+    "name": "Turtle-Duck",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "aefcd734-3916-4c77-9d98-3ea2c2795658"
+   },
+   {
+    "name": "Walltop Sentries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "e55f1c63-58f6-4e2b-aaeb-f2d5faca47a2"
+   },
+   {
+    "name": "Water Tribe Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "0a0cdf97-1927-47c6-8ef1-29969e3567ee"
+   },
+   {
+    "name": "White Lotus Reinforcements",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "4c7e3e2f-d7ac-4d40-ab84-cb7efe06a316"
+   },
+   {
+    "name": "Allied Teamwork",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.78,
+    "id": "8a347283-eb16-4339-945e-316a5ce9e2c5"
+   },
+   {
+    "name": "Armadillo Cloak",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.47,
+    "id": "fa232c65-dbb4-4414-bd95-b3bbd321c653"
+   },
+   {
+    "name": "Frantic Strength",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "bbd9d35d-7fd0-4193-9f7e-b8a59fae4ac5"
+   },
+   {
+    "name": "Pacifism",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "433eed50-81af-4a59-b624-57b6f5f1bb0f"
+   },
+   {
+    "name": "Path to Redemption",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "f936d64a-0db4-49c1-8a57-6d99e012a555"
+   },
+   {
+    "name": "Seismic Tutelage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "7e6939a5-0890-4c2f-b517-7d16f6490e76"
+   },
+   {
+    "name": "Unflinching Courage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a1201875-b3d8-4f95-801e-bf18ee77919b"
+   },
+   {
+    "name": "Aang's Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "642e1b90-c240-44fe-82b2-7522026224ae"
+   },
+   {
+    "name": "Airbending Lesson",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "e2bcd0a6-e94d-4a21-a334-a57459c1b8cc"
+   },
+   {
+    "name": "Cycle of Renewal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "233f4a05-057b-48f4-8f56-8d4a060a40e4"
+   },
+   {
+    "name": "Origin of Metalbending",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "25749f9a-260d-4bdc-bd28-429c12faa4a5"
+   },
+   {
+    "name": "Pillar Launch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "f177e9cc-0c41-417d-9215-5ff23a1a0657"
+   },
+   {
+    "name": "Razor Rings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "b05cfee5-ee59-4df6-a5f6-d9ef0fa7f98a"
+   },
+   {
+    "name": "Rocky Rebuke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "52fd910f-6d42-41f5-a4be-f375aa254ea2"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Yip Yip!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "43f4b10e-165b-4100-82f3-728e1b0c78ed"
+   },
+   {
+    "name": "Earth Rumble",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "62730505-56f1-4043-a8b9-4fb7bc508b47"
+   },
+   {
+    "name": "Earthbending Lesson",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "eccd63b3-3a3a-4661-9d6e-fb8152429bdb"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Kindred Judgment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.77,
+    "id": "6f9f814b-8249-4e48-a05e-4c84060fe6fb"
+   },
+   {
+    "name": "Match the Odds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "28494ff6-efb7-4d3b-a7b3-21425df80490"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "The Crystal's Chosen",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.19,
+    "id": "d4df4373-0ee6-44e3-81c6-0881c070014c"
+   },
+   {
+    "name": "Travel Preparations",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "41190fb8-f5d5-4a8b-bdc8-a4516e7075b5"
+   }
+  ],
+  "curve": [
+   5,
+   10,
+   20,
+   16,
+   6,
+   5,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 34,
+   "Criaturas": 36,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 8
+  },
+  "usd": 23,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Great Divide Guide",
+   "id": "cc3063ec-5ea6-46c1-8331-c740cbaf6c76",
+   "usd": 1.11,
+   "cmc": 2,
+   "type": "Creature — Human Scout Ally",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Suki, Courageous Rescuer",
+   "id": "33b97433-e16c-422e-a0ca-f6b1e98d8681",
+   "usd": 0.35,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Warrior Ally",
+   "synergy": 0.55,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Earth King's Lieutenant",
+   "id": "4533d155-5c56-41a5-9d76-2d1414ac47c9",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Human Soldier Ally",
+   "synergy": 0.54,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "South Pole Voyager",
+   "id": "4b5ad895-be8d-476b-91ca-22fad7a3cc58",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Human Scout Ally",
+   "synergy": 0.52,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hakoda, Selfless Commander",
+   "id": "9aef3ddb-9bb7-42c8-975b-b1917955a416",
+   "usd": 0.32,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Warrior Ally",
+   "synergy": 0.51,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "United Front",
+   "id": "d347caf8-0c12-401f-9e33-9978cb347f89",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.48,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Allies at Last",
+   "id": "11a77897-2aba-4a9b-bbe6-1768ca9f12cb",
+   "usd": 0.22,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.41,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Jasmine Dragon Tea Shop",
+   "id": "da2c83d4-a95f-47ff-a08f-694eb78d6b9b",
+   "usd": 0.39,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.41,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Lands"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Yuhong Ding",
+   "illustration": "ef04f06c-693c-4454-95cf-b348382031ec",
+   "usd": 0.22,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/243/suki-kyoshi-warrior?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.jpg?1783904920",
+     "large": "https://cards.scryfall.io/large/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.jpg?1783904920",
+     "png": "https://cards.scryfall.io/png/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.png?1783904920",
+     "art": "https://cards.scryfall.io/art_crop/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.jpg?1783904920",
+     "border": "https://cards.scryfall.io/border_crop/front/3/e/3e311480-04f8-4b8f-938e-1cc6d06b9902.jpg?1783904920"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Suki lidera um deck branco e verde (Selesnya) de Aliados que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Suki custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Avatar Enthusiasts, Kyoshi Warriors, White Lotus Reinforcements."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Avatar Enthusiasts",
+   "Kyoshi Warriors",
+   "White Lotus Reinforcements",
+   "Haru, Hidden Talent"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 3,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 11,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "É do tamanho do número de criaturas. Quando ataca, cria um aliado 1/1 atacando.",
+   "use": "Gere muitas fichas e ataque com Suki."
+  }
+ }
+}

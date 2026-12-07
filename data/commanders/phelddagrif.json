@@ -1,0 +1,956 @@
+{
+ "name": "Phelddagrif",
+ "slug": "phelddagrif",
+ "colors": [
+  "G",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3703,
+ "type": "Legendary Creature — Phelddagrif",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/9/493a72f0-2e35-4e06-a1b2-d42d432b9b2c.jpg?1783942931",
+  "art": "https://cards.scryfall.io/art_crop/front/4/9/493a72f0-2e35-4e06-a1b2-d42d432b9b2c.jpg?1783942931",
+  "small": "https://cards.scryfall.io/small/front/4/9/493a72f0-2e35-4e06-a1b2-d42d432b9b2c.jpg?1783942931"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 62,
+ "strategies": {
+  "tokens": 0.2,
+  "control": 0.28,
+  "combo": 0.36
+ },
+ "motors": {
+  "draw": 0.08,
+  "permanents": 0.07,
+  "lifegain": 0.08
+ },
+ "table": {
+  "reactive": 0.28,
+  "politics": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Group Hug",
+  "Combo",
+  "Keruga Companion",
+  "Pillow Fort",
+  "Control",
+  "Tokens"
+ ],
+ "oracle": "{G}: Phelddagrif gains trample until end of turn. Target opponent creates a 1/1 green Hippo creature token.\n{W}: Phelddagrif gains flying until end of turn. Target opponent gains 2 life.\n{U}: Return Phelddagrif to its owner's hand. Target opponent may draw a card.",
+ "manaCost": "{1}{G}{W}{U}",
+ "scryfall": "https://scryfall.com/card/me1/150/phelddagrif?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/phelddagrif",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kynaios and Tiro of Meletis",
+  "Kwain, Itinerant Meddler",
+  "Gluntch, the Bestower",
+  "Selvala, Explorer Returned",
+  "Edric, Spymaster of Trest",
+  "Kami of the Crescent Moon"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Angel's Trumpet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 6.24,
+    "id": "0c7b248a-3c74-4592-b357-47989568298c"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bident of Thassa",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "94751d5e-7693-44af-b1b5-e440677dc7a2"
+   },
+   {
+    "name": "Crown of Doom",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.72,
+    "id": "201a7054-e4e8-4e5a-a002-319fcd210994"
+   },
+   {
+    "name": "Orbs of Warding",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.61,
+    "id": "c33ba4e5-217f-47e3-a6ce-f935a70c7566"
+   },
+   {
+    "name": "Otherworld Atlas",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.31,
+    "id": "46e4aa67-4643-42ff-8172-200498686494"
+   },
+   {
+    "name": "Thunderstaff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3d73681d-189f-4331-ac4b-e7e1541023ee"
+   },
+   {
+    "name": "Bant Panorama",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "dc506497-4ecd-41d3-9042-f92f498251b0"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Esper Panorama",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "b89070ab-4fe6-4919-b160-b32100fb4930"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Grasslands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "ecf52798-b2e0-4d0a-a41b-8927bfa60375"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Krosan Verge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "19fc5bec-f877-430c-8e83-e6c5fe97f3c4"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Seaside Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "3a2bb545-87c2-4c09-b56d-8f2a2bf9f9e5"
+   },
+   {
+    "name": "Selesnya Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6718d4e7-768e-473f-8064-a68422e977f6"
+   },
+   {
+    "name": "Simic Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "96590855-1ee5-4d69-9070-776e23f71976"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Baird, Steward of Argive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "91bbe20b-0d39-46fc-a09a-fc8c676f1fe7"
+   },
+   {
+    "name": "Dawnglade Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "d26025f0-72c0-4875-b2d7-916666b835d9"
+   },
+   {
+    "name": "Dawntreader Elk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "524fab2b-ff28-4e02-9f25-e038c754b2cf"
+   },
+   {
+    "name": "Diligent Farmhand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.44,
+    "id": "7bb40e09-6855-46d5-9bc9-bc6b2b0d7653"
+   },
+   {
+    "name": "Elvish Rejuvenator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "03ef5cff-2e2b-4096-8310-4c5aabcb0eac"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Fertilid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2d73ea23-52ab-4b92-b263-dc8b9e5a1010"
+   },
+   {
+    "name": "Flumph",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.24,
+    "id": "cdc86e78-8911-4a0d-ba3a-7802f8d991ef"
+   },
+   {
+    "name": "Kwain, Itinerant Meddler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "f571fef1-1fd2-4355-b803-5edccb6f4b94"
+   },
+   {
+    "name": "Orzhov Advokist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "a30947a1-b25a-4570-b36c-75c4e9689abd"
+   },
+   {
+    "name": "Questing Phelddagrif",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.79,
+    "id": "cea4cfef-6736-42a5-9f3e-10de8d0cd8d3"
+   },
+   {
+    "name": "Selvala, Explorer Returned",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "28c1b84a-a21b-4df1-9fc9-5b387fb56810"
+   },
+   {
+    "name": "Suture Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.14,
+    "id": "430b96aa-7bb0-4d2b-b265-9c4987db28a2"
+   },
+   {
+    "name": "Windborn Muse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.2,
+    "id": "3ce8b722-7bc0-4053-8627-7846f9d17eda"
+   },
+   {
+    "name": "Briar Patch",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "b5913fc6-eeb0-411b-9264-1e75bea8489b"
+   },
+   {
+    "name": "Dictate of Karametra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.64,
+    "id": "d5114607-df8f-4e44-8ef5-b6af89964bbc"
+   },
+   {
+    "name": "Dictate of Kruphix",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "b5e4087b-e692-4eb2-bb59-ff2a001d6dd4"
+   },
+   {
+    "name": "Frontier Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "f419710e-3a73-4db0-bf2e-e76730f22c4d"
+   },
+   {
+    "name": "Kumena's Awakening",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "3a86f499-a2d4-47f1-9fc1-b543e5ad5c82"
+   },
+   {
+    "name": "Mind Unbound",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "fd90cf36-9841-4adf-b5cb-0a7bf103eb93"
+   },
+   {
+    "name": "Monastery Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.67,
+    "id": "32d2a1ad-210c-444d-9cb7-b78b493db7ea"
+   },
+   {
+    "name": "Orim's Prayer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.5,
+    "id": "2dc45565-4b56-49ba-b115-be8e0de7d937"
+   },
+   {
+    "name": "Palliation Accord",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "cda10c3b-ee16-4de5-9e54-d0187cd5cc80"
+   },
+   {
+    "name": "Reverence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 8.73,
+    "id": "4d5e65e1-be52-4023-81cc-ee4948444195"
+   },
+   {
+    "name": "Rites of Flourishing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "ab014d5a-aec5-4ea8-bfb4-1392f43c1b30"
+   },
+   {
+    "name": "Sphere of Safety",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 4.64,
+    "id": "5c4e3031-ffc2-4d4d-a9f9-e85820059315"
+   },
+   {
+    "name": "Teferi's Moat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.91,
+    "id": "37566afe-d383-4aa1-a9e4-c4bdf91a06d3"
+   },
+   {
+    "name": "Blunt the Assault",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "6ecff12a-37d5-4a7b-b615-4c5e3bd950bb"
+   },
+   {
+    "name": "Blustersquall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.42,
+    "id": "1736aaf7-b61d-426e-af5e-f70272e7b07e"
+   },
+   {
+    "name": "Domineering Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.75,
+    "id": "e8c3836d-a08b-424c-aefe-e1585161edf7"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Flurry of Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.87,
+    "id": "dbabaf1d-0220-438d-8263-e23d8010fe24"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Illusionist's Gambit",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "a00cc6ab-e97c-4eba-bc7e-49d77690433b"
+   },
+   {
+    "name": "Keep Watch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 2.68,
+    "id": "e98489bc-b5fd-43f2-9afb-198e34e70723"
+   },
+   {
+    "name": "Mercy Killing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.9,
+    "id": "6f55536d-8573-42c2-9e8a-5a2ce24d1878"
+   },
+   {
+    "name": "Oblation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.5,
+    "id": "dcfdea72-4736-4442-987b-173f6885528a"
+   },
+   {
+    "name": "Reins of Power",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 2,
+    "id": "9b5730aa-c74a-4c74-bb1b-a133a3c353ec"
+   },
+   {
+    "name": "Respite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "d9b5c747-43d6-4c5f-9ca3-feaf004a88cb"
+   },
+   {
+    "name": "Rewind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "b832abcc-9ffd-47bf-827a-01b303c610ee"
+   },
+   {
+    "name": "Riot Control",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "d7886607-86db-4221-8752-296104aaaef2"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unwind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.62,
+    "id": "97da6607-9131-4f8b-8af3-63439a59b78b"
+   },
+   {
+    "name": "Aether Gale",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "4e336e87-e5af-46a0-8caf-5d9ad8d671fd"
+   },
+   {
+    "name": "Borrowing 100,000 Arrows",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "26334142-e9a2-4bf0-983e-dca4b4d817d7"
+   },
+   {
+    "name": "Chronomantic Escape",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "9d993122-be10-4345-b6bc-ff0d097576fc"
+   },
+   {
+    "name": "Circuitous Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "a806dec2-d4f9-4f8d-a1dd-170777941131"
+   },
+   {
+    "name": "Ezuri's Predation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb4184ef-88a5-4f89-a9cf-5b14a768d6ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Seeds of Renewal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "ba13b3ba-c36e-4c79-aaa6-2c2619a2d999"
+   },
+   {
+    "name": "Sleep",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "e0c53e64-69cf-4296-8a1e-f8817f25c0b4"
+   },
+   {
+    "name": "Theft of Dreams",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": null,
+    "id": "5aa9adcd-af58-4055-902c-806a2787c3bd"
+   }
+  ],
+  "curve": [
+   2,
+   3,
+   7,
+   22,
+   16,
+   6,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 39,
+   "Criaturas": 14,
+   "Encantamentos": 13,
+   "Mágicas instantâneas": 16,
+   "Feitiços": 10
+  },
+  "usd": 62,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Propaganda",
+   "id": "ac943e31-26bc-4b54-b73f-460e6e402d86",
+   "usd": 3.01,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.54,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ghostly Prison",
+   "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e",
+   "usd": 7.27,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.52,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Intruder Alarm",
+   "id": "8d62468e-ed9d-4932-bbbd-103b33b98b25",
+   "usd": 6.32,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.43,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Forbidden Orchard",
+   "id": "17db644c-1acf-477d-9c20-f72221f1108a",
+   "usd": 10.68,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Howling Mine",
+   "id": "d7ae7be5-9c44-4707-9450-5074412a4c9f",
+   "usd": 1.8,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Tempt with Discovery",
+   "id": "79248b68-4fab-46da-ab15-5c71c1f68d4b",
+   "usd": 2.89,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.37,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Gluntch, the Bestower",
+   "id": "abb6a502-e9ed-4725-ba76-c978364da8de",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Heartbeat of Spring",
+   "id": "8ccb1e59-b858-42cf-93f8-8a3badb3eaad",
+   "usd": 3.41,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Phelddagrif",
+    "Intruder Alarm"
+   ],
+   "results": [
+    "Infinite mana creatures you control can produce",
+    "Infinite untap of creatures",
+    "Infinite creature tokens for any number of opponents"
+   ],
+   "id": "1136-1636"
+  },
+  {
+   "cards": [
+    "Phelddagrif",
+    "Suture Priest",
+    "Intruder Alarm"
+   ],
+   "results": [
+    "Infinite creature tokens for opponents",
+    "Infinite creature ETB for opponents",
+    "Infinite lifeloss"
+   ],
+   "id": "261-1136-1636"
+  },
+  {
+   "cards": [
+    "Phelddagrif",
+    "Crafty Cutpurse",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "1136-4050-4735"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Alliances",
+   "setCode": "all",
+   "released": "1996-06-10",
+   "artist": "Amy Weber",
+   "illustration": "a3ffbcb7-bf04-41a6-9f9d-d29aae80e00c",
+   "usd": 10.91,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/all/115/phelddagrif?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/9/d9631cb2-d53b-4401-b53b-29d27bdefc44.jpg?1783947164",
+     "large": "https://cards.scryfall.io/large/front/d/9/d9631cb2-d53b-4401-b53b-29d27bdefc44.jpg?1783947164",
+     "png": "https://cards.scryfall.io/png/front/d/9/d9631cb2-d53b-4401-b53b-29d27bdefc44.png?1783947164",
+     "art": "https://cards.scryfall.io/art_crop/front/d/9/d9631cb2-d53b-4401-b53b-29d27bdefc44.jpg?1783947164",
+     "border": "https://cards.scryfall.io/border_crop/front/d/9/d9631cb2-d53b-4401-b53b-29d27bdefc44.jpg?1783947164"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Phelddagrif lidera um deck branco, azul e verde (Bant) que monta uma combinação de cartas que vence de uma vez, comprando muitas cartas. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Phelddagrif custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Questing Phelddagrif, Selvala, Explorer Returned, Suture Priest."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Questing Phelddagrif",
+   "Selvala, Explorer Returned",
+   "Suture Priest",
+   "Reins of Power"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "10 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 10
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 15 cartas da lista também. A mão raramente fica vazia.",
+    "n": 19
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 19,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 2,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 1,
+   "stax": 10,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Tem três habilidades baratas que ajudam um oponente: pagando verde ganha atropelar e o oponente ganha um hipopótamo 1/1; branco, ganha voar e o oponente ganha 2 de vida; azul, volta para a mão e o oponente pode comprar.",
+   "use": "É um comandante político e divertido: dê pequenos presentes para fazer acordos. Use cartas que se beneficiam de todos ganharem coisas."
+  }
+ }
+}

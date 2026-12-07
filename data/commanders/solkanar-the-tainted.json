@@ -1,0 +1,945 @@
+{
+ "name": "Sol'Kanar the Tainted",
+ "slug": "solkanar-the-tainted",
+ "colors": [
+  "B",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 510,
+ "type": "Legendary Creature — Elemental Demon",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg?1783921275",
+  "art": "https://cards.scryfall.io/art_crop/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg?1783921275",
+  "small": "https://cards.scryfall.io/small/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg?1783921275"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "combat": 0.12,
+  "aristocrats": 0.12,
+  "burn": 0.32,
+  "control": 0.28,
+  "theft": 0.56,
+  "spells": 0.12,
+  "reanimator": 0.08,
+  "chaos": 1
+ },
+ "motors": {
+  "blink": 0.36,
+  "lifegain": 0.12
+ },
+ "table": {
+  "engine": 0.12,
+  "reactive": 0.28,
+  "politics": 0.56
+ },
+ "tribes": {},
+ "topTags": [
+  "Chaos",
+  "Donate",
+  "Theft",
+  "Blink",
+  "Group Hug",
+  "Group Slug"
+ ],
+ "oracle": "At the beginning of your end step, choose one that hasn't been chosen —\n• Draw a card.\n• Each opponent loses 2 life and you gain 2 life.\n• Sol'Kanar deals 3 damage to up to one other target creature or planeswalker.\n• Exile Sol'Kanar, then return it to the battlefield under an opponent's control.",
+ "manaCost": "{2}{U}{B}{R}",
+ "scryfall": "https://scryfall.com/card/dmu/219/solkanar-the-tainted?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/solkanar-the-tainted",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Obeka, Brute Chronologist",
+  "Blim, Comedic Genius",
+  "Jon Irenicus, Shattered One",
+  "Sol'kanar the Swamp King",
+  "Be'lakor, the Dark Master",
+  "Lynde, Cheerful Tormentor"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Soul-Guide Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1402754e-f314-4909-a7bd-bfb7555c6c5a"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Frostboil Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "a8293bc2-4858-43bc-bb6d-f6bec8304341"
+   },
+   {
+    "name": "Island",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Memorial to Folly",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "2c5c070e-91d3-4613-8a46-0323ee425027"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Shivan Reef",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "9fb3938c-9ecf-46cc-865a-0091455419f9"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Abyssal Persecutor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.2,
+    "id": "9f2b9f27-459c-4585-9051-b83ffe053a74"
+   },
+   {
+    "name": "Aether Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d5859a42-5a82-47db-9f1d-ffe3f2b61a02"
+   },
+   {
+    "name": "Alexios, Deimos of Kosmos",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "e81b94b2-4052-4686-a788-9baf0fa0f81a"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Atris, Oracle of Half-Truths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "db6c91ec-df14-460f-967c-f182562fe7d8"
+   },
+   {
+    "name": "Blim, Comedic Genius",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "3d8cd7dc-028a-4da2-b2a1-435d40cf48ca"
+   },
+   {
+    "name": "Cormela, Glamour Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "34f32baf-4903-40fc-b118-8edffe7a6597"
+   },
+   {
+    "name": "Corpse Appraiser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "e0f254bb-ec77-4147-ab9c-559bc7fba8cd"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Feldon of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.38,
+    "id": "0360f1ff-15c9-48e3-89eb-fbc4bf140c55"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Humble Defector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d17c10a1-12fe-4a58-81ed-03a8bdd06686"
+   },
+   {
+    "name": "Jon Irenicus, Shattered One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "42d5bb49-283a-4d63-8669-d1f356c73f48"
+   },
+   {
+    "name": "Kardur, Doomscourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Nephalia Smuggler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "6e9a17b5-422c-4add-adbf-63e4492121e8"
+   },
+   {
+    "name": "Nightscape Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "4cf1918f-ad58-4f62-bd8c-649919de0e75"
+   },
+   {
+    "name": "Obosh, the Preypiercer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "451507de-9c42-43ee-b9ba-1f69e9aa29d2"
+   },
+   {
+    "name": "Overseer of the Damned",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "0a1a06a4-af73-43e3-a2cd-3a2f0f9b18f0"
+   },
+   {
+    "name": "Perplexing Chimera",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.19,
+    "id": "f9cff40b-9cae-47d0-8df4-c287a17a33e4"
+   },
+   {
+    "name": "Sea Gate Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "498743ce-0ca5-488a-ae5e-d348b274bf3b"
+   },
+   {
+    "name": "Woe Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f458ae68-5cda-4c40-a348-47b4196fba02"
+   },
+   {
+    "name": "Candlekeep Sage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6f706ac3-0ad8-44ac-a99e-21c04075951d"
+   },
+   {
+    "name": "Court of Ire",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "73ca0dcc-7a87-49da-8011-8c11a8835df2"
+   },
+   {
+    "name": "Hour of Victory",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "9192abc8-05a3-4e72-a634-fc5acbe97b26"
+   },
+   {
+    "name": "Kaya's Ghostform",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.23,
+    "id": "98f3be88-24e2-433f-9138-f0cb59d09a0f"
+   },
+   {
+    "name": "Mana Flare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": null,
+    "id": "a4bb303d-b230-430a-a2c3-f91a776de34e"
+   },
+   {
+    "name": "Shade's Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "449baad3-9a4a-4f5f-9e9f-02cc97ab71e6"
+   },
+   {
+    "name": "The Ruinous Powers",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.16,
+    "id": "b8656aab-e22d-4f97-a8e6-a69f1dbffd09"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Blur",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "77a43413-3ab0-4ef6-83de-192a11d48f00"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Displace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "8ab850c5-6f5e-41b7-ab52-094579caca12"
+   },
+   {
+    "name": "Ghostly Flicker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082"
+   },
+   {
+    "name": "Hero's Downfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "ad2c01d9-8f54-46c0-9dc9-d4d4764ce1c9"
+   },
+   {
+    "name": "Kolaghan's Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a0dab027-a475-481b-b012-b6a76e21e494"
+   },
+   {
+    "name": "Maestros Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "3dcdedb6-3c24-4a29-b9b9-27cc47d8ee56"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Rescue from the Underworld",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "2e46aa9c-7a29-4eb4-bc44-a201c22824d2"
+   },
+   {
+    "name": "Run Away Together",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dfcda36-c7f8-4fda-80c8-9feed0f5da03"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Tainted Indulgence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "347d883c-84ab-4547-813b-f4385366fbce"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Tibalt, Rakish Instigator",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "7f9a24dc-8bc3-4528-8780-57fb108fdfbf"
+   },
+   {
+    "name": "Allure of the Unknown",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "f77e09c3-917c-4bbb-bb94-60f4e9417832"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Bond of Revival",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "c6482fb9-f874-4e33-aa74-7a0da4c9760c"
+   },
+   {
+    "name": "Bontu's Last Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "1b4d0102-c0d6-4d50-941a-dd1c3575a3a8"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Ravenform",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "f2d5e87b-1ee8-47db-9bc3-f5becfe79b37"
+   },
+   {
+    "name": "Role Reversal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "59b47017-d982-4d4c-94fc-f265a5b7f36a"
+   },
+   {
+    "name": "Shifting Grift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "20b8313b-a680-4dca-959a-1a7fa5cb4b1b"
+   },
+   {
+    "name": "Whims of the Fates",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "aeb8d3fc-99e4-49dd-b1f1-bb479b361743"
+   }
+  ],
+  "curve": [
+   9,
+   6,
+   7,
+   21,
+   9,
+   8,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 35,
+   "Criaturas": 23,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 15,
+   "Planeswalkers": 1,
+   "Feitiços": 11
+  },
+  "usd": 34,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Xantcha, Sleeper Agent",
+   "id": "91316746-ec2b-4c1a-b9c4-a870d6318c33",
+   "usd": 1.46,
+   "cmc": 3,
+   "type": "Legendary Creature — Phyrexian Minion",
+   "synergy": 0.45,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Harmless Offering",
+   "id": "47082081-bf52-4914-bac2-ace398beff56",
+   "usd": 0.41,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wrong Turn",
+   "id": "3b69687d-191a-4bca-b1f7-eea27847c1af",
+   "usd": 0.36,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.42,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Fateful Handoff",
+   "id": "0bbed8f9-3615-428b-8d0d-18291c5a99be",
+   "usd": 0.27,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.41,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Demonic Pact",
+   "id": "5b0b7242-df91-48cf-bf4e-b68306c9965f",
+   "usd": 0.66,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.39,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Coveted Falcon",
+   "id": "bc936987-d58b-4e7c-870f-379bcae77727",
+   "usd": 0.28,
+   "cmc": 3,
+   "type": "Artifact Creature — Bird",
+   "synergy": 0.38,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "The Trickster-God's Heist",
+   "id": "4aa19a68-0d71-4123-a64d-8cb76f93cd74",
+   "usd": 0.24,
+   "cmc": 4,
+   "type": "Enchantment — Saga",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Archfiend of the Dross",
+   "id": "fc4f3ba3-4764-46fc-ba1c-1bca901e917d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209",
+   "large": "https://cards.scryfall.io/large/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209",
+   "png": "https://cards.scryfall.io/png/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.png?1783921209",
+   "art": "https://cards.scryfall.io/art_crop/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209",
+   "border": "https://cards.scryfall.io/border_crop/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209"
+  },
+  "set": "Dominaria United",
+  "artist": "Lisa Heidhoff"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Dominaria United",
+   "setCode": "dmu",
+   "released": "2022-09-09",
+   "artist": "Lisa Heidhoff",
+   "illustration": "02df1023-c711-48d6-9c64-3e86824912d1",
+   "usd": 0.48,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmu/359/solkanar-the-tainted?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209",
+     "large": "https://cards.scryfall.io/large/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209",
+     "png": "https://cards.scryfall.io/png/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.png?1783921209",
+     "art": "https://cards.scryfall.io/art_crop/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209",
+     "border": "https://cards.scryfall.io/border_crop/front/0/b/0bccbe5e-4076-429d-96e4-a6dd14adcfa1.jpg?1783921209"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria United",
+   "setCode": "dmu",
+   "released": "2022-09-09",
+   "artist": "Filip Burburan",
+   "illustration": "2bd15c5e-b33d-48af-b31e-0e04feac22b2",
+   "usd": 0.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmu/219/solkanar-the-tainted?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg?1783921275",
+     "large": "https://cards.scryfall.io/large/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg?1783921275",
+     "png": "https://cards.scryfall.io/png/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.png?1783921275",
+     "art": "https://cards.scryfall.io/art_crop/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg?1783921275",
+     "border": "https://cards.scryfall.io/border_crop/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg?1783921275"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sol'Kanar the Tainted lidera um deck azul, preto e vermelho (Grixis) que deixa o caos e a sorte decidirem a partida, fazendo criaturas saírem e voltarem do campo. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sol'Kanar the Tainted custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Espalhe efeitos aleatórios e embaralhe os planos de todo mundo. Cartas que brilham aqui: Humble Defector, Role Reversal, Jon Irenicus, Shattered One."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Aproveite a confusão quando a sorte virar a seu favor."
+   }
+  ],
+  "keyCards": [
+   "Humble Defector",
+   "Role Reversal",
+   "Jon Irenicus, Shattered One",
+   "Blim, Comedic Genius"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "4 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 4
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 12,
+   "wipe": 3,
+   "counter": 1,
+   "ramp": 3,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 4,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "No fim do turno, escolhe uma opção nova: comprar, drenar 2, causar 3 de dano ou passar Sol'Kanar a um oponente.",
+   "use": "Aproveite três turnos de efeitos."
+  }
+ }
+}

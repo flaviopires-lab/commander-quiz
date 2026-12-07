@@ -1,0 +1,921 @@
+{
+ "name": "Lonis, Cryptozoologist",
+ "slug": "lonis-cryptozoologist",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 5168,
+ "type": "Legendary Creature — Snake Elf Scout",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.jpg?1783912977",
+  "art": "https://cards.scryfall.io/art_crop/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.jpg?1783912977",
+  "small": "https://cards.scryfall.io/small/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.jpg?1783912977"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.81,
+  "stompy": 0.07,
+  "mill": 0.09,
+  "control": 0.21,
+  "theft": 0.17,
+  "combo": 0.38
+ },
+ "motors": {
+  "blink": 0.25,
+  "permanents": 0.65
+ },
+ "table": {
+  "engine": 0.07,
+  "reactive": 0.21
+ },
+ "tribes": {},
+ "topTags": [
+  "Clues",
+  "Tokens",
+  "Artifacts",
+  "Combo",
+  "Blink",
+  "Control"
+ ],
+ "oracle": "Whenever another nontoken creature you control enters, investigate.\n{T}, Sacrifice X Clues: Target opponent reveals the top X cards of their library. You may put a nonland permanent card with mana value X or less from among them onto the battlefield under your control. That player puts the rest on the bottom of their library in a random order.",
+ "manaCost": "{G}{U}",
+ "scryfall": "https://scryfall.com/card/mkc/215/lonis-cryptozoologist?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/lonis-cryptozoologist",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Morska, Undersea Sleuth",
+  "Eloise, Nephalia Sleuth",
+  "Rashmi and Ragavan",
+  "Adrix and Nev, Twincasters",
+  "Esix, Fractal Bloom",
+  "Volo, Guide to Monsters"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Five Hundred Year Diary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "89c1ebc5-6775-47f3-be43-e59b281eba55"
+   },
+   {
+    "name": "Inspiring Statuary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "4f7e4c0a-683b-4b22-9ea5-ed6470b8b1d7"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Tamiyo's Journal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 2.45,
+    "id": "9602f893-38ad-4a24-be2a-c11c9b6aaf7f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Tangled Islet",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "bb1920f1-aab3-4066-8be9-029102886d03"
+   },
+   {
+    "name": "Tanglepool Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "fbece61d-8cee-4df8-b25e-3ecf9d3d0ac3"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Academy Manufactor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 8.21,
+    "id": "76480f4d-ad6d-4ed6-82c6-fa12abc22557"
+   },
+   {
+    "name": "Briarbridge Patrol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "f44a017b-40cb-4c15-b9ea-a3ed904e4e49"
+   },
+   {
+    "name": "Briarbridge Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "facfdada-406a-4b7f-8d59-7b740619394d"
+   },
+   {
+    "name": "Coiling Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "559ff1b1-018c-4e08-9531-8af20af47d05"
+   },
+   {
+    "name": "Daring Sleuth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "440f9f10-6999-4cff-ab98-8aed77813b07"
+   },
+   {
+    "name": "Dream Stalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "e59b4729-74c1-4aa9-937d-27cda960f157"
+   },
+   {
+    "name": "Elvish Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "6d2f4a37-453f-4a2c-bfba-2d1227394c90"
+   },
+   {
+    "name": "Erdwal Illuminator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "5c39fa19-ca75-49f4-8e1e-8b59bc9b664a"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Ethereal Investigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "c675428b-2dc4-408d-9632-81c1a700090f"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Floodhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "a5b1ac05-bd87-4605-8443-0469276e1e3a"
+   },
+   {
+    "name": "Graf Mole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "70e3e14e-796b-4592-9eb0-758d30ba3a1c"
+   },
+   {
+    "name": "Junk Winder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "947ea43a-f8a6-47d9-b2b0-5c304b26caa8"
+   },
+   {
+    "name": "Kappa Cannoneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.54,
+    "id": "99cd996f-be74-4dbb-9460-6d650cedfca6"
+   },
+   {
+    "name": "Kellan, Inquisitive Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "c49690c7-c282-4eb4-8da3-5e0c46a80fc4"
+   },
+   {
+    "name": "Kiora's Follower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "3666d3eb-fc62-4966-9149-aa3435650c29"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Peregrin Took",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15"
+   },
+   {
+    "name": "Piper Wright, Publick Reporter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "916bf331-455a-4694-93d3-15dcf6971072"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Sam Kirk, Xenoanthropologist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "b2ffe160-1860-41ba-86a5-487211889804"
+   },
+   {
+    "name": "Sarinth Steelseeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "d96761b2-eb9c-4963-a496-ba53a01f4b17"
+   },
+   {
+    "name": "Shimmer Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "51deaa80-8ebe-4b49-9f04-2abf25641b4e"
+   },
+   {
+    "name": "Shrieking Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "9f1cc39f-898c-4e92-82a0-a17606b60574"
+   },
+   {
+    "name": "Tangletrove Kelp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "7582d7c0-6cb6-47d1-8026-3d661b5a809f"
+   },
+   {
+    "name": "Teething Wurmlet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "2350027a-f3a4-4cba-9dfc-27e33bddb3be"
+   },
+   {
+    "name": "Thought Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "18a6ea89-417c-4ee0-a410-8a0067b92967"
+   },
+   {
+    "name": "Tireless Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "b0da1ea2-6a42-4551-a6ae-5a7ddb70b56b"
+   },
+   {
+    "name": "Wavesifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "7ca787d2-eee4-4474-9db7-e8efa161ceec"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Curious Inquiry",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "5a3603c6-92df-45c7-b402-1f0a552ea398"
+   },
+   {
+    "name": "Fleeting Memories",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "4b9eaf90-2a9e-44a7-bdae-03c26f9d21e7"
+   },
+   {
+    "name": "Ongoing Investigation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ff084438-2e70-41bc-a208-30ab16c026c1"
+   },
+   {
+    "name": "Trail of Evidence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "4b150797-ee8d-42f8-adcb-2f4b1783c074"
+   },
+   {
+    "name": "Ulvenwald Mysteries",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "8a3997f1-5b02-4ca5-a390-fedb5874b575"
+   },
+   {
+    "name": "Weirding Wood",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "82e20104-117e-47de-ac0c-cca9250c1f3c"
+   },
+   {
+    "name": "Confirm Suspicions",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "1d1463af-8f22-4771-af19-3799ffe706b8"
+   },
+   {
+    "name": "Confront the Unknown",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.07,
+    "id": "c59557c3-aba2-4f80-8f37-accb7b991cb9"
+   },
+   {
+    "name": "Deduce",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "7cbb17af-e17e-438a-ad72-0c942e6706b6"
+   },
+   {
+    "name": "Displace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "8ab850c5-6f5e-41b7-ab52-094579caca12"
+   },
+   {
+    "name": "Expel from Orazca",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "64f5119f-3921-48a5-a8fb-0cb1bbabde30"
+   },
+   {
+    "name": "Ghostly Flicker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Memory Lapse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6e42ae5d-aa09-4087-98ec-4da31a95b2a5"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Rampage of the Clans",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "28ebab7d-d03d-4473-aa9b-485aebb66433"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Secrets of the Key",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "9b022ba8-07b6-4993-99c8-89c6dcb19e60"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Hard Evidence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "501599d6-1072-4124-b05d-01f96de153f3"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rise and Shine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "e851f976-35ac-40c7-bcef-6c01e1ad5843"
+   },
+   {
+    "name": "Root Out",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "228a08f0-6664-407a-a74c-2c32badc0d37"
+   },
+   {
+    "name": "They Went This Way",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "f4a31d4a-34bc-46b4-b20f-a5460191b35d"
+   },
+   {
+    "name": "Universal Surveillance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "77e9ef36-bc1b-4919-9bb5-8fd6b2d431cc"
+   }
+  ],
+  "curve": [
+   6,
+   8,
+   16,
+   19,
+   6,
+   4,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 7
+  },
+  "usd": 32,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Jaheira, Friend of the Forest",
+   "id": "feb7ad1b-4466-48f7-b46d-cc83d4e22b51",
+   "usd": 7.48,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Elf Druid",
+   "synergy": 0.61,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Adrix and Nev, Twincasters",
+   "id": "b9c11061-bb34-4904-b9f1-ea106b517bbe",
+   "usd": 7.79,
+   "cmc": 4,
+   "type": "Legendary Creature — Merfolk Wizard",
+   "synergy": 0.48,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Urza, Lord High Artificer",
+   "id": "7b7a348a-51f7-4dc5-8fe7-1c70fea5e050",
+   "usd": 18.43,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Cyberdrive Awakener",
+   "id": "19bf6b74-b236-42eb-8c88-d715cece6357",
+   "usd": 2.93,
+   "cmc": 6,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Starfield Vocalist",
+   "id": "deca0b2a-e7f3-444a-883d-7c41dd62c9cc",
+   "usd": 3.21,
+   "cmc": 4,
+   "type": "Creature — Human Bard",
+   "synergy": 0.4,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.39,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Forensic Gadgeteer",
+   "id": "97d08a15-e61c-4421-a541-c68a4f87cb74",
+   "usd": 2.85,
+   "cmc": 3,
+   "type": "Creature — Vedalken Artificer Detective",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Archway of Innovation",
+   "id": "6a90f9e6-9251-4203-9599-cc4032a5e6e1",
+   "usd": 1.45,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Lonis, Cryptozoologist",
+    "Shrieking Drake",
+    "Academy Manufactor"
+   ],
+   "results": [
+    "Infinite artifact tokens",
+    "Infinite Clue tokens",
+    "Infinite creature ETB"
+   ],
+   "id": "751-2564-4231"
+  },
+  {
+   "cards": [
+    "Lonis, Cryptozoologist",
+    "Shrieking Drake",
+    "Urza, Lord High Artificer"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite storm count"
+   ],
+   "id": "457-751-2564"
+  },
+  {
+   "cards": [
+    "Lonis, Cryptozoologist",
+    "Jaheira, Friend of the Forest",
+    "Deadeye Navigator",
+    "Academy Manufactor"
+   ],
+   "results": [
+    "Infinite artifact tokens",
+    "Infinite blinking",
+    "Infinite card draw"
+   ],
+   "id": "1409-1563-2564-4231"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746",
+   "large": "https://cards.scryfall.io/large/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746",
+   "png": "https://cards.scryfall.io/png/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.png?1783926746",
+   "art": "https://cards.scryfall.io/art_crop/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746",
+   "border": "https://cards.scryfall.io/border_crop/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746"
+  },
+  "set": "Modern Horizons 2",
+  "artist": "Andrew Mar"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Modern Horizons 2",
+   "setCode": "mh2",
+   "released": "2021-06-18",
+   "artist": "Andrew Mar",
+   "illustration": "7a22b077-6b58-4024-b79a-39edf403f2c2",
+   "usd": 0.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mh2/370/lonis-cryptozoologist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746",
+     "large": "https://cards.scryfall.io/large/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746",
+     "png": "https://cards.scryfall.io/png/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.png?1783926746",
+     "art": "https://cards.scryfall.io/art_crop/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746",
+     "border": "https://cards.scryfall.io/border_crop/front/a/6/a6baff7b-bdfe-4b64-802d-f73c455dac35.jpg?1783926746"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor Commander",
+   "setCode": "mkc",
+   "released": "2024-02-09",
+   "artist": "Andrew Mar",
+   "illustration": "aeac62b7-b761-49da-8256-2b22d501ee70",
+   "usd": 0.36,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkc/215/lonis-cryptozoologist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.jpg?1783912977",
+     "large": "https://cards.scryfall.io/large/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.jpg?1783912977",
+     "png": "https://cards.scryfall.io/png/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.png?1783912977",
+     "art": "https://cards.scryfall.io/art_crop/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.jpg?1783912977",
+     "border": "https://cards.scryfall.io/border_crop/front/e/7/e786423d-3a49-4318-ac77-791918bcafcb.jpg?1783912977"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Lonis lidera um deck azul e verde (Simic) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Lonis custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Academy Manufactor, Shrieking Drake, Erdwal Illuminator."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Academy Manufactor",
+   "Shrieking Drake",
+   "Erdwal Illuminator",
+   "Tireless Tracker"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 34 cartas da lista também. A mão raramente fica vazia.",
+    "n": 38
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 38,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 11,
+   "tutor": 2,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Toda outra criatura sua que entra cria uma pista (sacrifique por 2 para comprar). Virando e sacrificando X pistas, você pega uma permanente de custo até X do topo do deck de um oponente.",
+   "use": "Jogue muitas criaturas para juntar pistas. Use-as para comprar ou roubar permanentes."
+  }
+ }
+}

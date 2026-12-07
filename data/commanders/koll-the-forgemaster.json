@@ -1,0 +1,917 @@
+{
+ "name": "Koll, the Forgemaster",
+ "slug": "koll-the-forgemaster",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1167,
+ "type": "Legendary Creature — Dwarf Warrior",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.jpg?1783928193",
+  "art": "https://cards.scryfall.io/art_crop/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.jpg?1783928193",
+  "small": "https://cards.scryfall.io/small/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.jpg?1783928193"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 18,
+ "strategies": {
+  "tokens": 0.09,
+  "voltron": 1,
+  "aristocrats": 0.11,
+  "burn": 0.1,
+  "combo": 0.67
+ },
+ "motors": {
+  "counters": 0.1,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "Equipment",
+  "Combo",
+  "Artifacts",
+  "Aristocrats",
+  "Burn",
+  "Modified Creatures"
+ ],
+ "oracle": "Whenever another nontoken creature you control dies, if it was enchanted or equipped, return it to its owner's hand.\nCreature tokens you control that are enchanted or equipped get +1/+1.",
+ "manaCost": "{R}{W}",
+ "scryfall": "https://scryfall.com/card/khm/220/koll-the-forgemaster?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/koll-the-forgemaster",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Akiri, Fearless Voyager",
+  "Wyleth, Soul of Steel",
+  "Bruenor Battlehammer",
+  "Reyav, Master Smith",
+  "Tiana, Ship's Caretaker",
+  "Ardenn, Intrepid Archaeologist"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Altar of the Pantheon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "e1f2a587-443d-4626-a6f6-9a26838a42b1"
+   },
+   {
+    "name": "Bone Saw",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.06,
+    "id": "dc3d19ff-b618-4b07-99a8-ea6e7ee72459"
+   },
+   {
+    "name": "Boros Cluestone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "3084f7ac-6b9b-48ad-b39c-3d7b7fb79422"
+   },
+   {
+    "name": "Crystal Slipper",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "9f738ca6-5254-4dbc-9f59-854e81c8dac2"
+   },
+   {
+    "name": "Deconstruction Hammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "0c7ba382-18c4-4833-b3d2-bd469ae2ad77"
+   },
+   {
+    "name": "Dire Flail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "0d2d98ae-fe02-4a86-9e80-7b95e08de21c"
+   },
+   {
+    "name": "Dwarven Mattock",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "92c6f09d-b525-4e8c-a87c-a74df9dc3b1e"
+   },
+   {
+    "name": "Flayer Husk",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "20b394f9-644d-426e-801b-110774092018"
+   },
+   {
+    "name": "Grafted Wargear",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "1d023d44-482e-4f60-b9b1-eede9bfb732f"
+   },
+   {
+    "name": "Hawkeye's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+   },
+   {
+    "name": "Heart-Piercer Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "b26a42c6-fc98-4993-891c-7ac6a0735543"
+   },
+   {
+    "name": "Inquisitor's Flail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.73,
+    "id": "3014f59d-9012-473a-8bb1-8085c6e91632"
+   },
+   {
+    "name": "Marauder's Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "49d8aa8a-3e87-42ac-9c79-2baec771c1ef"
+   },
+   {
+    "name": "Mirran Bardiche",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "e8835209-c4ce-4c1b-8bd9-6a7d2c39f814"
+   },
+   {
+    "name": "Sai of the Shinobi",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "6b77812f-fe6c-4d26-9c34-c51cb05fd43a"
+   },
+   {
+    "name": "Star Compass",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "9c010712-7f42-4c55-9a63-aca2452aac05"
+   },
+   {
+    "name": "Stormrider Rig",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "38b08344-780d-4bd7-882a-dcadeb40f159"
+   },
+   {
+    "name": "Trepanation Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "6b1bab36-3fb7-48f3-b3ed-90863d244641"
+   },
+   {
+    "name": "Wings of Hubris",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "e3ef8f96-3e3c-4b1b-8180-3b38c7deaaff"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Stone Quarry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "aa3575e1-7d2c-4777-b469-16f7483bb8e7"
+   },
+   {
+    "name": "The Gold Saucer",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "5363c881-443d-43df-afd8-f81e1a1741a2"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Adelbert Steiner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1a67a991-1e52-4676-a2e3-2bc7aa943ab3"
+   },
+   {
+    "name": "Baird, Argivian Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1f643d78-d8d8-4645-9357-a68ebd0d3517"
+   },
+   {
+    "name": "Borderland Behemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "e4cbde6a-fbc8-403a-98ad-769d25aa4732"
+   },
+   {
+    "name": "Bull Cerodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "1d375f2c-8d43-4e25-a0fb-9e936a03d5f7"
+   },
+   {
+    "name": "Captivating Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "c8d47371-74f8-4af2-b743-31516f8a631a"
+   },
+   {
+    "name": "Courier Griffin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "4d3afc71-f5db-45c3-96b2-8454b7f33542"
+   },
+   {
+    "name": "Cursed Courtier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "3d2d5a71-d6e1-4c96-9a53-0e370047a56e"
+   },
+   {
+    "name": "Embereth Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "bc7130b8-3168-421f-912a-46ed5b769807"
+   },
+   {
+    "name": "Gearbane Orangutan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "6900a344-a155-4ee1-a3ac-d6c28e024270"
+   },
+   {
+    "name": "Living Lightning",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "010d93c7-4764-4271-9765-fde1d79f46a0"
+   },
+   {
+    "name": "Long-Bodied Grey Dog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "d1a1e520-1fe2-4529-8afb-c187bb80da3c"
+   },
+   {
+    "name": "Master Skald",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "6b269e27-8e17-4bf2-b28a-a83ecc7d22c0"
+   },
+   {
+    "name": "Militant Inquisitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "aa10a8e2-294d-4df1-805e-73a605ce1db7"
+   },
+   {
+    "name": "Oasis Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "ee0dc663-4bfb-46d4-af79-d0143c799487"
+   },
+   {
+    "name": "Ornithopter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "305078a5-ac18-4721-bba2-3434eba5b1cf"
+   },
+   {
+    "name": "Pilgrim's Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48bfc25b-f73c-431c-b173-adcd65c5d491"
+   },
+   {
+    "name": "Relic Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "ae71b0a7-90c6-48cd-808c-c6c430dcba9c"
+   },
+   {
+    "name": "Sanguine Glorifier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "12993e53-8790-4d6f-9da1-a259f67aa5bf"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Stone Haven Outfitter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "4e7d41f4-a63f-4089-92e7-6fabda82b85d"
+   },
+   {
+    "name": "Thor, God of Thunder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6c85a205-e37e-427c-87a3-ad6566a07821"
+   },
+   {
+    "name": "Thorin, Mountain-king",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.57,
+    "id": "117347af-0dd7-4350-901d-8c8a81387e22"
+   },
+   {
+    "name": "Tuskeri Firewalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "a54d0170-a375-4e65-b98d-3e94a3aeef90"
+   },
+   {
+    "name": "Éowyn, Lady of Rohan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "e59710c4-24de-419e-a8a0-e8392d450c23"
+   },
+   {
+    "name": "Blood Mist",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "2c01ef93-f41a-406f-91fc-f015b6014575"
+   },
+   {
+    "name": "Cage of Hands",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "5d60cc0b-a9d4-4276-8d30-a6833644ba42"
+   },
+   {
+    "name": "Dub",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "c3de35fd-425d-46b8-bc7d-c2f05d86858d"
+   },
+   {
+    "name": "Gleam of Battle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.14,
+    "id": "e5f0feef-1a71-4c8c-9fd1-f5cbe718a988"
+   },
+   {
+    "name": "Inferno Fist",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "721a42f4-5884-418f-b1f9-7cb651559ad0"
+   },
+   {
+    "name": "Knightly Valor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "c0f20ca6-1a92-4be5-a84a-e7f8f0b7f648"
+   },
+   {
+    "name": "The Birth of Meletis",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "d824f8bd-58f8-4796-80b5-5cd3033d35e8"
+   },
+   {
+    "name": "Unquenchable Fury",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "7613da2e-baa5-4d5c-af86-1161917c5070"
+   },
+   {
+    "name": "Divine Verdict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "ed07b708-7232-4b87-b5d9-edaa20a69293"
+   },
+   {
+    "name": "Fling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a8beb929-b502-4ed5-940a-d6de233c09a6"
+   },
+   {
+    "name": "Fry",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "070d7766-a662-443c-93c5-811dbdac2480"
+   },
+   {
+    "name": "Massive Raid",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "8b16fbd8-fb62-4f75-92b3-a6295d95b327"
+   },
+   {
+    "name": "Mogg Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "2b93e65e-8a10-444f-8b0a-9327dd30cce2"
+   },
+   {
+    "name": "Return to Dust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "624ee214-6dd2-4857-bd1e-3ad971b74ae6"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Topple the Statue",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.02,
+    "id": "ab74e12a-ad7c-4563-aa06-632654bac91d"
+   },
+   {
+    "name": "Environmental Sciences",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "46b394fc-a99c-44e7-9226-da0699167541"
+   },
+   {
+    "name": "Hijack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "519c5660-4daf-4404-b808-66d1c840ab70"
+   },
+   {
+    "name": "Late to Dinner",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "03699fc2-9c62-4685-981c-ef8f294e7165"
+   },
+   {
+    "name": "Legion's Judgment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "032f6c5a-8d88-4a55-a54b-28df42d801e1"
+   },
+   {
+    "name": "Tormenting Voice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "6da46103-a14c-4aa2-92fc-fd758335caf4"
+   },
+   {
+    "name": "Wrath of God",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "1eac116d-bc78-4585-8b97-2775c3d0bdb4"
+   }
+  ],
+  "curve": [
+   7,
+   6,
+   18,
+   19,
+   8,
+   4,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 19,
+   "Terrenos": 34,
+   "Criaturas": 24,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 6
+  },
+  "usd": 18,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Rograkh, Son of Rohgahh",
+   "id": "a4fab67f-00c2-4125-9262-d21a29411797",
+   "usd": 1.72,
+   "cmc": 0,
+   "type": "Legendary Creature — Kobold Warrior",
+   "synergy": 0.62,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.53,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Memnite",
+   "id": "975459ba-e1c2-4800-a3fa-5c0cf8ce728f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.58,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Puresteel Paladin",
+   "id": "d8f8a324-006d-4cb8-9816-620a603b4229",
+   "usd": 1.48,
+   "cmc": 2,
+   "type": "Creature — Human Knight",
+   "synergy": 0.51,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Shuko",
+   "id": "a47456b8-cef8-4085-90b1-92788e16fd27",
+   "usd": 2.02,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.57,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Goblin Bombardment",
+   "id": "e262f55e-9239-4a97-a19e-9b08fb34502e",
+   "usd": 4.3,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.53,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Open the Armory",
+   "id": "6db45698-9da9-4cea-b9bf-0f84ab276b51",
+   "usd": 2.39,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.48,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Impulsive Pilferer",
+   "id": "0f020359-5ad1-43c4-8588-172be635cccc",
+   "usd": 0.49,
+   "cmc": 1,
+   "type": "Creature — Goblin Pirate",
+   "synergy": 0.51,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Koll, the Forgemaster",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "2034-4763--21--45"
+  },
+  {
+   "cards": [
+    "Koll, the Forgemaster",
+    "Goblin Bombardment",
+    "Shuko",
+    "Rograkh, Son of Rohgahh"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "273-2459-4763-5147"
+  },
+  {
+   "cards": [
+    "Koll, the Forgemaster",
+    "Goblin Bombardment",
+    "Lightning Greaves",
+    "Rograkh, Son of Rohgahh"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "876-2459-4763-5147"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143",
+   "large": "https://cards.scryfall.io/large/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143",
+   "png": "https://cards.scryfall.io/png/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.png?1783928143",
+   "art": "https://cards.scryfall.io/art_crop/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143",
+   "border": "https://cards.scryfall.io/border_crop/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143"
+  },
+  "set": "Kaldheim",
+  "artist": "Nico Delort"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kaldheim",
+   "setCode": "khm",
+   "released": "2021-02-05",
+   "artist": "Nico Delort",
+   "illustration": "a62f4356-595b-4157-aa5e-65768f2c77a4",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/khm/325/koll-the-forgemaster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143",
+     "large": "https://cards.scryfall.io/large/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143",
+     "png": "https://cards.scryfall.io/png/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.png?1783928143",
+     "art": "https://cards.scryfall.io/art_crop/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143",
+     "border": "https://cards.scryfall.io/border_crop/front/3/7/37533179-8e58-40bc-af16-0d2c58b773ba.jpg?1783928143"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Kaldheim",
+   "setCode": "khm",
+   "released": "2021-02-05",
+   "artist": "Bram Sels",
+   "illustration": "efd79f42-27e0-49d5-9e2a-086f2e6ca4a3",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/khm/220/koll-the-forgemaster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.jpg?1783928193",
+     "large": "https://cards.scryfall.io/large/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.jpg?1783928193",
+     "png": "https://cards.scryfall.io/png/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.png?1783928193",
+     "art": "https://cards.scryfall.io/art_crop/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.jpg?1783928193",
+     "border": "https://cards.scryfall.io/border_crop/front/2/2/22f68b53-0cf7-434d-9da5-1d18c0828a46.jpg?1783928193"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Koll lidera um deck branco e vermelho (Boros) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Koll custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Sai of the Shinobi, Ornithopter, Grafted Wargear."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Sai of the Shinobi",
+   "Ornithopter",
+   "Grafted Wargear",
+   "Stormrider Rig"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 6,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Criaturas encantadas ou equipadas voltam à mão quando morrem. Fichas equipadas ganham +1/+1.",
+   "use": "Use auras e equipamentos sem medo de perder criaturas."
+  }
+ }
+}

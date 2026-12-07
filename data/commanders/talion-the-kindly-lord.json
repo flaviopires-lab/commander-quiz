@@ -1,0 +1,913 @@
+{
+ "name": "Talion, the Kindly Lord",
+ "slug": "talion-the-kindly-lord",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 7929,
+ "type": "Legendary Creature — Faerie Noble",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070",
+  "art": "https://cards.scryfall.io/art_crop/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070",
+  "small": "https://cards.scryfall.io/small/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 49,
+ "strategies": {
+  "tokens": 0.07,
+  "aristocrats": 0.06,
+  "burn": 0.09,
+  "mill": 0.13,
+  "control": 1,
+  "theft": 0.45,
+  "combo": 0.39,
+  "spells": 0.13,
+  "reanimator": 0.05
+ },
+ "motors": {
+  "draw": 0.13,
+  "lifegain": 0.06
+ },
+ "table": {
+  "aggro": 0.11,
+  "engine": 0.22,
+  "reactive": 1
+ },
+ "tribes": {
+  "faeries": 0.45
+ },
+ "topTags": [
+  "Control",
+  "Clones",
+  "Faeries",
+  "Combo",
+  "Midrange",
+  "Flying"
+ ],
+ "oracle": "Flying\nAs Talion enters, choose a number between 1 and 10.\nWhenever an opponent casts a spell with mana value, power, or toughness equal to the chosen number, that player loses 2 life and you draw a card.",
+ "manaCost": "{2}{U}{B}",
+ "scryfall": "https://scryfall.com/card/woe/215/talion-the-kindly-lord?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/talion-the-kindly-lord",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Nymris, Oona's Trickster",
+  "Sygg, River Cutthroat",
+  "Kambal, Consul of Allocation",
+  "Liesa, Shroud of Dusk",
+  "Sheoldred, the Apocalypse",
+  "Alela, Cunning Conqueror"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Medic's Kitesail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "8b07409a-1dce-461d-95e4-1130521ff4c4"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Murmuring Volume",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "d68eab2e-89dd-4377-b7af-01512b1804a0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Secluded Glen",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 3.47,
+    "id": "9e4afa65-7933-4a64-b50f-a9a9f832b112"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.86,
+    "id": "70e8e7e2-e9ea-4358-805e-c5110c8d8443"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Afterthought Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.05,
+    "id": "4d4b3bf7-a149-4099-b97d-4e36a87dfa60"
+   },
+   {
+    "name": "Alela, Cunning Conqueror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 11.98,
+    "id": "79ba5c35-6e5c-406a-b95f-844d5ec296ab"
+   },
+   {
+    "name": "Apex Witchstalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.1,
+    "id": "cd56f047-6bdc-4e83-8a7c-923ebad26302"
+   },
+   {
+    "name": "Archive Arbiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "024bce1e-a5f3-4292-bc17-d0355a5d65e1"
+   },
+   {
+    "name": "Cryotheory Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "9ba1f7ce-3404-4932-9795-22967707f762"
+   },
+   {
+    "name": "Divining Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "960c7335-331d-488b-be68-2ad1c1c695dc"
+   },
+   {
+    "name": "Faerie Bladecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.16,
+    "id": "fffdf7f3-a230-417a-883a-069aabcbcca7"
+   },
+   {
+    "name": "Faerie Vandal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "65c46caf-398f-4051-b589-b67a310d7046"
+   },
+   {
+    "name": "Geist of Saint Thalia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.07,
+    "id": "9c334530-0880-46b5-a358-9603eee3cecf"
+   },
+   {
+    "name": "Halo Forager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "edb5f0cc-c826-4e7b-882c-63f6e51fa932"
+   },
+   {
+    "name": "Mindseeker Oculus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "f5324741-353a-4a70-adb2-b631b00806dd"
+   },
+   {
+    "name": "Mocking Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d52d16be-c74b-4e40-94f9-2ffa497b6337"
+   },
+   {
+    "name": "Obyra, Dreaming Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "63ce03ee-279b-4955-98e3-9ce1990f8b7b"
+   },
+   {
+    "name": "Rankle, Master of Pranks",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.66,
+    "id": "4821d865-2a46-4611-ab93-1a9fdde08302"
+   },
+   {
+    "name": "Screeching Soulbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "738667a1-c184-43ea-829f-49fbb69b6fc0"
+   },
+   {
+    "name": "Talion's Messenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "35fb0640-5b04-4687-b863-46a8b8d36809"
+   },
+   {
+    "name": "Tegwyll, Duke of Splendor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d4132438-455b-4f5c-a6dc-b02c458dd3d5"
+   },
+   {
+    "name": "Teyo, Diamondblade Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "100c3b67-0c92-4224-b5ed-67789c612df7"
+   },
+   {
+    "name": "Theoretical Necromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "e36a7908-1e22-494b-adb4-e72ac0974d62"
+   },
+   {
+    "name": "Theorix Metamage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "fb6bad96-841d-4738-8e62-92f346f914fd"
+   },
+   {
+    "name": "Undulating Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.08,
+    "id": "0adbb4b2-a142-48da-8f4b-fa91529dbac4"
+   },
+   {
+    "name": "Void Extrapolator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "0eae2efb-bf25-48ee-9c07-9098008110ad"
+   },
+   {
+    "name": "Yuriko, Hope from the Shadows",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "45e81487-8b8c-480b-922a-eaa9edc7201d"
+   },
+   {
+    "name": "Infinite Coursework",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "a5988272-faaa-463d-a0a1-a8e96b946bad"
+   },
+   {
+    "name": "Plan for All Outcomes",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "c4effc17-0d0e-423a-b5f2-597ea6c71f67"
+   },
+   {
+    "name": "Way of the Cryomancer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "838b0efb-7398-4df9-8fdf-b8af43b47938"
+   },
+   {
+    "name": "Way of the Deathbringer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "12dd46b2-e892-4660-b120-55766fd4d878"
+   },
+   {
+    "name": "Way of the Mind Sculptor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "5838af68-66c3-4fe8-ab89-0a1721b0cfeb"
+   },
+   {
+    "name": "Way of the Necromancer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a0ff9689-ea49-4fff-b37c-4abbaeb0f73d"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Break Under Pressure",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "46974d94-e900-43e4-92b5-4fb9b9f7cf46"
+   },
+   {
+    "name": "Countersculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "145b928d-a7ff-4fe5-ae4d-bbae7b1d955b"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Extended Absence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "eb4b6ed8-782e-4473-abc9-d50bf2275c6a"
+   },
+   {
+    "name": "Faerie Fencing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "6bdcaf24-4352-47cf-a043-899be47ab1bb"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Icy Reception",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "8d754b96-5e44-45af-9c7a-b0da59fbe4c3"
+   },
+   {
+    "name": "Jace's Machinations",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "9b861fc8-e5f1-4bc7-b050-c58661caa7c5"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Perfected Theory",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "d0ecae06-bc5a-4886-84df-c2900816f226"
+   },
+   {
+    "name": "Precise Redaction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "9244efad-35ab-45c0-b173-4bc68276cb67"
+   },
+   {
+    "name": "Spell Stutter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "24447e36-a42f-40a9-ad44-e904b6f9b276"
+   },
+   {
+    "name": "Terminal Criticism",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "7ebd7e38-b27c-4c6e-aaea-e8ee5ba5e5df"
+   },
+   {
+    "name": "Theorix Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2835c9aa-0904-44db-8da2-e8c4e04201aa"
+   },
+   {
+    "name": "Jace, Reality Sculptor",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.63,
+    "id": "74087795-0b38-4fd2-9841-147583baca41"
+   },
+   {
+    "name": "Cast Away Doubt",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "ebd78109-74c9-40ed-b12f-ac46c98269d2"
+   },
+   {
+    "name": "Overwrite the Multiverse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.22,
+    "id": "c4554f5b-791b-48f6-bf54-ad28699e1beb"
+   },
+   {
+    "name": "Protege's Awakening",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "a08c7ec2-4c6a-4db2-85a7-41afe8731523"
+   },
+   {
+    "name": "Recursive Recruitment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "68fddb6a-86d4-4ebb-907d-fdcaadebc4b3"
+   },
+   {
+    "name": "Rewrite Regrets",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "453cfde7-c460-4b55-9472-b714e16f24bb"
+   },
+   {
+    "name": "Silence the Echo",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "f1d274db-751b-4414-a38d-762198168e91"
+   },
+   {
+    "name": "Solve for Disappointment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "7beaa8c9-1a2c-4c88-b579-91e371d8d9e3"
+   },
+   {
+    "name": "Vraska's Final Mercy",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f378dc6-d56e-4483-b85d-8b07be9275ba"
+   }
+  ],
+  "curve": [
+   6,
+   4,
+   23,
+   15,
+   9,
+   3,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 23,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 16,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 49,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Faerie Mastermind",
+   "id": "bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f",
+   "usd": 13.25,
+   "cmc": 2,
+   "type": "Creature — Faerie Rogue",
+   "synergy": 0.49,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Bloodchief Ascension",
+   "id": "d56d1535-d9de-459f-bc31-0923f621e0e9",
+   "usd": 21.93,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.46,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mystic Remora",
+   "id": "40140991-cffa-4b52-9a25-37e9a8aa9ddd",
+   "usd": 15.78,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.39,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "id": "1fded86f-6516-4cdc-9324-6d2e915ecba7",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Swan Song",
+   "id": "83d0b761-d694-4232-9f40-5bd8c82a05f1",
+   "usd": 12.04,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.33,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "An Offer You Can't Refuse",
+   "id": "a829747f-cf9b-4d81-ba66-9f0630ed4565",
+   "usd": 3.71,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.28,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Rhystic Study",
+   "id": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
+   "usd": 68,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.32,
+   "inclusion": 0.54,
+   "gameChanger": true,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dark Ritual",
+   "id": "11e12a84-e7be-4afc-a230-c2e644743fa8",
+   "usd": 10.97,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.25,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044",
+   "large": "https://cards.scryfall.io/large/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044",
+   "png": "https://cards.scryfall.io/png/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.png?1783915044",
+   "art": "https://cards.scryfall.io/art_crop/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044",
+   "border": "https://cards.scryfall.io/border_crop/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044"
+  },
+  "set": "Wilds of Eldraine",
+  "artist": "Olena Richards"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Olena Richards",
+   "illustration": "117cc170-01cc-4b93-a913-be8471611de4",
+   "usd": 8.96,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/301/talion-the-kindly-lord?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044",
+     "large": "https://cards.scryfall.io/large/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044",
+     "png": "https://cards.scryfall.io/png/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.png?1783915044",
+     "art": "https://cards.scryfall.io/art_crop/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044",
+     "border": "https://cards.scryfall.io/border_crop/front/b/b/bb1f05ef-7607-4a63-a710-18d0061ec982.jpg?1783915044"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Justyna Dura",
+   "illustration": "2854bccc-88c9-43a2-ad2c-3ab48e1bd8e8",
+   "usd": 6.73,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/215/talion-the-kindly-lord?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070",
+     "large": "https://cards.scryfall.io/large/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070",
+     "png": "https://cards.scryfall.io/png/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.png?1783915070",
+     "art": "https://cards.scryfall.io/art_crop/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070",
+     "border": "https://cards.scryfall.io/border_crop/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Talion lidera um deck azul e preto (Dimir) que controla a mesa e deixa os outros sem saída, comprando muitas cartas. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Talion custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Alela, Cunning Conqueror, Obyra, Dreaming Duelist, Spell Stutter."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Alela, Cunning Conqueror",
+   "Obyra, Dreaming Duelist",
+   "Spell Stutter",
+   "Tegwyll, Duke of Splendor"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "7 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 7
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. A mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 14,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 7,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 4,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Ao entrar, você escolhe um número de 1 a 10. Quando um oponente conjura uma mágica com custo, poder ou resistência igual a esse número, ele perde 2 de vida e você compra uma carta.",
+   "use": "Escolha números comuns, como 2 ou 3. Os oponentes vão pagando vida e dando cartas para você só por jogar."
+  }
+ }
+}

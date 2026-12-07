@@ -1,0 +1,918 @@
+{
+ "name": "Beledros Witherbloom",
+ "slug": "beledros-witherbloom",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 4670,
+ "type": "Legendary Creature — Elder Dragon",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.jpg?1783903757",
+  "art": "https://cards.scryfall.io/art_crop/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.jpg?1783903757",
+  "small": "https://cards.scryfall.io/small/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.jpg?1783903757"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 46,
+ "strategies": {
+  "tokens": 0.64,
+  "stompy": 0.21,
+  "aristocrats": 0.53,
+  "burn": 0.18,
+  "combo": 0.1,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "landfall": 0.12,
+  "lifegain": 1
+ },
+ "table": {
+  "engine": 0.21
+ },
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "Tokens",
+  "Aristocrats",
+  "Ramp",
+  "Lifedrain",
+  "Self-Damage"
+ ],
+ "oracle": "Flying\nAt the beginning of each upkeep, create a 1/1 black and green Pest creature token with \"When this token dies, you gain 1 life.\"\nPay 10 life: Untap all lands you control. Activate only once each turn.",
+ "manaCost": "{5}{B}{G}",
+ "scryfall": "https://scryfall.com/card/soc/296/beledros-witherbloom?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/beledros-witherbloom",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Slimefoot, the Stowaway",
+  "Chatterfang, Squirrel General",
+  "Dina, Soul Steeper",
+  "Valentin, Dean of the Vein",
+  "Lathril, Blade of the Elves",
+  "Gyome, Master Chef"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cauldron of Essence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.05,
+    "id": "b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Pestilent Cauldron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "aaa1e6be-08cc-4ccc-b2de-3511613e4fd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "eff598b0-0b32-41d0-b980-584576e58626"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Haunted Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "3e041aef-5771-4a3f-af07-e85a66c48979"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Titan's Grave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "a9ab41c8-3ee2-4676-9b8b-20c34d9f5f21"
+   },
+   {
+    "name": "Arnyn, Deathbloom Botanist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "6168b472-0930-4db5-9920-407340b99050"
+   },
+   {
+    "name": "Blech, Loafing Pest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f588fa50-7cc5-41ba-90df-2d252eb5c785"
+   },
+   {
+    "name": "Bogwater Lumaret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "7a42f51a-3377-47bb-b6fb-c0515bf1dcfb"
+   },
+   {
+    "name": "Dina, Soul Steeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "6ae992b6-506b-4667-884f-4f7fc075b71e"
+   },
+   {
+    "name": "Eccentric Pestfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "508e1dd7-edbd-4b76-90bc-ff58c55b58a3"
+   },
+   {
+    "name": "Essenceknit Scholar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2a3cba55-3fae-4d45-ae03-4d662ec13718"
+   },
+   {
+    "name": "Gala Greeters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.62,
+    "id": "3c1baaa2-bd0b-4627-b93a-0753e0acd0f2"
+   },
+   {
+    "name": "Honor Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "a9c6a6b9-f00c-46a5-8dab-796483e3a262"
+   },
+   {
+    "name": "Lluwen, Exchange Student",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "a0bcb638-c3c8-4973-9537-5c471f43f34f"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f70dafc-c638-4ec0-ab5b-62998f752720"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Moseo, Vein's New Dean",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.34,
+    "id": "6877180c-22a1-4c4d-9178-316f4c34661b"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bc9926d7-91b7-4067-b590-a0430bf68d16"
+   },
+   {
+    "name": "Pest Mascot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d882beb9-6766-4818-afbb-f6fd7a2d5b70"
+   },
+   {
+    "name": "Pest Rescuer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "1f2a066a-7bcd-4e9d-8e52-0769cd6c8124"
+   },
+   {
+    "name": "Pestbrood Sloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "c1251ae6-2f19-4f84-ab02-6a6cc7ce6056"
+   },
+   {
+    "name": "Prosperous Innkeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "096d3c0c-98e2-4cfc-a6e1-fddb0359c63f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Savra, Queen of the Golgari",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 7.87,
+    "id": "e189f09e-d637-4631-bae3-a5a583ada429"
+   },
+   {
+    "name": "Sedgemoor Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.49,
+    "id": "e900c1eb-968b-4046-b824-c167a7a5b682"
+   },
+   {
+    "name": "Shopkeeper's Bane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "97f7fbb9-228c-4a74-975b-38d3b6cecb32"
+   },
+   {
+    "name": "Teacher's Pest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "eaa358ac-761d-4507-aa15-3d4684027207"
+   },
+   {
+    "name": "Valentin, Dean of the Vein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b8f4ccb2-b7ec-4e03-91d5-45b02622c0fd"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Blight Mound",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "dc060028-e01c-4bc7-8b52-7d0e2a350061"
+   },
+   {
+    "name": "Comforting Counsel",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5223a04f-6b47-4379-80ce-8489c4a91734"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Feral Appetite",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "69dda877-c176-456c-8cd8-5a1ea288e4c9"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Deathsprout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "26a0ae4f-a48c-4333-a53f-70702b5b4c9e"
+   },
+   {
+    "name": "Infuse with Vitality",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "840600a9-3e78-48a6-b75b-860446b82c1b"
+   },
+   {
+    "name": "Mortality Spear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "f6cdff9b-bb09-45b9-aa3c-16a3136d183c"
+   },
+   {
+    "name": "Plumb the Forbidden",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "79c27df1-0c05-4208-a80c-73185ab35424"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Tear Asunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "e408c673-4a1f-45db-827a-75c501e1b3d6"
+   },
+   {
+    "name": "Tend the Pests",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "8f43ed93-008d-44db-8204-ef2cc3b7cf8a"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Witherbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "254437f7-7a8a-4b11-9cea-e8e7ea23c59e"
+   },
+   {
+    "name": "Casualties of War",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "2467f50a-bf45-4046-9086-1bfcf3438af4"
+   },
+   {
+    "name": "Culling Ritual",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "abaad8c5-763d-4276-9b19-623cd19f59b9"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Deadly Brew",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "3e5493c3-0be2-467c-82f0-3ee1ca909d0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Gaze of Granite",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "97cf4cd8-9cb5-482e-92ca-da657b410e48"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Pest Infestation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "c9b8626d-d3d8-4460-9adf-112f48f173f6"
+   },
+   {
+    "name": "Pest Summoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "6267e19a-a777-4767-8433-86b6624362b6"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Send in the Pest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "283b508b-89f0-4c23-9686-b049e402b73c"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   }
+  ],
+  "curve": [
+   4,
+   5,
+   19,
+   22,
+   9,
+   2,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 26,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 13
+  },
+  "usd": 46,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Exsanguinate",
+   "id": "48e18dd3-8ce8-4415-9709-9d110a86049f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Essence Warden",
+   "id": "31ca84d1-30a6-432b-966c-089fb6652a89",
+   "usd": 9.61,
+   "cmc": 1,
+   "type": "Creature — Elf Shaman",
+   "synergy": 0.45,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ayara, First of Locthwain",
+   "id": "ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1",
+   "usd": 5.18,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Noble",
+   "synergy": 0.45,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.31,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blood Artist",
+   "id": "ca71a9fb-f169-4804-8275-985d941bbb97",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Vito, Thorn of the Dusk Rose",
+   "id": "5deb74ff-15df-4894-b074-9a98731bd2c0",
+   "usd": 11.19,
+   "cmc": 3,
+   "type": "Legendary Creature — Vampire Cleric",
+   "synergy": 0.35,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nature's Lore",
+   "id": "6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d",
+   "usd": 1.87,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.23,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Sanguine Bond",
+   "id": "ad4de9f1-7a39-45af-828e-c59234d9e9b9",
+   "usd": 5.58,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Beledros Witherbloom",
+    "Hazel's Brewmaster",
+    "Gourmand's Talent",
+    "Bootleggers' Stash",
+    "Academy Manufactor"
+   ],
+   "results": [
+    "Infinite artifact tokens",
+    "Infinite lifegain triggers",
+    "Infinite lifegain"
+   ],
+   "id": "3340-4231-4438-5856-5903"
+  },
+  {
+   "cards": [
+    "Beledros Witherbloom",
+    "Urza's Saga",
+    "Agatha's Soul Cauldron",
+    "Arwen, Weaver of Hope",
+    "Gristleback"
+   ],
+   "results": [
+    "Infinite creature tokens",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "658-1453-3414-4438-4613"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265",
+   "large": "https://cards.scryfall.io/large/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265",
+   "png": "https://cards.scryfall.io/png/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.png?1783927265",
+   "art": "https://cards.scryfall.io/art_crop/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265",
+   "border": "https://cards.scryfall.io/border_crop/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265"
+  },
+  "set": "Strixhaven: School of Mages",
+  "artist": "Daarken"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Strixhaven: School of Mages",
+   "setCode": "stx",
+   "released": "2021-04-23",
+   "artist": "Daarken",
+   "illustration": "4ac9adf1-5546-4e2c-9458-5b7b522a8a2f",
+   "usd": 9.38,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/stx/282/beledros-witherbloom?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265",
+     "large": "https://cards.scryfall.io/large/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265",
+     "png": "https://cards.scryfall.io/png/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.png?1783927265",
+     "art": "https://cards.scryfall.io/art_crop/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265",
+     "border": "https://cards.scryfall.io/border_crop/front/e/3/e34dd2ef-a52d-48b6-becc-825f0e78eb75.jpg?1783927265"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secrets of Strixhaven Commander",
+   "setCode": "soc",
+   "released": "2026-04-24",
+   "artist": "Raymond Swanland",
+   "illustration": "7ef2497a-36cb-406c-a7ea-4e76ea06ebb2",
+   "usd": 1.47,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/soc/296/beledros-witherbloom?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.jpg?1783903757",
+     "large": "https://cards.scryfall.io/large/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.jpg?1783903757",
+     "png": "https://cards.scryfall.io/png/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.png?1783903757",
+     "art": "https://cards.scryfall.io/art_crop/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.jpg?1783903757",
+     "border": "https://cards.scryfall.io/border_crop/front/1/4/144c2886-3d37-4a8a-8e37-99ccff66599e.jpg?1783903757"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Beledros Witherbloom lidera um deck preto e verde (Golgari) que vence com um exército de criaturas, ganhando vida a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Beledros Witherbloom custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Dina, Soul Steeper, Pest Infestation, Plumb the Forbidden."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Dina, Soul Steeper",
+   "Pest Infestation",
+   "Plumb the Forbidden",
+   "Moldervine Reclamation"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 30 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 34
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 16 cartas da lista também. O campo enche rápido.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 6,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 20,
+   "lifegain": 34
+  },
+  "ability": {
+   "does": "No início de cada turno, de qualquer jogador, cria uma peste 1/1 que dá 1 de vida ao morrer. Pagando 10 de vida, desvira todos os seus terrenos, uma vez por turno.",
+   "use": "Use as pestes como combustível para sacrifícios. Com vida sobrando, desvirar os terrenos dobra sua mana."
+  }
+ }
+}

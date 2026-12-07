@@ -1,0 +1,966 @@
+{
+ "name": "The Gitrog Monster",
+ "slug": "the-gitrog-monster",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 10508,
+ "type": "Legendary Creature — Frog Horror",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.jpg?1783906028",
+  "art": "https://cards.scryfall.io/art_crop/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.jpg?1783906028",
+  "small": "https://cards.scryfall.io/small/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.jpg?1783906028"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 52,
+ "strategies": {
+  "tokens": 0.07,
+  "stompy": 0.23,
+  "aristocrats": 0.09,
+  "mill": 0.13,
+  "control": 0.08,
+  "combo": 0.45,
+  "reanimator": 0.52
+ },
+ "motors": {
+  "landfall": 1
+ },
+ "table": {
+  "engine": 0.23
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Dredge",
+  "Combo",
+  "Graveyard",
+  "Landfall",
+  "Ramp"
+ ],
+ "oracle": "Deathtouch\nAt the beginning of your upkeep, sacrifice The Gitrog Monster unless you sacrifice a land.\nYou may play an additional land on each of your turns.\nWhenever one or more land cards are put into your graveyard from anywhere, draw a card.",
+ "manaCost": "{3}{B}{G}",
+ "scryfall": "https://scryfall.com/card/eoc/117/the-gitrog-monster?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-gitrog-monster",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Lord Windgrace",
+  "Titania, Protector of Argoth",
+  "Soul of Windgrace",
+  "Uurg, Spawn of Turg",
+  "The Necrobloom",
+  "Slogurk, the Overslime"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Conduit of Worlds",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.4,
+    "id": "8380eb8d-d1c3-4f96-b3b9-54845188c1d1"
+   },
+   {
+    "name": "Genesis Device",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 5.89,
+    "id": "6a5b94ba-ac1f-478e-981f-7dfc31ad02f9"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Barren Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.66,
+    "id": "380eb7fd-bc79-4cad-9c2b-9b2b10761a72"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dakmor Salvage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "72474b66-1dda-409d-8703-b026c1777081"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 19,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Polluted Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "bb724bec-3509-4f5f-84c0-b1b54063d06f"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Slippery Karst",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "c41073e8-01cc-4d19-acb5-caaf2861bc6a"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Thicket",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "7aed7d9d-d796-493e-98fd-c5b1a26621ed"
+   },
+   {
+    "name": "Aftermath Analyst",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.05,
+    "id": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259"
+   },
+   {
+    "name": "Carnivorous Cultivator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.2,
+    "id": "79dd5c54-5ea5-47b5-8f9b-50ed57a5ea45"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Golgari Grave-Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.11,
+    "id": "d332acbc-6224-43bc-a509-3a7edc877423"
+   },
+   {
+    "name": "Golgari Thug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "6a8c5d3b-71b4-4e99-82e9-dfc0b98698b0"
+   },
+   {
+    "name": "Groundskeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "30444f88-5a7e-46bc-ab0c-17e62fae2457"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Multani, Yavimaya's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "c37a0136-1c40-4cd1-8787-a25c377c1741"
+   },
+   {
+    "name": "Noose Constrictor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b432cccb-4291-46f3-a171-919adf8b95eb"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Perennial Behemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.6,
+    "id": "61eac235-faf7-4e4c-94a9-9a5a041c4701"
+   },
+   {
+    "name": "Primal Witchstalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "04e64af7-cca1-499e-8951-f386e84c8b5b"
+   },
+   {
+    "name": "Putrid Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "47a929a4-b861-432c-a2f3-3125f8a2665b"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Ramunap Excavator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.42,
+    "id": "3f8a0a0e-81f7-40a2-b393-bdc1423549f6"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Skirge Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "2d92fcf1-2ccd-47d2-9a24-f44b766a0b68"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Stinkweed Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.63,
+    "id": "2ab08d69-210b-4b06-88a2-45281a1a4e1e"
+   },
+   {
+    "name": "Titania, Protector of Argoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "732c208b-cd9e-48a9-9b9d-aba63066ba53"
+   },
+   {
+    "name": "Uurg, Spawn of Turg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d1974536-9e4f-4808-9e49-a036ec7bf65c"
+   },
+   {
+    "name": "Wild Mongrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "4d5be4ab-f85a-4272-ac08-99cb0105eb11"
+   },
+   {
+    "name": "Crawling Sensation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d60bde4-5418-483f-9a75-17cf61927749"
+   },
+   {
+    "name": "Oblivion Crown",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "0cd5486b-c6f4-4cfc-9590-8ffc78b48b0a"
+   },
+   {
+    "name": "The Mending of Dominaria",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "6887f55f-7ac0-49b3-a3ed-6cdbd0ce7fe0"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Nature's Claim",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.84,
+    "id": "d24b6640-ef2f-4c92-beb3-afdf78f9c2d5"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Roiling Regrowth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "2c446dbb-b883-47e9-aab3-ac921ff218f8"
+   },
+   {
+    "name": "Tear Asunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "e408c673-4a1f-45db-827a-75c501e1b3d6"
+   },
+   {
+    "name": "Wrenn and Seven",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 2.31,
+    "id": "302f0dc1-88ab-4961-b78c-fbe7980dca18"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "d650dd8c-edd8-44e4-ae95-aaaf84557a72"
+   },
+   {
+    "name": "Edge of Autumn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1c72229c-f3da-4e35-af79-14452efe581b"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Gaea's Blessing",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "23cf81ed-b86c-42b8-b796-2032b0a3654a"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Regrowth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "d771fc5d-b9a1-4637-8241-3f54616b64af"
+   },
+   {
+    "name": "Splendid Reclamation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "bc1de106-0ebf-4ce9-8ce7-cd9db3391ff0"
+   },
+   {
+    "name": "Sylvan Scrying",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "d1b93087-e6a0-4ba9-83ba-a0ed2e396dc7"
+   },
+   {
+    "name": "Traverse the Ulvenwald",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "77b459cb-994c-430d-b0a6-59a8dd20adbd"
+   },
+   {
+    "name": "Worm Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "36b5c006-115f-441e-84d4-fbff390a2c00"
+   }
+  ],
+  "curve": [
+   4,
+   7,
+   18,
+   13,
+   2,
+   7,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 46,
+   "Criaturas": 23,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 12
+  },
+  "usd": 52,
+  "priced": 60
+ },
+ "upgrades": [
+  {
+   "name": "Crop Rotation",
+   "id": "523414cb-f8db-407a-808a-01454e03d8b9",
+   "usd": 3.49,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.64,
+   "inclusion": 0.73,
+   "gameChanger": true,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Life from the Loam",
+   "id": "cdb6432f-3f56-4c92-b09a-2a5b64620c04",
+   "usd": 5.4,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.64,
+   "inclusion": 0.71,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sylvan Safekeeper",
+   "id": "83036e21-21ea-4324-aa07-11757f80c417",
+   "usd": 5.45,
+   "cmc": 1,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.62,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Icetill Explorer",
+   "id": "d9482aab-6ddf-48e1-84fa-b13d5ff81e69",
+   "usd": 23.7,
+   "cmc": 4,
+   "type": "Creature — Insect Scout",
+   "synergy": 0.5,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Six",
+   "id": "f9246b68-580f-4f53-883d-7900880e4b0d",
+   "usd": 5.56,
+   "cmc": 3,
+   "type": "Legendary Creature — Treefolk",
+   "synergy": 0.49,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lotus Cobra",
+   "id": "b1e2b879-b697-4907-9207-fdee78c7d5f0",
+   "usd": 3.18,
+   "cmc": 2,
+   "type": "Creature — Snake",
+   "synergy": 0.49,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Zuran Orb",
+   "id": "618c8ecc-686d-41de-b9b1-1a7ee9cc7c14",
+   "usd": 1.76,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.49,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Azusa, Lost but Seeking",
+   "id": "3ab9ec17-efcf-489d-a2db-52ada3145d61",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.46,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "The Gitrog Monster",
+    "Dakmor Salvage"
+   ],
+   "results": [
+    "Infinite self-mill",
+    "Near-infinite self-discard triggers"
+   ],
+   "id": "250-779"
+  },
+  {
+   "cards": [
+    "Glacial Chasm",
+    "The Gitrog Monster",
+    "Ramunap Excavator"
+   ],
+   "results": [
+    "Prevent all damage that would be dealt to you",
+    "Lock"
+   ],
+   "id": "250-3946-4426"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972",
+   "large": "https://cards.scryfall.io/large/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972",
+   "png": "https://cards.scryfall.io/png/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.png?1783907972",
+   "art": "https://cards.scryfall.io/art_crop/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972",
+   "border": "https://cards.scryfall.io/border_crop/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972"
+  },
+  "set": "Innistrad Remastered",
+  "artist": "Stephen Andrade"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Innistrad Remastered",
+   "setCode": "inr",
+   "released": "2025-01-24",
+   "artist": "Stephen Andrade",
+   "illustration": "fea552cd-20be-41aa-90af-61e0af115d15",
+   "usd": 16.89,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/inr/489/the-gitrog-monster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972",
+     "large": "https://cards.scryfall.io/large/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972",
+     "png": "https://cards.scryfall.io/png/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.png?1783907972",
+     "art": "https://cards.scryfall.io/art_crop/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972",
+     "border": "https://cards.scryfall.io/border_crop/front/b/0/b0a2f99c-3ea9-4fea-8524-389959cab4d2.jpg?1783907972"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow Commander",
+   "setCode": "blc",
+   "released": "2024-08-02",
+   "artist": "Nils Hamm",
+   "illustration": "8b19935c-5e85-45d2-9782-2e7f69a84506",
+   "usd": 10.67,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blc/88/the-gitrog-monster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.jpg?1783910709",
+     "large": "https://cards.scryfall.io/large/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.jpg?1783910709",
+     "png": "https://cards.scryfall.io/png/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.png?1783910709",
+     "art": "https://cards.scryfall.io/art_crop/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.jpg?1783910709",
+     "border": "https://cards.scryfall.io/border_crop/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.jpg?1783910709"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-11-02",
+   "artist": "Jeannie L Paske",
+   "illustration": "0290caf7-07b9-4a0a-a081-7665aab9f7d4",
+   "usd": 24.24,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1051/the-gitrog-monster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/f/5f569425-465f-42a8-ae4e-7e98d70cc2af.jpg?1783920218",
+     "large": "https://cards.scryfall.io/large/front/5/f/5f569425-465f-42a8-ae4e-7e98d70cc2af.jpg?1783920218",
+     "png": "https://cards.scryfall.io/png/front/5/f/5f569425-465f-42a8-ae4e-7e98d70cc2af.png?1783920218",
+     "art": "https://cards.scryfall.io/art_crop/front/5/f/5f569425-465f-42a8-ae4e-7e98d70cc2af.jpg?1783920218",
+     "border": "https://cards.scryfall.io/border_crop/front/5/f/5f569425-465f-42a8-ae4e-7e98d70cc2af.jpg?1783920218"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Innistrad Remastered",
+   "setCode": "inr",
+   "released": "2025-01-24",
+   "artist": "Jason Kang",
+   "illustration": "ccf210fd-8ef1-4250-ae86-66ede33614d5",
+   "usd": 1.65,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/inr/431/the-gitrog-monster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/d/8d096941-2de7-4654-bb00-e877b75b678f.jpg?1783907998",
+     "large": "https://cards.scryfall.io/large/front/8/d/8d096941-2de7-4654-bb00-e877b75b678f.jpg?1783907998",
+     "png": "https://cards.scryfall.io/png/front/8/d/8d096941-2de7-4654-bb00-e877b75b678f.png?1783907998",
+     "art": "https://cards.scryfall.io/art_crop/front/8/d/8d096941-2de7-4654-bb00-e877b75b678f.jpg?1783907998",
+     "border": "https://cards.scryfall.io/border_crop/front/8/d/8d096941-2de7-4654-bb00-e877b75b678f.jpg?1783907998"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Edge of Eternities Commander",
+   "setCode": "eoc",
+   "released": "2025-08-01",
+   "artist": "Jason Kang",
+   "illustration": "ccf210fd-8ef1-4250-ae86-66ede33614d5",
+   "usd": 0.65,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/eoc/117/the-gitrog-monster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.jpg?1783906028",
+     "large": "https://cards.scryfall.io/large/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.jpg?1783906028",
+     "png": "https://cards.scryfall.io/png/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.png?1783906028",
+     "art": "https://cards.scryfall.io/art_crop/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.jpg?1783906028",
+     "border": "https://cards.scryfall.io/border_crop/front/4/0/40489e28-878d-44a2-847f-07beef1aa0f8.jpg?1783906028"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Judge Gift Cards 2021",
+   "setCode": "pj21",
+   "released": "2021-01-01",
+   "artist": "Nils Hamm",
+   "illustration": "6e0e2da9-d6ed-4141-a5b4-31ccb126c8e8",
+   "usd": 23.05,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pj21/5/the-gitrog-monster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/e/debd0dfa-c20d-4886-a80e-26f800cfc17b.jpg?1783928421",
+     "large": "https://cards.scryfall.io/large/front/d/e/debd0dfa-c20d-4886-a80e-26f800cfc17b.jpg?1783928421",
+     "png": "https://cards.scryfall.io/png/front/d/e/debd0dfa-c20d-4886-a80e-26f800cfc17b.png?1783928421",
+     "art": "https://cards.scryfall.io/art_crop/front/d/e/debd0dfa-c20d-4886-a80e-26f800cfc17b.jpg?1783928421",
+     "border": "https://cards.scryfall.io/border_crop/front/d/e/debd0dfa-c20d-4886-a80e-26f800cfc17b.jpg?1783928421"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Gitrog Monster lidera um deck preto e verde (Golgari) que traz criaturas poderosas de volta do cemitério, jogando terrenos que disparam efeitos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Gitrog Monster custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Ramunap Excavator, Noose Constrictor, Splendid Reclamation."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Ramunap Excavator",
+   "Noose Constrictor",
+   "Splendid Reclamation",
+   "Harrow"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "13 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 13
+   },
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "3 cartas procuram no deck exatamente o que você precisa.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 16 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 20,
+   "tutor": 3,
+   "graveyard": 13,
+   "selfmill": 10,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Toda vez que terrenos vão para o seu cemitério, você compra uma carta. Você joga um terreno extra por turno, mas precisa sacrificar um terreno a cada manutenção.",
+   "use": "Use cartas que descartam ou sacrificam terrenos e trazem terrenos de volta. Cada terreno perdido vira uma carta."
+  }
+ }
+}

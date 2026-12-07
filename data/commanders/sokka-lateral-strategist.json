@@ -1,0 +1,909 @@
+{
+ "name": "Sokka, Lateral Strategist",
+ "slug": "sokka-lateral-strategist",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "avatar",
+ "popularity": 118,
+ "type": "Legendary Creature — Human Warrior Ally",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/3/1326c5db-4615-495f-8e30-376243d91352.jpg?1783904920",
+  "art": "https://cards.scryfall.io/art_crop/front/1/3/1326c5db-4615-495f-8e30-376243d91352.jpg?1783904920",
+  "small": "https://cards.scryfall.io/small/front/1/3/1326c5db-4615-495f-8e30-376243d91352.jpg?1783904920"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 18,
+ "strategies": {
+  "voltron": 0.5,
+  "control": 0.5,
+  "spells": 0.25
+ },
+ "motors": {
+  "draw": 0.25,
+  "blink": 0.5,
+  "counters": 0.5,
+  "permanents": 0.25
+ },
+ "table": {
+  "aggro": 0.5,
+  "engine": 0.25,
+  "reactive": 0.5
+ },
+ "tribes": {
+  "humans": 1,
+  "allies": 1
+ },
+ "topTags": [
+  "Allies",
+  "Humans",
+  "+1/+1 Counters",
+  "Aggro",
+  "Blink",
+  "Control"
+ ],
+ "oracle": "Vigilance\nWhenever Sokka and at least one other creature attack, draw a card.",
+ "manaCost": "{1}{W/U}{W/U}",
+ "scryfall": "https://scryfall.com/card/tla/241/sokka-lateral-strategist?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sokka-lateral-strategist",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Glenn, the Voice of Calm",
+  "Rigo, Streetwise Mentor",
+  "Daxos of Meletis",
+  "Tymna the Weaver",
+  "Edric, Spymaster of Trest",
+  "Gwaihir the Windlord"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Bag of Holding",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4dca2c3d-69da-4dbd-bf0e-52d631e9eea4"
+   },
+   {
+    "name": "Glider Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "7517f2eb-a24d-49f6-82bf-08de55d3789a"
+   },
+   {
+    "name": "Imperial Recovery Unit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "ac9b2c7b-c93b-4b97-999e-86faed8a26ee"
+   },
+   {
+    "name": "Invasion Submersible",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "af5299f5-1633-4c07-ade5-fd47e29ea4aa"
+   },
+   {
+    "name": "Spring-Loaded Sawblades",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "24417388-f2bb-4783-bdce-264774531838"
+   },
+   {
+    "name": "Idyllic Beachfront",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "c50ec22c-decb-419f-ae52-78ea1706eb11"
+   },
+   {
+    "name": "Island",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Aang, the Last Airbender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "bfa22ebc-7020-45c0-9614-5c52d8cdb43f"
+   },
+   {
+    "name": "Anointed Chorister",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "9c977c67-b0c0-40b0-b129-28de094aaf40"
+   },
+   {
+    "name": "Appa, Loyal Sky Bison",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "a9b2a843-c6fe-4d19-801e-1538e4381ab0"
+   },
+   {
+    "name": "Arborea Pegasus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "fc45c9d4-ecc7-4a9d-9efe-f4b7d697dd97"
+   },
+   {
+    "name": "Avatar Enthusiasts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "7292e5f2-d5a1-4e39-8f75-eba471819f04"
+   },
+   {
+    "name": "Canyon Jerboa",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "26b3938e-ebd7-4668-be3a-422c02ff5b08"
+   },
+   {
+    "name": "Cat-Owl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "d7df3391-dbe5-4eb4-85c1-037c5f3ea971"
+   },
+   {
+    "name": "Cloudblazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a9c966ab-0d92-4fa7-8a91-1f77089d8fc7"
+   },
+   {
+    "name": "Faithful Pikemaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "de149bae-dd71-4a27-a975-4d0fbc646ee4"
+   },
+   {
+    "name": "Flexible Waterbender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "1447ebce-7e48-4b21-a39c-740920538bdd"
+   },
+   {
+    "name": "Flourishing Fox",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "78b81339-746d-4f71-9943-01c0f6a5683a"
+   },
+   {
+    "name": "Flutterfox",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "49625524-e7b3-41d7-82a7-0218a4ee758f"
+   },
+   {
+    "name": "Glider Kids",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "0613afb5-4cee-4132-8adf-404767ed8d07"
+   },
+   {
+    "name": "Golden-Tail Disciple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "d3505174-b157-4baa-8e59-8dff774f70d5"
+   },
+   {
+    "name": "Hakoda, Selfless Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "9aef3ddb-9bb7-42c8-975b-b1917955a416"
+   },
+   {
+    "name": "Jubilant Skybonder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "7f8f2d69-fba9-40e5-8ef7-75e14ef4070a"
+   },
+   {
+    "name": "Katara, Bending Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "e8372167-383f-4302-a8ea-b6bf495c870c"
+   },
+   {
+    "name": "Keensight Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "a0583065-9a6c-4ea4-b6dd-2edfbaed1181"
+   },
+   {
+    "name": "Man-o'-War",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "a1ef40d5-c287-4229-8059-3505d9f251ca"
+   },
+   {
+    "name": "Momo, Playful Pet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9350bf4a-fa12-4867-b31f-1f1394d99571"
+   },
+   {
+    "name": "Mystic Zealot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.02,
+    "id": "9bc955bd-b998-44b9-918f-84b96cf5e915"
+   },
+   {
+    "name": "Piranha Fly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "cd891675-12d4-40df-996a-97d694155227"
+   },
+   {
+    "name": "Rabaroo Troop",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "62a983b4-ac73-4949-9317-05a75a8ce164"
+   },
+   {
+    "name": "Rehearsed Debater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.03,
+    "id": "fc6a1425-6733-42a2-94d9-605966398092"
+   },
+   {
+    "name": "Rowdy Snowballers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "17d71522-b133-4003-b787-0c742a2fd70e"
+   },
+   {
+    "name": "Shattered Acolyte",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "dc0517ca-b271-49a1-a286-c20f4e5b9309"
+   },
+   {
+    "name": "Soulknife Spy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "045c7c23-d418-42f0-b497-50c39e5321ad"
+   },
+   {
+    "name": "Spiritcall Enthusiast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "c0b85569-2cb3-4b64-b0fe-418195c4dab0"
+   },
+   {
+    "name": "Splendor Mare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "535ccc75-b24e-4071-b6a0-fc5267a454e3"
+   },
+   {
+    "name": "Stormwild Capridor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "2afded81-2fc1-4285-bf48-d25f72e72138"
+   },
+   {
+    "name": "Talas Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e6d165e8-0cb3-479e-80c9-ec0c8330fc6a"
+   },
+   {
+    "name": "Teferi's Protege",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "5449d71c-5c1b-44c6-9407-0212aa3c3e3a"
+   },
+   {
+    "name": "Tidepool Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "c27587cd-e521-4b38-a513-dec780b6cc7f"
+   },
+   {
+    "name": "Vigilant Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.04,
+    "id": "c75772e5-257e-4b08-90a4-492a43f229b3"
+   },
+   {
+    "name": "Water Tribe Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "0a0cdf97-1927-47c6-8ef1-29969e3567ee"
+   },
+   {
+    "name": "Water Tribe Rallier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "4e744b6c-1c2f-451a-818a-5ee7785b5213"
+   },
+   {
+    "name": "Wingspan Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "225701da-1e6d-479c-aecc-3a13e0698524"
+   },
+   {
+    "name": "Wishcoin Crab",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "348955a0-e988-48d7-a6a0-a8045fcffd25"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "Cage of Hands",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "5d60cc0b-a9d4-4276-8d30-a6833644ba42"
+   },
+   {
+    "name": "Candlelight Vigil",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "e920a75f-7dec-4815-a358-e174401da83b"
+   },
+   {
+    "name": "Charmed Sleep",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "7d171802-2604-45a5-a0f2-ab5afa1db5d5"
+   },
+   {
+    "name": "Leaden Fists",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.05,
+    "id": "49427c35-7d24-4047-94f6-070d0084ee31"
+   },
+   {
+    "name": "Path to Redemption",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "f936d64a-0db4-49c1-8a57-6d99e012a555"
+   },
+   {
+    "name": "Rousing Read",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "c82be2ca-8350-4cf5-83b6-e8b60a9e21c6"
+   },
+   {
+    "name": "Spirit Link",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "fc046a97-4699-438d-8da4-022560a18564"
+   },
+   {
+    "name": "Stop Cold",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "9ff9c158-0080-427c-8cf9-0289011ea63e"
+   },
+   {
+    "name": "Airbending Lesson",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "e2bcd0a6-e94d-4a21-a334-a57459c1b8cc"
+   },
+   {
+    "name": "Artillery Blast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "0d4d7293-657f-48ac-931b-fb6a44128e6d"
+   },
+   {
+    "name": "Bury in Books",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "1da963ab-cb71-4769-be9f-8168b82901ef"
+   },
+   {
+    "name": "Cancel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "475bff39-220a-4490-9c2e-d311e306a6db"
+   },
+   {
+    "name": "Don't Make a Sound",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b5f42e59-7315-41cb-9c41-346e44f0c5fb"
+   },
+   {
+    "name": "Frost Breath",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "393fc485-d3c1-4826-933d-89f66df769d4"
+   },
+   {
+    "name": "Gideon's Sacrifice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "d483b409-1853-4456-a077-daeb77e165ba"
+   },
+   {
+    "name": "Hurkyl's Final Meditation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.15,
+    "id": "5577f345-9577-42f8-b244-089b9a7c2e56"
+   },
+   {
+    "name": "Moment of Heroism",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "0bc29ce4-1741-477b-8c25-040e30e5dd24"
+   },
+   {
+    "name": "Nullify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.04,
+    "id": "a940d859-3fb1-4946-8277-b7c503605b1e"
+   },
+   {
+    "name": "Razor Rings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "b05cfee5-ee59-4df6-a5f6-d9ef0fa7f98a"
+   },
+   {
+    "name": "Repel Calamity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "d068192a-6270-4981-819d-4945fa4a2b83"
+   },
+   {
+    "name": "Revitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a5ae9732-9332-4f53-8608-52ecea32c5d2"
+   },
+   {
+    "name": "Sandbenders' Storm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "b3bf4a25-4329-4318-870a-2b06aa620dc4"
+   },
+   {
+    "name": "Seized from Slumber",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "24456083-0c76-46c5-9b18-8d468702df69"
+   },
+   {
+    "name": "Vanish from Sight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "5254988b-3113-42f7-b751-517ffb3b40f0"
+   },
+   {
+    "name": "Will of the All-Hunter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "aa7acbfa-ce3b-424d-886d-6865bc5fc085"
+   },
+   {
+    "name": "Avatar's Wrath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 4.14,
+    "id": "4811072d-fac0-40dd-a5cf-9694d51b12cf"
+   },
+   {
+    "name": "Dig Site Inventory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "07f0df42-0b15-41f7-9113-776cdd6e4d95"
+   },
+   {
+    "name": "Drawn from Dreams",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "d61e811a-a744-40df-8d98-93f41a7bb0a0"
+   },
+   {
+    "name": "Emerge from the Cocoon",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "3ba16fbf-2d44-4337-87cb-6ff6b84a258a"
+   },
+   {
+    "name": "Eriette's Lullaby",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "184c18b6-40e2-4f7f-a3bb-49bc695b68ec"
+   },
+   {
+    "name": "Requisition Raid",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "154e9ba9-0d0e-4b0e-acf2-f66a993cf3a2"
+   }
+  ],
+  "curve": [
+   4,
+   6,
+   15,
+   29,
+   14,
+   5,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 24,
+   "Criaturas": 38,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 17,
+   "Feitiços": 6
+  },
+  "usd": 18,
+  "priced": 75
+ },
+ "upgrades": [
+  {
+   "name": "It'll Quench Ya!",
+   "id": "47c25e41-f43c-4447-81b5-b9631448bd29",
+   "usd": 0.24,
+   "cmc": 2,
+   "type": "Instant — Lesson",
+   "synergy": 0.5,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Bender's Waterskin",
+   "id": "6d4a1712-d19e-4475-9614-a0b1af4da610",
+   "usd": 0.64,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Waterbending Lesson",
+   "id": "4f81e3b5-a0a9-4764-8c2d-b499ce1740b4",
+   "usd": 0.23,
+   "cmc": 4,
+   "type": "Sorcery — Lesson",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Boomerang Basics",
+   "id": "17ab958a-abc6-472e-ad6a-97c731d89c74",
+   "usd": 0.86,
+   "cmc": 1,
+   "type": "Sorcery — Lesson",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Otter-Penguin",
+   "id": "480b6279-bb34-4b3f-a639-868b52af92b9",
+   "usd": 0.19,
+   "cmc": 2,
+   "type": "Creature — Otter Bird",
+   "synergy": 0.38,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Invasion Reinforcements",
+   "id": "b8845bba-d116-43cd-8ae0-e553f3324d66",
+   "usd": 0.25,
+   "cmc": 2,
+   "type": "Creature — Human Warrior Ally",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Airbender's Reversal",
+   "id": "6b7078e4-2892-4b5f-83ab-90369e0d6dba",
+   "usd": 0.29,
+   "cmc": 2,
+   "type": "Instant — Lesson",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Watery Grasp",
+   "id": "26bcff57-428e-4f30-a153-a778fbfc437d",
+   "usd": 0.12,
+   "cmc": 1,
+   "type": "Enchantment — Aura",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Axel Sauerwald",
+   "illustration": "306336dc-572a-4646-81ce-c0bd2e5020e6",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/241/sokka-lateral-strategist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/3/1326c5db-4615-495f-8e30-376243d91352.jpg?1783904920",
+     "large": "https://cards.scryfall.io/large/front/1/3/1326c5db-4615-495f-8e30-376243d91352.jpg?1783904920",
+     "png": "https://cards.scryfall.io/png/front/1/3/1326c5db-4615-495f-8e30-376243d91352.png?1783904920",
+     "art": "https://cards.scryfall.io/art_crop/front/1/3/1326c5db-4615-495f-8e30-376243d91352.jpg?1783904920",
+     "border": "https://cards.scryfall.io/border_crop/front/1/3/1326c5db-4615-495f-8e30-376243d91352.jpg?1783904920"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sokka lidera um deck branco e azul (Azorius) de Humanos que transforma o próprio comandante num campeão imbatível, fazendo criaturas saírem e voltarem do campo. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sokka custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Katara, Bending Prodigy, Appa, Loyal Sky Bison, Aang, the Last Airbender."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Katara, Bending Prodigy",
+   "Appa, Loyal Sky Bison",
+   "Aang, the Last Airbender",
+   "Avatar Enthusiasts"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "6 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 6
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "12 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 0
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 3,
+   "ramp": 0,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 6,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 12
+  },
+  "ability": {
+   "does": "Vigilância. Atacando com outra criatura, compra uma carta.",
+   "use": "Ataque todo turno com companhia."
+  }
+ }
+}

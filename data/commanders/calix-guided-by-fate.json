@@ -1,0 +1,965 @@
+{
+ "name": "Calix, Guided by Fate",
+ "slug": "calix-guided-by-fate",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3263,
+ "type": "Legendary Enchantment Creature — Human Druid",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.jpg?1783916516",
+  "art": "https://cards.scryfall.io/art_crop/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.jpg?1783916516",
+  "small": "https://cards.scryfall.io/small/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.jpg?1783916516"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 55,
+ "strategies": {
+  "tokens": 0.24,
+  "voltron": 0.84,
+  "theft": 0.09
+ },
+ "motors": {
+  "counters": 0.43,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.11
+ },
+ "tribes": {},
+ "topTags": [
+  "Enchantress",
+  "Auras",
+  "+1/+1 Counters",
+  "Tokens",
+  "Voltron",
+  "Aggro"
+ ],
+ "oracle": "Constellation — Whenever Calix or another enchantment you control enters, put a +1/+1 counter on target creature.\nWhenever Calix or an enchanted creature you control deals combat damage to a player, you may create a token that's a copy of a nonlegendary enchantment you control. Do this only once each turn.",
+ "manaCost": "{1}{G}{W}",
+ "scryfall": "https://scryfall.com/card/mat/26/calix-guided-by-fate?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/calix-guided-by-fate",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Yenna, Redtooth Regent",
+  "Sythis, Harvest's Hand",
+  "Siona, Captain of the Pyleas",
+  "Tuvasa the Sunlit",
+  "Kestia, the Cultivator",
+  "Estrid, the Masked"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Sunpetal Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "10133c76-755c-413d-a515-f1c31c053eae"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Alseid of Life's Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "36c8c075-9597-412e-9fc4-9d73b4405d12"
+   },
+   {
+    "name": "Archon of Sun's Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "0d3af89d-d22c-45e8-9fec-170ac9bb0a34"
+   },
+   {
+    "name": "Danitha, New Benalia's Light",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.1,
+    "id": "039e43f2-cf3b-4c60-ac55-d2aafb20eb34"
+   },
+   {
+    "name": "Destiny Spinner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.25,
+    "id": "2cc3804b-3304-4add-81b4-0482bfed8074"
+   },
+   {
+    "name": "Eidolon of Blossoms",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.73,
+    "id": "f882aa63-d43c-4359-9de6-77231500a08e"
+   },
+   {
+    "name": "Generous Visitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "d1066ccd-a932-4d05-98da-11ae4675364e"
+   },
+   {
+    "name": "Jukai Naturalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.96,
+    "id": "07ff517f-5c31-46e9-9efb-52bc9ec9298d"
+   },
+   {
+    "name": "Kami of Whispered Hopes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.82,
+    "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Mesa Enchantress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.87,
+    "id": "c4f9e9fc-8b89-40ee-9b20-10e4a23e6333"
+   },
+   {
+    "name": "Pearl-Ear, Imperial Advisor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7766331f-d167-42e2-9b29-96f957afc317"
+   },
+   {
+    "name": "Sanctum Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.34,
+    "id": "3c9ac089-6962-48fd-bf67-f041ece27fa9"
+   },
+   {
+    "name": "Satyr Enchanter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "df83d28d-bb0b-4f3d-a16f-8ee8bf452e10"
+   },
+   {
+    "name": "Setessan Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.7,
+    "id": "7680a8e1-cd59-43c5-8f06-426b918692c8"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Starfield Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "e8f2fcb4-8d06-49ac-9c70-9c54d77c6d86"
+   },
+   {
+    "name": "Sythis, Harvest's Hand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2455b874-475c-4274-a024-e4d05d2d2b19"
+   },
+   {
+    "name": "Tanglespan Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "3bc5c32d-be0a-4a5f-a8c7-9767a895bc76"
+   },
+   {
+    "name": "Transcendent Envoy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "363a88de-c9ae-41b8-a8d8-321a1b95a427"
+   },
+   {
+    "name": "Trickster's Elk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "812af562-853a-48a3-b428-ad891c54be5c"
+   },
+   {
+    "name": "Weaver of Harmony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.52,
+    "id": "d1682673-e947-44e2-b9c9-cbcb9a16892b"
+   },
+   {
+    "name": "Yenna, Redtooth Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a4d7a97e-1310-47dc-aedf-fce931e28495"
+   },
+   {
+    "name": "All That Glitters",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd"
+   },
+   {
+    "name": "Ancestral Mask",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.14,
+    "id": "c7a19fc5-20f3-48d2-8c12-e012d3b302e7"
+   },
+   {
+    "name": "Armadillo Cloak",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.47,
+    "id": "fa232c65-dbb4-4414-bd95-b3bbd321c653"
+   },
+   {
+    "name": "Audacity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "e51ed531-13bf-4c88-8a7c-e133038e65fb"
+   },
+   {
+    "name": "Buried in the Garden",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "7e144609-e1f6-4bdc-8d14-b735ef4140d3"
+   },
+   {
+    "name": "Darksteel Mutation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "94ab0a75-96ab-4254-a8ec-99d543648431"
+   },
+   {
+    "name": "Enchantress's Presence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.47,
+    "id": "3f50538b-f866-4e75-8856-2ad8af635011"
+   },
+   {
+    "name": "Ethereal Armor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "fd0e8a82-0201-483e-a976-5f29764b35a4"
+   },
+   {
+    "name": "Feather of Flight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "9fb41503-8632-4bf1-9bfe-6d9b9993c337"
+   },
+   {
+    "name": "Fertile Ground",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "83778d03-6196-4994-8f78-4db6cec823fb"
+   },
+   {
+    "name": "Grasp of Fate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "43787574-7700-47ab-b57c-98ef968cce71"
+   },
+   {
+    "name": "Hyena Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "f6cc0f1f-191a-4141-965f-8d159bf54732"
+   },
+   {
+    "name": "Kenrith's Transformation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.06,
+    "id": "44d60a41-3f5e-4559-b18c-22c0fe15235e"
+   },
+   {
+    "name": "Ossification",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "0da03224-c1af-438f-96c2-b0e41e1070b7"
+   },
+   {
+    "name": "Planar Disruption",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8ee69a1f-aeed-4eb4-8987-fa720fc99715"
+   },
+   {
+    "name": "Rancor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.85,
+    "id": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b"
+   },
+   {
+    "name": "Sage's Reverie",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "5515393a-7d4d-454f-a550-156862ab02f1"
+   },
+   {
+    "name": "Seal from Existence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "2ccc29cc-025d-402e-9fe3-75998eb290c9"
+   },
+   {
+    "name": "Season of Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "65b9a718-01b9-46b2-85eb-55f6206ee5e4"
+   },
+   {
+    "name": "Sentinel's Eyes",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9f50278a-06fc-4b11-a1d2-d28cd213ff8f"
+   },
+   {
+    "name": "Shardmage's Rescue",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "aed0cafa-d701-4e1f-9773-abcf817c244c"
+   },
+   {
+    "name": "Sheltered by Ghosts",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.17,
+    "id": "8e8a5cfe-1b3f-4414-b9a4-078bdb4072a7"
+   },
+   {
+    "name": "Sigil of the Empty Throne",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.47,
+    "id": "6875be24-1515-488f-a899-929c8e480dfd"
+   },
+   {
+    "name": "Snake Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.47,
+    "id": "106d17d6-5ef2-4634-8dd6-790b12574042"
+   },
+   {
+    "name": "Spirit Mantle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "8ac5a048-e8aa-48e8-b51b-b4e9a5b63ea6"
+   },
+   {
+    "name": "Strength of the Harvest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "a7143aa7-b16d-4e63-910c-6ceec55483f3"
+   },
+   {
+    "name": "Unflinching Courage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a1201875-b3d8-4f95-801e-bf18ee77919b"
+   },
+   {
+    "name": "Unquestioned Authority",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.49,
+    "id": "829710f9-6554-4391-bdb1-2ccdefc2caf5"
+   },
+   {
+    "name": "Utopia Sprawl",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "5ea568df-04a1-4012-98ec-ba75e189e0ca"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Cosmic Rebirth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "7fcb225c-d18f-4b84-b2fc-91ed84ec30aa"
+   },
+   {
+    "name": "Karametra's Blessing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "88c8e4dc-5378-48d6-85b2-f5ea9ec7cf36"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Calix, Destiny's Hand",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.94,
+    "id": "53ec142a-81c0-43e3-bf37-bdc18d7b780e"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Winds of Rath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "8dee155b-1f06-4d74-afa8-a1244c254978"
+   }
+  ],
+  "curve": [
+   7,
+   15,
+   17,
+   18,
+   5,
+   2,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 2,
+   "Terrenos": 35,
+   "Criaturas": 22,
+   "Encantamentos": 30,
+   "Mágicas instantâneas": 5,
+   "Planeswalkers": 1,
+   "Feitiços": 4
+  },
+  "usd": 55,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Hall of Heliod's Generosity",
+   "id": "f08dfd99-59fa-4a6c-bd69-c647f639de4d",
+   "usd": 9.91,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.47,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Bear Umbra",
+   "id": "5a195fb1-f2e9-4e05-8a04-c335e1afbef6",
+   "usd": 12.01,
+   "cmc": 4,
+   "type": "Enchantment — Aura",
+   "synergy": 0.46,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Shield of the Oversoul",
+   "id": "54040bc6-dd7c-4933-bfac-d0d6d2c78157",
+   "usd": 1.67,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.44,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Herald of the Pantheon",
+   "id": "a360af3e-626d-46c9-99cf-6c85921f5d26",
+   "usd": 3.18,
+   "cmc": 2,
+   "type": "Creature — Centaur Shaman",
+   "synergy": 0.39,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sphere of Safety",
+   "id": "5c4e3031-ffc2-4d4d-a9f9-e85820059315",
+   "usd": 4.64,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.35,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ellivere of the Wild Court",
+   "id": "45851394-b8f3-4713-8239-afcb387d47c5",
+   "usd": 0.42,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Knight",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Sterling Grove",
+   "id": "ba03e105-a76c-4769-a35a-d780448890ec",
+   "usd": 3.62,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Kor Spiritdancer",
+   "id": "48da45bd-ed72-4239-af02-e848703a1d02",
+   "usd": 0.41,
+   "cmc": 2,
+   "type": "Creature — Kor Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Calix, Guided by Fate",
+    "Three Blind Mice",
+    "Doubling Season"
+   ],
+   "results": [
+    "Infinite copies of tokens you control",
+    "Infinite creature tokens",
+    "Infinite creature ETB"
+   ],
+   "id": "860-3663-4772"
+  },
+  {
+   "cards": [
+    "Calix, Guided by Fate",
+    "Three Blind Mice",
+    "Barbara Wright"
+   ],
+   "results": [
+    "Infinite copies of a specific enchantment"
+   ],
+   "id": "860-1305-3663"
+  },
+  {
+   "cards": [
+    "Calix, Guided by Fate",
+    "Three Blind Mice",
+    "Vorinclex, Monstrous Raider"
+   ],
+   "results": [
+    "Infinite creature tokens",
+    "Infinite creature ETB",
+    "Infinite copies of a specific enchantment"
+   ],
+   "id": "860-1887-3663"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496",
+   "large": "https://cards.scryfall.io/large/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496",
+   "png": "https://cards.scryfall.io/png/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.png?1783916496",
+   "art": "https://cards.scryfall.io/art_crop/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496",
+   "border": "https://cards.scryfall.io/border_crop/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496"
+  },
+  "set": "March of the Machine: The Aftermath",
+  "artist": "Jason A. Engle"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Jason A. Engle",
+   "illustration": "83d6504d-2ae5-46da-91a3-40d1217e24ac",
+   "usd": 18.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/76/calix-guided-by-fate?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496",
+     "large": "https://cards.scryfall.io/large/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496",
+     "png": "https://cards.scryfall.io/png/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.png?1783916496",
+     "art": "https://cards.scryfall.io/art_crop/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496",
+     "border": "https://cards.scryfall.io/border_crop/front/6/c/6ceddfa5-3a89-4ac4-8fd1-0c9918ffedc8.jpg?1783916496"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "PINDURSKI",
+   "illustration": "b9910e2e-769d-41ed-8d98-462f2d10ae66",
+   "usd": 13.87,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/165/calix-guided-by-fate?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/8/581e61d0-95b2-433b-b835-86f00bfb840b.jpg?1783916446",
+     "large": "https://cards.scryfall.io/large/front/5/8/581e61d0-95b2-433b-b835-86f00bfb840b.jpg?1783916446",
+     "png": "https://cards.scryfall.io/png/front/5/8/581e61d0-95b2-433b-b835-86f00bfb840b.png?1783916446",
+     "art": "https://cards.scryfall.io/art_crop/front/5/8/581e61d0-95b2-433b-b835-86f00bfb840b.jpg?1783916446",
+     "border": "https://cards.scryfall.io/border_crop/front/5/8/581e61d0-95b2-433b-b835-86f00bfb840b.jpg?1783916446"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-10-19",
+   "artist": "PINDURSKI",
+   "illustration": "b9910e2e-769d-41ed-8d98-462f2d10ae66",
+   "usd": 49.05,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/7151/calix-guided-by-fate?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/9/89c84eca-f9e5-4b20-bee0-70baac2638d2.jpg?1792977323",
+     "large": "https://cards.scryfall.io/large/front/8/9/89c84eca-f9e5-4b20-bee0-70baac2638d2.jpg?1792977323",
+     "png": "https://cards.scryfall.io/png/front/8/9/89c84eca-f9e5-4b20-bee0-70baac2638d2.png?1792977323",
+     "art": "https://cards.scryfall.io/art_crop/front/8/9/89c84eca-f9e5-4b20-bee0-70baac2638d2.jpg?1792977323",
+     "border": "https://cards.scryfall.io/border_crop/front/8/9/89c84eca-f9e5-4b20-bee0-70baac2638d2.jpg?1792977323"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "PINDURSKI",
+   "illustration": "b9910e2e-769d-41ed-8d98-462f2d10ae66",
+   "usd": 10.55,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/26/calix-guided-by-fate?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.jpg?1783916516",
+     "large": "https://cards.scryfall.io/large/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.jpg?1783916516",
+     "png": "https://cards.scryfall.io/png/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.png?1783916516",
+     "art": "https://cards.scryfall.io/art_crop/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.jpg?1783916516",
+     "border": "https://cards.scryfall.io/border_crop/front/0/a/0a707ab3-b9b5-422a-8b0f-e963d3ad6606.jpg?1783916516"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Calix lidera um deck branco e verde (Selesnya) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Calix custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Sythis, Harvest's Hand, Sanctum Weaver, Jukai Naturalist."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Sythis, Harvest's Hand",
+   "Sanctum Weaver",
+   "Jukai Naturalist",
+   "Ethereal Armor"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 10,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Cada encantamento que entra dá um marcador +1/+1 a uma criatura. Uma vez por turno, quando Calix ou uma criatura encantada causa dano a um jogador, copia um encantamento seu.",
+   "use": "Encha o deck de encantamentos e auras. Cada golpe copia o melhor."
+  }
+ }
+}

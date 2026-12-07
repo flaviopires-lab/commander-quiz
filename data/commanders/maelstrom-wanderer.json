@@ -1,0 +1,882 @@
+{
+ "name": "Maelstrom Wanderer",
+ "slug": "maelstrom-wanderer",
+ "colors": [
+  "G",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 8331,
+ "type": "Legendary Creature — Elemental",
+ "cmc": 8,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.jpg?1783904536",
+  "art": "https://cards.scryfall.io/art_crop/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.jpg?1783904536",
+  "small": "https://cards.scryfall.io/small/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.jpg?1783904536"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 40,
+ "strategies": {
+  "stompy": 0.39,
+  "combo": 0.16,
+  "chaos": 0.14
+ },
+ "motors": {
+  "landfall": 0.08
+ },
+ "table": {
+  "aggro": 0.16,
+  "engine": 0.39
+ },
+ "tribes": {},
+ "topTags": [
+  "Cascade",
+  "Ramp",
+  "Keruga Companion",
+  "Combo",
+  "Aggro",
+  "Big Mana"
+ ],
+ "oracle": "Creatures you control have haste.\nCascade, cascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order. Then do it again.)",
+ "manaCost": "{5}{G}{U}{R}",
+ "scryfall": "https://scryfall.com/card/ecc/127/maelstrom-wanderer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/maelstrom-wanderer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Averna, the Chaos Bloom",
+  "Surrak Dragonclaw",
+  "Intet, the Dreamer",
+  "Animar, Soul of Elements",
+  "Illuna, Apex of Wishes",
+  "Yidris, Maelstrom Wielder"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Crystal Shard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.29,
+    "id": "b1c1d05b-92be-40d7-859f-75293a531a84"
+   },
+   {
+    "name": "Gilded Lotus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.72,
+    "id": "28e619e6-ecc1-49c3-8fa9-ce42becdb9ba"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Bountiful Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "f1c99617-6e38-4af7-a064-6db9a5e2cc6a"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Frontier Bivouac",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "48810b27-0646-4ff9-9d4d-c6d09b2e0267"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Island",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Mountain",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Temple of Epiphany",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "cc63cd97-de9e-4d31-babb-aaad1277169e"
+   },
+   {
+    "name": "Temple of the False God",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "cd5e9799-00e1-41a9-b5b9-5d5164c71561"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Annoyed Altisaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "4aa9354d-3496-47f4-81c9-aead15efb8bb"
+   },
+   {
+    "name": "Aurora Phoenix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "f9a9e74f-8090-4314-9361-97777fb7b63a"
+   },
+   {
+    "name": "Averna, the Chaos Bloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "0d6094b0-72a1-4f1b-9067-b1c97238d005"
+   },
+   {
+    "name": "Beanstalk Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "71096773-69dd-4fb7-a088-e0fe096eaf6b"
+   },
+   {
+    "name": "Bloodbraid Challenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.04,
+    "id": "4b39d43d-2a02-4edb-915a-6a7c002c945f"
+   },
+   {
+    "name": "Bloodbraid Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "bb6a56ec-4b16-46d4-a1fc-4688e7a89574"
+   },
+   {
+    "name": "Boarding Party",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "186adacf-434b-475b-9b85-749615ae002b"
+   },
+   {
+    "name": "Bonny Pall, Clearcutter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.44,
+    "id": "4383ae7c-58ea-4354-93e4-677ad185c3bb"
+   },
+   {
+    "name": "Drakuseth, Maw of Flames",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.56,
+    "id": "9e9b40f5-3dd0-4607-a78d-b004d57fa4ea"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Etherium-Horn Sorcerer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "732d0770-fc8a-4319-8219-8d68b1a39af0"
+   },
+   {
+    "name": "Flamekin Herald",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "d2616030-01f2-43b1-98ba-f7e5a5a75379"
+   },
+   {
+    "name": "Goreclaw, Terror of Qal Sisma",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.05,
+    "id": "ee47f23a-3ba9-4615-b170-c89d8ab99d78"
+   },
+   {
+    "name": "Imoti, Celebrant of Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "8afceb13-877a-4256-9ba6-851b6924ffd9"
+   },
+   {
+    "name": "Inferno Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 8.31,
+    "id": "f839aadb-084e-4ddc-ba62-d654a695cc6b"
+   },
+   {
+    "name": "Quandrix, the Proof",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.93,
+    "id": "015afe31-af3c-4c9b-9997-d7c33b915a33"
+   },
+   {
+    "name": "Rashmi, Eternities Crafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "e553935f-d8d8-4b98-ab4a-5a2eea3f3626"
+   },
+   {
+    "name": "Sakashima's Protege",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.41,
+    "id": "cce06cd4-099b-445f-af95-76564ee24668"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Shardless Agent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "b0824e77-c84b-464a-aa0c-44af5f6faa50"
+   },
+   {
+    "name": "Somberwald Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "9d8dfef3-4c87-4eb8-b0d4-8f8485de792c"
+   },
+   {
+    "name": "Surrak Dragonclaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.1,
+    "id": "e8efe72d-3c01-4dd6-b3dd-0382ac09dc52"
+   },
+   {
+    "name": "Sweet-Gum Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.44,
+    "id": "2d3c6325-450d-47f3-a69b-cdfc25ae65e6"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Temur Battlecrier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "72184791-0767-4108-920c-763e92dae2d4"
+   },
+   {
+    "name": "Thryx, the Sudden Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "f5f1809c-fadb-4974-ae94-292e5d97afb8"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Monstrous Vortex",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "162fcdec-bf3c-43ba-9ada-212f7dec5fbd"
+   },
+   {
+    "name": "Sunbird's Invocation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "75c1eb6a-2183-4f60-b075-f7289df35be7"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Natural Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "70c4fc42-e5c6-438b-a4b7-1f77e818597f"
+   },
+   {
+    "name": "Release to the Wind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.85,
+    "id": "4b4f72ef-3939-467c-8fe4-fd1c215f2b1e"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explosive Vegetation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "8de3fdf8-d55e-4ffc-8f8b-6314d4d467ce"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Genesis Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.52,
+    "id": "556dfe7a-43e8-4801-ad79-89ab2148eca6"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Migration Path",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "21e3dfad-69b6-416c-966b-0d9c876d22fe"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Urban Evolution",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "85df7b1b-7cd6-499d-aa9d-5599a79a3512"
+   },
+   {
+    "name": "Volcanic Torrent",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "bddd4336-ef03-4c4e-9992-02a0548d2d6f"
+   }
+  ],
+  "curve": [
+   3,
+   0,
+   4,
+   11,
+   6,
+   9,
+   11,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 51,
+   "Criaturas": 26,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 5,
+   "Feitiços": 9
+  },
+  "usd": 40,
+  "priced": 59
+ },
+ "upgrades": [
+  {
+   "name": "Apex Devastator",
+   "id": "8fa281e1-5c48-4bba-b8e9-88c6f5f53abb",
+   "usd": 7.51,
+   "cmc": 10,
+   "type": "Creature — Chimera Hydra",
+   "synergy": 0.48,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Skyshroud Claim",
+   "id": "71081c50-6498-4d45-a60a-6ec6e192d89f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.41,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Etali, Primal Conqueror",
+   "id": "0b3f8794-958c-4304-bf0a-74542ea1369b",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.39,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Temur Sabertooth",
+   "id": "c3a5a175-e963-42cc-a0ba-d8914bb93c00",
+   "usd": 1.83,
+   "cmc": 4,
+   "type": "Creature — Cat",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Selvala, Heart of the Wilds",
+   "id": "812856be-cf51-42de-96d2-4ac91e71d442",
+   "usd": 6.61,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Scout",
+   "synergy": 0.34,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Gwenna, Eyes of Gaea",
+   "id": "32037c24-709d-4576-abe1-eca8059e3a1b",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Hullbreaker Horror",
+   "id": "e36fffeb-f7d1-4128-a6d8-6b20bfc29db4",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.31,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pathbreaker Ibex",
+   "id": "4608ea44-e1b2-42de-a0a2-e6d6d24d89d0",
+   "usd": 18.81,
+   "cmc": 6,
+   "type": "Creature — Goat",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Hullbreaker Horror",
+    "Selvala, Heart of the Wilds",
+    "Maelstrom Wanderer"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite colored mana"
+   ],
+   "id": "513-527-955"
+  },
+  {
+   "cards": [
+    "Temur Sabertooth",
+    "Maelstrom Wanderer",
+    "Selvala, Heart of the Wilds"
+   ],
+   "results": [
+    "Cast a subset of spells in your library",
+    "Infinite colored mana",
+    "Infinite creature ETB"
+   ],
+   "id": "215-527-955"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877",
+   "large": "https://cards.scryfall.io/large/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877",
+   "png": "https://cards.scryfall.io/png/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.png?1783910877",
+   "art": "https://cards.scryfall.io/art_crop/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877",
+   "border": "https://cards.scryfall.io/border_crop/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Andrew MacLean"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-07-29",
+   "artist": "Andrew MacLean",
+   "illustration": "b6e0fa74-ca9c-467b-b516-5dccb01fb324",
+   "usd": 12.63,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1319/maelstrom-wanderer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877",
+     "large": "https://cards.scryfall.io/large/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877",
+     "png": "https://cards.scryfall.io/png/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.png?1783910877",
+     "art": "https://cards.scryfall.io/art_crop/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877",
+     "border": "https://cards.scryfall.io/border_crop/front/e/7/e76c835f-2a60-46bb-9046-106ce8fba676.jpg?1783910877"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Benjamin Ee",
+   "illustration": "9f20e3f0-6869-4b27-ac20-59acf9be573a",
+   "usd": 2.36,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/684/maelstrom-wanderer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/b/bb8bb9c1-4b20-4fd9-b0c4-b1f74f0fb6fd.jpg?1783915497",
+     "large": "https://cards.scryfall.io/large/front/b/b/bb8bb9c1-4b20-4fd9-b0c4-b1f74f0fb6fd.jpg?1783915497",
+     "png": "https://cards.scryfall.io/png/front/b/b/bb8bb9c1-4b20-4fd9-b0c4-b1f74f0fb6fd.png?1783915497",
+     "art": "https://cards.scryfall.io/art_crop/front/b/b/bb8bb9c1-4b20-4fd9-b0c4-b1f74f0fb6fd.jpg?1783915497",
+     "border": "https://cards.scryfall.io/border_crop/front/b/b/bb8bb9c1-4b20-4fd9-b0c4-b1f74f0fb6fd.jpg?1783915497"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Lorwyn Eclipsed Commander",
+   "setCode": "ecc",
+   "released": "2026-01-23",
+   "artist": "Victor Adame Minguez",
+   "illustration": "d44a3cdc-3b3a-4e8c-a95c-858e7b38ffc3",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ecc/127/maelstrom-wanderer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.jpg?1783904536",
+     "large": "https://cards.scryfall.io/large/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.jpg?1783904536",
+     "png": "https://cards.scryfall.io/png/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.png?1783904536",
+     "art": "https://cards.scryfall.io/art_crop/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.jpg?1783904536",
+     "border": "https://cards.scryfall.io/border_crop/front/5/6/5685b28a-b943-4143-b9ed-4796c1ffbf9c.jpg?1783904536"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Planechase Anthology",
+   "setCode": "pca",
+   "released": "2016-11-25",
+   "artist": "Thomas M. Baxa",
+   "illustration": "05580cef-2d91-4c75-9a58-fbd39a545303",
+   "usd": 2.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/pca/101/maelstrom-wanderer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/8/98aeab2a-69b5-4b4f-9de4-5401d01c26e2.jpg?1783936818",
+     "large": "https://cards.scryfall.io/large/front/9/8/98aeab2a-69b5-4b4f-9de4-5401d01c26e2.jpg?1783936818",
+     "png": "https://cards.scryfall.io/png/front/9/8/98aeab2a-69b5-4b4f-9de4-5401d01c26e2.png?1783936818",
+     "art": "https://cards.scryfall.io/art_crop/front/9/8/98aeab2a-69b5-4b4f-9de4-5401d01c26e2.jpg?1783936818",
+     "border": "https://cards.scryfall.io/border_crop/front/9/8/98aeab2a-69b5-4b4f-9de4-5401d01c26e2.jpg?1783936818"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Maelstrom Wanderer lidera um deck azul, vermelho e verde (Temur) que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Maelstrom Wanderer custa 8 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Imoti, Celebrant of Bounty, Goreclaw, Terror of Qal Sisma, Etali, Primal Storm."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Imoti, Celebrant of Bounty",
+   "Goreclaw, Terror of Qal Sisma",
+   "Etali, Primal Storm",
+   "Averna, the Chaos Bloom"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "14 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 14,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 0,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Ao conjurar Maelstrom Wanderer, você revela o topo duas vezes e conjura de graça duas cartas mais baratas. Suas criaturas têm ímpeto.",
+   "use": "Encha o deck de cartas fortes de custo alto. Ele sozinho coloca três ameaças em campo, todas prontas para atacar."
+  }
+ }
+}

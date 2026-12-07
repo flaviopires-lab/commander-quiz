@@ -1,0 +1,935 @@
+{
+ "name": "Vannifar, Evolved Enigma",
+ "slug": "vannifar-evolved-enigma",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 2785,
+ "type": "Legendary Creature — Elf Ooze Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.jpg?1783912833",
+  "art": "https://cards.scryfall.io/art_crop/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.jpg?1783912833",
+  "small": "https://cards.scryfall.io/small/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.jpg?1783912833"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 23,
+ "strategies": {
+  "tokens": 0.05,
+  "stompy": 0.09,
+  "combo": 0.06
+ },
+ "motors": {
+  "blink": 0.65,
+  "counters": 0.46,
+  "permanents": 0.07
+ },
+ "table": {
+  "aggro": 0.06,
+  "engine": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Morph",
+  "Blink",
+  "+1/+1 Counters",
+  "Eldrazi",
+  "Artifacts",
+  "Midrange"
+ ],
+ "oracle": "At the beginning of combat on your turn, choose one —\n• Cloak a card from your hand. (Put it onto the battlefield face down as a 2/2 creature with ward {2}. Turn it face up any time for its mana cost if it's a creature card.)\n• Put a +1/+1 counter on each colorless creature you control.",
+ "manaCost": "{2}{G}{U}",
+ "scryfall": "https://scryfall.com/card/mkm/241/vannifar-evolved-enigma?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vannifar-evolved-enigma",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kadena, Slinking Sorcerer",
+  "Animar, Soul of Elements",
+  "Ixidor, Reality Sculptor",
+  "Yedora, Grave Gardener",
+  "Ezuri, Claw of Progress",
+  "Omarthis, Ghostfire Initiate"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cryptic Coat",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "0c3d7e2c-a104-4757-9984-fb31088f92c4"
+   },
+   {
+    "name": "Panoptic Projektor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6e110ddb-397b-4c2c-8014-47d544de5fbf"
+   },
+   {
+    "name": "Scroll of Fate",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "476d509f-efc0-4138-8dce-23fa6321279c"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Curiosity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "8388c4e8-bda1-47e5-8df2-ddec5babcaf9"
+   },
+   {
+    "name": "Branch of Vitu-Ghazi",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "73a8169f-b858-47a5-9c76-2e7c50ad4ecd"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Tangled Islet",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "bb1920f1-aab3-4066-8be9-029102886d03"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Ainok Survivalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "0f4b5b18-569f-4f61-ad2f-966ba4fbabdc"
+   },
+   {
+    "name": "Aphetto Runecaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "7c5de028-91ce-48d8-8557-ae12542adea2"
+   },
+   {
+    "name": "Curator Beastie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "83eafcd9-0918-43a8-a1be-13deec424235"
+   },
+   {
+    "name": "Deathmist Raptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "ed6e6cf5-8fb7-4ba6-943a-e5aa14a3ee92"
+   },
+   {
+    "name": "Den Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "c22d8b77-4274-48ae-a36f-5739d785b599"
+   },
+   {
+    "name": "Drowner of Truth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.24,
+    "id": "7a1d3c1d-1373-4ac4-bb26-9780976efc4f"
+   },
+   {
+    "name": "Exit Specialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "268f142d-9fb1-4673-b804-add1f08dacb9"
+   },
+   {
+    "name": "Experiment Twelve",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "7d76089e-b21a-4d89-9562-957c18474967"
+   },
+   {
+    "name": "Glitch Interpreter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "d68b8dff-32b0-4e96-82f0-4d4ceb92861d"
+   },
+   {
+    "name": "Hauntwoods Shrieker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c0851a4a-b6c9-4e13-9905-31ce19e08572"
+   },
+   {
+    "name": "Icefeather Aven",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "dc8b7dc7-b7a2-40fe-823c-642d8867973c"
+   },
+   {
+    "name": "Ixidor, Reality Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.14,
+    "id": "314d5e89-55f7-42b4-af19-d4d0f499a265"
+   },
+   {
+    "name": "Ixidron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.5,
+    "id": "c30ec372-5cf7-471c-b3fd-411095fc249a"
+   },
+   {
+    "name": "Kadena's Silencer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cfe101fc-0c3d-461b-8c46-bb1bef97e739"
+   },
+   {
+    "name": "Kheru Spellsnatcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "610f4f2b-e5ed-463b-9d9b-0f7b3f3e99c8"
+   },
+   {
+    "name": "Lilysplash Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "64de7b1f-a03e-4407-91f1-e108a2f26735"
+   },
+   {
+    "name": "Nantuko Vigilante",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "ec33d7d5-08f4-4737-bc5f-0be4b595395a"
+   },
+   {
+    "name": "Nephalia Smuggler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "6e9a17b5-422c-4add-adbf-63e4492121e8"
+   },
+   {
+    "name": "Nervous Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "93b747c7-b342-47f8-a190-16c393b20607"
+   },
+   {
+    "name": "Oblivious Bookworm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "64a39225-066f-4969-baa5-bf4b96ab6f75"
+   },
+   {
+    "name": "Omarthis, Ghostfire Initiate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 1.36,
+    "id": "985e16ac-8e0f-4e2e-9b74-d6a77dddf274"
+   },
+   {
+    "name": "Overgrown Zealot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "96d68d29-499a-4864-be18-bd98fda0d173"
+   },
+   {
+    "name": "Printlifter Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "db7fbf69-1118-446b-b5cb-02da2de42ce3"
+   },
+   {
+    "name": "Salt Road Ambushers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "741e7d92-1570-4eb2-8195-e48c44672648"
+   },
+   {
+    "name": "Stratus Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "82fb8b0c-b86e-4915-b72d-9a6b5c1368c7"
+   },
+   {
+    "name": "Temur War Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "24824ccd-d470-49eb-a07d-2fc0de817766"
+   },
+   {
+    "name": "Tunnel Tipster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "3e29b890-35b9-4e2a-9b4c-9417ca7db31d"
+   },
+   {
+    "name": "Vesuvan Shapeshifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "0b1b59d2-ad4b-4dc6-a730-0d19f2774ae9"
+   },
+   {
+    "name": "Whisperwood Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "f522f32d-e510-4128-98ae-d3c0f684b899"
+   },
+   {
+    "name": "Willbender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6e6a3551-250c-4563-8c30-6d8f49e6429f"
+   },
+   {
+    "name": "Zimone, Mystery Unraveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "30f23588-5064-48d9-a271-039df757f8d2"
+   },
+   {
+    "name": "Experimental Lab // Staff Room",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "0ee64079-76f2-49da-bd62-3d22dc1ec0c0"
+   },
+   {
+    "name": "Growing Dread",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "5479ac50-8335-4c6a-be99-750a44e24f25"
+   },
+   {
+    "name": "Obscuring Aether",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "d8b28abe-9ff6-42aa-ade6-90b9e44d2a01"
+   },
+   {
+    "name": "Primordial Mist",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "1f814aa9-f5e7-409c-82b5-45205d2b5f29"
+   },
+   {
+    "name": "Secret Plans",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "b223d673-79da-4e2e-84a4-db917fbbd7dd"
+   },
+   {
+    "name": "They Came from the Pipes",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "74c900b3-6db0-4bd9-afd2-d193e4aca09c"
+   },
+   {
+    "name": "Threats Around Every Corner",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "7201ee12-9104-48d8-aeec-08a318c8ee10"
+   },
+   {
+    "name": "Trail of Mystery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "56271ec9-5e41-47d3-ac76-d0743fb399cc"
+   },
+   {
+    "name": "Ugin's Mastery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "995b5a27-6a95-4208-9d6d-3a3801a6d0ae"
+   },
+   {
+    "name": "Become Anonymous",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "f321777f-399b-4f80-9baf-da6a0aaa325a"
+   },
+   {
+    "name": "Break Down the Door",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "209e9bbc-a15d-47fc-b149-6b0c57dd09ea"
+   },
+   {
+    "name": "Displace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "8ab850c5-6f5e-41b7-ab52-094579caca12"
+   },
+   {
+    "name": "Ghostly Flicker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Planar Incision",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "9163cb04-ee28-4127-b53a-89c546996d7d"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Teferi's Time Twist",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c878bdc0-d697-4a2f-bba5-758b27f4247a"
+   },
+   {
+    "name": "Twist Reality",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "644714dd-7a0b-4d4b-9a61-8f6e505b1d22"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Hide in Plain Sight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "d87c1ed8-c644-4ad5-9a21-c7bd9a7e8d20"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Under the Skin",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "0aaf1ad3-00ad-48ec-a71f-812649d55e14"
+   },
+   {
+    "name": "Unnerving Grasp",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "5602756d-76d2-4502-965f-36fc44596123"
+   },
+   {
+    "name": "Valgavoth's Onslaught",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "7d4ba274-3c6f-4e12-ba2c-a81c3da3f7e2"
+   }
+  ],
+  "curve": [
+   7,
+   3,
+   20,
+   11,
+   11,
+   6,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 31,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 6
+  },
+  "usd": 23,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Essence Flux",
+   "id": "c94b37df-aaa5-4981-be3b-c934a7971123",
+   "usd": 0.79,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.56,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blur",
+   "id": "77a43413-3ab0-4ef6-83de-192a11d48f00",
+   "usd": 0.38,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Conjurer's Closet",
+   "id": "af2115e4-009e-4432-99bb-05e844bc18b6",
+   "usd": 3.89,
+   "cmc": 5,
+   "type": "Artifact",
+   "synergy": 0.5,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Abhorrent Oculus",
+   "id": "d2705b43-a94a-44c0-8740-82e0b296820c",
+   "usd": 7.33,
+   "cmc": 3,
+   "type": "Creature — Eye",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thassa, Deep-Dwelling",
+   "id": "c83ed3e0-82d0-4410-a6ca-b0f923eadf83",
+   "usd": 19.63,
+   "cmc": 4,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.39,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Illusionist's Stratagem",
+   "id": "a7eede83-6f1b-4054-b01c-0da17b197bad",
+   "usd": 0.29,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.37,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Meneldor, Swift Savior",
+   "id": "62d2ee20-abbc-4a9d-8d30-4223242123e8",
+   "usd": 0.21,
+   "cmc": 4,
+   "type": "Legendary Creature — Bird Soldier",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Displacer Kitten",
+   "id": "c7a401b8-29fb-46ef-a663-427f66724d5c",
+   "usd": 39.32,
+   "cmc": 4,
+   "type": "Creature — Cat Beast",
+   "synergy": 0.33,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779",
+   "large": "https://cards.scryfall.io/large/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779",
+   "png": "https://cards.scryfall.io/png/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.png?1783912779",
+   "art": "https://cards.scryfall.io/art_crop/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779",
+   "border": "https://cards.scryfall.io/border_crop/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779"
+  },
+  "set": "Murders at Karlov Manor",
+  "artist": "Jack Hughes"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Jack Hughes",
+   "illustration": "818971a2-9a09-4f43-837e-4ecda5481c23",
+   "usd": 2.41,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/389/vannifar-evolved-enigma?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779",
+     "large": "https://cards.scryfall.io/large/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779",
+     "png": "https://cards.scryfall.io/png/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.png?1783912779",
+     "art": "https://cards.scryfall.io/art_crop/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779",
+     "border": "https://cards.scryfall.io/border_crop/front/3/e/3e1b9d5f-fb88-49ea-ab56-ea6e78ea2077.jpg?1783912779"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Olena Richards",
+   "illustration": "c04928c0-ad07-416d-b7ec-b8b76f1157d8",
+   "usd": 3.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/323/vannifar-evolved-enigma?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/e/9ea7381c-c745-458c-bf55-457242781a09.jpg?1783912799",
+     "large": "https://cards.scryfall.io/large/front/9/e/9ea7381c-c745-458c-bf55-457242781a09.jpg?1783912799",
+     "png": "https://cards.scryfall.io/png/front/9/e/9ea7381c-c745-458c-bf55-457242781a09.png?1783912799",
+     "art": "https://cards.scryfall.io/art_crop/front/9/e/9ea7381c-c745-458c-bf55-457242781a09.jpg?1783912799",
+     "border": "https://cards.scryfall.io/border_crop/front/9/e/9ea7381c-c745-458c-bf55-457242781a09.jpg?1783912799"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Olena Richards",
+   "illustration": "c04928c0-ad07-416d-b7ec-b8b76f1157d8",
+   "usd": 600,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/323z/vannifar-evolved-enigma?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/2/62fa5a00-34d3-4ca4-afb9-62ab1c7afb14.jpg?1783912801",
+     "large": "https://cards.scryfall.io/large/front/6/2/62fa5a00-34d3-4ca4-afb9-62ab1c7afb14.jpg?1783912801",
+     "png": "https://cards.scryfall.io/png/front/6/2/62fa5a00-34d3-4ca4-afb9-62ab1c7afb14.png?1783912801",
+     "art": "https://cards.scryfall.io/art_crop/front/6/2/62fa5a00-34d3-4ca4-afb9-62ab1c7afb14.jpg?1783912801",
+     "border": "https://cards.scryfall.io/border_crop/front/6/2/62fa5a00-34d3-4ca4-afb9-62ab1c7afb14.jpg?1783912801"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Uriah Voth",
+   "illustration": "333be2a2-754e-4f2c-b6d4-a5dcef40086d",
+   "usd": 0.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/241/vannifar-evolved-enigma?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.jpg?1783912833",
+     "large": "https://cards.scryfall.io/large/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.jpg?1783912833",
+     "png": "https://cards.scryfall.io/png/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.png?1783912833",
+     "art": "https://cards.scryfall.io/art_crop/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.jpg?1783912833",
+     "border": "https://cards.scryfall.io/border_crop/front/f/6/f6d381eb-6cb6-4505-aebe-995c1ddc8527.jpg?1783912833"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vannifar lidera um deck azul e verde (Simic) que coloca em campo monstros que ninguém segura, fazendo criaturas saírem e voltarem do campo. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vannifar custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Hauntwoods Shrieker, They Came from the Pipes, Ghostly Flicker."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Hauntwoods Shrieker",
+   "They Came from the Pipes",
+   "Ghostly Flicker",
+   "Scroll of Fate"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 10,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 11,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "No início do combate, escolhe: colocar uma carta da mão virada para baixo como 2/2, ou dar marcador a todas as criaturas incolores.",
+   "use": "Use criaturas incolores e cartas que se revelam. O exército cresce todo turno."
+  }
+ }
+}

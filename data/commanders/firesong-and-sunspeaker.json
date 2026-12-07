@@ -1,0 +1,901 @@
+{
+ "name": "Firesong and Sunspeaker",
+ "slug": "firesong-and-sunspeaker",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4444,
+ "type": "Legendary Creature — Minotaur Cleric",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/d/4d5edf4f-5695-42fc-9e57-c4faef60fbc3.jpg?1783921832",
+  "art": "https://cards.scryfall.io/art_crop/front/4/d/4d5edf4f-5695-42fc-9e57-c4faef60fbc3.jpg?1783921832",
+  "small": "https://cards.scryfall.io/small/front/4/d/4d5edf4f-5695-42fc-9e57-c4faef60fbc3.jpg?1783921832"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 29,
+ "strategies": {
+  "burn": 1,
+  "control": 0.07,
+  "combo": 0.06,
+  "spells": 0.55
+ },
+ "motors": {
+  "lifegain": 0.7
+ },
+ "table": {
+  "reactive": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Burn",
+  "Lifegain",
+  "Spellslinger",
+  "Control",
+  "Combo",
+  "Sunforger"
+ ],
+ "oracle": "Red instant and sorcery spells you control have lifelink.\nWhenever a white instant or sorcery spell causes you to gain life, Firesong and Sunspeaker deals 3 damage to target creature or player.",
+ "manaCost": "{4}{R}{W}",
+ "scryfall": "https://scryfall.com/card/2x2/215/firesong-and-sunspeaker?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/firesong-and-sunspeaker",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Rem Karolus, Stalwart Slayer",
+  "Taii Wakeen, Perfect Shot",
+  "Imodane, the Pyrohammer",
+  "Velomachus Lorehold",
+  "Feather, the Redeemed",
+  "Syr Carah, the Bold"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Cluestone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "3084f7ac-6b9b-48ad-b39c-3d7b7fb79422"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Mountain",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Academy Instructor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "660ec8bc-dc03-4b42-84f3-091c19e2a853"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Balefire Liege",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "6f236f33-f6d2-4b07-a69d-42165670bd45"
+   },
+   {
+    "name": "Blaze Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.09,
+    "id": "5e179f0d-2965-44e4-8483-67b330a8608c"
+   },
+   {
+    "name": "Boros Reckoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "55a2f767-5928-44c5-91b7-2300bade458f"
+   },
+   {
+    "name": "Charmbreaker Devils",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "179eb5aa-3882-4dea-9ddf-beb09f4b7d97"
+   },
+   {
+    "name": "Fire Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "f3af0acc-258e-4979-bab7-7792006ec7bc"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Heartflame Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "811b283f-22f3-47b1-a802-11dc8c25d0ee"
+   },
+   {
+    "name": "Imodane, the Pyrohammer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "14b44833-0482-4b47-a594-4050bb87f1a5"
+   },
+   {
+    "name": "Radiant Scrollwielder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "c8152ab0-c6fc-4568-b837-4e84129e7b57"
+   },
+   {
+    "name": "Rem Karolus, Stalwart Slayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "b31e307a-9689-4e11-8c5f-96b7a4b50bed"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Stormwild Capridor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "2afded81-2fc1-4285-bf48-d25f72e72138"
+   },
+   {
+    "name": "Truefire Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "eddcf0fd-bcbb-4ce9-ab94-9d4b81c0222d"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Dawn of Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf2a9e82-8670-4b7f-b5f0-8e10f8aeff1c"
+   },
+   {
+    "name": "Double Vision",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.71,
+    "id": "1b597992-8e11-41a0-ac87-33fffd82b993"
+   },
+   {
+    "name": "Fall of Cair Andros",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "354b4623-50a0-41f1-ad1e-7dd6ac3852df"
+   },
+   {
+    "name": "Light of Sanction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "daff382a-980e-4f0c-b26c-70c8a43c66f1"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Boros Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 4.75,
+    "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc"
+   },
+   {
+    "name": "Heartwarming Redemption",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "af569235-f5cb-4e3e-ba77-c1c429ed0a60"
+   },
+   {
+    "name": "Hurloon Battle Hymn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "ff252e80-c155-467b-8df3-9bddc5cc45c3"
+   },
+   {
+    "name": "Intimidation Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "17e4fb54-9f31-4d75-b4ab-7b11f745b807"
+   },
+   {
+    "name": "Invoke the Divine",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7213d9e1-e9c6-45d8-bb7f-336c41e7b6f7"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Lightning Helix",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "4101e3fe-b0e7-4f0f-b9ac-9b61a4d628b3"
+   },
+   {
+    "name": "Lorehold Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8e87f719-b9ff-487a-bd39-8e88f4ca4d41"
+   },
+   {
+    "name": "Magmaquake",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.65,
+    "id": "8a8945b4-d2e1-4779-9c33-a8b062637fa6"
+   },
+   {
+    "name": "Revitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a5ae9732-9332-4f53-8608-52ecea32c5d2"
+   },
+   {
+    "name": "Riot Control",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "d7886607-86db-4221-8752-296104aaaef2"
+   },
+   {
+    "name": "Ritual of Rejuvenation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "691c0acb-1882-482f-9513-e7d010cc1d15"
+   },
+   {
+    "name": "Sacred Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c0b1dcd7-6dd9-4134-bc6c-9dc7754006a2"
+   },
+   {
+    "name": "Shock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b23900fb-efe9-43ab-9f67-4545dd01fb9c"
+   },
+   {
+    "name": "Starstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.62,
+    "id": "728b356a-e2ec-4c44-bd0a-bb9a5427a1ad"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Volcanic Fallout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6109c345-ce73-44b6-9228-5c4882764fab"
+   },
+   {
+    "name": "Warleader's Helix",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "989f8049-c4d2-4729-b35f-7bd7d8cbcb06"
+   },
+   {
+    "name": "Jaya Ballard",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "85169934-1033-49d7-8d42-45e982077a23"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Deafening Clarion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "1e115a81-001d-4e17-98af-6a63f2b0967f"
+   },
+   {
+    "name": "Earthquake",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "7cf2f3c7-66b2-48f6-97ef-09150903df7e"
+   },
+   {
+    "name": "Fiery Confluence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "85d431c2-e4fa-426d-83cb-ecb782e7e87d"
+   },
+   {
+    "name": "Mizzium Mortars",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "544b2931-0af1-4743-b7c1-91e1dc9294d5"
+   },
+   {
+    "name": "Pursue the Past",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5926af99-efd4-4872-8b5f-8e730d76f91e"
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065"
+   },
+   {
+    "name": "Sanctify",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "880e071a-6d6c-41c4-b2eb-c9e6626d0c7f"
+   },
+   {
+    "name": "Solemn Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "e30d14b8-b431-4764-9b30-f511bd40fd08"
+   },
+   {
+    "name": "Star of Extinction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.93,
+    "id": "526d13cb-3616-4ac8-9ac0-04c729d447b2"
+   },
+   {
+    "name": "Storm's Wrath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "6d064aff-711f-4670-b786-a74265bdf44a"
+   },
+   {
+    "name": "Survival Cache",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "2c7b8d1e-a144-432e-b3ac-63c37be55191"
+   },
+   {
+    "name": "Tectonic Hazard",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "5204c781-f568-4c7f-b3f7-ce4dd678689b"
+   },
+   {
+    "name": "Thrilling Discovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1278b2ef-6c11-4892-9388-833f67bcc858"
+   }
+  ],
+  "curve": [
+   6,
+   5,
+   18,
+   17,
+   9,
+   5,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 16,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 19,
+   "Planeswalkers": 1,
+   "Feitiços": 15
+  },
+  "usd": 29,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Deflecting Palm",
+   "id": "c5bda1a7-537f-4a80-95a0-c45eb127969b",
+   "usd": 3.24,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.47,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Aetherflux Reservoir",
+   "id": "96b6b2e1-c3e6-464c-8a13-b15deb34e862",
+   "usd": 19.04,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.53,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Pyromancer's Goggles",
+   "id": "f340d8a4-196a-4433-807c-b7124e96e44f",
+   "usd": 0.36,
+   "cmc": 5,
+   "type": "Legendary Artifact",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Well of Lost Dreams",
+   "id": "a8c10535-c77e-4a40-b19f-23f7cb691230",
+   "usd": 5.2,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Brash Taunter",
+   "id": "275f8721-a6e5-489b-851f-1676aad5ec39",
+   "usd": 3.54,
+   "cmc": 5,
+   "type": "Creature — Goblin",
+   "synergy": 0.45,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sunforger",
+   "id": "dd3e42ee-ab13-460b-90fd-86e677abce4f",
+   "usd": 3.32,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.35,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Mana Geyser",
+   "id": "dfbda387-3c7d-4c80-97c3-60c9d4757244",
+   "usd": 1.21,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Olórin's Searing Light",
+   "id": "7496ad0f-fc6d-4154-ac42-c2471e72ed88",
+   "usd": 6.78,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.35,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795",
+   "large": "https://cards.scryfall.io/large/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795",
+   "png": "https://cards.scryfall.io/png/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.png?1783916795",
+   "art": "https://cards.scryfall.io/art_crop/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795",
+   "border": "https://cards.scryfall.io/border_crop/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Daniel Lieske"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Daniel Lieske",
+   "illustration": "c850d637-23b3-478d-96a2-05bda0ec4d95",
+   "usd": 7.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/169/firesong-and-sunspeaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795",
+     "large": "https://cards.scryfall.io/large/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795",
+     "png": "https://cards.scryfall.io/png/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.png?1783916795",
+     "art": "https://cards.scryfall.io/art_crop/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795",
+     "border": "https://cards.scryfall.io/border_crop/front/7/1/71741abd-9a27-4c19-ae6d-39f1d6bafc83.jpg?1783916795"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Zoltan Boros",
+   "illustration": "27ff1cb8-aaf8-4534-80ce-a4312e692bfe",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/104/firesong-and-sunspeaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/a/ba955921-5b43-47bd-a3f9-039d93136d57.jpg?1783916839",
+     "large": "https://cards.scryfall.io/large/front/b/a/ba955921-5b43-47bd-a3f9-039d93136d57.jpg?1783916839",
+     "png": "https://cards.scryfall.io/png/front/b/a/ba955921-5b43-47bd-a3f9-039d93136d57.png?1783916839",
+     "art": "https://cards.scryfall.io/art_crop/front/b/a/ba955921-5b43-47bd-a3f9-039d93136d57.jpg?1783916839",
+     "border": "https://cards.scryfall.io/border_crop/front/b/a/ba955921-5b43-47bd-a3f9-039d93136d57.jpg?1783916839"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Firesong and Sunspeaker lidera um deck branco e vermelho (Boros) que causa dano a todos os oponentes ao mesmo tempo, ganhando vida a cada turno. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Firesong and Sunspeaker custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Lightning Helix, Star of Extinction, Chain Reaction."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Lightning Helix",
+   "Star of Extinction",
+   "Chain Reaction",
+   "Deafening Clarion"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "10 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 10
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 18 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 22
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 16 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 10,
+   "removal": 20,
+   "wipe": 10,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 22
+  },
+  "ability": {
+   "does": "Mágicas instantâneas e feitiços vermelhos ganham vínculo. Quando uma mágica branca dá vida a você, causa 3 de dano a uma criatura ou jogador.",
+   "use": "Use mágicas de dano vermelhas e de vida brancas. Elas se alimentam e viram mais dano."
+  }
+ }
+}

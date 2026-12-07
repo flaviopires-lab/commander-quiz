@@ -1,0 +1,828 @@
+{
+ "name": "Obyra, Dreaming Duelist",
+ "slug": "obyra-dreaming-duelist",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 3296,
+ "type": "Legendary Creature — Faerie Warrior",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071",
+  "art": "https://cards.scryfall.io/art_crop/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071",
+  "small": "https://cards.scryfall.io/small/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 16,
+ "strategies": {
+  "tokens": 0.23,
+  "aristocrats": 0.07,
+  "burn": 0.09,
+  "control": 0.16,
+  "combo": 0.08,
+  "spells": 0.08
+ },
+ "motors": {
+  "blink": 0.08,
+  "counters": 0.05,
+  "lifegain": 0.07
+ },
+ "table": {
+  "aggro": 0.09,
+  "engine": 0.07,
+  "reactive": 0.16
+ },
+ "tribes": {
+  "faeries": 1
+ },
+ "topTags": [
+  "Faeries",
+  "Flying",
+  "Tokens",
+  "Control",
+  "Burn",
+  "Tempo"
+ ],
+ "oracle": "Flash\nFlying\nWhenever another Faerie you control enters, each opponent loses 1 life.",
+ "manaCost": "{U}{B}",
+ "scryfall": "https://scryfall.com/card/woe/210/obyra-dreaming-duelist?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/obyra-dreaming-duelist",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Alela, Cunning Conqueror",
+  "Tegwyll, Duke of Splendor",
+  "Nymris, Oona's Trickster",
+  "Oona, Queen of the Fae",
+  "Talion, the Kindly Lord",
+  "Wydwen, the Biting Gale"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Locket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "08e3dd7a-8378-4368-a5e4-a1ca7899a67b"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 19,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Barrow Naughty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "67da5ad8-4de2-4bd4-8b95-f2657e1fdee5"
+   },
+   {
+    "name": "Chancellor of Tales",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "f67bd5ef-305b-4bf7-990b-3014778b14a0"
+   },
+   {
+    "name": "Cloud of Faeries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "03aff125-8962-4a0a-a2b4-e5d693b75400"
+   },
+   {
+    "name": "Dream Spoilers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "4efd1963-fe71-42c1-8ad7-53fd80145ca6"
+   },
+   {
+    "name": "Faerie Dreamthief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "57ca2ec5-442d-4909-be28-93c50fbc5f7a"
+   },
+   {
+    "name": "Faerie Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "a7da9c9b-aeef-4f48-bc8f-39425841cc8c"
+   },
+   {
+    "name": "Faerie Formation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "15709316-7382-46b9-9b70-53a5147e7051"
+   },
+   {
+    "name": "Faerie Impostor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "cdec8e65-8914-4a7a-9ed0-991a73242f3f"
+   },
+   {
+    "name": "Faerie Vandal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "65c46caf-398f-4051-b589-b67a310d7046"
+   },
+   {
+    "name": "Flitterwing Nuisance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ad0f6536-5295-4835-8883-35d711dfe6de"
+   },
+   {
+    "name": "Glamer Gifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "bd764dd4-2395-4138-ac29-260eac1aeaae"
+   },
+   {
+    "name": "Glamermite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "b8b7c23a-0034-453c-ab44-f6ec0f31d1eb"
+   },
+   {
+    "name": "Halo Forager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "edb5f0cc-c826-4e7b-882c-63f6e51fa932"
+   },
+   {
+    "name": "High Fae Negotiator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "f0fc77e7-154d-4433-93b3-1a1dee34791b"
+   },
+   {
+    "name": "Hypnotic Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "7acbd812-b994-4e68-8f95-04222796e994"
+   },
+   {
+    "name": "Latchkey Faerie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "e5cada19-bf8a-47a7-b259-8dd0e1de215e"
+   },
+   {
+    "name": "Mocking Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d52d16be-c74b-4e40-94f9-2ffa497b6337"
+   },
+   {
+    "name": "Nightmare Sower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "35dfa0f9-faf3-4a85-b02d-0c5830783511"
+   },
+   {
+    "name": "Nightveil Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b5c266ca-f2fc-4815-be7e-ee59894e4cc4"
+   },
+   {
+    "name": "Obyra's Attendants",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "0001e77a-7fff-49d2-a55c-42f6fdf6db08"
+   },
+   {
+    "name": "Oona, Queen of the Fae",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.98,
+    "id": "fbea42c8-6e9f-499d-9d26-401536afd5c2"
+   },
+   {
+    "name": "Pestermite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "4c8b4f64-244c-4944-b23f-c383039d9767"
+   },
+   {
+    "name": "Picklock Prankster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "5ebac73a-1ecf-4e6d-87b1-ea560bfeb064"
+   },
+   {
+    "name": "Quickling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "278fbdb9-51e3-4ed6-bcc5-c5b86f06c216"
+   },
+   {
+    "name": "Snaremaster Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "eaa37390-5c32-46ae-89d1-c094c9aa01e5"
+   },
+   {
+    "name": "Spellscorn Coven",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "8c112f62-6034-4636-a75b-4a45bc916a91"
+   },
+   {
+    "name": "Stingblade Assassin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "b71b7dd9-6a1d-4c71-873b-782a0a2e7d1d"
+   },
+   {
+    "name": "Talion's Messenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "35fb0640-5b04-4687-b863-46a8b8d36809"
+   },
+   {
+    "name": "Tome Raider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "e04ad850-5801-4654-a388-f86be20a43bf"
+   },
+   {
+    "name": "Voracious Tome-Skimmer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "1a696fe5-410c-4699-b1d1-1a9c771d664a"
+   },
+   {
+    "name": "Curiosity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c353b2d-ba5c-4e5d-8936-c8bff002c713"
+   },
+   {
+    "name": "Favorable Winds",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "1de89026-13a6-4ae3-9059-460bdd657285"
+   },
+   {
+    "name": "Feywild Visitor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "88e833a9-d82f-4942-a488-67d9c02817db"
+   },
+   {
+    "name": "Lofty Dreams",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "a2908ed1-517e-4f1a-94e5-b06fb033c1a6"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Disdainful Stroke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e5d04dc3-854d-4e32-a53e-546e133b7f0b"
+   },
+   {
+    "name": "Faebloom Trick",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "0c3bee8f-f5be-4404-a696-c902637799c3"
+   },
+   {
+    "name": "Faerie Fencing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "6bdcaf24-4352-47cf-a043-899be47ab1bb"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Misleading Motes",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "4c6c7a43-c3d1-450e-834a-54e1b9def1cd"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Peppersmoke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "57f45251-e71e-4601-9b51-dbc08ab036c2"
+   },
+   {
+    "name": "Quick Study",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "2d4f0bc7-da7c-4749-a24c-b01f3eb5860c"
+   },
+   {
+    "name": "Rowdy Research",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.25,
+    "id": "89b7e901-5ba4-4374-9eeb-96354279a123"
+   },
+   {
+    "name": "Spell Stutter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "24447e36-a42f-40a9-ad44-e904b6f9b276"
+   },
+   {
+    "name": "Unbury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b00766db-4109-4225-a62a-fa12fd526970"
+   },
+   {
+    "name": "Violet Pall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "bdfd0fa3-37d2-403e-99fe-8c9e57515e9d"
+   },
+   {
+    "name": "Distant Melody",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad"
+   },
+   {
+    "name": "Dream Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "a4ebc0e7-02d7-4d38-9376-a39963e6d3fa"
+   },
+   {
+    "name": "Ego Drain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "8faf36da-bbad-4d6e-a530-502d47a2dd23"
+   },
+   {
+    "name": "Into the Fae Court",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "969b13bb-6411-41f9-b6b4-af4ffca62e17"
+   },
+   {
+    "name": "Stolen by the Fae",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "85d4af60-a143-42d1-a580-b4ba197ca1ea"
+   },
+   {
+    "name": "Winged Words",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "4b1ec48d-46d6-4921-9937-ae7ac7154adf"
+   }
+  ],
+  "curve": [
+   6,
+   9,
+   16,
+   13,
+   8,
+   6,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 38,
+   "Criaturas": 30,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 14,
+   "Feitiços": 6
+  },
+  "usd": 16,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Tegwyll, Duke of Splendor",
+   "id": "d4132438-455b-4f5c-a6dc-b02c458dd3d5",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.69,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Scion of Oona",
+   "id": "a29f95fe-2efa-4788-84d8-2bd88d8650b4",
+   "usd": 8.97,
+   "cmc": 3,
+   "type": "Creature — Faerie Soldier",
+   "synergy": 0.66,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Archmage of Echoes",
+   "id": "c8a40d37-6bd7-4476-9968-36b1988f36e2",
+   "usd": 11.91,
+   "cmc": 5,
+   "type": "Creature — Faerie Wizard",
+   "synergy": 0.64,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Glen Elendra Liege",
+   "id": "374d2d74-1209-4822-b370-ab8b049d4ce0",
+   "usd": 1.5,
+   "cmc": 4,
+   "type": "Creature — Faerie Knight",
+   "synergy": 0.64,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Alela, Cunning Conqueror",
+   "id": "79ba5c35-6e5c-406a-b95f-844d5ec296ab",
+   "usd": 11.98,
+   "cmc": 4,
+   "type": "Legendary Creature — Faerie Warlock",
+   "synergy": 0.65,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spellstutter Sprite",
+   "id": "3899605d-2203-4ab6-9ff5-69490382eea4",
+   "usd": 4.19,
+   "cmc": 2,
+   "type": "Creature — Faerie Wizard",
+   "synergy": 0.62,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Bitterblossom",
+   "id": "b9640cbf-b016-410e-9eff-e8924883517b",
+   "usd": 33.42,
+   "cmc": 2,
+   "type": "Kindred Enchantment — Faerie",
+   "synergy": 0.59,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Faerie Bladecrafter",
+   "id": "fffdf7f3-a230-417a-883a-069aabcbcca7",
+   "usd": 4.16,
+   "cmc": 3,
+   "type": "Creature — Faerie Rogue",
+   "synergy": 0.6,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Evyn Fong",
+   "illustration": "5a9c1aa9-d88b-4d5f-8b82-a9fa5312ddec",
+   "usd": 0.36,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/210/obyra-dreaming-duelist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071",
+     "large": "https://cards.scryfall.io/large/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071",
+     "png": "https://cards.scryfall.io/png/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.png?1783915071",
+     "art": "https://cards.scryfall.io/art_crop/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071",
+     "border": "https://cards.scryfall.io/border_crop/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Obyra lidera um deck azul e preto (Dimir) de Fadas que vence com um exército de criaturas, fazendo criaturas saírem e voltarem do campo. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Obyra custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Cloud of Faeries, Spell Stutter, Mocking Sprite."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Cloud of Faeries",
+   "Spell Stutter",
+   "Mocking Sprite",
+   "Oona, Queen of the Fae"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "18 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 18,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 3,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Toda outra fada que entra sob seu controle faz cada oponente perder 1 de vida. Pode entrar a qualquer momento (lampejo) e voa.",
+   "use": "Jogue muitas fadas, de preferência no turno dos outros. Cada uma tira vida de todos."
+  }
+ }
+}

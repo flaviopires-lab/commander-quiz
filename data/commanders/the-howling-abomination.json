@@ -1,0 +1,881 @@
+{
+ "name": "The Howling Abomination",
+ "slug": "the-howling-abomination",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 3900,
+ "type": "Legendary Creature — Human Beast Warrior",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774",
+  "art": "https://cards.scryfall.io/art_crop/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774",
+  "small": "https://cards.scryfall.io/small/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "voltron": 0.56,
+  "stompy": 0.06,
+  "burn": 0.62,
+  "combo": 0.12,
+  "spells": 1
+ },
+ "motors": {
+  "draw": 0.32,
+  "permanents": 0.06
+ },
+ "table": {
+  "aggro": 0.38,
+  "engine": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "Burn",
+  "Voltron",
+  "Storm",
+  "Aggro",
+  "Cantrips"
+ ],
+ "oracle": "Haste\nThe Howling Abomination has trample as long as you've cast three or more spells this turn.\nWhenever The Howling Abomination becomes the target of a spell, it gets +2/+2 until end of turn and deals 2 damage to each opponent.",
+ "manaCost": "{3}{R}{G}",
+ "scryfall": "https://scryfall.com/card/slx/13/the-howling-abomination?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-howling-abomination",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Zada, Hedron Grinder",
+  "Feather, the Redeemed",
+  "Gargos, Vicious Watcher",
+  "Wort, the Raidmother",
+  "Kalamax, the Stormsire",
+  "Veyran, Voice of Duality"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Livewire Lash",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "a4ac4633-066b-4897-b484-2ec654c7eaa1"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Electrostatic Field",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.27,
+    "id": "21923a95-e65e-4f4a-81f8-fc0895beb107"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Erebor Flamesmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "552730c5-e3a6-468f-91b2-82c272dda400"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Kessig Flamebreather",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.37,
+    "id": "303ad78a-b02a-44dc-afe6-7f95781a5062"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Storm-Kiln Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.84,
+    "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5"
+   },
+   {
+    "name": "Thermo-Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "78b194b3-108a-4152-bd37-52c302e25ad6"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Zada, Hedron Grinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "d582b933-adbe-4706-a3c9-c19b6c52fd72"
+   },
+   {
+    "name": "Zhur-Taa Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b82d8359-4841-478c-851b-13a1a0f94737"
+   },
+   {
+    "name": "Fiery Inscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "8c321159-43e5-40fc-9f0c-4ecc4f6cfd20"
+   },
+   {
+    "name": "Keen Sense",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 3.11,
+    "id": "d16e927d-0f23-4fac-9b35-3cfcb22ebc26"
+   },
+   {
+    "name": "Leyline of Resonance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.63,
+    "id": "92c5f0e3-345a-40a8-9cda-565a62156692"
+   },
+   {
+    "name": "Rancor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.85,
+    "id": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b"
+   },
+   {
+    "name": "Season of Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "65b9a718-01b9-46b2-85eb-55f6206ee5e4"
+   },
+   {
+    "name": "Snake Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.47,
+    "id": "106d17d6-5ef2-4634-8dd6-790b12574042"
+   },
+   {
+    "name": "Wild Defiance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "7eaa6be7-2c6f-4442-85d1-ae31ad87fd98"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Aggressive Urge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ff69e6a8-f34f-4aea-9a54-c4b64ed3116c"
+   },
+   {
+    "name": "Blazing Crescendo",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "8414a98c-0c79-4884-bc9b-061a6456b392"
+   },
+   {
+    "name": "Blossoming Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "3cce80d0-b937-4325-a603-1278c110f244"
+   },
+   {
+    "name": "Bulk Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "977dcc50-da10-4281-b522-9240c1204f5d"
+   },
+   {
+    "name": "Charge Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "ed16926f-feb0-481a-8c5e-88ea119752cd"
+   },
+   {
+    "name": "Expedite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "b86c0628-0b61-44f2-91cc-1c3c309631ce"
+   },
+   {
+    "name": "Fists of Flame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "c06d88b3-d882-4c98-8f70-fed67b772386"
+   },
+   {
+    "name": "Gaea's Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "5503186a-46fe-4956-8ae3-5ab3343f8a93"
+   },
+   {
+    "name": "Giant Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "fd1f95bf-48ea-455a-8a6c-0249b11c8900"
+   },
+   {
+    "name": "Gift of the Viper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "17fa0b62-d474-4dc7-9631-9d0a9d99e5e2"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Invigorate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e0899da3-7beb-4161-81a3-e2d694e5b8a5"
+   },
+   {
+    "name": "Might of the Meek",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "509bf254-8a2b-4dfa-9ae5-386321b35e8b"
+   },
+   {
+    "name": "Overprotect",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.27,
+    "id": "079e979f-b618-4625-989c-e0ea5b61ed8a"
+   },
+   {
+    "name": "Poison the Blade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "3de4bf10-a502-4748-9118-5459684542a7"
+   },
+   {
+    "name": "Psychotic Fury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.59,
+    "id": "4f626c70-1ede-4b00-bd95-d6ee26371131"
+   },
+   {
+    "name": "Ram Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "44063a90-e4cf-4bcd-a128-792de15371a7"
+   },
+   {
+    "name": "Ranger's Guile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "02392840-f0c4-462e-84ce-9a7cdd9f5efb"
+   },
+   {
+    "name": "Royal Treatment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "b6516b8f-ecfb-401e-ba8e-bf561aa2be64"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Soul's Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "239a9f2e-145b-4f31-8128-4d376af1079d"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Twinferno",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cee71274-4386-4920-a28b-579b88797533"
+   },
+   {
+    "name": "Unleash Fury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "e2957a81-f6f8-4515-804c-57a2957f0bc8"
+   },
+   {
+    "name": "Verdant Rebirth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "993f4343-8f0a-4c50-b6fd-49f1f11d96f0"
+   },
+   {
+    "name": "Viridescent Wisps",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "6c33871f-0e6a-4616-b484-e79b1945255f"
+   },
+   {
+    "name": "Ancestral Anger",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "6c5a93d6-d4ab-4062-bb3c-1b5330bf15ad"
+   },
+   {
+    "name": "Assault Strobe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.45,
+    "id": "9b505c78-5dbd-483d-92bb-5144060e962f"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Grapeshot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "e3e2d90a-3557-49d5-9986-cb50fd31f396"
+   },
+   {
+    "name": "Ground Rift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "62333783-6a18-4461-88ce-1c37eaf64e2b"
+   },
+   {
+    "name": "Impolite Entrance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "45be88d8-0be1-47a2-a1c1-d6e693fc706f"
+   },
+   {
+    "name": "Irresistible Prey",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "eb613e46-af18-4195-883b-cdd35b2eaf50"
+   },
+   {
+    "name": "Oracle's Restoration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "9facea92-be2c-4e24-9813-e8a1ffa03f01"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Renegade Tactics",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "6062f91d-7ef0-4417-b5af-f4ee2105e559"
+   },
+   {
+    "name": "Rile",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "89f51602-0ab8-4acd-9734-16ef05953970"
+   }
+  ],
+  "curve": [
+   6,
+   21,
+   25,
+   8,
+   3,
+   0,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 36,
+   "Criaturas": 13,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 26,
+   "Feitiços": 12
+  },
+  "usd": 35,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Tamiyo's Safekeeping",
+   "id": "fd4b7ee2-de65-4288-872d-486065a4f226",
+   "usd": 3.72,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.49,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Crimson Wisps",
+   "id": "1e32a5c0-7ad3-453e-8980-7c8e607f47ee",
+   "usd": 0.8,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.49,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Tyvar's Stand",
+   "id": "cf772a24-350a-4010-aa8f-38a090a03696",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Kediss, Emberclaw Familiar",
+   "id": "f606ebf1-483d-4331-b16a-9fb6f591a39f",
+   "usd": 5.63,
+   "cmc": 2,
+   "type": "Legendary Creature — Elemental Lizard",
+   "synergy": 0.39,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Birgi, God of Storytelling",
+   "id": "44657ab1-0a6a-4a5f-9688-86f239083821",
+   "usd": 25.68,
+   "cmc": 3,
+   "type": "Legendary Creature — God // Legendary Artifact",
+   "synergy": 0.37,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "id": "960f45a3-f9cf-41e6-b813-f3dee620a944",
+   "usd": 4.63,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.33,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Vines of Vastwood",
+   "id": "6203e3d4-8998-41d6-9f7e-b68af0f1f8b5",
+   "usd": 0.75,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.33,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Mutagenic Growth",
+   "id": "2e0861a2-1858-47af-8154-20a977c2b298",
+   "usd": 2.02,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.29,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "The Howling Abomination",
+    "Runaway Steam-Kin",
+    "Crown of Flames",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinitely large creature until end of turn",
+    "Infinite storm count"
+   ],
+   "id": "392-1645-3101-3797"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Universes Within",
+   "setCode": "slx",
+   "released": "2023-02-10",
+   "artist": "Helge C. Balzer",
+   "illustration": "6456ce2a-4ce0-42d0-99b9-0b0e2c9de2f0",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slx/13/the-howling-abomination?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774",
+     "large": "https://cards.scryfall.io/large/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774",
+     "png": "https://cards.scryfall.io/png/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.png?1783917774",
+     "art": "https://cards.scryfall.io/art_crop/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774",
+     "border": "https://cards.scryfall.io/border_crop/front/5/a/5aa862c3-69a3-4d6c-abe8-201e1868c204.jpg?1783917774"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-02-18",
+   "artist": "David Rapoza",
+   "illustration": "fca7dd94-c14c-49ed-bbb1-78c40f1aedba",
+   "usd": 6.07,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/431/the-howling-abomination?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/6/26fecfd4-40c1-4ed3-bf58-22c7b98699a9.jpg?1783924007",
+     "large": "https://cards.scryfall.io/large/front/2/6/26fecfd4-40c1-4ed3-bf58-22c7b98699a9.jpg?1783924007",
+     "png": "https://cards.scryfall.io/png/front/2/6/26fecfd4-40c1-4ed3-bf58-22c7b98699a9.png?1783924007",
+     "art": "https://cards.scryfall.io/art_crop/front/2/6/26fecfd4-40c1-4ed3-bf58-22c7b98699a9.jpg?1783924007",
+     "border": "https://cards.scryfall.io/border_crop/front/2/6/26fecfd4-40c1-4ed3-bf58-22c7b98699a9.jpg?1783924007"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Howling Abomination lidera um deck vermelho e verde (Gruul) que conjura uma tempestade de mágicas, comprando muitas cartas. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Howling Abomination custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Season of Growth, Charge Through, Keen Sense."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Season of Growth",
+   "Charge Through",
+   "Keen Sense",
+   "Storm-Kiln Artist"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "19 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 19,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Tem ímpeto, e atropelar se você conjurou três mágicas no turno. Quando é alvo de uma mágica, ganha +2/+2 e causa 2 de dano a cada oponente.",
+   "use": "Mire a Abominação com mágicas baratas. Cada uma machuca todos os oponentes."
+  }
+ }
+}

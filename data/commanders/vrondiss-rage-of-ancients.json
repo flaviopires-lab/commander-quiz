@@ -1,0 +1,946 @@
+{
+ "name": "Vrondiss, Rage of Ancients",
+ "slug": "vrondiss-rage-of-ancients",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 3053,
+ "type": "Legendary Creature — Dragon Barbarian",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/8/683ca7f0-e9df-459b-a8e3-cf80b39c732d.jpg?1783926258",
+  "art": "https://cards.scryfall.io/art_crop/front/6/8/683ca7f0-e9df-459b-a8e3-cf80b39c732d.jpg?1783926258",
+  "small": "https://cards.scryfall.io/small/front/6/8/683ca7f0-e9df-459b-a8e3-cf80b39c732d.jpg?1783926258"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 80,
+ "strategies": {
+  "tokens": 0.9,
+  "burn": 0.32,
+  "combo": 0.4,
+  "chaos": 0.09
+ },
+ "motors": {
+  "counters": 0.06
+ },
+ "table": {
+  "aggro": 0.35,
+  "engine": 0.12
+ },
+ "tribes": {
+  "dragons": 1,
+  "spirits": 0.6
+ },
+ "topTags": [
+  "Dragons",
+  "Tokens",
+  "Die Roll",
+  "Combo",
+  "Aggro",
+  "Burn"
+ ],
+ "oracle": "Enrage — Whenever Vrondiss is dealt damage, you may create a 5/4 red and green Dragon Spirit creature token with \"When this token deals damage, sacrifice it.\"\nWhenever you roll one or more dice, you may have Vrondiss deal 1 damage to itself.",
+ "manaCost": "{3}{R}{G}",
+ "scryfall": "https://scryfall.com/card/afc/4/vrondiss-rage-of-ancients?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vrondiss-rage-of-ancients",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Wyll, Blade of Frontiers",
+  "Delina, Wild Mage",
+  "Neyith of the Dire Hunt",
+  "Hans Eriksson",
+  "Wayta, Trainer Prodigy",
+  "Thrakkus the Butcher"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bag of Tricks",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "f0b22a3e-90b0-4dde-8a63-789bab92ba01"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Component Pouch",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 4.83,
+    "id": "8aa4eacb-48d8-49a1-90dd-042f3f1f75bb"
+   },
+   {
+    "name": "Dragon's Hoard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "3ee80876-6e87-46c4-a6fd-ff6752db3032"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Heirloom Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "49fe8b13-3f83-4a35-aa2d-2292b96f3d3e"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sword of Hours",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 4.01,
+    "id": "eaedf482-9f2c-497a-bf1c-bebb4168c52f"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Desert",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.38,
+    "id": "c74e13eb-6f82-4db1-9d0d-8310f48d9f6d"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Haven of the Spirit Dragon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d0c552da-874e-49eb-b221-47220b8b7786"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mosswort Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "fbf2148a-e8d8-453f-9901-2941bf0d15d4"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Underdark Rift",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "da7b5c5b-fba1-4993-9779-bef96bcb0064"
+   },
+   {
+    "name": "Anger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "e886a604-e3ce-4c6a-b63e-2c7f910a177a"
+   },
+   {
+    "name": "Atarka, World Render",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "c569fab1-6901-40ab-b958-001698819585"
+   },
+   {
+    "name": "Bogardan Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.56,
+    "id": "22dd2242-2fd8-4752-886c-fc6dbabcf89a"
+   },
+   {
+    "name": "Chaos Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.68,
+    "id": "08219fbc-c155-4d1d-a08c-d2546c44bccc"
+   },
+   {
+    "name": "Demanding Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "4d8a5bab-813a-488a-ab65-3286582ef595"
+   },
+   {
+    "name": "Dragonborn Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 5.18,
+    "id": "9f6e43a7-84b9-4e89-bfe1-442d08df34d8"
+   },
+   {
+    "name": "Dragonlord's Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "be6fa0dc-74e7-4fad-9bdd-8e986612577a"
+   },
+   {
+    "name": "Dragonmaster Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "a485edea-07cd-48dd-97e7-daeba85553d6"
+   },
+   {
+    "name": "Dragonspeaker Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.12,
+    "id": "7b0a2799-197e-4d61-ab23-67d974458a05"
+   },
+   {
+    "name": "Druid of Purification",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "096c2b28-3e29-4c27-998d-51bff0ba96c5"
+   },
+   {
+    "name": "Earth-Cult Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.13,
+    "id": "fa05f317-b2f8-4eea-951b-0c374774764b"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Hoard-Smelter Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "2f4c5867-73c4-4e10-bbf5-6a69df879547"
+   },
+   {
+    "name": "Hoarding Ogre",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "746fec80-5ddb-42b8-bc54-728bcd3863b3"
+   },
+   {
+    "name": "Klauth, Unrivaled Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 11.27,
+    "id": "7f5cf828-17b2-4105-9a9a-ee0ab720c2ee"
+   },
+   {
+    "name": "Opportunistic Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "eac89f5e-6331-4f4a-b0b4-bc9c57f8b892"
+   },
+   {
+    "name": "Savage Ventmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "50027d69-8bb0-444c-8e9b-4c9afd91cbda"
+   },
+   {
+    "name": "Scourge of Valkas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.94,
+    "id": "e6bd7225-b39f-4b3b-8c36-dbc2c09f6e50"
+   },
+   {
+    "name": "Shivan Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "d33cfe2d-150d-4ab7-990a-c8b0b6ff4d37"
+   },
+   {
+    "name": "Skyline Despot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.4,
+    "id": "4e080dc5-361e-4e0b-b0d6-9ca060edceed"
+   },
+   {
+    "name": "Skyship Stalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "6ea1dbf2-f3fb-40c4-86df-cd2511d27088"
+   },
+   {
+    "name": "Taurean Mauler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "39938a5a-385b-47ba-a07b-8917cba14fd3"
+   },
+   {
+    "name": "Terror of Mount Velus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 4.32,
+    "id": "4047b1c3-06eb-400d-993d-69b5210977ee"
+   },
+   {
+    "name": "Thrakkus the Butcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "2255d1e4-f387-4187-8c10-7d0009f6ec79"
+   },
+   {
+    "name": "Thunderbreak Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "06624919-bb3e-458c-9301-0bb22d8b556c"
+   },
+   {
+    "name": "Vengeful Ancestor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "bcaa3213-6fc9-43c7-9819-657e16a578f1"
+   },
+   {
+    "name": "Barbarian Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "647c2269-bdc7-4455-9158-73abbff6e50e"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Fires of Yavimaya",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "7294e30f-0356-4bcc-a264-4cd46d8f13a6"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Gratuitous Violence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "e89024c5-eef5-468c-92b4-e53dd212909c"
+   },
+   {
+    "name": "Indomitable Might",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.58,
+    "id": "063b156b-7e05-4b49-a40a-54d713004ebf"
+   },
+   {
+    "name": "Maddening Hex",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.47,
+    "id": "c8dd3a8d-5434-4405-8d17-e419a20f074a"
+   },
+   {
+    "name": "Outpost Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "a9f75fce-f0a1-4dec-982d-a86925c6e9d4"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Berserker's Frenzy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.4,
+    "id": "36b50ed5-321f-4840-82d7-54fec200984d"
+   },
+   {
+    "name": "Kindred Summons",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.86,
+    "id": "3485e240-4957-421b-86f4-2aa494563747"
+   },
+   {
+    "name": "Klauth's Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 2.24,
+    "id": "761e1f77-5231-4008-829f-99650b429fb3"
+   },
+   {
+    "name": "Magmaquake",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.65,
+    "id": "8a8945b4-d2e1-4779-9c33-a8b062637fa6"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Spit Flame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "5fb4fa09-2864-4973-aa49-088043f6a6d1"
+   },
+   {
+    "name": "Wrath of the Bloodmane",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "b5b55617-684a-4036-be9b-a3b24fc9cd5a"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Overwhelming Encounter",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "616c498c-ac7c-4e58-8789-9bde047c2d47"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rile",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "89f51602-0ab8-4acd-9734-16ef05953970"
+   },
+   {
+    "name": "Rishkar's Expertise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 3.59,
+    "id": "efa9d2dc-b3b8-4475-bbfc-2db457ee4ffd"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   },
+   {
+    "name": "Wild Endeavor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "349d0255-52b9-4998-ad4b-909a593c3071"
+   }
+  ],
+  "curve": [
+   4,
+   3,
+   9,
+   16,
+   11,
+   7,
+   6,
+   7
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 26,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 10
+  },
+  "usd": 80,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Delina, Wild Mage",
+   "id": "e87459aa-af8f-4bd2-a310-151353083a2e",
+   "usd": 3.65,
+   "cmc": 4,
+   "type": "Legendary Creature — Elf Shaman",
+   "synergy": 0.51,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dragon Tempest",
+   "id": "39ac7ad0-e570-4209-988c-7c0f9b9d2004",
+   "usd": 2.52,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ganax, Astral Hunter",
+   "id": "9f5bb319-29b2-4a7c-82e9-f8b5e47909a1",
+   "usd": 4.35,
+   "cmc": 5,
+   "type": "Legendary Creature — Dragon",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vexing Puzzlebox",
+   "id": "c477fb1a-5aac-4722-80d8-7570a8b09e44",
+   "usd": 9.14,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Wyll's Reversal",
+   "id": "3d8df219-1da0-4311-b9bb-c74b5fa55293",
+   "usd": 2.88,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.42,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Wrathful Red Dragon",
+   "id": "acd207de-eec3-4d82-b8b9-b1e60a7bad12",
+   "usd": 14.5,
+   "cmc": 5,
+   "type": "Creature — Dragon",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Terror of the Peaks",
+   "id": "904ff94a-4db4-44a6-8593-89c32905b3fc",
+   "usd": 32.51,
+   "cmc": 5,
+   "type": "Creature — Dragon",
+   "synergy": 0.37,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ancient Bronze Dragon",
+   "id": "09519f84-1608-46fa-9a9b-767d30991e2e",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.35,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Vrondiss, Rage of Ancients",
+    "Scourge of Valkas"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "2676-4245"
+  },
+  {
+   "cards": [
+    "Vrondiss, Rage of Ancients",
+    "Warstorm Surge"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "2773-4245"
+  },
+  {
+   "cards": [
+    "Vrondiss, Rage of Ancients",
+    "Dragon Tempest"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "2855-4245"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113",
+   "large": "https://cards.scryfall.io/large/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113",
+   "png": "https://cards.scryfall.io/png/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.png?1783926113",
+   "art": "https://cards.scryfall.io/art_crop/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113",
+   "border": "https://cards.scryfall.io/border_crop/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113"
+  },
+  "set": "Forgotten Realms Commander",
+  "artist": "Svetlin Velinov"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Forgotten Realms Commander",
+   "setCode": "afc",
+   "released": "2021-07-23",
+   "artist": "Svetlin Velinov",
+   "illustration": "c6b86868-eb9e-486f-8fc7-68bbbdb565e6",
+   "usd": 2.68,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/afc/328/vrondiss-rage-of-ancients?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113",
+     "large": "https://cards.scryfall.io/large/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113",
+     "png": "https://cards.scryfall.io/png/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.png?1783926113",
+     "art": "https://cards.scryfall.io/art_crop/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113",
+     "border": "https://cards.scryfall.io/border_crop/front/a/6/a6c0a9cf-314e-4c23-9e43-2485414fc3d1.jpg?1783926113"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Forgotten Realms Commander Display Commanders",
+   "setCode": "oafc",
+   "released": "2021-07-23",
+   "artist": "Svetlin Velinov",
+   "illustration": "c6b86868-eb9e-486f-8fc7-68bbbdb565e6",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/oafc/4/vrondiss-rage-of-ancients?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/4/64d9699b-d90f-482f-89eb-f3d06af94997.jpg?1783926109",
+     "large": "https://cards.scryfall.io/large/front/6/4/64d9699b-d90f-482f-89eb-f3d06af94997.jpg?1783926109",
+     "png": "https://cards.scryfall.io/png/front/6/4/64d9699b-d90f-482f-89eb-f3d06af94997.png?1783926109",
+     "art": "https://cards.scryfall.io/art_crop/front/6/4/64d9699b-d90f-482f-89eb-f3d06af94997.jpg?1783926109",
+     "border": "https://cards.scryfall.io/border_crop/front/6/4/64d9699b-d90f-482f-89eb-f3d06af94997.jpg?1783926109"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vrondiss lidera um deck vermelho e verde (Gruul) de Dragões que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vrondiss custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Chaos Dragon, Component Pouch, Dragon's Hoard."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Chaos Dragon",
+   "Component Pouch",
+   "Dragon's Hoard",
+   "Scourge of Valkas"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 9,
+   "wipe": 4,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Quando recebe dano, cria um dragão 5/4 que se sacrifica ao causar dano. Ao rolar dados, pode causar 1 de dano a si mesmo.",
+   "use": "Use cartas de dados e dano. Cada dano vira um dragão."
+  }
+ }
+}

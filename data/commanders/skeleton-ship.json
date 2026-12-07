@@ -1,0 +1,889 @@
+{
+ "name": "Skeleton Ship",
+ "slug": "skeleton-ship",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1167,
+ "type": "Legendary Creature — Skeleton",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/6/060b8dd4-d632-4216-87ba-355ab8a62e39.jpg?1783942597",
+  "art": "https://cards.scryfall.io/art_crop/front/0/6/060b8dd4-d632-4216-87ba-355ab8a62e39.jpg?1783942597",
+  "small": "https://cards.scryfall.io/small/front/0/6/060b8dd4-d632-4216-87ba-355ab8a62e39.jpg?1783942597"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 41,
+ "strategies": {
+  "poison": 0.27,
+  "control": 0.18,
+  "theft": 0.08,
+  "combo": 0.15,
+  "reanimator": 0.08
+ },
+ "motors": {
+  "counters": 0.16,
+  "permanents": 0.09
+ },
+ "table": {
+  "reactive": 0.18
+ },
+ "tribes": {},
+ "topTags": [
+  "-1/-1 Counters",
+  "Infect",
+  "Skeletons",
+  "Control",
+  "Proliferate",
+  "Combo"
+ ],
+ "oracle": "When you control no Islands, sacrifice Skeleton Ship.\n{T}: Put a -1/-1 counter on target creature.",
+ "manaCost": "{3}{U}{B}",
+ "scryfall": "https://scryfall.com/card/me2/197/skeleton-ship?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/skeleton-ship",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Toxrill, the Corrosive",
+  "Volrath, the Shapestealer",
+  "The Scorpion God",
+  "Hapatra, Vizier of Poisons",
+  "Yawgmoth, Thran Physician",
+  "Vhati il-Dal"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Altar of Bhaal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "37bd2e21-b292-4c86-bd01-010d4a1af7b2"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Skeleton Key",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "3168317b-b166-483e-9d9a-20cdfcdc255c"
+   },
+   {
+    "name": "Skull Catapult",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": null,
+    "id": "4bce5e36-99f3-415f-9064-ea83c96eb8ef"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Throne of Bone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "66ef3879-f708-4e2d-a1bc-6a75584fd8b1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Dreadship Reef",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "18642a9e-ac45-402b-bb56-08cb6336c485"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jwar Isle Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "6d103181-25a1-4928-ac37-adf11038d5b5"
+   },
+   {
+    "name": "Lonely Sandbar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "42f8591e-df30-49ec-962c-a75d32e6d9f5"
+   },
+   {
+    "name": "Spawning Pool",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "907b49ff-2020-4203-b93e-4b3306afc337"
+   },
+   {
+    "name": "Submerged Boneyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "8b949b06-210d-4658-97a6-43f54eb18b87"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Carrionette",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.73,
+    "id": "884e19fb-67a4-42d8-b163-720a99cb8506"
+   },
+   {
+    "name": "Champion of Stray Souls",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "f0efbddb-c076-4552-b417-3608e0696a77"
+   },
+   {
+    "name": "Cinderbones",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "22dcf40c-62fb-4205-807e-71655066a61b"
+   },
+   {
+    "name": "Clattering Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "a22dd28d-eb65-410a-af17-51b5064c6033"
+   },
+   {
+    "name": "Death Baron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.44,
+    "id": "34a27142-cf45-4164-9e10-373e5c8bf7c6"
+   },
+   {
+    "name": "Death-Priest of Myrkul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "126b2636-030a-4a0e-9307-54c3372afb52"
+   },
+   {
+    "name": "Dimir House Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "a1974bac-4763-4f95-ae60-061e34d0283d"
+   },
+   {
+    "name": "Drudge Reavers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "03c07d9a-afed-4028-9fa1-ec439b60f08f"
+   },
+   {
+    "name": "Drudge Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.06,
+    "id": "9764a718-1748-4c2a-925c-370e22003b62"
+   },
+   {
+    "name": "Drudge Skeletons",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "bd6f73bc-3181-40fa-9156-b73e4280e747"
+   },
+   {
+    "name": "Gutterbones",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "6a1c710b-bd67-4174-ab02-6ae98a7575ac"
+   },
+   {
+    "name": "Kathari Remnant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "4a992f9f-63f6-47fe-8f0b-976122043f4d"
+   },
+   {
+    "name": "Lim-Dûl's High Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": null,
+    "id": "1777f69c-869e-414e-afe3-892714a6032a"
+   },
+   {
+    "name": "Manor Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "e7b45197-d5c2-48c8-b72e-00236552e338"
+   },
+   {
+    "name": "Marang River Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "9497f7e6-2121-44a9-9bd6-258685636b1c"
+   },
+   {
+    "name": "Marrow Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "a469e9a9-2498-4651-89fb-a86729d8c978"
+   },
+   {
+    "name": "Mortus Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "67280eed-e4ed-4bbe-9829-24785ebe2ad0"
+   },
+   {
+    "name": "Paragon of Open Graves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "33d7de75-b6e1-44f5-ae1c-e095b41e8d0b"
+   },
+   {
+    "name": "Persistent Specimen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "acf75284-5568-45c5-b2a5-3fece06171e4"
+   },
+   {
+    "name": "Pirate Ship",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.73,
+    "id": "4f91724c-0e3b-4289-9af6-9de489d811eb"
+   },
+   {
+    "name": "Puppeteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "b0814958-2fec-443e-b27e-cd2416ccbf95"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Restless Bones",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "4d11a4f2-376e-42ae-9693-9dc754bd2282"
+   },
+   {
+    "name": "Restless Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "a237cff4-af6f-4745-bda1-e3ed2267fa89"
+   },
+   {
+    "name": "Sanitarium Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "119020b3-9d26-4153-b7b9-28375f7fa915"
+   },
+   {
+    "name": "Skeletal Snake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "42bd4896-4191-4479-be57-070753f8725c"
+   },
+   {
+    "name": "Skeletal Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.31,
+    "id": "2feedcf2-c443-4363-80cf-a90579a64342"
+   },
+   {
+    "name": "Tenacious Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "7d88901c-3fa8-4b73-a584-3efa118338f1"
+   },
+   {
+    "name": "Uchbenbak, the Great Mistake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d9f2e9e3-ec0e-47ea-ba4b-0ce00e40932b"
+   },
+   {
+    "name": "Unworthy Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "0f42c561-1762-43c4-a539-0cf9a5ce7f4f"
+   },
+   {
+    "name": "Wall of Bone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "45025791-a94a-4046-8297-3b7a2019e4a3"
+   },
+   {
+    "name": "Casting of Bones",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "e823c295-b66e-41c3-bd77-1a13f95e69c3"
+   },
+   {
+    "name": "Corpses of the Lost",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "5f661095-3645-4e44-ac39-752e417c2174"
+   },
+   {
+    "name": "Drudge Spell",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "52b352de-e989-4ad5-963c-818092fc9f1a"
+   },
+   {
+    "name": "Eaten by Piranhas",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "475e28bb-1333-45e1-b6fd-83121c2f1ab9"
+   },
+   {
+    "name": "Fevered Convulsions",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "3a790769-e76e-49e9-9d6d-05ce8e858243"
+   },
+   {
+    "name": "Nest of Scarabs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 5.33,
+    "id": "97aa6b45-055a-411e-b2db-b373a4d3826d"
+   },
+   {
+    "name": "Bone Harvest",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1cfde1ca-52f9-477d-a36e-6e4f7ca2e4d8"
+   },
+   {
+    "name": "Bone to Ash",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "df5dd873-af44-45eb-9b82-a3622cc58b35"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Death Denied",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "73d0a239-4d45-4762-968a-d4b9479346d9"
+   },
+   {
+    "name": "Dramatic Reversal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "2ad14406-4504-4951-83f0-82c298964d6c"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Skeletal Scrying",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.42,
+    "id": "6653ed3b-2a82-4e22-a9ca-18da5da94990"
+   },
+   {
+    "name": "Soul Manipulation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "8c052464-0e9c-4ac6-af50-ef81711972c8"
+   },
+   {
+    "name": "Steady Progress",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "71106361-b5b9-403c-b3b1-afe3337e9e3d"
+   },
+   {
+    "name": "Blood for Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "7892b516-0dce-491f-8b42-031d64397e26"
+   },
+   {
+    "name": "Bone Shards",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "b8352bc8-776b-4fa2-a35d-1ff4dfcde44f"
+   },
+   {
+    "name": "Bone Splinters",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "cc364194-7820-411c-b0a2-e9b1fcd98f97"
+   },
+   {
+    "name": "Boneyard Parley",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.32,
+    "id": "04a82af7-309d-46f5-b3ec-ea301dfa042f"
+   },
+   {
+    "name": "Incremental Blight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "67028351-3023-4433-96fe-f5c32710bdf0"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Tezzeret's Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "29ad5bb3-927d-41d0-a000-3826ea117e52"
+   },
+   {
+    "name": "Walk the Plank",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "0038ac6a-318f-44fb-bb64-7ae172c4aca3"
+   }
+  ],
+  "curve": [
+   5,
+   8,
+   20,
+   15,
+   9,
+   3,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 31,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 9
+  },
+  "usd": 41,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Blowfly Infestation",
+   "id": "77e5dc0c-f4db-4540-b8d1-a07d7c96a374",
+   "usd": 0.34,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.58,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Necroskitter",
+   "id": "1743ff46-7bfe-46f7-a2cf-170dd92bf28f",
+   "usd": 0.38,
+   "cmc": 3,
+   "type": "Creature — Elemental",
+   "synergy": 0.53,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Crumbling Ashes",
+   "id": "3e73ac3c-bd5a-4993-be65-76396b7d38ad",
+   "usd": 22.96,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.53,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Inexorable Tide",
+   "id": "40441345-23ca-47e4-b349-bd13d986e41e",
+   "usd": 5.39,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.47,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Freed from the Real",
+   "id": "c47ee6f6-50c1-4f56-b9ce-4c309bfb92ca",
+   "usd": 7.36,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Contagion Clasp",
+   "id": "edd7f08a-3baf-4fb0-921e-b0e7b4a1a545",
+   "usd": 0.38,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Karn's Bastion",
+   "id": "22017ec2-3552-4865-af76-dba042b141f5",
+   "usd": 3.07,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Thrummingbird",
+   "id": "f10db847-6598-49a5-8f10-67afd5187d32",
+   "usd": 0.36,
+   "cmc": 2,
+   "type": "Creature — Phyrexian Bird Horror",
+   "synergy": 0.45,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Skeleton Ship",
+    "Intruder Alarm",
+    "Nest of Scarabs"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite death triggers"
+   ],
+   "id": "1109-1636-2760"
+  },
+  {
+   "cards": [
+    "Skeleton Ship",
+    "Thornbite Staff",
+    "Nest of Scarabs"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite death triggers"
+   ],
+   "id": "1109-2178-2760"
+  },
+  {
+   "cards": [
+    "Jon Irenicus, Shattered One",
+    "Skeleton Ship"
+   ],
+   "results": [
+    "Draw the game"
+   ],
+   "id": "927-1109"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Ice Age",
+   "setCode": "ice",
+   "released": "1995-06-03",
+   "artist": "Amy Weber & Tom Wänerstrand",
+   "illustration": "34bb26c1-2664-43a1-aeed-3a19335a8fc6",
+   "usd": 5,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ice/301/skeleton-ship?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/7/271c8a7c-0f71-4f9d-ab0e-ca7c8c4aca50.jpg?1783947464",
+     "large": "https://cards.scryfall.io/large/front/2/7/271c8a7c-0f71-4f9d-ab0e-ca7c8c4aca50.jpg?1783947464",
+     "png": "https://cards.scryfall.io/png/front/2/7/271c8a7c-0f71-4f9d-ab0e-ca7c8c4aca50.png?1783947464",
+     "art": "https://cards.scryfall.io/art_crop/front/2/7/271c8a7c-0f71-4f9d-ab0e-ca7c8c4aca50.jpg?1783947464",
+     "border": "https://cards.scryfall.io/border_crop/front/2/7/271c8a7c-0f71-4f9d-ab0e-ca7c8c4aca50.jpg?1783947464"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Skeleton Ship lidera um deck azul e preto (Dimir) que envenena os oponentes até eles caírem, fazendo as criaturas crescerem a cada turno. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Skeleton Ship custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Espalhe marcadores de veneno e use proliferar pra acelerar. Cartas que brilham aqui: Nest of Scarabs, Tezzeret's Gambit, Reassembling Skeleton."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Quem chegar a 10 marcadores de veneno está fora do jogo."
+   }
+  ],
+  "keyCards": [
+   "Nest of Scarabs",
+   "Tezzeret's Gambit",
+   "Reassembling Skeleton",
+   "Steady Progress"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "11 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 2,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 11,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Virando, coloca um marcador -1/-1 numa criatura. É sacrificado sem ilhas.",
+   "use": "Use para matar criaturas pequenas todo turno."
+  }
+ }
+}

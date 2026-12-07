@@ -1,0 +1,980 @@
+{
+ "name": "Grenzo, Dungeon Warden",
+ "slug": "grenzo-dungeon-warden",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 5621,
+ "type": "Legendary Creature — Goblin Rogue",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/e/6e19c383-88bd-4bde-ac81-c0eb6d5b5bd4.jpg?1783935118",
+  "art": "https://cards.scryfall.io/art_crop/front/6/e/6e19c383-88bd-4bde-ac81-c0eb6d5b5bd4.jpg?1783935118",
+  "small": "https://cards.scryfall.io/small/front/6/e/6e19c383-88bd-4bde-ac81-c0eb6d5b5bd4.jpg?1783935118"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 42,
+ "strategies": {
+  "tokens": 0.3,
+  "voltron": 0.06,
+  "aristocrats": 0.62,
+  "burn": 0.17,
+  "combo": 1,
+  "reanimator": 0.61,
+  "chaos": 0.14
+ },
+ "motors": {
+  "draw": 0.08,
+  "blink": 0.07,
+  "counters": 0.16,
+  "permanents": 0.24
+ },
+ "table": {
+  "aggro": 0.25,
+  "engine": 0.12
+ },
+ "tribes": {
+  "goblins": 0.7
+ },
+ "topTags": [
+  "Combo",
+  "Goblins",
+  "Aristocrats",
+  "Reanimator",
+  "Graveyard",
+  "Tokens"
+ ],
+ "oracle": "Grenzo enters with X +1/+1 counters on it.\n{2}: Put the bottom card of your library into your graveyard. If it's a creature card with power less than or equal to Grenzo's power, put it onto the battlefield.",
+ "manaCost": "{X}{B}{R}",
+ "scryfall": "https://scryfall.com/card/a25/205/grenzo-dungeon-warden?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/grenzo-dungeon-warden",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Alesha, Who Smiles at Death",
+  "Chainer, Nightmare Adept",
+  "Wort, Boggart Auntie",
+  "Feldon of the Third Path",
+  "Shirei, Shizo's Caretaker",
+  "Marchesa, the Black Rose"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Crystal Ball",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "d344d88f-a63b-4593-990f-af6346cad91a"
+   },
+   {
+    "name": "Heartstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.31,
+    "id": "0ed17325-6d2f-404e-b13f-d2d419d522b7"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Tel-Jilad Stylus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "522570eb-e654-4f8a-828c-3e456a0ad8e6"
+   },
+   {
+    "name": "The Cauldron of Eternity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 12,
+    "usd": 1.56,
+    "id": "eb69473f-de99-43a7-b094-429465ae735c"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crystal Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "6f6f9d3d-600d-43f3-a915-612e5d53aaa1"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Zhalfirin Void",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.13,
+    "id": "d481d871-d1e3-439b-bfd5-5b2212f9b0c8"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Azog, Moria's Ruin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "135da718-affc-46ba-be57-c12c23b54dad"
+   },
+   {
+    "name": "Barkform Harvester",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "f77049a6-0f22-415b-bc89-20bcb32accf6"
+   },
+   {
+    "name": "Beetleback Chief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2d19a474-b008-4088-8a31-333c0b2d9d65"
+   },
+   {
+    "name": "Boggart Cursecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "b0b67eb9-0d88-4f2c-8063-e8bedfa78556"
+   },
+   {
+    "name": "Bronze Walrus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "b2cfd2c0-2110-47f1-809e-487b9b0a1043"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Canal Dredger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "a5365f0d-5e51-4e5d-9385-c4d08882c24f"
+   },
+   {
+    "name": "Chainer, Nightmare Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "d8089e7f-7619-43fe-8e0b-31ce5d988a1b"
+   },
+   {
+    "name": "Clone Shell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "6c627ec9-f75c-4a9d-8a4f-1f632a67e17b"
+   },
+   {
+    "name": "Deathbringer Thoctar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.58,
+    "id": "fdffa46e-8802-4479-a669-d33618f75d4f"
+   },
+   {
+    "name": "Duplicant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "9ecb184f-c282-42f3-9576-09781a116352"
+   },
+   {
+    "name": "Epitaph Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "202125f5-9182-436f-86df-701cdc7e60ce"
+   },
+   {
+    "name": "Goblin Matron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "719aedc1-f185-41de-9957-8aec723eba5f"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Hoverstone Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "af7e12ee-3db6-4df7-9859-7a8dee9171c7"
+   },
+   {
+    "name": "Iron Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "5bd0a588-b695-4060-b5d5-c6a74710ff0f"
+   },
+   {
+    "name": "Judith, the Scourge Diva",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "d6fb929c-1b8d-4d1d-aa69-ac6189cd7ebf"
+   },
+   {
+    "name": "Junktroller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "14dcae36-a1a7-4fe2-a1ef-974ca1558a7f"
+   },
+   {
+    "name": "Krenko, Mob Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.68,
+    "id": "824b2d73-2151-4e5e-9f05-8f63e2bdcaa9"
+   },
+   {
+    "name": "Leaden Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "3a709559-fec3-44f4-a2bf-3396989b9189"
+   },
+   {
+    "name": "Mad Auntie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.63,
+    "id": "00215182-51bd-4c7e-9675-179749a25a07"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Mindclaw Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "0f342fe9-aa73-4222-b908-d4035b5746be"
+   },
+   {
+    "name": "Mogg War Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "4ebce261-3a53-48f2-a173-0d98c68aff2c"
+   },
+   {
+    "name": "Munitions Expert",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a8572dfd-9da1-4727-b549-47f9b119f6ac"
+   },
+   {
+    "name": "Murderous Redcap",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.96,
+    "id": "acadf575-2076-4f0c-b66e-994898adf375"
+   },
+   {
+    "name": "Murderous Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "80fffad3-2486-4350-8dff-54a215ebfc28"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Palladium Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "f7c6aba3-38c3-45d1-83e1-40829eb07862"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Priest of Gix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "27987965-9fc3-4629-8477-d48cab8b43d5"
+   },
+   {
+    "name": "Priest of Urabrask",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "d0a9f49c-f15c-4b2d-b6a5-8efc3c430d87"
+   },
+   {
+    "name": "Ravenous Chupacabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "a4dfbac0-1849-41c5-853a-1fee108d0b01"
+   },
+   {
+    "name": "Siege-Gang Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "7d67e614-03d2-4034-b82f-25962fc378d4"
+   },
+   {
+    "name": "Skirk Prospector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "7bc508b3-8b38-4cf0-89a7-a2cb247ed083"
+   },
+   {
+    "name": "Sling-Gang Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "f82aec21-441b-4fcd-b666-61723bd79531"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Threefold Thunderhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "699d1222-f150-46aa-9004-87b45f07eb42"
+   },
+   {
+    "name": "Tomb Trawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "36e61cb8-219a-4fe6-a2e6-307665ffa38f"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Warteye Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "637b8138-696b-45c6-822d-d5fd4f128b59"
+   },
+   {
+    "name": "Woe Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f458ae68-5cda-4c40-a348-47b4196fba02"
+   },
+   {
+    "name": "Workhorse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 4.16,
+    "id": "c2571ff7-0287-4ba2-8365-5ff08de641a2"
+   },
+   {
+    "name": "Zoyowa Lava-Tongue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "c06f0ff2-d42f-4854-bbe5-4b022fb26d7d"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Boggart Mischief",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "aaeb9c9c-0f15-49dc-ae6d-2a958680f327"
+   },
+   {
+    "name": "Thran Vigil",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "3faed400-0712-4fc1-b710-144db40a5e11"
+   },
+   {
+    "name": "Fire Prophecy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e308e3e4-9c14-4359-b510-79a3108de14f"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Volcanic Spite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "69490262-afc2-4692-8fac-b771a972c8f8"
+   },
+   {
+    "name": "Blood Price",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "df14d32d-fe53-4370-8298-fab528ff12db"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Into the Fire",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "80f649bb-b163-44ae-801f-8884143c407f"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   }
+  ],
+  "curve": [
+   4,
+   4,
+   16,
+   17,
+   10,
+   6,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 46,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 4,
+   "Feitiços": 4
+  },
+  "usd": 42,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.5,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kiki-Jiki, Mirror Breaker",
+   "id": "a2ff0ee3-9600-4c7d-acec-6ec90595384e",
+   "usd": 17.19,
+   "cmc": 5,
+   "type": "Legendary Creature — Goblin Shaman",
+   "synergy": 0.43,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pitiless Plunderer",
+   "id": "1ac61e84-94d6-4ff7-a00f-29de93f09a38",
+   "usd": 3.53,
+   "cmc": 4,
+   "type": "Creature — Human Pirate",
+   "synergy": 0.32,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thran Turbine",
+   "id": "791c310f-b50d-4993-9add-9f585f6172af",
+   "usd": 3.68,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.34,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Goblin Engineer",
+   "id": "a55c4d47-5252-40af-961d-c08bc688028a",
+   "usd": 8.69,
+   "cmc": 2,
+   "type": "Creature — Goblin Artificer",
+   "synergy": 0.32,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pawn of Ulamog",
+   "id": "c1b0377c-efd6-4fab-89f0-b219ca2c4c22",
+   "usd": 0.76,
+   "cmc": 3,
+   "type": "Creature — Vampire Shaman",
+   "synergy": 0.29,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Valakut Awakening",
+   "id": "228e551e-023a-4c9a-8f32-58dae6ffdf7f",
+   "usd": 13.62,
+   "cmc": 3,
+   "type": "Instant // Land",
+   "synergy": 0.27,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Goblin Warchief",
+   "id": "5bac033c-dc4e-40a0-b103-4892e4b50249",
+   "usd": 1.11,
+   "cmc": 3,
+   "type": "Creature — Goblin Warrior",
+   "synergy": 0.26,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Grenzo, Dungeon Warden",
+    "The Cauldron of Eternity",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "1799-2034-2579"
+  },
+  {
+   "cards": [
+    "Grenzo, Dungeon Warden",
+    "Workhorse",
+    "Barkform Harvester"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite death triggers"
+   ],
+   "id": "1799-5296-5795"
+  },
+  {
+   "cards": [
+    "Grenzo, Dungeon Warden",
+    "Workhorse",
+    "Tomb Trawler"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite death triggers"
+   ],
+   "id": "1799-5296-5496"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068",
+   "large": "https://cards.scryfall.io/large/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068",
+   "png": "https://cards.scryfall.io/png/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.png?1783913068",
+   "art": "https://cards.scryfall.io/art_crop/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068",
+   "border": "https://cards.scryfall.io/border_crop/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Alex Stone"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-02-05",
+   "artist": "Alex Stone",
+   "illustration": "650c10a1-1f4e-4a6f-b535-dee3a78aea08",
+   "usd": 3.92,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1569/grenzo-dungeon-warden?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068",
+     "large": "https://cards.scryfall.io/large/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068",
+     "png": "https://cards.scryfall.io/png/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.png?1783913068",
+     "art": "https://cards.scryfall.io/art_crop/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068",
+     "border": "https://cards.scryfall.io/border_crop/front/4/3/43f09945-6098-4bc5-a9e7-03eb56b18030.jpg?1783913068"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Time Spiral Remastered",
+   "setCode": "tsr",
+   "released": "2021-03-19",
+   "artist": "Lucas Graciano",
+   "illustration": "c559f064-37d1-4adc-9285-7d019da4ee14",
+   "usd": 0.62,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tsr/378/grenzo-dungeon-warden?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/3/43dba110-0319-4c64-8a96-539627e315ad.jpg?1787740351",
+     "large": "https://cards.scryfall.io/large/front/4/3/43dba110-0319-4c64-8a96-539627e315ad.jpg?1787740351",
+     "png": "https://cards.scryfall.io/png/front/4/3/43dba110-0319-4c64-8a96-539627e315ad.png?1787740351",
+     "art": "https://cards.scryfall.io/art_crop/front/4/3/43dba110-0319-4c64-8a96-539627e315ad.jpg?1787740351",
+     "border": "https://cards.scryfall.io/border_crop/front/4/3/43dba110-0319-4c64-8a96-539627e315ad.jpg?1787740351"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2021-07-23",
+   "artist": "Lucas Graciano",
+   "illustration": "c559f064-37d1-4adc-9285-7d019da4ee14",
+   "usd": 0.45,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/A25-205/grenzo-dungeon-warden?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/f/3f812d5a-c9e6-437e-9cb0-5b325677e229.jpg?1783926356",
+     "large": "https://cards.scryfall.io/large/front/3/f/3f812d5a-c9e6-437e-9cb0-5b325677e229.jpg?1783926356",
+     "png": "https://cards.scryfall.io/png/front/3/f/3f812d5a-c9e6-437e-9cb0-5b325677e229.png?1783926356",
+     "art": "https://cards.scryfall.io/art_crop/front/3/f/3f812d5a-c9e6-437e-9cb0-5b325677e229.jpg?1783926356",
+     "border": "https://cards.scryfall.io/border_crop/front/3/f/3f812d5a-c9e6-437e-9cb0-5b325677e229.jpg?1783926356"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Grenzo lidera um deck preto e vermelho (Rakdos) de Goblins que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Grenzo custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Heartstone, Barkform Harvester, Tomb Trawler."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Heartstone",
+   "Barkform Harvester",
+   "Tomb Trawler",
+   "The Cauldron of Eternity"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "11 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 11
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 11,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Entra com X marcadores. Pagando 2, coloca a carta do fundo do deck no cemitério; se for criatura com poder até o dele, entra em campo.",
+   "use": "Jogue Grenzo grande e use criaturas pequenas e médias fortes. Cada ativação pode trazer uma de graça."
+  }
+ }
+}

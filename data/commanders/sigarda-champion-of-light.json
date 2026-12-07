@@ -1,0 +1,915 @@
+{
+ "name": "Sigarda, Champion of Light",
+ "slug": "sigarda-champion-of-light",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 632,
+ "type": "Legendary Creature — Angel",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.jpg?1783925554",
+  "art": "https://cards.scryfall.io/art_crop/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.jpg?1783925554",
+  "small": "https://cards.scryfall.io/small/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.jpg?1783925554"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 25,
+ "strategies": {
+  "tokens": 0.37
+ },
+ "motors": {
+  "counters": 0.9,
+  "permanents": 0.06
+ },
+ "table": {
+  "aggro": 0.13,
+  "engine": 0.1
+ },
+ "tribes": {
+  "humans": 1,
+  "angels": 0.16
+ },
+ "topTags": [
+  "Humans",
+  "+1/+1 Counters",
+  "Tokens",
+  "Angels",
+  "Aggro",
+  "Midrange"
+ ],
+ "oracle": "Flying, trample\nHumans you control get +1/+1.\nCoven — Whenever Sigarda attacks, if you control three or more creatures with different powers, look at the top five cards of your library. You may reveal a Human creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+ "manaCost": "{1}{G}{W}{W}",
+ "scryfall": "https://scryfall.com/card/mid/240/sigarda-champion-of-light?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sigarda-champion-of-light",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kyler, Sigardian Emissary",
+  "Katilda, Dawnhart Prime",
+  "Torens, Fist of the Angels",
+  "Leinore, Autumn Sovereign",
+  "Sigarda, Heron's Grace",
+  "Sigarda, Font of Blessings"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Firdoch Core",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "8e45cd37-bf97-4742-978d-96f96ed653cd"
+   },
+   {
+    "name": "Gathering Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "81dfbfe1-143a-4637-b683-a34cfc51993d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Drifting Meadow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "8cb024fa-2df1-4414-b0d7-6f700d152c51"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Graypelt Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "0849b6dd-0330-4b7e-b7da-98e767adb4a0"
+   },
+   {
+    "name": "Kyoshi Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8d5f3008-2af8-4e81-8847-1c91f524e747"
+   },
+   {
+    "name": "Overgrown Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "b31588cc-b3cb-47db-8b20-1ece7596c7f4"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Slippery Karst",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "c41073e8-01cc-4d19-acb5-caaf2861bc6a"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Adeline, Resplendent Cathar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.31,
+    "id": "1de30c12-2011-495a-be25-f7a46b23e142"
+   },
+   {
+    "name": "Ambitious Farmhand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "36cb9b12-98a3-4770-9ae0-a3b02f057c2e"
+   },
+   {
+    "name": "Angel of Glory's Rise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.36,
+    "id": "1865ab25-b01a-4e2c-bf19-ffcb0806358f"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Bereaved Survivor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "4adee830-62fd-4ab4-b1c6-a8bbe15331d1"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Champion of Lambholt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.42,
+    "id": "46eff31d-f460-48f2-aab7-8b9b89cd87fe"
+   },
+   {
+    "name": "Chaplain of Alms",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "20e94e17-2e4c-41cd-8cc5-39ab41037287"
+   },
+   {
+    "name": "Clarion Cathars",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "89f8ea28-7de1-4908-8e2d-b1aeff651015"
+   },
+   {
+    "name": "Contortionist Troupe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "c81da535-04e4-4dc8-9e12-7b417aba2f39"
+   },
+   {
+    "name": "Coppercoat Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d786f05d-78a2-41b6-a185-111e8c1b216b"
+   },
+   {
+    "name": "Dawnhart Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "234a09dd-a202-4487-899f-348744143ba5"
+   },
+   {
+    "name": "Dawnhart Rejuvenator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "cf4b5ad9-3de6-4d53-93a0-3b8d2e484687"
+   },
+   {
+    "name": "Dawnhart Wardens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3ce5b963-0dca-4272-b131-9cea92df03fb"
+   },
+   {
+    "name": "Duelcraft Trainer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "6b75855c-88dc-4491-8045-080debfeb7b5"
+   },
+   {
+    "name": "Gallant Citizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "ec64e524-531c-4e6d-a10f-23bb49ce88c0"
+   },
+   {
+    "name": "Haliya, Ascendant Cadet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "683d6eba-7f98-4105-b318-7f2290012f32"
+   },
+   {
+    "name": "Hamlet Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "06e5d76a-0cec-40e0-b694-2b5c8484f6c0"
+   },
+   {
+    "name": "Hamlet Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "f31e108b-8cb5-4f30-b68b-274aa7ac2a81"
+   },
+   {
+    "name": "Heron's Grace Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "e7fdd5a8-226a-4fe7-8b7f-41c5a06abaad"
+   },
+   {
+    "name": "Katilda, Dawnhart Prime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "673cd775-d417-4652-a91d-825ad5c89e8a"
+   },
+   {
+    "name": "Kyler, Sigardian Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.59,
+    "id": "62a78aae-598e-4f2b-a7bc-c3afc1d0d191"
+   },
+   {
+    "name": "Leinore, Autumn Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.47,
+    "id": "bd7e1645-ea8f-41c4-b3ee-58f44fc5c574"
+   },
+   {
+    "name": "Maja, Bretagard Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "aa4fafb2-761c-4c41-9ed2-32a1b338b798"
+   },
+   {
+    "name": "Mister Hyde, Monster Within",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "3cf30476-ed92-4dc2-86b7-2b5fd60a2de7"
+   },
+   {
+    "name": "Odric, Master Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "13bfcec9-a789-41f1-aa3d-4e4cdd7555b2"
+   },
+   {
+    "name": "Raucous Audience",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "ccd03ec3-0fae-48b2-9f04-9c57d2f94267"
+   },
+   {
+    "name": "Reclusive Taxidermist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "10edf37a-ee35-491d-b83a-39035f7df65a"
+   },
+   {
+    "name": "Sigarda, Heron's Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "a1de7031-f589-4af5-9c63-06fb7ec7a6b5"
+   },
+   {
+    "name": "Stalwart Pathlighter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "a5bf9336-80d6-4751-9630-1d28e24cc0cf"
+   },
+   {
+    "name": "Sungold Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "dddf78eb-c6a1-4cc9-a6bf-f33da99035ce"
+   },
+   {
+    "name": "Thalia's Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.75,
+    "id": "9c2000ef-3e6b-4f44-8bd6-ed8119336d5a"
+   },
+   {
+    "name": "Thraben Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e37a6777-6c93-4ea7-80e8-136326cb5e32"
+   },
+   {
+    "name": "Torens, Fist of the Angels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f8566528-ba96-4425-8831-b5d6197da9ae"
+   },
+   {
+    "name": "Cathar's Call",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "ffa1da29-08bd-431c-ae99-525a071dba23"
+   },
+   {
+    "name": "Glorious Sunrise",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.88,
+    "id": "a2caf73e-c3eb-4fa8-996a-d3d18b2ffaeb"
+   },
+   {
+    "name": "Laid to Rest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "141f7948-3140-40f2-95dd-ab6c79f2a821"
+   },
+   {
+    "name": "Sanctuary Lockdown",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "1387b7be-f69e-4919-9070-a89654c656f3"
+   },
+   {
+    "name": "Sigarda's Summons",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "e4b8cb3e-f09d-4c79-b117-c6d22116b1cf"
+   },
+   {
+    "name": "Ulvenwald Mysteries",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "8a3997f1-5b02-4ca5-a390-fedb5874b575"
+   },
+   {
+    "name": "Crib Swap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "8f2fb3c6-af75-47a3-9f97-521872c32890"
+   },
+   {
+    "name": "Flare of Faith",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1b4354c6-ea21-46c0-93c4-744dbacbfcf4"
+   },
+   {
+    "name": "Keep Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4ab1601c-634c-4f21-8926-ba3cb92008c1"
+   },
+   {
+    "name": "Make a Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "9c26415d-9e98-480b-9e30-b3aed00d5f3d"
+   },
+   {
+    "name": "Might of the Old Ways",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "6a853679-e9dd-4c05-8688-248de8f12760"
+   },
+   {
+    "name": "Piercing Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "54cc4e2b-1497-4788-afb4-9e42b7683b5a"
+   },
+   {
+    "name": "Repel the Abominable",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "cf153f4d-0d37-41a9-80d8-7f2adaad79c7"
+   },
+   {
+    "name": "Unforgiving Aim",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "0bef3905-24f8-419b-aeca-396adfc6d0dc"
+   },
+   {
+    "name": "Valorous Stance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2565ab55-e89c-49bb-b03d-1e0cd3a0561e"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Gather the Townsfolk",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "81bd1cd0-fa8c-4e93-aebe-dfde70ac002b"
+   },
+   {
+    "name": "Increasing Devotion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0c786c28-1085-4b3e-9164-5fa3adfa5010"
+   },
+   {
+    "name": "Join the Dance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "4a2d360c-1fad-4425-a1ab-5f713c45c7b3"
+   },
+   {
+    "name": "Return from the Wilds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "9597d9ea-d9b2-4009-8e7c-02caa3585bc5"
+   },
+   {
+    "name": "Sunset Revelry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "61b39ef1-29d4-4c8d-aece-a3f1ce008e2d"
+   },
+   {
+    "name": "Visions of Glory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "11675d8a-cd81-4055-bdbd-2e709e12ba66"
+   },
+   {
+    "name": "Winnowing",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "f943a7d8-9550-427e-8c45-ef834329d345"
+   }
+  ],
+  "curve": [
+   8,
+   4,
+   17,
+   17,
+   8,
+   6,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 34,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 8
+  },
+  "usd": 25,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Heronblade Elite",
+   "id": "36938a8e-8da0-4f27-86c3-6032aa7642b5",
+   "usd": 2.28,
+   "cmc": 3,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.51,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Champion of the Parish",
+   "id": "ec2120ff-a6d4-4192-96c0-33c139155ddf",
+   "usd": 1.02,
+   "cmc": 1,
+   "type": "Creature — Human Soldier",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Augur of Autumn",
+   "id": "f3016946-2641-48fb-a77b-9c028592e8f2",
+   "usd": 0.24,
+   "cmc": 3,
+   "type": "Creature — Human Druid",
+   "synergy": 0.49,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mikaeus, the Lunarch",
+   "id": "4d2e132e-9698-4bf4-927e-994015ec0410",
+   "usd": 0.54,
+   "cmc": 1,
+   "type": "Legendary Creature — Human Cleric",
+   "synergy": 0.39,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sigarda, Font of Blessings",
+   "id": "cba71725-d6df-44d7-a93b-934573759711",
+   "usd": 4.8,
+   "cmc": 4,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.39,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thalia, Heretic Cathar",
+   "id": "56dffc4a-c361-4961-a497-f57d76265508",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Odric, Lunarch Marshal",
+   "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Somberwald Sage",
+   "id": "9d8dfef3-4c87-4eb8-b0d4-8f8485de792c",
+   "usd": 0.49,
+   "cmc": 3,
+   "type": "Creature — Human Druid",
+   "synergy": 0.32,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510",
+   "large": "https://cards.scryfall.io/large/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510",
+   "png": "https://cards.scryfall.io/png/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.png?1783925510",
+   "art": "https://cards.scryfall.io/art_crop/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510",
+   "border": "https://cards.scryfall.io/border_crop/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510"
+  },
+  "set": "Innistrad: Midnight Hunt",
+  "artist": "N.C. Winters"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "N.C. Winters",
+   "illustration": "bb4c9801-f866-4be1-a6de-f5827e1a2c0d",
+   "usd": 0.47,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/323/sigarda-champion-of-light?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510",
+     "large": "https://cards.scryfall.io/large/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510",
+     "png": "https://cards.scryfall.io/png/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.png?1783925510",
+     "art": "https://cards.scryfall.io/art_crop/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510",
+     "border": "https://cards.scryfall.io/border_crop/front/9/9/99b66f1b-9341-461d-9f10-a808be1ac324.jpg?1783925510"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Double Feature",
+   "setCode": "dbl",
+   "released": "2022-01-28",
+   "artist": "Howard Lyon",
+   "illustration": "85ccf2d5-4824-4d50-a21f-4a19731c9332",
+   "usd": 0.92,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dbl/240/sigarda-champion-of-light?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/1/71af51dd-80dc-427a-a3fa-63d809580fde.jpg?1783924332",
+     "large": "https://cards.scryfall.io/large/front/7/1/71af51dd-80dc-427a-a3fa-63d809580fde.jpg?1783924332",
+     "png": "https://cards.scryfall.io/png/front/7/1/71af51dd-80dc-427a-a3fa-63d809580fde.png?1783924332",
+     "art": "https://cards.scryfall.io/art_crop/front/7/1/71af51dd-80dc-427a-a3fa-63d809580fde.jpg?1783924332",
+     "border": "https://cards.scryfall.io/border_crop/front/7/1/71af51dd-80dc-427a-a3fa-63d809580fde.jpg?1783924332"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "Howard Lyon",
+   "illustration": "4373a2a1-4f91-4df9-885f-5a8773b745a7",
+   "usd": 0.81,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/240/sigarda-champion-of-light?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.jpg?1783925554",
+     "large": "https://cards.scryfall.io/large/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.jpg?1783925554",
+     "png": "https://cards.scryfall.io/png/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.png?1783925554",
+     "art": "https://cards.scryfall.io/art_crop/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.jpg?1783925554",
+     "border": "https://cards.scryfall.io/border_crop/front/5/c/5c6cf357-c231-4512-aa9a-ab4a60007136.jpg?1783925554"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sigarda lidera um deck branco e verde (Selesnya) de Humanos que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sigarda custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Kyler, Sigardian Emissary, Katilda, Dawnhart Prime, Torens, Fist of the Angels."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Kyler, Sigardian Emissary",
+   "Katilda, Dawnhart Prime",
+   "Torens, Fist of the Angels",
+   "Adeline, Resplendent Cathar"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "14 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 14,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Voa e atropelar. Humanos ganham +1/+1. Com tamanhos variados, busca humanos ao atacar.",
+   "use": "Jogue humanos de tamanhos variados."
+  }
+ }
+}

@@ -1,0 +1,916 @@
+{
+ "name": "Immard, the Stormcleaver",
+ "slug": "immard-the-stormcleaver",
+ "colors": [
+  "R",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1182,
+ "type": "Legendary Creature — Human Soldier",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1783917774",
+  "art": "https://cards.scryfall.io/art_crop/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1783917774",
+  "small": "https://cards.scryfall.io/small/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1783917774"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 42,
+ "strategies": {
+  "tokens": 0.5,
+  "voltron": 0.48,
+  "combat": 0.57,
+  "burn": 0.25,
+  "control": 0.16,
+  "combo": 0.14,
+  "spells": 0.3
+ },
+ "motors": {
+  "blink": 0.27,
+  "counters": 0.64,
+  "permanents": 0.32
+ },
+ "table": {
+  "aggro": 0.39,
+  "engine": 0.07,
+  "reactive": 0.16
+ },
+ "tribes": {
+  "soldiers": 1
+ },
+ "topTags": [
+  "Soldiers",
+  "+1/+1 Counters",
+  "Proliferate",
+  "Extra Combats",
+  "Tokens",
+  "Voltron"
+ ],
+ "oracle": "Whenever Immard, the Stormcleaver enters or attacks, put a charge counter on it or remove one from it. When you remove a counter this way, choose one —\n• Immard deals 4 damage to any target.\n• Immard gains lifelink and indestructible until end of turn.",
+ "manaCost": "{1}{U}{R}{W}",
+ "scryfall": "https://scryfall.com/card/slx/14/immard-the-stormcleaver?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/immard-the-stormcleaver",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Guile, Sonic Soldier",
+  "Liberty Prime, Recharged",
+  "Optimus Prime, Hero",
+  "Ruhan of the Fomori",
+  "Narset, Enlightened Master",
+  "Shu Yun, the Silent Tempest"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Vibranium Strike Gauntlets",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "2b47e8b0-471c-4429-8273-d114fdf95e13"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "db9e6fc9-813d-4a71-8a68-8e0f83fa945d"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Mystic Monastery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "df73f8dd-5b01-4602-83f2-d336f75871d4"
+   },
+   {
+    "name": "Plains",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Baird, Argivian Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1f643d78-d8d8-4645-9357-a68ebd0d3517"
+   },
+   {
+    "name": "Baird, Steward of Argive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "91bbe20b-0d39-46fc-a09a-fc8c676f1fe7"
+   },
+   {
+    "name": "Ballyrush Banneret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "b18a7daa-a112-4728-9123-594366694915"
+   },
+   {
+    "name": "Bastion Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1582488a-ad15-487e-9271-6d9330b46fb4"
+   },
+   {
+    "name": "Bofur, Reliable Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "6b8e6435-7de4-41d5-bc7d-8e24c11897d0"
+   },
+   {
+    "name": "Captain of the Watch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "6e201980-e220-44dc-beab-ad13c20332bd"
+   },
+   {
+    "name": "Catapult Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.62,
+    "id": "544df614-277e-43dd-8611-3ec1e1747f57"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Darien, King of Kjeldor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.33,
+    "id": "50875c99-c5c3-41dd-a0f9-08c98edfebc9"
+   },
+   {
+    "name": "Fallaji Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "ffe9ee1c-5eb3-4d63-a641-0ec5adf7b058"
+   },
+   {
+    "name": "Flux Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.17,
+    "id": "3c520263-6bad-4521-ba9e-192ca8223b07"
+   },
+   {
+    "name": "Grateful Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "5e1cf888-dd41-4cc2-a16e-3414ef7a78ed"
+   },
+   {
+    "name": "Harbin, Vanguard Aviator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "4b88be69-3201-4345-a193-cc21bd066d15"
+   },
+   {
+    "name": "Honored Knight-Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "05a6ab03-f0b9-4738-a5f9-5d95bb22de75"
+   },
+   {
+    "name": "Keeper of the Accord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "08788504-17b9-47b1-b928-f395d0057eed"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Metropolis Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "633c7e38-fdad-461c-9ecb-3e89d5b80f24"
+   },
+   {
+    "name": "Odric, Lunarch Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78"
+   },
+   {
+    "name": "Odric, Master Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "13bfcec9-a789-41f1-aa3d-4e4cdd7555b2"
+   },
+   {
+    "name": "Pippin, Guard of the Citadel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6b88c947-5aac-4931-ab9e-63447c26f3b2"
+   },
+   {
+    "name": "Rescue Retriever",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "598def2c-003c-4aa4-ac7c-44ffd9639fdc"
+   },
+   {
+    "name": "Siege Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3ea915e6-39b4-437f-a220-8ec40c3e7c25"
+   },
+   {
+    "name": "Skystrike Officer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "925fa343-d9c3-4ed9-bd1f-aaa31c0badd7"
+   },
+   {
+    "name": "Thrummingbird",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "f10db847-6598-49a5-8f10-67afd5187d32"
+   },
+   {
+    "name": "Valiant Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "18b1a4ee-437f-4a08-b176-8342d526143f"
+   },
+   {
+    "name": "Yotian Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "760c0369-c2e4-4bd7-a301-9f707f5f48a8"
+   },
+   {
+    "name": "Zephyr Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "f935adbb-d2e3-48d0-b38c-41f3b583fecb"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Assemble the Legion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "10ce686a-eecd-4b32-a882-9a6ca3274ae6"
+   },
+   {
+    "name": "Inexorable Tide",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.39,
+    "id": "40441345-23ca-47e4-b349-bd13d986e41e"
+   },
+   {
+    "name": "Military Intelligence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "28ba3c56-94f2-4bb3-86e2-e84d5b9fb013"
+   },
+   {
+    "name": "Reconnaissance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9fdd83d4-b473-498f-b45e-174f025e1259"
+   },
+   {
+    "name": "Veteran Soldier",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "3f4f074e-914e-4924-8b5e-b80b247bc341"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Experimental Augury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1"
+   },
+   {
+    "name": "Fuel for the Cause",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "4126e0e5-9b23-496f-8a09-7a35499f9a09"
+   },
+   {
+    "name": "Protect the Negotiators",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "bb6db604-8bbe-4719-88bd-f3cad8c4725d"
+   },
+   {
+    "name": "Reject Imperfection",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "c7ce5296-f28f-4105-9c79-b9c63ea720e7"
+   },
+   {
+    "name": "Serum Snare",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "d326bff1-5370-4817-8370-6da87a061058"
+   },
+   {
+    "name": "Steady Progress",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "71106361-b5b9-403c-b3b1-afe3337e9e3d"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unbounded Potential",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "732c3b63-5e15-4510-813c-58e20cd9833f"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Volt Charge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "73d74045-cc9b-4b01-bc5f-0f2eb4b01580"
+   },
+   {
+    "name": "Cleansing Nova",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "670e4457-927e-42ed-a36f-28b60c2f7566"
+   },
+   {
+    "name": "Contentious Plan",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "8e30deb6-9e1f-4545-ae30-c30ba6c7b3a0"
+   },
+   {
+    "name": "Martial Coup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "41fa0230-e04f-4c10-8afa-a49dcb973e21"
+   },
+   {
+    "name": "Tezzeret's Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "29ad5bb3-927d-41d0-a000-3826ea117e52"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   },
+   {
+    "name": "Vivisurgeon's Insight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "cd244359-781e-4e1d-946d-243664f40c7c"
+   },
+   {
+    "name": "Wanderer's Strike",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "8ecb14b6-1fd8-49be-bf95-f147f48b072c"
+   }
+  ],
+  "curve": [
+   8,
+   4,
+   21,
+   9,
+   10,
+   8,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 37,
+   "Criaturas": 27,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 7
+  },
+  "usd": 42,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Karn's Bastion",
+   "id": "22017ec2-3552-4865-af76-dba042b141f5",
+   "usd": 3.07,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.38,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Commander Mustard",
+   "id": "c1fa8c23-5501-476f-9614-162d7bd95b23",
+   "usd": 1.06,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Soldier",
+   "synergy": 0.4,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Norn's Choirmaster",
+   "id": "c7459da4-1081-4550-88c4-936f3662c5c8",
+   "usd": 3.89,
+   "cmc": 5,
+   "type": "Creature — Phyrexian Angel",
+   "synergy": 0.35,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.25,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lae'zel, Vlaakith's Champion",
+   "id": "1a93f587-ab72-42da-88c4-31af1c9cdf1b",
+   "usd": 3.81,
+   "cmc": 3,
+   "type": "Legendary Creature — Gith Warrior",
+   "synergy": 0.31,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Boros Charm",
+   "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc",
+   "usd": 4.75,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.23,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Myrel, Shield of Argive",
+   "id": "e632ed57-bb00-4493-adef-7b4805edd7ea",
+   "usd": 17.09,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Soldier",
+   "synergy": 0.3,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sword of Truth and Justice",
+   "id": "d4c1d671-60f1-4415-860f-e73eb6cbc85e",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.27,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Universes Within",
+   "setCode": "slx",
+   "released": "2023-02-10",
+   "artist": "Kai Carpenter",
+   "illustration": "bfe1c8a1-4562-43b1-9a0f-fa061b66f4e9",
+   "usd": 0.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slx/14/immard-the-stormcleaver?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1783917774",
+     "large": "https://cards.scryfall.io/large/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1783917774",
+     "png": "https://cards.scryfall.io/png/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.png?1783917774",
+     "art": "https://cards.scryfall.io/art_crop/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1783917774",
+     "border": "https://cards.scryfall.io/border_crop/front/d/2/d2f60c02-55f7-4584-b68c-f23e466b3b0b.jpg?1783917774"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-02-18",
+   "artist": "Wesley Burt",
+   "illustration": "05ff6fcc-15d8-4f35-904f-f658279ce2b2",
+   "usd": 5.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/434/immard-the-stormcleaver?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/2/e2fca7f9-ed46-440f-9ea3-225440fc5be5.jpg?1783924008",
+     "large": "https://cards.scryfall.io/large/front/e/2/e2fca7f9-ed46-440f-9ea3-225440fc5be5.jpg?1783924008",
+     "png": "https://cards.scryfall.io/png/front/e/2/e2fca7f9-ed46-440f-9ea3-225440fc5be5.png?1783924008",
+     "art": "https://cards.scryfall.io/art_crop/front/e/2/e2fca7f9-ed46-440f-9ea3-225440fc5be5.jpg?1783924008",
+     "border": "https://cards.scryfall.io/border_crop/front/e/2/e2fca7f9-ed46-440f-9ea3-225440fc5be5.jpg?1783924008"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Immard lidera um deck branco, azul e vermelho (Jeskai) de Soldados que ganha valor a cada ataque e ataca mais de uma vez por turno, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Immard custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Monte um time que ganha recompensas toda vez que ataca. Cartas que brilham aqui: Contentious Plan, Tezzeret's Gambit, Flux Channeler."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ganhe fases de combate extras e ataque várias vezes no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Contentious Plan",
+   "Tezzeret's Gambit",
+   "Flux Channeler",
+   "Assemble the Legion"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 12,
+   "wipe": 2,
+   "counter": 3,
+   "ramp": 7,
+   "tutor": 1,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 9,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Quando entra ou ataca, coloca ou tira um marcador. Tirando, causa 4 de dano ou ganha vínculo e indestrutível.",
+   "use": "Alterne entre carregar e disparar."
+  }
+ }
+}

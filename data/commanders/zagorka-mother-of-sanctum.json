@@ -1,0 +1,884 @@
+{
+ "name": "Zagorka, Mother of Sanctum",
+ "slug": "zagorka-mother-of-sanctum",
+ "colors": [
+  "G",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1445,
+ "type": "Legendary Creature — Human Peasant",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.jpg?1792741831",
+  "art": "https://cards.scryfall.io/art_crop/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.jpg?1792741831",
+  "small": "https://cards.scryfall.io/small/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.jpg?1792741831"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 92,
+ "strategies": {
+  "tokens": 0.52,
+  "stompy": 0.49,
+  "combat": 0.07,
+  "burn": 0.17,
+  "control": 0.2,
+  "theft": 0.09,
+  "combo": 0.12,
+  "spells": 0.07
+ },
+ "motors": {
+  "landfall": 1,
+  "counters": 0.09
+ },
+ "table": {
+  "engine": 0.49,
+  "reactive": 0.11,
+  "politics": 0.77
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Group Hug",
+  "Tokens",
+  "Ramp",
+  "Landfall",
+  "Land Destruction"
+ ],
+ "oracle": "Vigilance, trample\nAt the beginning of your end step, each player may create a tapped land token named Sanctum with \"{T}: Add one mana of any color.\" Each opponent who does can't attack you during their next turn.",
+ "manaCost": "{1}{G}{U}{R}",
+ "scryfall": "https://scryfall.com/card/mbc/58/zagorka-mother-of-sanctum?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zagorka-mother-of-sanctum",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kynaios and Tiro of Meletis",
+  "Xyris, the Writhing Storm",
+  "Ian Malcolm, Chaotician",
+  "Ludevic, Necro-Alchemist",
+  "Gor Muldrak, Amphinologist",
+  "Gluntch, the Bestower"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Dingus Egg",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "30d893a2-400c-459d-a26d-31f1f3b0642e"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Mindlock Orb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "55c84e9f-ccbb-4fbc-98e1-4072968a1f8a"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Creativity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "201a1c88-4faa-4fb2-86e8-706c2745b942"
+   },
+   {
+    "name": "Bountiful Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "f1c99617-6e38-4af7-a064-6db9a5e2cc6a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Fabled Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1661f505-a459-4fae-9fc0-d9e0ee9aaddb"
+   },
+   {
+    "name": "Forest",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Ghost Quarter",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "9ad0ff87-81cf-494c-8690-e8602c0a930c"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Maestros Theater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "d4087ba6-8227-4ec3-a989-0833ad6c8788"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Valakut, the Molten Pinnacle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 21.06,
+    "id": "37bce60d-2cb0-4772-9f5c-122a7ed426a0"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Agitator Ant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "bc63ff71-ff42-4baf-977b-55f69c8e122f"
+   },
+   {
+    "name": "Dwarven Driller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.5,
+    "id": "69d815d3-7e33-4de9-aa36-ff5ffb893d73"
+   },
+   {
+    "name": "Geode Rager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.41,
+    "id": "1c5974dd-78fc-4bfb-8678-72041c797584"
+   },
+   {
+    "name": "Koth, the Geomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "54f64e95-5a97-4d7c-9939-7f33a3165562"
+   },
+   {
+    "name": "Magmatic Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a8113179-12c8-44b0-89a1-137e7742df67"
+   },
+   {
+    "name": "Marwyn, the Clearcutter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "f93da73c-ca8b-438e-8387-6109dac3fc1a"
+   },
+   {
+    "name": "Memnarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 4.91,
+    "id": "9203fde4-dbc1-449f-9618-4656f0e25e3c"
+   },
+   {
+    "name": "Pia, Aether Ascetic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.82,
+    "id": "ff0bc30f-9d20-458e-808f-bdc2825905a5"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "River Song",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a1efb084-d2a0-44c4-a89d-6445156bb298"
+   },
+   {
+    "name": "Roil Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 12.54,
+    "id": "66139c73-8e14-433d-bcb6-ae3e518bcdfb"
+   },
+   {
+    "name": "Sabotender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "12df1295-8b08-4c8e-bac9-55b4f514c0be"
+   },
+   {
+    "name": "Shivan Wumpus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "7958a1e5-b671-4ecb-95de-240ffaf5021e"
+   },
+   {
+    "name": "Spectrum Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "936cbe05-7b36-4569-94f3-671c28c7468a"
+   },
+   {
+    "name": "Spitfire Lagac",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "30f600cd-b696-4f49-9cbc-5a33aa43d04c"
+   },
+   {
+    "name": "Sunspine Lynx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.03,
+    "id": "8995ceaf-b7e0-423c-8f3e-25212d522502"
+   },
+   {
+    "name": "Tannuk, Memorial Ensign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "52498b7b-0389-4e7b-b29f-7ac86aab9229"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Tunnel Ignus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "c3016e6b-32b2-4fa7-91c0-ec8fbe345760"
+   },
+   {
+    "name": "Verdant Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ef7d02c3-1eb0-4920-9195-04eee8d49744"
+   },
+   {
+    "name": "Ancient Runes",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.29,
+    "id": "e315c1c2-436e-48ff-9214-938697178393"
+   },
+   {
+    "name": "Burning Earth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "1df3a7c9-5c8d-438c-a5ad-3c9754c6ea5d"
+   },
+   {
+    "name": "Citadel of Pain",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.7,
+    "id": "66585109-77cb-42f1-9c14-3dac1d493b71"
+   },
+   {
+    "name": "Erosion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "8dc539ff-03f5-4bec-877a-061fb5d40de9"
+   },
+   {
+    "name": "Glacierwood Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "0f37fad7-2385-409b-8375-fa5dfbcad833"
+   },
+   {
+    "name": "Manabarbs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 5.24,
+    "id": "adf081d5-e644-4f46-8bc8-a754b089acb4"
+   },
+   {
+    "name": "Primal Order",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": null,
+    "id": "72c513dc-e884-4afc-9a20-ff21d14d61ba"
+   },
+   {
+    "name": "Steam Vines",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "d3936053-b2ed-49b8-ab69-fe47a972cfe4"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Domineering Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.75,
+    "id": "e8c3836d-a08b-424c-aefe-e1585161edf7"
+   },
+   {
+    "name": "Jaheira's Respite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.82,
+    "id": "04ce0b01-7b52-4cb9-86ea-13395cf52312"
+   },
+   {
+    "name": "Return the Favor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.63,
+    "id": "a9cc02d1-799d-42aa-9bc2-4c05452b63b4"
+   },
+   {
+    "name": "Sail into the West",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "b293d4cb-0920-46ef-bf4e-fc6a796df290"
+   },
+   {
+    "name": "See Double",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.93,
+    "id": "41634103-7b58-4feb-84b7-90a07a7b474f"
+   },
+   {
+    "name": "Tempt with Mayhem",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.15,
+    "id": "7af47a1b-8dc8-47d4-ab89-f6f07160a71a"
+   },
+   {
+    "name": "Volcanic Offering",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.72,
+    "id": "4c30b821-09ec-4b66-9963-f97e3ef5005c"
+   },
+   {
+    "name": "Zoyowa's Justice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "04839717-d2f9-481d-9d13-e4038dbcbb0e"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Bumi Bash",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "e8895479-26cb-4ee8-98ca-6d46c43f0dbd"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Decimate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "cf0e68bc-8de8-4ff8-a39a-8da95f71d843"
+   },
+   {
+    "name": "Dwarven Landslide",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "48ab243e-d08d-4ece-9725-4bb5f67b1c92"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "From the Ashes",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.94,
+    "id": "4529a3d2-e4e6-4cca-bcea-16b51f69bbec"
+   },
+   {
+    "name": "Geomancer's Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "23b67031-76b8-4511-a6dc-433d9450496e"
+   },
+   {
+    "name": "Lava Blister",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "cd0e9e53-2710-4c2a-a8e4-48f25375ebc7"
+   },
+   {
+    "name": "Modify Memory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "f915b034-ab16-48a6-a151-71eaa0b542f9"
+   },
+   {
+    "name": "Mwonvuli Acid-Moss",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.78,
+    "id": "6841dbf6-5023-4612-bbd7-182fd35b05c8"
+   },
+   {
+    "name": "Mythos of Illuna",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "f1b07082-c5a5-4283-a2f5-5b1e0120d752"
+   },
+   {
+    "name": "Sundering Eruption",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.14,
+    "id": "50686ac7-346c-43d1-bdaa-28d46a12ad93"
+   },
+   {
+    "name": "Tempt with Discovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.89,
+    "id": "79248b68-4fab-46da-ab15-5c71c1f68d4b"
+   },
+   {
+    "name": "Vandalblast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 2.13,
+    "id": "71067239-d46f-4201-a91c-6aa4c41fa8b1"
+   },
+   {
+    "name": "Worldsoul's Rage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1a54246e-1e22-4660-b2c8-fdfa2110b4fe"
+   }
+  ],
+  "curve": [
+   4,
+   3,
+   9,
+   16,
+   19,
+   4,
+   3,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 39,
+   "Criaturas": 20,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 16
+  },
+  "usd": 92,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Adrix and Nev, Twincasters",
+   "id": "b9c11061-bb34-4904-b9f1-ea106b517bbe",
+   "usd": 7.79,
+   "cmc": 4,
+   "type": "Legendary Creature — Merfolk Wizard",
+   "synergy": 0.57,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Aesi, Tyrant of Gyre Strait",
+   "id": "673c21f8-02b6-4ac4-b2fc-df065b4ac662",
+   "usd": 13.47,
+   "cmc": 6,
+   "type": "Legendary Creature — Serpent",
+   "synergy": 0.57,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Second Harvest",
+   "id": "aaecd005-b849-4e75-a8e0-24231bf2a0c9",
+   "usd": 4.27,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Omnath, Locus of Rage",
+   "id": "637c5910-f835-496e-b1b9-445bfb71da97",
+   "usd": 0.42,
+   "cmc": 7,
+   "type": "Legendary Creature — Elemental",
+   "synergy": 0.48,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "id": "5dbc2162-238d-492b-b629-94f771230d92",
+   "usd": 3.14,
+   "cmc": 3,
+   "type": "Creature — Elf Scout",
+   "synergy": 0.46,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Parallel Lives",
+   "id": "01033dae-fec1-41f2-b7f2-cc6a43331790",
+   "usd": 34.4,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.44,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Scute Swarm",
+   "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277",
+   "usd": 3.51,
+   "cmc": 3,
+   "type": "Creature — Insect",
+   "synergy": 0.43,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ancient Greenwarden",
+   "id": "89c97b40-ce0b-4b1d-87d2-2619e8950685",
+   "usd": 4.44,
+   "cmc": 6,
+   "type": "Creature — Elemental",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster Commander Edition",
+   "setCode": "mbc",
+   "released": "2026-10-19",
+   "artist": "Daren Bader",
+   "illustration": "1f5a74bb-7e51-4b43-b0c6-4202f51f1b9f",
+   "usd": 8.03,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mbc/58/zagorka-mother-of-sanctum?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.jpg?1792741831",
+     "large": "https://cards.scryfall.io/large/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.jpg?1792741831",
+     "png": "https://cards.scryfall.io/png/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.png?1792741831",
+     "art": "https://cards.scryfall.io/art_crop/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.jpg?1792741831",
+     "border": "https://cards.scryfall.io/border_crop/front/c/1/c1a428e0-2e96-4c38-9ea5-ae4de39c3bce.jpg?1792741831"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zagorka lidera um deck azul, vermelho e verde (Temur) que vence com um exército de criaturas, jogando terrenos que disparam efeitos. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zagorka custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Tatyova, Benthic Druid, Tannuk, Memorial Ensign, Geode Rager."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Tatyova, Benthic Druid",
+   "Tannuk, Memorial Ensign",
+   "Geode Rager",
+   "Rampaging Baloths"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "O próprio comandante faz isso, e mais 1 carta da lista também. Os outros ficam limitados no que podem fazer.",
+    "n": 5
+   },
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "3 cartas procuram no deck exatamente o que você precisa.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 3,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 5,
+   "theft": 2,
+   "tokens": 7,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Vigilância e atropelar. No fim do seu turno, cada jogador pode criar um terreno; quem criar não pode atacar você.",
+   "use": "Dê mana aos oponentes para eles não atacarem você."
+  }
+ }
+}

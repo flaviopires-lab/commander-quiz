@@ -1,0 +1,926 @@
+{
+ "name": "The Scarab God",
+ "slug": "the-scarab-god",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 14944,
+ "type": "Legendary Creature — God",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/4/f4f414ef-84a2-4694-9e98-51bee4576c84.jpg?1783915611",
+  "art": "https://cards.scryfall.io/art_crop/front/f/4/f4f414ef-84a2-4694-9e98-51bee4576c84.jpg?1783915611",
+  "small": "https://cards.scryfall.io/small/front/f/4/f4f414ef-84a2-4694-9e98-51bee4576c84.jpg?1783915611"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 47,
+ "strategies": {
+  "tokens": 0.4,
+  "aristocrats": 0.07,
+  "mill": 0.27,
+  "control": 0.15,
+  "combo": 0.11,
+  "reanimator": 0.57
+ },
+ "motors": {},
+ "table": {
+  "engine": 0.07,
+  "reactive": 0.15
+ },
+ "tribes": {
+  "zombies": 1
+ },
+ "topTags": [
+  "Zombies",
+  "Reanimator",
+  "Tokens",
+  "Mill",
+  "Graveyard",
+  "Control"
+ ],
+ "oracle": "At the beginning of your upkeep, each opponent loses X life and you scry X, where X is the number of Zombies you control.\n{2}{U}{B}: Exile target creature card from a graveyard. Create a token that's a copy of it, except it's a 4/4 black Zombie.\nWhen The Scarab God dies, return it to its owner's hand at the beginning of the next end step.",
+ "manaCost": "{3}{U}{B}",
+ "scryfall": "https://scryfall.com/card/cmm/353/the-scarab-god?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-scarab-god",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Wilhelt, the Rotcleaver",
+  "Gisa and Geralf",
+  "Grimgrin, Corpse-Born",
+  "Varina, Lich Queen",
+  "Narfi, Betrayer King",
+  "Araumi of the Dead Tide"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jwar Isle Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "6d103181-25a1-4928-ac37-adf11038d5b5"
+   },
+   {
+    "name": "Submerged Boneyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "8b949b06-210d-4658-97a6-43f54eb18b87"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Bladestitched Skaab",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "af14d311-0fd5-4979-bc46-1421472c3b0a"
+   },
+   {
+    "name": "Cemetery Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "9008e94a-cfec-473f-ae75-57586e45098d"
+   },
+   {
+    "name": "Champion of the Perished",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.65,
+    "id": "8d8e6941-ad6e-4d2f-93c0-be79e75bdf06"
+   },
+   {
+    "name": "Death Baron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.44,
+    "id": "34a27142-cf45-4164-9e10-373e5c8bf7c6"
+   },
+   {
+    "name": "Diregraf Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "158407ad-35a9-40e1-9762-1c0572b56ecb"
+   },
+   {
+    "name": "Diregraf Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.81,
+    "id": "02351d67-2d73-43e3-82f7-5277c532d7ac"
+   },
+   {
+    "name": "Eternal Skylord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "d48d37d2-d776-41b4-9d20-7d2f5c51f814"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Forgotten Creation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "1d314354-1fb1-498c-8342-ecafac9ff37a"
+   },
+   {
+    "name": "Geralf, Visionary Stitcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.12,
+    "id": "69890076-9cc4-434f-8618-63b00fdf4515"
+   },
+   {
+    "name": "Gisa and Geralf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "bce9bf8d-4d22-4967-bd9e-27fe444ef3f6"
+   },
+   {
+    "name": "Gleaming Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "94fa19ef-3e27-43a6-ac19-c4f532dfac8d"
+   },
+   {
+    "name": "Grave Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "3b4faa6e-5013-4c59-80f5-662a386672eb"
+   },
+   {
+    "name": "Gravecrawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.03,
+    "id": "6987d609-ba0f-42bf-9b61-bdfb943c03b5"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Havengul Lich",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.56,
+    "id": "ecbeb845-a7b7-4020-b28a-61f83e78dcc2"
+   },
+   {
+    "name": "Josu Vess, Lich Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "30553f61-6edf-4e7b-b60f-b8f62ca2bcad"
+   },
+   {
+    "name": "Liliana's Devotee",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6cffbebb-db4c-4bbd-aa4d-9ddae4c88a44"
+   },
+   {
+    "name": "Liliana's Standard Bearer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e60aaa4e-267c-4909-8abe-414a04d2c127"
+   },
+   {
+    "name": "Lord of the Accursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "20bfecb3-2dc8-4549-9297-413131de8fdc"
+   },
+   {
+    "name": "Loyal Subordinate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7dce1768-41de-439f-a17e-77ffd84cd13f"
+   },
+   {
+    "name": "Midnight Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f229b0e6-1ffd-410e-b04b-a0afc179c58c"
+   },
+   {
+    "name": "Mire Triton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "a070b7af-7c85-4129-81ca-e2ec0540085e"
+   },
+   {
+    "name": "Overseer of the Damned",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "0a1a06a4-af73-43e3-a2cd-3a2f0f9b18f0"
+   },
+   {
+    "name": "Plague Belcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.65,
+    "id": "280ae211-f025-4971-83e6-118ca08a1911"
+   },
+   {
+    "name": "Prophet of the Scarab",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "0208b947-78d9-45bd-855f-846d9a7c547d"
+   },
+   {
+    "name": "Unbreathing Horde",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "dd119aa8-8414-4942-9a28-3e68a9a52a8e"
+   },
+   {
+    "name": "Undead Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "9c3baad6-d087-436f-a9f4-c138639e3422"
+   },
+   {
+    "name": "Vengeful Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.02,
+    "id": "7c11c11d-9809-4031-8cbc-21aef07d7f1f"
+   },
+   {
+    "name": "Vizier of the Scorpion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2444c7dc-7aa1-4476-8660-19d26607306d"
+   },
+   {
+    "name": "Dreadhorde Invasion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "9bbfad2d-a3b5-4119-aea4-0793b7a9da88"
+   },
+   {
+    "name": "Endless Ranks of the Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 4.57,
+    "id": "155ae16c-f32b-421d-a92a-bf13d9f32891"
+   },
+   {
+    "name": "Liliana's Mastery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "a92ee6ec-eebf-40b4-9dd9-c0551e33f5ff"
+   },
+   {
+    "name": "Open the Graves",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.53,
+    "id": "130978d1-0b20-4dfa-85f5-3ff2bc2cfda3"
+   },
+   {
+    "name": "Rooftop Storm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 2.4,
+    "id": "31146f03-cb5e-4f33-aad7-ce970b914d90"
+   },
+   {
+    "name": "Cruel Revival",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "5f4b76ac-550e-4450-bade-66b176add109"
+   },
+   {
+    "name": "Lazotep Plating",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f03b5405-6016-405b-a504-a454731b9276"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Rise of the Dread Marn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "9d3a1ec1-f362-494d-a23b-6a963ce44fdd"
+   },
+   {
+    "name": "Sinister Sabotage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "c3471c9c-6354-483f-960d-494f0e0a424f"
+   },
+   {
+    "name": "Undermine",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 3.62,
+    "id": "a23735a3-8ec8-48ae-8bd0-3b6b782690c8"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Liliana, Death's Majesty",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.67,
+    "id": "69264ed3-b31f-4b92-aec1-e46f91b2068d"
+   },
+   {
+    "name": "Army of the Damned",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.93,
+    "id": "b46b0818-cd87-41b4-85d2-c474b995d4c0"
+   },
+   {
+    "name": "Crippling Fear",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.72,
+    "id": "713a28c0-0d12-4c62-bc91-59c2ddfc9ef8"
+   },
+   {
+    "name": "Distant Melody",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad"
+   },
+   {
+    "name": "Dread Summons",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "dfb5dd33-6e5b-4d78-92fa-678c9f01c606"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Necromantic Selection",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "2002d779-9ea2-432b-8c15-d61995b8adda"
+   },
+   {
+    "name": "Necrotic Hex",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "009d2fb8-6144-46d9-9085-26232c174109"
+   },
+   {
+    "name": "Syphon Flesh",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "63124d37-d16c-48d6-b1a2-a1a3834b3dc1"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   },
+   {
+    "name": "Zombie Apocalypse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.76,
+    "id": "854ae40d-ee52-434e-8fe0-1b5a0d4ea58b"
+   }
+  ],
+  "curve": [
+   6,
+   4,
+   10,
+   19,
+   7,
+   9,
+   3,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 30,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 10
+  },
+  "usd": 47,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Wilhelt, the Rotcleaver",
+   "id": "2501a911-d072-436d-ae3b-a5164e3b30aa",
+   "usd": 9.31,
+   "cmc": 4,
+   "type": "Legendary Creature — Zombie Warrior",
+   "synergy": 0.51,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Necroduality",
+   "id": "6385509a-6814-4039-83fb-1fa5a7439696",
+   "usd": 8.53,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.46,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Cryptbreaker",
+   "id": "629e37d1-c0f3-44f2-926e-41eb3687c1d9",
+   "usd": 1.03,
+   "cmc": 1,
+   "type": "Creature — Zombie",
+   "synergy": 0.43,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Undead Warchief",
+   "id": "01482b0c-d05b-4356-9144-e044159f4dcb",
+   "usd": 17.99,
+   "cmc": 4,
+   "type": "Creature — Zombie",
+   "synergy": 0.42,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Zombie Master",
+   "id": "c25eb8c9-4209-4fe4-8b02-be16d7d7bdf5",
+   "usd": null,
+   "cmc": 3,
+   "type": "Creature — Zombie",
+   "synergy": 0.41,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Training Grounds",
+   "id": "991c27ed-f53c-48c6-8c12-282f44b8d441",
+   "usd": 7.61,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Headless Rider",
+   "id": "c24018e8-b8f1-44a5-9355-8b79f363569d",
+   "usd": 1.79,
+   "cmc": 3,
+   "type": "Creature — Zombie",
+   "synergy": 0.37,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Cleaver Skaab",
+   "id": "30498d6c-29e2-4d05-a5bc-e2e623c5704d",
+   "usd": 3.6,
+   "cmc": 4,
+   "type": "Creature — Zombie Horror",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "The Scarab God",
+    "Mirror-Mad Phantasm"
+   ],
+   "results": [
+    "Infinite self-mill"
+   ],
+   "id": "2084-2294"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419",
+   "large": "https://cards.scryfall.io/large/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419",
+   "png": "https://cards.scryfall.io/png/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.png?1783936419",
+   "art": "https://cards.scryfall.io/art_crop/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419",
+   "border": "https://cards.scryfall.io/border_crop/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419"
+  },
+  "set": "Amonkhet Invocations",
+  "artist": "Grzegorz Rutkowski"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Amonkhet Invocations",
+   "setCode": "mp2",
+   "released": "2017-04-28",
+   "artist": "Grzegorz Rutkowski",
+   "illustration": "886af9db-bd86-4a2a-b7bc-379219926e7e",
+   "usd": 275.92,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mp2/53/the-scarab-god?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419",
+     "large": "https://cards.scryfall.io/large/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419",
+     "png": "https://cards.scryfall.io/png/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.png?1783936419",
+     "art": "https://cards.scryfall.io/art_crop/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419",
+     "border": "https://cards.scryfall.io/border_crop/front/4/5/456b330e-5ff7-4192-bc6f-2f2b4654bee7.jpg?1783936419"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-12-02",
+   "artist": "Barely Human",
+   "illustration": "a7743393-3c3b-465b-9b12-f7ecd5348c63",
+   "usd": 22.09,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/sld/900/the-scarab-god?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/0/2025bd7b-ddef-40cf-9ffd-80591a67b508.jpg?1783918780",
+     "large": "https://cards.scryfall.io/large/front/2/0/2025bd7b-ddef-40cf-9ffd-80591a67b508.jpg?1783918780",
+     "png": "https://cards.scryfall.io/png/front/2/0/2025bd7b-ddef-40cf-9ffd-80591a67b508.png?1783918780",
+     "art": "https://cards.scryfall.io/art_crop/front/2/0/2025bd7b-ddef-40cf-9ffd-80591a67b508.jpg?1783918780",
+     "border": "https://cards.scryfall.io/border_crop/front/2/0/2025bd7b-ddef-40cf-9ffd-80591a67b508.jpg?1783918780"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Lius Lasahido",
+   "illustration": "21600ba2-0d50-4e68-a33e-522d240be5fd",
+   "usd": 2.1,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/HOU-145/the-scarab-god?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/6/36bbd062-e5a2-4fae-8cf5-f15232bfcee7.jpg?1787680853",
+     "large": "https://cards.scryfall.io/large/front/3/6/36bbd062-e5a2-4fae-8cf5-f15232bfcee7.jpg?1787680853",
+     "png": "https://cards.scryfall.io/png/front/3/6/36bbd062-e5a2-4fae-8cf5-f15232bfcee7.png?1787680853",
+     "art": "https://cards.scryfall.io/art_crop/front/3/6/36bbd062-e5a2-4fae-8cf5-f15232bfcee7.jpg?1787680853",
+     "border": "https://cards.scryfall.io/border_crop/front/3/6/36bbd062-e5a2-4fae-8cf5-f15232bfcee7.jpg?1787680853"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Scarab God lidera um deck azul e preto (Dimir) de Zumbis que traz criaturas poderosas de volta do cemitério. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Scarab God custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Diregraf Captain, Rooftop Storm, Death Baron."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Diregraf Captain",
+   "Rooftop Storm",
+   "Death Baron",
+   "Gravecrawler"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 18 cartas da lista também. O campo enche rápido.",
+    "n": 22
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 6,
+   "wipe": 3,
+   "counter": 3,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 4,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 22,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "No início do seu turno, cada oponente perde vida igual ao número de zumbis que você tem. Pagando 4, você transforma uma criatura de qualquer cemitério num zumbi 4/4 com as habilidades dela. Se morrer, volta para a sua mão.",
+   "use": "Use criaturas com efeitos fortes e encha os cemitérios. Qualquer criatura que morreu, sua ou do oponente, vira um zumbi seu, e todo turno os zumbis drenam vida da mesa."
+  }
+ }
+}

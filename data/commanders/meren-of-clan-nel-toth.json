@@ -1,0 +1,925 @@
+{
+ "name": "Meren of Clan Nel Toth",
+ "slug": "meren-of-clan-nel-toth",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 23119,
+ "type": "Legendary Creature — Human Shaman",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026",
+  "art": "https://cards.scryfall.io/art_crop/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026",
+  "small": "https://cards.scryfall.io/small/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 50,
+ "strategies": {
+  "tokens": 0.07,
+  "stompy": 0.05,
+  "aristocrats": 0.74,
+  "mill": 0.07,
+  "control": 0.09,
+  "combo": 0.23,
+  "reanimator": 1
+ },
+ "motors": {},
+ "table": {
+  "engine": 0.1,
+  "reactive": 0.09
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Aristocrats",
+  "Graveyard",
+  "Sacrifice",
+  "Combo",
+  "Birthing Pod"
+ ],
+ "oracle": "Whenever another creature you control dies, you get an experience counter.\nAt the beginning of your end step, choose target creature card in your graveyard. If that card's mana value is less than or equal to the number of experience counters you have, return it to the battlefield. Otherwise, put it into your hand.",
+ "manaCost": "{2}{B}{G}",
+ "scryfall": "https://scryfall.com/card/tdc/297/meren-of-clan-nel-toth?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/meren-of-clan-nel-toth",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Karador, Ghost Chieftain",
+  "Muldrotha, the Gravetide",
+  "Mazirek, Kraul Death Priest",
+  "Savra, Queen of the Golgari",
+  "Jarad, Golgari Lich Lord",
+  "Nethroi, Apex of Death"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "92d4646c-a375-4835-aa58-8bb77d1a5abf"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Grim Backwoods",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "606c5f42-fe5f-4dcd-b8f4-b67beabe3f0a"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Swamp",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Butcher of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.52,
+    "id": "9d805499-0739-403e-8447-ed2707dc9eb2"
+   },
+   {
+    "name": "Cankerbloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "89b39293-6f57-4294-85fc-c718bdbb4d40"
+   },
+   {
+    "name": "Carrion Feeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.08,
+    "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53"
+   },
+   {
+    "name": "Caustic Caterpillar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "f03d4e0d-bddd-4835-91b8-11c2f15e54c3"
+   },
+   {
+    "name": "Dawntreader Elk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "524fab2b-ff28-4e02-9f25-e038c754b2cf"
+   },
+   {
+    "name": "Demon's Disciple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "cc7f2ce1-b442-4051-b1fe-90efde9bc181"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Foundation Breaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "d990b59f-2ad1-4224-9f1e-2574eadce1a3"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Grim Haruspex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.86,
+    "id": "f5c19b87-e114-46d4-9f6c-c02e838a08dd"
+   },
+   {
+    "name": "Honest Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "259ddf66-76af-4857-83c3-c812327a6e23"
+   },
+   {
+    "name": "Insidious Fungus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.5,
+    "id": "d60d2e62-06da-410a-81ed-6cebb2632fb6"
+   },
+   {
+    "name": "Izoni, Thousand-Eyed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "75955b0e-12d6-40ba-aab5-b7b7e2bde121"
+   },
+   {
+    "name": "Jarad, Golgari Lich Lord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.04,
+    "id": "6870b355-e53d-4fa2-887b-0f0445bcd9c5"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Merciless Executioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.85,
+    "id": "7b135177-4786-4ebe-98cd-c1db9444e577"
+   },
+   {
+    "name": "Midnight Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f229b0e6-1ffd-410e-b04b-a0afc179c58c"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Poison-Tip Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.42,
+    "id": "1677d49e-3d63-45bd-9849-01b1bdd95ad8"
+   },
+   {
+    "name": "Ravenous Chupacabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "a4dfbac0-1849-41c5-853a-1fee108d0b01"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Shriekmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "ed2d62c2-85c9-4fd4-8a7e-0017640606be"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spore Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6d42fd52-34ea-4d1b-80dc-58fb0593bb5b"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Viridian Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "e488ed05-d63a-4852-b5e9-d7357c60c3e6"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Wight of the Reliquary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "a8c6ee26-fa74-4859-9a94-89b476d218d2"
+   },
+   {
+    "name": "Woe Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f458ae68-5cda-4c40-a348-47b4196fba02"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Deadbridge Chant",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "e67b8f21-c173-4d1d-8224-2eba4bcc6975"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Evolutionary Leap",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.77,
+    "id": "4d007d3c-3356-4394-9bcd-2b2c1031c20b"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Golgari Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.81,
+    "id": "9d467e61-bbec-4cea-bd5d-f10555910c9d"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Buried Alive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "76878b19-2916-4f3f-bee5-20846bc9e2db"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Jarad's Orders",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "c59171ce-7dc6-4dd9-a124-3c2c3028d93d"
+   },
+   {
+    "name": "Mulch",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "9f6afdab-b41f-4713-b74a-e90e8bbbaf0a"
+   },
+   {
+    "name": "Primal Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "6664675f-1ef6-49ba-8f08-cfeac2f38ec7"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   4,
+   10,
+   15,
+   17,
+   8,
+   5,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 39,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 8
+  },
+  "usd": 50,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Protean Hulk",
+   "id": "69bf0bb7-3076-4dbf-a72e-4d91560be2fe",
+   "usd": 7.98,
+   "cmc": 7,
+   "type": "Creature — Beast",
+   "synergy": 0.41,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Blood Artist",
+   "id": "ca71a9fb-f169-4804-8275-985d941bbb97",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Braids, Arisen Nightmare",
+   "id": "f96223d0-04c4-40c2-87a9-0c6bc74adddb",
+   "usd": 4.22,
+   "cmc": 3,
+   "type": "Legendary Creature — Nightmare",
+   "synergy": 0.37,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.28,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "High Market",
+   "id": "894aa6b6-0d08-4c43-8734-9cb7b31359c6",
+   "usd": 0.53,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.35,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.33,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Haywire Mite",
+   "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7",
+   "usd": 0.52,
+   "cmc": 1,
+   "type": "Artifact Creature — Insect",
+   "synergy": 0.32,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.32,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Meren of Clan Nel Toth",
+    "Coretapper",
+    "Magistrate's Scepter"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "3492-3609-4164"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495",
+   "large": "https://cards.scryfall.io/large/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495",
+   "png": "https://cards.scryfall.io/png/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.png?1783915495",
+   "art": "https://cards.scryfall.io/art_crop/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495",
+   "border": "https://cards.scryfall.io/border_crop/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495"
+  },
+  "set": "Commander Masters",
+  "artist": "Vance Kelly"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Vance Kelly",
+   "illustration": "c61a4663-d613-4b95-b470-9e5988d5ad31",
+   "usd": 3.75,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/685/meren-of-clan-nel-toth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495",
+     "large": "https://cards.scryfall.io/large/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495",
+     "png": "https://cards.scryfall.io/png/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.png?1783915495",
+     "art": "https://cards.scryfall.io/art_crop/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495",
+     "border": "https://cards.scryfall.io/border_crop/front/4/a/4a7ef286-666f-4a35-9d3f-12a0e888e35a.jpg?1783915495"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-03-08",
+   "artist": "Cynthia Sheppard",
+   "illustration": "c6884950-24f3-4aeb-ac54-ae2690162032",
+   "usd": 47.15,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/52/meren-of-clan-nel-toth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/1/91190972-7c9d-4a16-b7b8-0fcf3dbcebd5.jpg?1783931310",
+     "large": "https://cards.scryfall.io/large/front/9/1/91190972-7c9d-4a16-b7b8-0fcf3dbcebd5.jpg?1783931310",
+     "png": "https://cards.scryfall.io/png/front/9/1/91190972-7c9d-4a16-b7b8-0fcf3dbcebd5.png?1783931310",
+     "art": "https://cards.scryfall.io/art_crop/front/9/1/91190972-7c9d-4a16-b7b8-0fcf3dbcebd5.jpg?1783931310",
+     "border": "https://cards.scryfall.io/border_crop/front/9/1/91190972-7c9d-4a16-b7b8-0fcf3dbcebd5.jpg?1783931310"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Tarkir: Dragonstorm Commander",
+   "setCode": "tdc",
+   "released": "2025-04-11",
+   "artist": "Mark Winters",
+   "illustration": "34f76b57-924d-4d09-b1f3-5185320a2498",
+   "usd": 2.47,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tdc/297/meren-of-clan-nel-toth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026",
+     "large": "https://cards.scryfall.io/large/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026",
+     "png": "https://cards.scryfall.io/png/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.png?1783907026",
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026",
+     "border": "https://cards.scryfall.io/border_crop/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Meren of Clan Nel Toth lidera um deck preto e verde (Golgari) que traz criaturas poderosas de volta do cemitério. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Meren of Clan Nel Toth custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Spore Frog, Plaguecrafter, Sakura-Tribe Elder."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Spore Frog",
+   "Plaguecrafter",
+   "Sakura-Tribe Elder",
+   "Gray Merchant of Asphodel"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 2,
+   "graveyard": 5,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Cada criatura sua que morre dá a você um marcador de experiência. No fim do seu turno, você traz uma criatura do cemitério ao campo se o custo dela couber nos marcadores; senão, ela volta para a mão.",
+   "use": "Use criaturas com efeitos ao entrar ou ao morrer e formas de sacrificá-las. Todo turno uma delas volta do cemitério, então nada que você perde fica perdido."
+  }
+ }
+}

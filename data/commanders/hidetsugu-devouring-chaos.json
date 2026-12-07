@@ -1,0 +1,982 @@
+{
+ "name": "Hidetsugu, Devouring Chaos",
+ "slug": "hidetsugu-devouring-chaos",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1316,
+ "type": "Legendary Creature — Ogre Demon",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.jpg?1783923885",
+  "art": "https://cards.scryfall.io/art_crop/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.jpg?1783923885",
+  "small": "https://cards.scryfall.io/small/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.jpg?1783923885"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 49,
+ "strategies": {
+  "tokens": 0.08,
+  "stompy": 0.48,
+  "aristocrats": 0.3,
+  "burn": 1,
+  "control": 0.08,
+  "theft": 0.08,
+  "combo": 0.1,
+  "chaos": 0.1
+ },
+ "motors": {
+  "draw": 0.4,
+  "permanents": 0.08
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.1,
+  "reactive": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "Burn",
+  "Big Mana",
+  "Topdeck",
+  "Aristocrats",
+  "Exile",
+  "Sacrifice"
+ ],
+ "oracle": "{B}, Sacrifice a creature: Scry 2.\n{2}{R}, {T}: Exile the top card of your library. You may play that card this turn. When you exile a nonland card this way, Hidetsugu deals damage equal to the exiled card's mana value to any target.",
+ "manaCost": "{3}{B}",
+ "scryfall": "https://scryfall.com/card/neo/99/hidetsugu-devouring-chaos?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/hidetsugu-devouring-chaos",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Prosper, Tome-Bound",
+  "Ob Nixilis, Captive Kingpin",
+  "Florian, Voldaren Scion",
+  "Juri, Master of the Revue",
+  "Mahadi, Emporium Master",
+  "Chainer, Nightmare Adept"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Brainstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "6e86ad39-2a90-466d-b188-056216429f4e"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Peak",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.82,
+    "id": "7e6f1a55-0fec-4b94-9640-9110ca8d0212"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Angrath's Marauders",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.53,
+    "id": "cf0a0bef-ed72-4fdf-9799-6f6430c8a8a7"
+   },
+   {
+    "name": "Avatar of Fury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.33,
+    "id": "f137e17e-6856-49c5-9878-8c5c8f3c1518"
+   },
+   {
+    "name": "Bloodsoaked Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "275d6137-5eff-4e82-8232-64e8679bc11c"
+   },
+   {
+    "name": "Boggart Cursecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "b0b67eb9-0d88-4f2c-8063-e8bedfa78556"
+   },
+   {
+    "name": "Chandra's Incinerator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.41,
+    "id": "ed875705-b7b6-4464-b16f-61629ffed04f"
+   },
+   {
+    "name": "Combustible Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "c80e620e-bece-4c48-9dd6-7bcdacabf521"
+   },
+   {
+    "name": "Endrider Catalyzer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "55a5a67b-d969-4ba4-9dcc-32d0c2e5c04a"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Gorex, the Tombshell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.31,
+    "id": "7231c1b0-0352-4dfd-9f29-143ae6d49b76"
+   },
+   {
+    "name": "Greater Gargadon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 0.34,
+    "id": "76bf6bf0-4821-41eb-bacc-32e9a2d47845"
+   },
+   {
+    "name": "Greedy Freebooter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.96,
+    "id": "692fe4e8-13b4-4bec-938e-a8073a7fbd71"
+   },
+   {
+    "name": "Haunt of the Dead Marshes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.12,
+    "id": "37a12935-c927-4d25-a7e5-17a0b6229c60"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Ingot Chewer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "c2086d4e-c202-4677-8dee-ecabd61cf921"
+   },
+   {
+    "name": "Juri, Master of the Revue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5006eae5-3b77-45ab-a907-f5094b2eaf1f"
+   },
+   {
+    "name": "Kaervek the Merciless",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "95c5bd95-b483-4dfb-9010-cfee47d22468"
+   },
+   {
+    "name": "Mahadi, Emporium Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.03,
+    "id": "c3da2b1a-76c5-4d36-bdf8-025b86f61eb5"
+   },
+   {
+    "name": "Mayhem Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "674f3a8a-4552-4289-b92a-06ce158f115c"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Persistent Specimen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "acf75284-5568-45c5-b2a5-3fece06171e4"
+   },
+   {
+    "name": "Rakdos, Lord of Riots",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.35,
+    "id": "3d0d5a41-8251-437c-a4a0-3b712281ebb0"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Scuzzback Scrounger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.66,
+    "id": "0ea4a895-19c0-47af-ad9c-5db88ea9ae05"
+   },
+   {
+    "name": "Shadow of Mortality",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 15,
+    "usd": 0.59,
+    "id": "40cbb0db-94e9-4988-b900-ced4f9e6d4ed"
+   },
+   {
+    "name": "Shriekmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "ed2d62c2-85c9-4fd4-8a7e-0017640606be"
+   },
+   {
+    "name": "Sin Prodder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "db89172e-0542-4858-9e65-38b1bac8cdeb"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Squee, the Immortal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.32,
+    "id": "a8232acd-4645-489c-8cf1-4efdc75d9322"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Baneful Omen",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 1.76,
+    "id": "2bff6e03-b6af-4f54-b365-9a6db2dbb595"
+   },
+   {
+    "name": "Gratuitous Violence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "e89024c5-eef5-468c-92b4-e53dd212909c"
+   },
+   {
+    "name": "Havoc Festival",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.39,
+    "id": "04560623-c768-4273-a40d-7e3f39e832cf"
+   },
+   {
+    "name": "Phyresis",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "0059d21b-0725-4806-8691-2451db36787f"
+   },
+   {
+    "name": "Shadows of the Past",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "35139a18-28c7-4a8f-986a-47e909cc23eb"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Curtains' Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.66,
+    "id": "9899d9c7-7c68-4d10-8249-5d1193f77030"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Jennika's Technique",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "df559199-c8b9-455b-aa07-0a042348de96"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Aberrant Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "a27a3d4b-caa7-4c5e-b1f3-aa607d3b157d"
+   },
+   {
+    "name": "Act of Treason",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "a1a9d323-fb40-411b-a0e7-64024bc6ba58"
+   },
+   {
+    "name": "Bloodsoaked Insight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.32,
+    "id": "0a08e0d2-1e60-47f5-9228-4c11a127089d"
+   },
+   {
+    "name": "Brass's Bounty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.62,
+    "id": "65fe7127-b0ec-400f-97f1-6e17ab8e319d"
+   },
+   {
+    "name": "Explosive Singularity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 10,
+    "usd": 0.4,
+    "id": "e6cdd822-44a1-4d58-9de4-69fc56eae255"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Hit the Mother Lode",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.49,
+    "id": "e75f460c-43e2-4353-8b73-71ff8651a79d"
+   },
+   {
+    "name": "In Garruk's Wake",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 2.71,
+    "id": "57a6f727-8239-45e6-9dbb-67d2d3c9239d"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   },
+   {
+    "name": "Volcanic Salvo",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 12,
+    "usd": 0.23,
+    "id": "fdd9dda5-0386-45a4-aec1-853137281934"
+   }
+  ],
+  "curve": [
+   5,
+   9,
+   13,
+   10,
+   3,
+   3,
+   6,
+   13
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 29,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 12
+  },
+  "usd": 49,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Ophiomancer",
+   "id": "baf793b6-9612-43f3-9f1b-2e53e81cb89f",
+   "usd": 1.43,
+   "cmc": 3,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.47,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "City on Fire",
+   "id": "6f455cc1-a822-44ef-ba7c-bfcff69bd45e",
+   "usd": 9.72,
+   "cmc": 8,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Varragoth, Bloodsky Sire",
+   "id": "efa8dbf0-4e5a-452b-826f-5813e8cd9d85",
+   "usd": 4.21,
+   "cmc": 3,
+   "type": "Legendary Creature — Demon Rogue",
+   "synergy": 0.41,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blasphemous Act",
+   "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
+   "usd": 1.03,
+   "cmc": 9,
+   "type": "Sorcery",
+   "synergy": 0.21,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Keen Duelist",
+   "id": "0446a3df-6f77-4b86-b694-ce99feb3d9ab",
+   "usd": 0.3,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.4,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Charred Foyer // Warped Space",
+   "id": "a128e6d1-b90f-45a1-b587-f8c29bd0ec8c",
+   "usd": 2.71,
+   "cmc": 10,
+   "type": "Enchantment — Room // Enchantment — Room",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Neheb, the Eternal",
+   "id": "1b182626-5090-4393-9cc0-ca172285624d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sensei's Divining Top",
+   "id": "e5142b7a-e580-4737-a4aa-2590f6610ceb",
+   "usd": 34.73,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773",
+   "large": "https://cards.scryfall.io/large/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773",
+   "png": "https://cards.scryfall.io/png/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.png?1783923773",
+   "art": "https://cards.scryfall.io/art_crop/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773",
+   "border": "https://cards.scryfall.io/border_crop/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773"
+  },
+  "set": "Kamigawa: Neon Dynasty",
+  "artist": "SENNSU"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "SENNSU",
+   "illustration": "aa732f2c-9676-48ed-a45d-1ae3ffef48b4",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/378/hidetsugu-devouring-chaos?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773",
+     "large": "https://cards.scryfall.io/large/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773",
+     "png": "https://cards.scryfall.io/png/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.png?1783923773",
+     "art": "https://cards.scryfall.io/art_crop/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773",
+     "border": "https://cards.scryfall.io/border_crop/front/3/9/3981fc94-efb5-4256-8adb-4538515a085c.jpg?1783923773"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "SENNSU",
+   "illustration": "bee42115-ca17-4106-8e42-6e012f634c32",
+   "usd": 546.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/429/hidetsugu-devouring-chaos?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/8/4826991d-c3c3-45ff-9dfc-4246a84b40e0.jpg?1783923754",
+     "large": "https://cards.scryfall.io/large/front/4/8/4826991d-c3c3-45ff-9dfc-4246a84b40e0.jpg?1783923754",
+     "png": "https://cards.scryfall.io/png/front/4/8/4826991d-c3c3-45ff-9dfc-4246a84b40e0.png?1783923754",
+     "art": "https://cards.scryfall.io/art_crop/front/4/8/4826991d-c3c3-45ff-9dfc-4246a84b40e0.jpg?1783923754",
+     "border": "https://cards.scryfall.io/border_crop/front/4/8/4826991d-c3c3-45ff-9dfc-4246a84b40e0.jpg?1783923754"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "SENNSU",
+   "illustration": "aa0ec858-7186-4ca3-b881-250758e7fd4d",
+   "usd": 35.7,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/432/hidetsugu-devouring-chaos?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/8/78c0b64b-cade-414d-b893-ac1b633c66d0.jpg?1783923753",
+     "large": "https://cards.scryfall.io/large/front/7/8/78c0b64b-cade-414d-b893-ac1b633c66d0.jpg?1783923753",
+     "png": "https://cards.scryfall.io/png/front/7/8/78c0b64b-cade-414d-b893-ac1b633c66d0.png?1783923753",
+     "art": "https://cards.scryfall.io/art_crop/front/7/8/78c0b64b-cade-414d-b893-ac1b633c66d0.jpg?1783923753",
+     "border": "https://cards.scryfall.io/border_crop/front/7/8/78c0b64b-cade-414d-b893-ac1b633c66d0.jpg?1783923753"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "SENNSU",
+   "illustration": "7ba191ba-255d-4abc-99ec-3fda4ca09473",
+   "usd": 39.19,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/431/hidetsugu-devouring-chaos?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/2/92da2c98-afe0-4e7a-9510-5a74cc2cdde4.jpg?1783923753",
+     "large": "https://cards.scryfall.io/large/front/9/2/92da2c98-afe0-4e7a-9510-5a74cc2cdde4.jpg?1783923753",
+     "png": "https://cards.scryfall.io/png/front/9/2/92da2c98-afe0-4e7a-9510-5a74cc2cdde4.png?1783923753",
+     "art": "https://cards.scryfall.io/art_crop/front/9/2/92da2c98-afe0-4e7a-9510-5a74cc2cdde4.jpg?1783923753",
+     "border": "https://cards.scryfall.io/border_crop/front/9/2/92da2c98-afe0-4e7a-9510-5a74cc2cdde4.jpg?1783923753"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "SENNSU",
+   "illustration": "49c2fe34-ddc9-4218-be04-ff10283ded92",
+   "usd": 122.52,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/430/hidetsugu-devouring-chaos?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/0/c046b0b3-05f0-4468-817f-355e87552faf.jpg?1783923754",
+     "large": "https://cards.scryfall.io/large/front/c/0/c046b0b3-05f0-4468-817f-355e87552faf.jpg?1783923754",
+     "png": "https://cards.scryfall.io/png/front/c/0/c046b0b3-05f0-4468-817f-355e87552faf.png?1783923754",
+     "art": "https://cards.scryfall.io/art_crop/front/c/0/c046b0b3-05f0-4468-817f-355e87552faf.jpg?1783923754",
+     "border": "https://cards.scryfall.io/border_crop/front/c/0/c046b0b3-05f0-4468-817f-355e87552faf.jpg?1783923754"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Isis",
+   "illustration": "e6bac8b4-0c7b-4ddd-9add-3af65c1e2824",
+   "usd": 0.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/454/hidetsugu-devouring-chaos?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/9/e9655d9c-d4fb-4ced-b841-543eb4d88d2f.jpg?1783923746",
+     "large": "https://cards.scryfall.io/large/front/e/9/e9655d9c-d4fb-4ced-b841-543eb4d88d2f.jpg?1783923746",
+     "png": "https://cards.scryfall.io/png/front/e/9/e9655d9c-d4fb-4ced-b841-543eb4d88d2f.png?1783923746",
+     "art": "https://cards.scryfall.io/art_crop/front/e/9/e9655d9c-d4fb-4ced-b841-543eb4d88d2f.jpg?1783923746",
+     "border": "https://cards.scryfall.io/border_crop/front/e/9/e9655d9c-d4fb-4ced-b841-543eb4d88d2f.jpg?1783923746"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Isis",
+   "illustration": "e6bac8b4-0c7b-4ddd-9add-3af65c1e2824",
+   "usd": 0.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/99/hidetsugu-devouring-chaos?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.jpg?1783923885",
+     "large": "https://cards.scryfall.io/large/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.jpg?1783923885",
+     "png": "https://cards.scryfall.io/png/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.png?1783923885",
+     "art": "https://cards.scryfall.io/art_crop/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.jpg?1783923885",
+     "border": "https://cards.scryfall.io/border_crop/front/6/f/6f4142d3-f7ca-4613-a6e5-528cf1f22383.jpg?1783923885"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Hidetsugu lidera um deck preto e vermelho (Rakdos) que causa dano a todos os oponentes ao mesmo tempo, comprando muitas cartas. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Hidetsugu custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Shadow of Mortality, Chandra's Incinerator, Baneful Omen."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Shadow of Mortality",
+   "Chandra's Incinerator",
+   "Baneful Omen",
+   "Volcanic Salvo"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 7,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 7,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Sacrificando criatura, prevê 2. Pagando 3 e virando, exila o topo para jogar e causa dano igual ao custo.",
+   "use": "Prepare o topo com previsão e ponha cartas caras lá."
+  }
+ }
+}

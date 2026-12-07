@@ -1,0 +1,947 @@
+{
+ "name": "Cloud, Midgar Mercenary",
+ "slug": "cloud-midgar-mercenary",
+ "colors": [
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 9428,
+ "type": "Legendary Creature — Human Soldier Mercenary",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+  "art": "https://cards.scryfall.io/art_crop/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+  "small": "https://cards.scryfall.io/small/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 80,
+ "strategies": {
+  "tokens": 0.06,
+  "voltron": 1,
+  "control": 0.07
+ },
+ "motors": {
+  "counters": 0.13,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.14,
+  "engine": 0.06,
+  "reactive": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Equipment",
+  "Voltron",
+  "Artifacts",
+  "Aggro",
+  "Modified Creatures",
+  "Stax"
+ ],
+ "oracle": "When Cloud enters, search your library for an Equipment card, reveal it, put it into your hand, then shuffle.\nAs long as Cloud is equipped, if a triggered ability of Cloud or an Equipment attached to it triggers, that ability triggers an additional time.",
+ "manaCost": "{W}{W}",
+ "scryfall": "https://scryfall.com/card/fin/10/cloud-midgar-mercenary?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/cloud-midgar-mercenary",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Balan, Wandering Knight",
+  "Halvar, God of Battle",
+  "Sram, Senior Edificer",
+  "Ardenn, Intrepid Archaeologist",
+  "Kellan, the Fae-Blooded",
+  "Astor, Bearer of Blades"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adaptive Omnitool",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.85,
+    "id": "9e84f840-d7c6-4a82-8891-3d12281020ee"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bloodforged Battle-Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.99,
+    "id": "14f12690-377e-46ae-bbae-f17c27b6acb4"
+   },
+   {
+    "name": "Champion's Helm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "91485ae9-f2bc-4c6a-8325-cb88632416f8"
+   },
+   {
+    "name": "Colossus Hammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.02,
+    "id": "897a134e-7e61-4fe1-bbae-23ef1fe5c0cf"
+   },
+   {
+    "name": "Conformer Shuriken",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "019615fa-4bec-41e8-9c4c-2c6f91bdefb2"
+   },
+   {
+    "name": "Conqueror's Flail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.89,
+    "id": "d5f5399a-26c6-4ecd-9715-f6440f6958f1"
+   },
+   {
+    "name": "Darksteel Plate",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.45,
+    "id": "e3fb0104-3a31-41fd-be98-af4656b43f8c"
+   },
+   {
+    "name": "Explorer's Scope",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "be120499-fe2f-4c21-982c-566d0dbbddff"
+   },
+   {
+    "name": "Fireshrieker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "484fbce6-71bd-40eb-a71b-86958a094708"
+   },
+   {
+    "name": "Genji Glove",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 7.98,
+    "id": "f724dde1-84b0-4e3b-a9b8-44cd22bb9f79"
+   },
+   {
+    "name": "Goldvein Pick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a241317d-2277-467e-a8f9-aa71c944e244"
+   },
+   {
+    "name": "Hero's Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6f2fa911-5735-4ee2-828f-59dea6927b20"
+   },
+   {
+    "name": "Hero's Heirloom",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "5b7c0d2d-7107-4599-8d49-c7c57d21e467"
+   },
+   {
+    "name": "Lightning Greaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.43,
+    "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78"
+   },
+   {
+    "name": "Machinist's Arsenal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.77,
+    "id": "ff976428-2145-4630-aab1-08870b90b2f0"
+   },
+   {
+    "name": "Mask of Memory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982"
+   },
+   {
+    "name": "Skullclamp",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 4.35,
+    "id": "e1da8b79-249b-439a-a0ad-c8784bd716df"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Sword of the Animist",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 4.05,
+    "id": "64401acc-d080-4763-b67a-95164c11c69e"
+   },
+   {
+    "name": "Trailblazer's Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.61,
+    "id": "aa05985b-e2cb-412f-a2ad-b8d723d9f451"
+   },
+   {
+    "name": "Ultima Weapon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 4.76,
+    "id": "b9162d08-a6ba-4e6e-b82c-9b092bd781dd"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "White Mage's Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "30db372e-0b4c-4e16-9667-bf3fda666f72"
+   },
+   {
+    "name": "Wrecking Ball Arm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "e1f16620-08d6-49bd-9f75-d89ae46bfd1f"
+   },
+   {
+    "name": "Buried Ruin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "7ab1a074-9d92-4125-9200-84cd035f8f53"
+   },
+   {
+    "name": "Ishgard, the Holy See",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.45,
+    "id": "068bc755-9d3d-430b-abc5-c775a5415bf9"
+   },
+   {
+    "name": "Plains",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Scavenger Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4412554b-73a3-4ca6-b8db-6d8466b60db5"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Adelbert Steiner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1a67a991-1e52-4676-a2e3-2bc7aa943ab3"
+   },
+   {
+    "name": "Ashe, Princess of Dalmasca",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "ffe0596f-ef99-4862-9386-0fe455259995"
+   },
+   {
+    "name": "Bastion Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1582488a-ad15-487e-9271-6d9330b46fb4"
+   },
+   {
+    "name": "Beatrix, Loyal General",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.55,
+    "id": "9da83b07-4978-4af7-be51-8aa8f35ec0bb"
+   },
+   {
+    "name": "Bronze Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.18,
+    "id": "8cd5cc66-2ade-4142-9269-7d9905b029e5"
+   },
+   {
+    "name": "Cid, Freeflier Pilot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "afa9e3e6-a633-46ad-b52a-48574b2f3d07"
+   },
+   {
+    "name": "Danitha Capashen, Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "21b78c55-20cf-4a65-b50b-2f8093465646"
+   },
+   {
+    "name": "Delivery Moogle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "f58840dc-c641-4092-8b67-9c0d449af715"
+   },
+   {
+    "name": "Elena, Turk Recruit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "d16553a3-65c3-4dec-af92-123d1e5dce10"
+   },
+   {
+    "name": "Helitrooper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "2073f387-9cdd-4184-8704-e6031c934b6d"
+   },
+   {
+    "name": "Kíli the Resourceful",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.98,
+    "id": "1805532f-6d99-47d0-9529-5f5831a7fdc8"
+   },
+   {
+    "name": "Puresteel Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.48,
+    "id": "d8f8a324-006d-4cb8-9816-620a603b4229"
+   },
+   {
+    "name": "Rosa, Resolute White Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.7,
+    "id": "c44e0ad6-9f44-4e4c-8c3b-3ee99409a740"
+   },
+   {
+    "name": "Sram, Senior Edificer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.75,
+    "id": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207"
+   },
+   {
+    "name": "Weapons Vendor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "c9e6b374-3e44-4df7-b0a3-4ef98dc08267"
+   },
+   {
+    "name": "Zack Fair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "f21f9161-5945-40da-8da0-446f6a4a1c23"
+   },
+   {
+    "name": "All That Glitters",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd"
+   },
+   {
+    "name": "Forge Anew",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 5.07,
+    "id": "56274b88-6e3f-4538-bb0c-eb5e52a58ef3"
+   },
+   {
+    "name": "SOLDIER Military Program",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "dddad2c2-bd19-42bd-aad6-bbf23ccef269"
+   },
+   {
+    "name": "Sidequest: Catch a Fish",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "bdb5452e-d97f-409b-91d0-2664f39b09b8"
+   },
+   {
+    "name": "Super-Soldier Serum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "845b0be1-4f85-4a8c-8205-dc85c8cf9a61"
+   },
+   {
+    "name": "Battle Menu",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "240e1466-bd02-423d-b829-234dcd2bfab2"
+   },
+   {
+    "name": "Clever Concealment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 4.79,
+    "id": "41d45a8a-ea1d-4fbc-86d2-5d6340f3b639"
+   },
+   {
+    "name": "Cloud's Limit Break",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "1eb10082-4f0a-41f9-9a70-0d3c7ead249f"
+   },
+   {
+    "name": "Dispatch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Restoration Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 2.53,
+    "id": "494e68e9-ecba-4482-82bc-207ad59144c1"
+   },
+   {
+    "name": "Slash of Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "da6d9529-3cb0-4adc-8209-b9b02db3bf54"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Ultimate Magic: Holy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "8fdb8414-2f08-42fb-ae0a-c7f0af1e144e"
+   },
+   {
+    "name": "You're Not Alone",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "1867b5cb-2bb0-4f49-b302-036fdffa2344"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Open the Armory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.39,
+    "id": "6db45698-9da9-4cea-b9bf-0f84ab276b51"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   },
+   {
+    "name": "Unfinished Business",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "76c9b6c1-05de-4c16-8ebf-ea68aa110a69"
+   },
+   {
+    "name": "Vanquish the Horde",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "ee5ef37c-6960-4396-9647-be61ac244c0e"
+   }
+  ],
+  "curve": [
+   5,
+   10,
+   25,
+   12,
+   5,
+   4,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 26,
+   "Terrenos": 36,
+   "Criaturas": 16,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 5
+  },
+  "usd": 80,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Buster Sword",
+   "id": "374d7383-a1a7-4eea-91f7-290180e14cc9",
+   "usd": 47.13,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.7,
+   "inclusion": 0.79,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sigarda's Aid",
+   "id": "531da950-dc96-4050-94a8-e01b73ddd965",
+   "usd": 17.72,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.64,
+   "inclusion": 0.75,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Stoneforge Mystic",
+   "id": "4d3473d0-b46f-41f5-ac1e-ba217f7747d4",
+   "usd": 28.91,
+   "cmc": 2,
+   "type": "Creature — Kor Artificer",
+   "synergy": 0.55,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sword of Feast and Famine",
+   "id": "c7710eb5-c56a-437b-8847-2a829c404d47",
+   "usd": 39.48,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.55,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Ardenn, Intrepid Archaeologist",
+   "id": "728b802c-969b-4865-b7a0-871c585d097a",
+   "usd": 2.78,
+   "cmc": 3,
+   "type": "Legendary Creature — Kor Scout",
+   "synergy": 0.54,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sword of Fire and Ice",
+   "id": "2626d4c9-fcef-4057-a154-7d987a4a4b84",
+   "usd": 43.15,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.52,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Steelshaper's Gift",
+   "id": "55d61383-b739-4422-a76c-d8cbca13c5b2",
+   "usd": 8.83,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.49,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Hammer of Nazahn",
+   "id": "e77a8ac1-f40d-423e-a0b3-0a8e236a6c1e",
+   "usd": 12.45,
+   "cmc": 4,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.5,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641",
+   "large": "https://cards.scryfall.io/large/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641",
+   "png": "https://cards.scryfall.io/png/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.png?1783904641",
+   "art": "https://cards.scryfall.io/art_crop/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641",
+   "border": "https://cards.scryfall.io/border_crop/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641"
+  },
+  "set": "Final Fantasy",
+  "artist": "Inuchiyo Meimaru"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-12-05",
+   "artist": "Inuchiyo Meimaru",
+   "illustration": "801e436c-5abe-44eb-9438-52bdf8399158",
+   "usd": 176.46,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/564/cloud-midgar-mercenary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641",
+     "large": "https://cards.scryfall.io/large/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641",
+     "png": "https://cards.scryfall.io/png/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.png?1783904641",
+     "art": "https://cards.scryfall.io/art_crop/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641",
+     "border": "https://cards.scryfall.io/border_crop/front/b/3/b358dadc-9cc9-4baf-afec-3b50d0822609.jpg?1783904641"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Maji",
+   "illustration": "2ca06bea-727d-4383-b82d-c589ca10ec18",
+   "usd": 40.09,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/375/cloud-midgar-mercenary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/d/5d8690ec-fded-4801-8eaf-5e5fe3d444ec.jpg?1783906513",
+     "large": "https://cards.scryfall.io/large/front/5/d/5d8690ec-fded-4801-8eaf-5e5fe3d444ec.jpg?1783906513",
+     "png": "https://cards.scryfall.io/png/front/5/d/5d8690ec-fded-4801-8eaf-5e5fe3d444ec.png?1783906513",
+     "art": "https://cards.scryfall.io/art_crop/front/5/d/5d8690ec-fded-4801-8eaf-5e5fe3d444ec.jpg?1783906513",
+     "border": "https://cards.scryfall.io/border_crop/front/5/d/5d8690ec-fded-4801-8eaf-5e5fe3d444ec.jpg?1783906513"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Pro Tour Promos",
+   "setCode": "ppro",
+   "released": "2025-06-20",
+   "artist": "Tetsuya Nomura",
+   "illustration": "b046ede0-1cd5-4afa-bcd4-c3a79ad6d310",
+   "usd": 2900.69,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/ppro/2025-1/cloud-midgar-mercenary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/7/570ca3e8-1563-4cef-8559-776982a78838.jpg?1783906120",
+     "large": "https://cards.scryfall.io/large/front/5/7/570ca3e8-1563-4cef-8559-776982a78838.jpg?1783906120",
+     "png": "https://cards.scryfall.io/png/front/5/7/570ca3e8-1563-4cef-8559-776982a78838.png?1783906120",
+     "art": "https://cards.scryfall.io/art_crop/front/5/7/570ca3e8-1563-4cef-8559-776982a78838.jpg?1783906120",
+     "border": "https://cards.scryfall.io/border_crop/front/5/7/570ca3e8-1563-4cef-8559-776982a78838.jpg?1783906120"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kazto Furuya",
+   "illustration": "64f68aac-ef63-4e4c-b035-04d89e91f007",
+   "usd": 30.84,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/427/cloud-midgar-mercenary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/6/86fd126f-7672-4d83-93df-c61184d2fcf4.jpg?1783906491",
+     "large": "https://cards.scryfall.io/large/front/8/6/86fd126f-7672-4d83-93df-c61184d2fcf4.jpg?1783906491",
+     "png": "https://cards.scryfall.io/png/front/8/6/86fd126f-7672-4d83-93df-c61184d2fcf4.png?1783906491",
+     "art": "https://cards.scryfall.io/art_crop/front/8/6/86fd126f-7672-4d83-93df-c61184d2fcf4.jpg?1783906491",
+     "border": "https://cards.scryfall.io/border_crop/front/8/6/86fd126f-7672-4d83-93df-c61184d2fcf4.jpg?1783906491"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kazto Furuya",
+   "illustration": "64f68aac-ef63-4e4c-b035-04d89e91f007",
+   "usd": 22.14,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/10/cloud-midgar-mercenary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+     "large": "https://cards.scryfall.io/large/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+     "png": "https://cards.scryfall.io/png/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.png?1783906652",
+     "art": "https://cards.scryfall.io/art_crop/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+     "border": "https://cards.scryfall.io/border_crop/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Media and Collaboration Promos",
+   "setCode": "pmei",
+   "released": "2025-12-05",
+   "artist": "Square Enix",
+   "illustration": "8d158755-48ea-49cc-ac15-ea70f122221a",
+   "usd": 40.88,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pmei/2025-21/cloud-midgar-mercenary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/9/2903fbcf-1f10-4518-9f7f-6b61d9b6552d.jpg?1783904639",
+     "large": "https://cards.scryfall.io/large/front/2/9/2903fbcf-1f10-4518-9f7f-6b61d9b6552d.jpg?1783904639",
+     "png": "https://cards.scryfall.io/png/front/2/9/2903fbcf-1f10-4518-9f7f-6b61d9b6552d.png?1783904639",
+     "art": "https://cards.scryfall.io/art_crop/front/2/9/2903fbcf-1f10-4518-9f7f-6b61d9b6552d.jpg?1783904639",
+     "border": "https://cards.scryfall.io/border_crop/front/2/9/2903fbcf-1f10-4518-9f7f-6b61d9b6552d.jpg?1783904639"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Cloud lidera um deck mono-branco que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Cloud custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Puresteel Paladin, Forge Anew, Sram, Senior Edificer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Puresteel Paladin",
+   "Forge Anew",
+   "Sram, Senior Edificer",
+   "Genji Glove"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "O próprio comandante faz isso, e mais 1 carta da lista também. Você acha a carta certa na hora certa.",
+    "n": 5
+   },
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "4 cartas deixam seu time difícil de destruir.",
+    "n": 4
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 7,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 5,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 4,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Ao entrar, Cloud busca um equipamento no deck. Equipado, toda habilidade dele ou dos equipamentos dele dispara duas vezes.",
+   "use": "Use equipamentos com efeitos ao atacar ou causar dano. Em Cloud, cada efeito acontece duas vezes."
+  }
+ }
+}

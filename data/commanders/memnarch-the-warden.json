@@ -1,0 +1,872 @@
+{
+ "name": "Memnarch, the Warden",
+ "slug": "memnarch-the-warden",
+ "colors": [],
+ "universe": "magic",
+ "popularity": 480,
+ "type": "Legendary Artifact Creature — Wizard",
+ "cmc": 10,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.jpg?1789644424",
+  "art": "https://cards.scryfall.io/art_crop/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.jpg?1789644424",
+  "small": "https://cards.scryfall.io/small/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.jpg?1789644424"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 110,
+ "strategies": {
+  "tokens": 0.07,
+  "voltron": 0.14,
+  "stompy": 0.25,
+  "control": 0.07,
+  "combo": 0.18
+ },
+ "motors": {
+  "draw": 0.07,
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.25,
+  "reactive": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Myr",
+  "Ramp",
+  "Affinity",
+  "Combo",
+  "Historic"
+ ],
+ "oracle": "Indestructible\nWhen Memnarch enters, create two 1/1 colorless Myr artifact creature tokens.\nWhenever Memnarch attacks, draw a card for each artifact you control.",
+ "manaCost": "{10}",
+ "scryfall": "https://scryfall.com/card/frc/15/memnarch-the-warden?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/memnarch-the-warden",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Karn, Legacy Reforged",
+  "Kozilek, the Great Distortion",
+  "Zhulodok, Void Gorger",
+  "Graaz, Unstoppable Juggernaut",
+  "Liberator, Urza's Battlethopter",
+  "Kozilek, Butcher of Truth"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adaptive Omnitool",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.85,
+    "id": "9e84f840-d7c6-4a82-8891-3d12281020ee"
+   },
+   {
+    "name": "Blade of Selves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.3,
+    "id": "d0ca6a34-724f-47bb-b12d-c4998ffc3bf7"
+   },
+   {
+    "name": "Diviner's Wand",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "277eed87-6b78-456d-91fb-774c72b3ae8c"
+   },
+   {
+    "name": "Door of Destinies",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.76,
+    "id": "e571a82f-812d-4eaf-bf87-9179018d0faf"
+   },
+   {
+    "name": "Dreamstone Hedron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "d0a27816-7ee9-4fa1-aa01-78796ad62337"
+   },
+   {
+    "name": "Eldrazi Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 11.01,
+    "id": "d5439677-d3db-4083-8dd9-0d654016bd79"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Expedition Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "08e66835-c228-48fa-bcaa-eb96edbd4f5a"
+   },
+   {
+    "name": "Forsaken Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 1.14,
+    "id": "8ac75fbd-ca71-470a-98c2-4b21cc920b7b"
+   },
+   {
+    "name": "Guardian Idol",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "1537f377-64c3-4c3b-a276-28d8234c029b"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Lightning Greaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.43,
+    "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78"
+   },
+   {
+    "name": "Liquimetal Torque",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.44,
+    "id": "13c6101a-da40-4785-8ccb-4e779bbbdb55"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Myr Incubator",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 2.35,
+    "id": "31b0f9ef-7404-4e05-b759-aaf1ebcfcb31"
+   },
+   {
+    "name": "Myr Reservoir",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.09,
+    "id": "60678391-44b2-4525-94dc-ffc5a433b79b"
+   },
+   {
+    "name": "Myr Turbine",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 5.16,
+    "id": "71a76840-47f7-4e1e-b68b-00cb7da98cdf"
+   },
+   {
+    "name": "Mystic Forge",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 3.67,
+    "id": "bc0de77a-c503-4000-9eb5-aa28a5e91082"
+   },
+   {
+    "name": "Sculpting Steel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.96,
+    "id": "d1958f01-77e9-4976-b7f8-f9b62aa78edc"
+   },
+   {
+    "name": "Shrine of Loyal Legions",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "d13563c7-abe0-4760-9b4c-841de47dbc46"
+   },
+   {
+    "name": "Sisay's Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "20c0e608-0208-408a-b473-1e54caa96cea"
+   },
+   {
+    "name": "Skyclave Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.27,
+    "id": "a9740bce-4c89-4d98-8941-057515999bf9"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Stonespeaker Crystal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2b8879fb-0881-4430-ab43-281eb4e658f2"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Thran Dynamo",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 4.44,
+    "id": "7ce5f12e-fc02-42f8-a5ca-b523050d4650"
+   },
+   {
+    "name": "Worn Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "ace686ad-9e3f-41b3-b8eb-d1b6d45eb4e1"
+   },
+   {
+    "name": "Arch of Orazca",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "581dcadd-7de4-4b39-bab0-d3567194a252"
+   },
+   {
+    "name": "Buried Ruin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "7ab1a074-9d92-4125-9200-84cd035f8f53"
+   },
+   {
+    "name": "Darksteel Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.2,
+    "id": "2ba7597d-6d76-45b8-b172-342999e401bd"
+   },
+   {
+    "name": "Encroaching Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "a591bffd-2f03-48f4-a719-04f2142abd77"
+   },
+   {
+    "name": "Radiant Fountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.97,
+    "id": "7ee5e77f-ca43-480d-ac37-48336d3bf044"
+   },
+   {
+    "name": "Scavenger Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4412554b-73a3-4ca6-b8db-6d8466b60db5"
+   },
+   {
+    "name": "Shrine of the Forsaken Gods",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "4472d5fb-ca8f-43d0-a95d-5bd8bdb6a02d"
+   },
+   {
+    "name": "Tomb of the Spirit Dragon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.44,
+    "id": "824bf3cc-fb35-4bc1-998c-6758b1eed2ca"
+   },
+   {
+    "name": "Treasure Vault",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.02,
+    "id": "a0931eb3-b403-4b1a-ad46-a7b0a51bb9a4"
+   },
+   {
+    "name": "Urza's Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.83,
+    "id": "926916ed-2f22-4ba9-9427-194886ad6c1e"
+   },
+   {
+    "name": "Urza's Mine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.45,
+    "id": "396bbb7d-ae61-4d8d-b931-9ed2f712832e"
+   },
+   {
+    "name": "War Room",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 3.7,
+    "id": "0775b4be-881c-4832-8954-d961064315b6"
+   },
+   {
+    "name": "Wastes",
+    "qty": 26,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "baf8f4f2-9f25-4cd2-8d78-1041e134aeac"
+   },
+   {
+    "name": "Alloy Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "e8d2180b-f54c-47a9-9458-28e7a19e35ee"
+   },
+   {
+    "name": "Alpha Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "f3f792d7-75be-429e-8f62-0b563b103642"
+   },
+   {
+    "name": "Bloodline Pretender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.55,
+    "id": "73f2d0bb-f6d6-4073-8959-31643f3b2bb6"
+   },
+   {
+    "name": "Darksteel Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 3.66,
+    "id": "0c33024e-9473-4d5b-8433-9898380282c4"
+   },
+   {
+    "name": "Darksteel Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.02,
+    "id": "0f5712cf-c6a9-4a2e-90db-8ca17c621724"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Hedron Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "9f827f92-1df6-4fd0-aa61-ec2e53476f9c"
+   },
+   {
+    "name": "Hovermyr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "95e4e445-8333-4cb4-b4fb-80957fae0b97"
+   },
+   {
+    "name": "Metallic Mimic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.03,
+    "id": "2623640e-51bb-4aba-a31f-1b6d170f58f6"
+   },
+   {
+    "name": "Myr Battlesphere",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d"
+   },
+   {
+    "name": "Myr Custodian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "56bfdd21-4d46-4ec2-ba25-f16b6993f1a8"
+   },
+   {
+    "name": "Myr Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.58,
+    "id": "78a6ec6a-b59d-4c39-a0fa-7e1d2a8a0df3"
+   },
+   {
+    "name": "Myr Galvanizer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.38,
+    "id": "e55ca835-b7f3-497c-b0bc-50a182cabecf"
+   },
+   {
+    "name": "Myr Kinsmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "17d45ff9-4ef8-4df3-8c29-0beb4ffd3268"
+   },
+   {
+    "name": "Myr Moonvessel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "af0515cc-bf2d-4674-b339-4f4eefbc943d"
+   },
+   {
+    "name": "Myr Propagator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.98,
+    "id": "837e4b25-d70b-48d8-aaad-9622ad93e154"
+   },
+   {
+    "name": "Myr Prototype",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "6d929b28-c184-4e77-a40b-ee43b8a37d79"
+   },
+   {
+    "name": "Myr Retriever",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.5,
+    "id": "7f0149d4-0731-474a-a1c3-28c25e486c14"
+   },
+   {
+    "name": "Myr Scrapling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "5b9072a5-bd7f-4007-a34a-ebe251c95356"
+   },
+   {
+    "name": "Myr Sire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "11ba43d1-e879-40e0-b49c-e009deb7e3aa"
+   },
+   {
+    "name": "Myr Superion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.67,
+    "id": "290c6036-02a3-43fa-b0d4-af3818794c3c"
+   },
+   {
+    "name": "Myr Welder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.61,
+    "id": "eff75f16-413c-4618-b766-67bd8ff4d161"
+   },
+   {
+    "name": "Omega Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "ddaa5c60-054f-4397-a110-21df58264caf"
+   },
+   {
+    "name": "Palladium Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "f7c6aba3-38c3-45d1-83e1-40829eb07862"
+   },
+   {
+    "name": "Perilous Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5a15c8ef-04ad-4aab-a7f1-c7a90c10eb50"
+   },
+   {
+    "name": "Plague Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "5cc8b864-c6db-4e4d-b9bc-ec84a4c3aa79"
+   },
+   {
+    "name": "Shimmer Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "4f61479b-05e1-4c89-bf11-b79c06ace5e2"
+   },
+   {
+    "name": "Ultima, Origin of Oblivion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.92,
+    "id": "d55a4c02-1aa4-454c-9041-84937377a53b"
+   },
+   {
+    "name": "Eldritch Immunity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.37,
+    "id": "64a63b90-dbd6-4b66-8031-a3e230ada5b9"
+   },
+   {
+    "name": "Scour from Existence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "6e47edb2-e43d-479f-a911-e72b67a06c3b"
+   },
+   {
+    "name": "Karn, Living Legacy",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "fe2cdfa5-6712-42e0-a165-045d4e9773cc"
+   },
+   {
+    "name": "All Is Dust",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 4.82,
+    "id": "4210c54e-89fd-4971-ab6a-ca8f4e7fe97a"
+   },
+   {
+    "name": "Introduction to Annihilation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "b0bc4682-bcaf-4f51-be0b-9f2851a16e3b"
+   }
+  ],
+  "curve": [
+   6,
+   4,
+   19,
+   14,
+   5,
+   6,
+   2,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 28,
+   "Terrenos": 38,
+   "Criaturas": 28,
+   "Mágicas instantâneas": 2,
+   "Planeswalkers": 1,
+   "Feitiços": 2
+  },
+  "usd": 110,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Cloud Key",
+   "id": "b851ab76-e40e-4232-b120-0bc1905ef0b4",
+   "usd": 2.19,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.44,
+   "inclusion": 0.76,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Karn, Legacy Reforged",
+   "id": "4219b5ea-a252-4d76-a60a-9674340e8ed3",
+   "usd": 19.51,
+   "cmc": 5,
+   "type": "Legendary Artifact Creature — Golem",
+   "synergy": 0.44,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Jhoira's Familiar",
+   "id": "7b89a074-9aca-4f7f-953a-b401199be1cb",
+   "usd": 2.19,
+   "cmc": 4,
+   "type": "Artifact Creature — Bird",
+   "synergy": 0.35,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Reliquary Tower",
+   "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9",
+   "usd": 2.67,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.23,
+   "inclusion": 0.84,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Mycosynth Golem",
+   "id": "c3200fa2-182f-4515-b326-ab4fdb95c8c1",
+   "usd": 56.77,
+   "cmc": 11,
+   "type": "Artifact Creature — Golem",
+   "synergy": 0.3,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Psychosis Crawler",
+   "id": "89bfac37-0007-4e24-92e2-7a2447d02f67",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Krang, Utrom Warlord",
+   "id": "88d36c32-d6f9-46e4-9cc8-08e6c0ff05d2",
+   "usd": 25.12,
+   "cmc": 9,
+   "type": "Legendary Artifact Creature — Utrom Robot",
+   "synergy": 0.27,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Darksteel Forge",
+   "id": "421089c4-c8d3-48c5-b313-fb1741546271",
+   "usd": 40.69,
+   "cmc": 9,
+   "type": "Artifact",
+   "synergy": 0.24,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622",
+   "large": "https://cards.scryfall.io/large/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622",
+   "png": "https://cards.scryfall.io/png/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.png?1790310622",
+   "art": "https://cards.scryfall.io/art_crop/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622",
+   "border": "https://cards.scryfall.io/border_crop/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622"
+  },
+  "set": "Reality Fracture Commander",
+  "artist": "Gaboleps"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Reality Fracture Commander",
+   "setCode": "frc",
+   "released": "2026-10-02",
+   "artist": "Gaboleps",
+   "illustration": "7c74a3ac-11bf-4259-9152-d58d6d4875da",
+   "usd": 0.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/frc/100/memnarch-the-warden?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622",
+     "large": "https://cards.scryfall.io/large/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622",
+     "png": "https://cards.scryfall.io/png/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.png?1790310622",
+     "art": "https://cards.scryfall.io/art_crop/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622",
+     "border": "https://cards.scryfall.io/border_crop/front/2/6/264ff4ea-8dd3-4a57-9829-8f127956b108.jpg?1790310622"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Reality Fracture Commander",
+   "setCode": "frc",
+   "released": "2026-10-02",
+   "artist": "Gaboleps",
+   "illustration": "7c74a3ac-11bf-4259-9152-d58d6d4875da",
+   "usd": 0.64,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/frc/15/memnarch-the-warden?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.jpg?1789644424",
+     "large": "https://cards.scryfall.io/large/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.jpg?1789644424",
+     "png": "https://cards.scryfall.io/png/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.png?1789644424",
+     "art": "https://cards.scryfall.io/art_crop/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.jpg?1789644424",
+     "border": "https://cards.scryfall.io/border_crop/front/6/0/60d05210-c2b1-4248-a470-e0f8123d33f8.jpg?1789644424"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Memnarch lidera um deck incolor que coloca em campo monstros que ninguém segura, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Memnarch custa 10 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Myr Battlesphere, Shimmer Myr, Foundry Inspector."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Myr Battlesphere",
+   "Shimmer Myr",
+   "Foundry Inspector",
+   "Myr Retriever"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "19 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 9,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 19,
+   "tutor": 2,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 11,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Indestrutível. Ao entrar, cria dois myr. Quando ataca, compra uma carta por artefato.",
+   "use": "Jogue muitos artefatos. Cada ataque de Memnarch compra várias cartas."
+  }
+ }
+}

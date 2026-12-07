@@ -1,0 +1,925 @@
+{
+ "name": "Anzrag, the Quake-Mole",
+ "slug": "anzrag-the-quake-mole",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 6273,
+ "type": "Legendary Creature — Mole God",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/0/70e9d8b8-4b32-4414-b32f-1f47523239c5.jpg?1783912855",
+  "art": "https://cards.scryfall.io/art_crop/front/7/0/70e9d8b8-4b32-4414-b32f-1f47523239c5.jpg?1783912855",
+  "small": "https://cards.scryfall.io/small/front/7/0/70e9d8b8-4b32-4414-b32f-1f47523239c5.jpg?1783912855"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "voltron": 0.29,
+  "stompy": 0.13,
+  "combat": 1,
+  "combo": 0.18
+ },
+ "motors": {
+  "counters": 0.07,
+  "permanents": 0.07
+ },
+ "table": {
+  "aggro": 0.62,
+  "engine": 0.13,
+  "politics": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Extra Combats",
+  "Aggro",
+  "Voltron",
+  "Combo",
+  "Ramp",
+  "Attack Triggers"
+ ],
+ "oracle": "Whenever Anzrag becomes blocked, untap each creature you control. After this phase, there is an additional combat phase.\n{3}{R}{R}{G}{G}: Anzrag must be blocked each combat this turn if able.",
+ "manaCost": "{2}{R}{G}",
+ "scryfall": "https://scryfall.com/card/mkm/186/anzrag-the-quake-mole?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/anzrag-the-quake-mole",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Xenagos, God of Revels",
+  "Neyith of the Dire Hunt",
+  "Karlach, Fury of Avernus",
+  "Wulfgar of Icewind Dale",
+  "Moraug, Fury of Akoum",
+  "Halana and Alena, Partners"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fireshrieker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "484fbce6-71bd-40eb-a71b-86958a094708"
+   },
+   {
+    "name": "Grappling Hook",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.3,
+    "id": "acfbfddd-1535-477d-8bf4-5afd2648ac81"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Kessig Wolf Run",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "32da0d6c-64dd-4aec-b63e-953e96164603"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Anara, Wolvid Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "9a67cfaa-990c-4dcb-97a9-9c5d7316cabe"
+   },
+   {
+    "name": "Ashroot Animist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "dece147f-d71a-4c95-9fe5-f5c862ef14ac"
+   },
+   {
+    "name": "Cactusfolk Sureshot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "318b8c5d-9fb0-488f-9b32-c2e29d1f1dbb"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "General Marhault Elsdragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "bf2931bd-bedc-45e8-b3f0-e2a220dbac1b"
+   },
+   {
+    "name": "Ghalta the Unstoppable",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.46,
+    "id": "1d535b5f-c916-4f16-89a7-9477578826d2"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Goreclaw, Terror of Qal Sisma",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.05,
+    "id": "ee47f23a-3ba9-4615-b170-c89d8ab99d78"
+   },
+   {
+    "name": "Grand Warlord Radha",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.59,
+    "id": "986981fa-a744-45d8-81c7-68ef335c79e2"
+   },
+   {
+    "name": "Hajar, Loyal Bodyguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "5a0a2f82-57d3-45d8-b1c8-357883c62728"
+   },
+   {
+    "name": "Halana and Alena, Partners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "b649f459-c9dc-495d-8703-b685996bb80c"
+   },
+   {
+    "name": "Ilysian Caryatid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "3db65137-c9d6-4352-b7a0-f3968b167233"
+   },
+   {
+    "name": "Jolene, Plundering Pugilist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "fe30b5c8-4889-4350-bb1d-3e2a67d9dfb2"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Radha, Heir to Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ecb7c19a-b4af-405d-b016-a546ed12a99d"
+   },
+   {
+    "name": "Ruby, Daring Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "fe3e7dd2-b66d-4218-9fde-f84bec26b7bf"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Savage Ventmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "50027d69-8bb0-444c-8e9b-4c9afd91cbda"
+   },
+   {
+    "name": "Spearbreaker Behemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.78,
+    "id": "d7f5cae6-5f1d-4537-9cc5-46d727d1beb1"
+   },
+   {
+    "name": "Spore Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6d42fd52-34ea-4d1b-80dc-58fb0593bb5b"
+   },
+   {
+    "name": "Tectonic Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "4134a2aa-623c-49fc-bd87-26b861860ad5"
+   },
+   {
+    "name": "Tuya Bearclaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "e146e10c-3104-442d-9383-0f670960180d"
+   },
+   {
+    "name": "Zhur-Taa Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b82d8359-4841-478c-851b-13a1a0f94737"
+   },
+   {
+    "name": "Ajani's Anguish",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d8e22864-a05a-4ec0-806f-3569db27cf20"
+   },
+   {
+    "name": "Bitter Work",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "3e8de6a9-9859-4ed2-8ece-ef80a7209be9"
+   },
+   {
+    "name": "Fires of Yavimaya",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "7294e30f-0356-4bcc-a264-4cd46d8f13a6"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Lure",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "72c8336d-54cf-45af-a9ef-a1428facf91b"
+   },
+   {
+    "name": "Rhythm of the Wild",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 4.42,
+    "id": "c2a6453e-a373-44ec-807a-15c0c8b1af57"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Gaea's Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "5503186a-46fe-4956-8ae3-5ab3343f8a93"
+   },
+   {
+    "name": "Horrid Vigor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "c175c998-7b80-4187-bdbc-5b6e0d7eac91"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Konstrari Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "7d29dfa1-9582-47bc-8f42-62b611bdcc4e"
+   },
+   {
+    "name": "Mortal's Resolve",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "131a96b4-393d-4e8e-9b6a-f15f3804febb"
+   },
+   {
+    "name": "Overprotect",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.27,
+    "id": "079e979f-b618-4625-989c-e0ea5b61ed8a"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Terrifying Presence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "070408ff-5f23-4972-a9cc-d5351fd995f7"
+   },
+   {
+    "name": "Withstand Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "b059cca0-2373-428b-a3a6-c8be5523c96f"
+   },
+   {
+    "name": "You Look Upon the Tarrasque",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "5f00a908-1898-48e9-8b04-88c2450b2dd3"
+   },
+   {
+    "name": "Domri, Anarch of Bolas",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.79,
+    "id": "c1af9881-e35b-4be2-8716-ea7c6664e22c"
+   },
+   {
+    "name": "Armed // Dangerous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "ff7f4fc2-6f76-44e7-a30b-7166a0d10d2a"
+   },
+   {
+    "name": "Compelled Duel",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "2a7e501d-943e-4e6d-9d8e-6bedc32a0dd8"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Decimate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "cf0e68bc-8de8-4ff8-a39a-8da95f71d843"
+   },
+   {
+    "name": "Enlarge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0f4e699f-5f2c-4487-8a40-42be6f561631"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Irresistible Prey",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "eb613e46-af18-4195-883b-cdd35b2eaf50"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Roar of Challenge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "83456f8f-8a1a-403c-816b-25e454ba1edf"
+   },
+   {
+    "name": "Stump Stomp",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "49974246-0a3b-4ec9-b5ea-2a89df9bb0b5"
+   }
+  ],
+  "curve": [
+   5,
+   6,
+   20,
+   13,
+   11,
+   2,
+   3,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 24,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 12,
+   "Planeswalkers": 1,
+   "Feitiços": 12
+  },
+  "usd": 35,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Xenagos, God of Revels",
+   "id": "6f1bc3bb-46da-492a-850c-f1f588ad8d18",
+   "usd": 8.26,
+   "cmc": 5,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.47,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Neyith of the Dire Hunt",
+   "id": "0c1eed0f-9692-44c0-b1ad-afa691165d52",
+   "usd": 11.83,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Warrior",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tyvar's Stand",
+   "id": "cf772a24-350a-4010-aa8f-38a090a03696",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.42,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Tamiyo's Safekeeping",
+   "id": "fd4b7ee2-de65-4288-872d-486065a4f226",
+   "usd": 3.72,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.4,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Mithril Coat",
+   "id": "0fd1fc09-a09d-45e6-8a07-3a8a83b4e6ec",
+   "usd": 20.99,
+   "cmc": 3,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.41,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Dolmen Gate",
+   "id": "fdcbf10e-32f2-41c5-a7a2-5f24662892d2",
+   "usd": 27.65,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Unnatural Growth",
+   "id": "1dee1f36-a81c-4608-b166-36de5b8dc041",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.29,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Obscuring Haze",
+   "id": "21c8e59c-edf1-4b4d-982d-3c891e7b96ba",
+   "usd": 4.67,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.34,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Anzrag, the Quake-Mole",
+    "Anara, Wolvid Familiar"
+   ],
+   "results": [
+    "Near-infinite combat phases",
+    "Near-infinite untap of creatures you control",
+    "Near-infinite mana creatures you control can produce"
+   ],
+   "id": "5881-5975"
+  },
+  {
+   "cards": [
+    "Anzrag, the Quake-Mole",
+    "Last Night Together"
+   ],
+   "results": [
+    "Infinite combat phases",
+    "Infinite untap of creatures you control",
+    "Infinite mana creatures you control can produce"
+   ],
+   "id": "5881-5882"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780",
+   "large": "https://cards.scryfall.io/large/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780",
+   "png": "https://cards.scryfall.io/png/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.png?1783912780",
+   "art": "https://cards.scryfall.io/art_crop/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780",
+   "border": "https://cards.scryfall.io/border_crop/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780"
+  },
+  "set": "Murders at Karlov Manor",
+  "artist": "Ivan Shavrin"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Ivan Shavrin",
+   "illustration": "ed337669-ba17-421a-9e71-a6fa8d1ce01d",
+   "usd": 11.14,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/385/anzrag-the-quake-mole?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780",
+     "large": "https://cards.scryfall.io/large/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780",
+     "png": "https://cards.scryfall.io/png/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.png?1783912780",
+     "art": "https://cards.scryfall.io/art_crop/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780",
+     "border": "https://cards.scryfall.io/border_crop/front/5/2/52c7933b-a65a-4032-a652-1a29b26de2c8.jpg?1783912780"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Helge C. Balzer",
+   "illustration": "43e5fb69-69f0-4dfd-a570-1f9d64b2d012",
+   "usd": 4.59,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/MKM-186/anzrag-the-quake-mole?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/3/139136fd-1022-473e-ac50-e47134732e2b.jpg?1787682318",
+     "large": "https://cards.scryfall.io/large/front/1/3/139136fd-1022-473e-ac50-e47134732e2b.jpg?1787682318",
+     "png": "https://cards.scryfall.io/png/front/1/3/139136fd-1022-473e-ac50-e47134732e2b.png?1787682318",
+     "art": "https://cards.scryfall.io/art_crop/front/1/3/139136fd-1022-473e-ac50-e47134732e2b.jpg?1787682318",
+     "border": "https://cards.scryfall.io/border_crop/front/1/3/139136fd-1022-473e-ac50-e47134732e2b.jpg?1787682318"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Anzrag lidera um deck vermelho e verde (Gruul) que ganha valor a cada ataque e ataca mais de uma vez por turno, fazendo as criaturas crescerem a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Anzrag custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Monte um time que ganha recompensas toda vez que ataca. Cartas que brilham aqui: Roar of Challenge, Irresistible Prey, Anara, Wolvid Familiar."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ganhe fases de combate extras e ataque várias vezes no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Roar of Challenge",
+   "Irresistible Prey",
+   "Anara, Wolvid Familiar",
+   "Lure"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "O próprio comandante faz isso. Você ataca mais de uma vez por turno.",
+    "n": 4
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "15 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 15,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 4,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Quando Anzrag é bloqueado, todas as suas criaturas desviram e você ganha um combate extra. Pagando 7, ele precisa ser bloqueado.",
+   "use": "Faça Anzrag ser bloqueado de propósito. Cada bloqueio dá um ataque a mais para o time inteiro."
+  }
+ }
+}

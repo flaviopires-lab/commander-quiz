@@ -1,0 +1,914 @@
+{
+ "name": "Abigale, Eloquent First-Year",
+ "slug": "abigale-eloquent-first-year",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3552,
+ "type": "Legendary Creature — Bird Bard",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.jpg?1783904418",
+  "art": "https://cards.scryfall.io/art_crop/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.jpg?1783904418",
+  "small": "https://cards.scryfall.io/small/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.jpg?1783904418"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 40,
+ "strategies": {
+  "stompy": 0.05,
+  "control": 0.11,
+  "reanimator": 0.1
+ },
+ "motors": {
+  "blink": 1,
+  "counters": 0.06,
+  "lifegain": 0.46
+ },
+ "table": {
+  "aggro": 0.21,
+  "engine": 0.07,
+  "reactive": 0.11
+ },
+ "tribes": {},
+ "topTags": [
+  "Blink",
+  "Lifegain",
+  "Flying",
+  "Aggro",
+  "Control",
+  "Reanimator"
+ ],
+ "oracle": "Flying, first strike, lifelink\nWhen Abigale enters, up to one other target creature loses all abilities. Put a flying counter, a first strike counter, and a lifelink counter on that creature.",
+ "manaCost": "{W/B}{W/B}",
+ "scryfall": "https://scryfall.com/card/ecl/204/abigale-eloquent-first-year?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/abigale-eloquent-first-year",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kathril, Aspect Warper",
+  "Odric, Lunarch Marshal",
+  "Odric, Blood-Cursed",
+  "Denry Klin, Editor in Chief",
+  "Tayam, Luminous Enigma",
+  "Rayami, First of the Fallen"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Conjurer's Closet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 3.89,
+    "id": "af2115e4-009e-4432-99bb-05e844bc18b6"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Tome of Legends",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "84546bb2-6c82-4e3e-8f64-cb7aa865ee60"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Desolate Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6a261c7d-38a4-4000-97b2-76e7ab9989c5"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Fetid Heath",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "ae07ff9f-d5a8-4220-b08f-fe8fad5adcb7"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Archfiend of the Dross",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fc4f3ba3-4764-46fc-ba1c-1bca901e917d"
+   },
+   {
+    "name": "Charming Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "aa7b47e1-7e32-4f2f-aecf-bac7ca197081"
+   },
+   {
+    "name": "Desecration Demon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.81,
+    "id": "52bf6460-0df6-4dd3-8af8-df728683bcaa"
+   },
+   {
+    "name": "Devouring Sugarmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "58c7f52e-a97d-4475-ae00-3149991e723e"
+   },
+   {
+    "name": "Disciple of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "01ea8333-38a8-4b7b-9f03-c5534df28353"
+   },
+   {
+    "name": "Egon, God of Death",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ed93ae0b-411b-4b8c-b727-cefb25a2a881"
+   },
+   {
+    "name": "Flesh Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "5d56f46a-7327-4d98-b194-272333c8171e"
+   },
+   {
+    "name": "Flickering Hound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1744ae3c-29b9-4488-9f71-7930034627c6"
+   },
+   {
+    "name": "Flickerwisp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "f6cccf30-2025-49bb-9b1e-240bbef03f27"
+   },
+   {
+    "name": "Gilraen, Dúnedain Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "07efe592-5851-4577-b73f-0bb232feb68b"
+   },
+   {
+    "name": "Kalakscion, Hunger Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "1214fc6d-ae47-418d-88cc-58633ec2ac7a"
+   },
+   {
+    "name": "Loyal Warhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "f408c5e4-e18d-4e4d-959a-f41df4c3019c"
+   },
+   {
+    "name": "Lupine Prototype",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "ae02ff5c-c667-4cb6-8bf4-8532d82c4fbf"
+   },
+   {
+    "name": "Monoist Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "acc503e2-5c3a-4200-beb0-7d193d6c869e"
+   },
+   {
+    "name": "Nykthos Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "8885ac9f-5dfd-4a3b-847e-90252a2ef631"
+   },
+   {
+    "name": "Nyxathid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a9843f26-83ed-4517-8ad6-0e288833d140"
+   },
+   {
+    "name": "Plague Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "230b9bc8-29c8-49cb-b4f5-1aceeda8bf45"
+   },
+   {
+    "name": "Relic Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "0b59c75b-d8f8-4f95-9030-ed73c67d988e"
+   },
+   {
+    "name": "Restoration Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "f17f85d3-58e5-4128-90c5-98b524256af8"
+   },
+   {
+    "name": "Rot-Curse Rakshasa",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.52,
+    "id": "31276460-fa9d-47da-85c5-c4baa8074d0d"
+   },
+   {
+    "name": "Rotting Regisaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.94,
+    "id": "d88c61cb-dbf9-46c3-8795-8896ba1208d5"
+   },
+   {
+    "name": "Shakedown Heavy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "ce418184-a672-46bc-a17d-c559614defb5"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Tragedy Feaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3b932a33-c593-4dce-803a-2c0e6db4b73d"
+   },
+   {
+    "name": "Traxos, Scourge of Kroog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "8566e91a-5f2c-4854-aeb3-68b3c4344582"
+   },
+   {
+    "name": "Waning Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "b20b0048-f93a-4349-b5d1-201ab0a38d1b"
+   },
+   {
+    "name": "Woolly Razorback",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "95ed6354-161e-496e-9ac7-74432f9b0818"
+   },
+   {
+    "name": "Xu-Ifit, Osteoharmonist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "c0838f25-2193-4305-b73a-bf0c0bb4981a"
+   },
+   {
+    "name": "Yargle, Glutton of Urborg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "04c816fb-5951-4db1-8834-ed3f0b36bfe1"
+   },
+   {
+    "name": "Yathan Tombguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "9e65d487-705a-4c3b-9bb6-69351e5dae81"
+   },
+   {
+    "name": "Airbender Ascension",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.33,
+    "id": "99a90d13-891c-45cc-b1d5-6080ebae5862"
+   },
+   {
+    "name": "Far Traveler",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "cabc3688-2362-4757-a5be-087e577c4691"
+   },
+   {
+    "name": "Greed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "851f8d1f-163c-4c4f-beee-431b64ec8a99"
+   },
+   {
+    "name": "Tocasia's Welcome",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "a267b031-467b-49bb-b371-31a0a00aeb94"
+   },
+   {
+    "name": "Touch the Spirit Realm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.57,
+    "id": "e16ab44e-4257-4c0c-b705-8ac1e9c1d835"
+   },
+   {
+    "name": "Acrobatic Maneuver",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "74f92174-f38f-4623-a5f7-f5be7f7dcc9d"
+   },
+   {
+    "name": "Airbender's Reversal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6b7078e4-2892-4b5f-83ab-90369e0d6dba"
+   },
+   {
+    "name": "Cloudshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.44,
+    "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d"
+   },
+   {
+    "name": "Flicker of Fate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "59e19bac-176c-4e37-bfc8-27c00de7c37f"
+   },
+   {
+    "name": "Getaway Glamer",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "69689049-a704-4f16-84ee-4d5d915028ec"
+   },
+   {
+    "name": "Justiciar's Portal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "1df611df-3490-4b07-8034-6da9a0122a81"
+   },
+   {
+    "name": "Long Road Home",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "504698a9-1512-4288-b5ef-392d41ebcd05"
+   },
+   {
+    "name": "Parting Gust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.55,
+    "id": "1086e826-94b8-4398-8a38-d8eacca56a43"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Personify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "1172582d-fb2d-4022-95b1-e48b03df3a95"
+   },
+   {
+    "name": "Scrollshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6fc278d1-2ea4-4fbc-95cd-a9cd48c3c630"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Daydream",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "e2b16cb2-b8b2-45df-9695-3c16e9d89e28"
+   },
+   {
+    "name": "Eventide's Shadow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "9c5d71a6-8e68-4aee-b781-486276d17fce"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   }
+  ],
+  "curve": [
+   8,
+   7,
+   19,
+   16,
+   9,
+   3,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 35,
+   "Criaturas": 31,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 7
+  },
+  "usd": 40,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Ephemerate",
+   "id": "dfde3f35-7993-45cd-9e08-4246cae3885a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.74,
+   "inclusion": 0.82,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Phyrexian Soulgorger",
+   "id": "9d4325ea-2e84-4871-a8d6-a42b1d3d6765",
+   "usd": 14.82,
+   "cmc": 3,
+   "type": "Snow Artifact Creature — Phyrexian Construct",
+   "synergy": 0.72,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Teleportation Circle",
+   "id": "90140bc0-4a9c-4422-b07c-3400c7ccde56",
+   "usd": 11.26,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.61,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Phelia, Exuberant Shepherd",
+   "id": "194205cf-1b48-4df2-81fa-0e3fe6fa2cc9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.49,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Hunted Horror",
+   "id": "02f74866-d0ea-42ce-bc44-500219fb73d4",
+   "usd": 4.56,
+   "cmc": 2,
+   "type": "Creature — Horror",
+   "synergy": 0.43,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.37,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Haliya, Guided by Light",
+   "id": "6f7c63ae-5df3-410f-8643-b8c69133ca9d",
+   "usd": 5.34,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Soldier",
+   "synergy": 0.33,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.32,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358",
+   "large": "https://cards.scryfall.io/large/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358",
+   "png": "https://cards.scryfall.io/png/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.png?1783904358",
+   "art": "https://cards.scryfall.io/art_crop/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358",
+   "border": "https://cards.scryfall.io/border_crop/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358"
+  },
+  "set": "Lorwyn Eclipsed",
+  "artist": "Mark Zug"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Lorwyn Eclipsed",
+   "setCode": "ecl",
+   "released": "2026-01-23",
+   "artist": "Mark Zug",
+   "illustration": "25791cc8-0fe0-45ba-83b6-38ef478f4ce6",
+   "usd": 0.65,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ecl/368/abigale-eloquent-first-year?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358",
+     "large": "https://cards.scryfall.io/large/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358",
+     "png": "https://cards.scryfall.io/png/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.png?1783904358",
+     "art": "https://cards.scryfall.io/art_crop/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358",
+     "border": "https://cards.scryfall.io/border_crop/front/c/8/c8d85a84-42a2-47d1-8fc2-1a081fd6bd2a.jpg?1783904358"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Lorwyn Eclipsed",
+   "setCode": "ecl",
+   "released": "2026-01-23",
+   "artist": "Mark Zug",
+   "illustration": "25791cc8-0fe0-45ba-83b6-38ef478f4ce6",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ecl/204/abigale-eloquent-first-year?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.jpg?1783904418",
+     "large": "https://cards.scryfall.io/large/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.jpg?1783904418",
+     "png": "https://cards.scryfall.io/png/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.png?1783904418",
+     "art": "https://cards.scryfall.io/art_crop/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.jpg?1783904418",
+     "border": "https://cards.scryfall.io/border_crop/front/b/f/bf708169-a307-494b-b8d8-baae53b2e2f2.jpg?1783904418"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Abigale lidera um deck branco e preto (Orzhov) que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Abigale custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Rotting Regisaur, Kalakscion, Hunger Tyrant, Cloudshift."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Rotting Regisaur",
+   "Kalakscion, Hunger Tyrant",
+   "Cloudshift",
+   "Rot-Curse Rakshasa"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "21 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 21
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 21,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Ao entrar, outra criatura perde todas as habilidades e ganha voar, ataque primeiro e vínculo.",
+   "use": "Use contra a criatura mais perigosa dos oponentes, ou em uma sua com desvantagem."
+  }
+ }
+}

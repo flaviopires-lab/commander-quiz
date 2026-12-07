@@ -1,0 +1,801 @@
+{
+ "name": "Blind Seer",
+ "slug": "blind-seer",
+ "colors": [
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 929,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.jpg?1783945710",
+  "art": "https://cards.scryfall.io/art_crop/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.jpg?1783945710",
+  "small": "https://cards.scryfall.io/small/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.jpg?1783945710"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 43,
+ "strategies": {
+  "voltron": 0.37,
+  "control": 1,
+  "theft": 0.09,
+  "combo": 0.36,
+  "spells": 0.19
+ },
+ "motors": {
+  "permanents": 0.16
+ },
+ "table": {
+  "reactive": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Control",
+  "Color Hack",
+  "Voltron",
+  "Combo",
+  "Stax",
+  "Spellslinger"
+ ],
+ "oracle": "{1}{U}: Target spell or permanent becomes the color of your choice until end of turn.",
+ "manaCost": "{2}{U}{U}",
+ "scryfall": "https://scryfall.com/card/inv/47/blind-seer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/blind-seer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Eight-and-a-Half-Tails",
+  "Llawan, Cephalid Empress",
+  "Memnarch",
+  "Azami, Lady of Scrolls",
+  "Ertai, Wizard Adept",
+  "Baral, Chief of Compliance"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Distorting Lens",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.83,
+    "id": "6d82d9b7-4b1c-447c-8044-9e114604017e"
+   },
+   {
+    "name": "Heartstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.31,
+    "id": "0ed17325-6d2f-404e-b13f-d2d419d522b7"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Prismatic Lens",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "74e8d3a8-5937-4108-b2fe-23e049379345"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Island",
+    "qty": 33,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Lonely Sandbar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "42f8591e-df30-49ec-962c-a75d32e6d9f5"
+   },
+   {
+    "name": "Remote Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "a340af37-c0a7-4f26-974b-95397b5c32f7"
+   },
+   {
+    "name": "Riptide Laboratory",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.66,
+    "id": "25a9cb87-e572-4885-8561-1d4b158ec7e4"
+   },
+   {
+    "name": "Azami, Lady of Scrolls",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "520bb85f-023f-415b-acfb-8274d4613f45"
+   },
+   {
+    "name": "Cerulean Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "b11f9e7d-3f56-4e28-9908-157735f6dfa9"
+   },
+   {
+    "name": "Chameleon Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "05972ea2-b0bc-40fd-bce4-07eebdb150d5"
+   },
+   {
+    "name": "Coast Watcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "6bbbc67d-99d0-4277-a8f2-64509e59ec00"
+   },
+   {
+    "name": "Homarid Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.78,
+    "id": "c17c6416-86d6-46ea-aea1-41b98a66b250"
+   },
+   {
+    "name": "King Crab",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "aedea953-b5f1-4ec7-bd9f-b7827f9d40fe"
+   },
+   {
+    "name": "Llawan, Cephalid Empress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.85,
+    "id": "a9821970-a5da-4045-93d8-f58c9e5797c1"
+   },
+   {
+    "name": "Omen Hawker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "d0749c3c-e3f7-4c96-8c5b-4fd2401544c4"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Scuttlemutt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "5fbd8e7c-13cb-4aea-a3cb-c7ed29d43163"
+   },
+   {
+    "name": "Sea Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "6c8b47b2-be16-4f65-814c-5c392cbfebec"
+   },
+   {
+    "name": "Shell Skulkin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "c0953373-66e1-4af1-a4ec-cc990e20a1de"
+   },
+   {
+    "name": "Tidal Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "a72a3051-7f46-4b6b-b4fb-0f170d9687ab"
+   },
+   {
+    "name": "Tidebinder Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "f6ed9fb1-de68-46ae-88d0-b3b4cd0e381e"
+   },
+   {
+    "name": "Trinket Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.59,
+    "id": "9a7800f7-95cd-4f5c-b054-4afad8924367"
+   },
+   {
+    "name": "Trophy Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.72,
+    "id": "5252794a-5cbe-45e3-b5c1-b27c667e9c17"
+   },
+   {
+    "name": "Vodalian Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "81ec203a-067e-4360-9b4d-2d67db472aab"
+   },
+   {
+    "name": "Weatherseed Faeries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "8c7ebec7-7375-4362-9489-437ff9305f19"
+   },
+   {
+    "name": "Willbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.58,
+    "id": "2465eafc-453c-4e4f-b369-0951b8a4b7bf"
+   },
+   {
+    "name": "Breath of Dreams",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "e40c9657-fab4-489d-8eb0-960ba2605add"
+   },
+   {
+    "name": "Chill",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.97,
+    "id": "24846eba-e085-4d1d-8c7a-d4faf11034a6"
+   },
+   {
+    "name": "Cowardice",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.56,
+    "id": "67c3cf8f-c2f6-4ad0-83f9-960e5d74fc3e"
+   },
+   {
+    "name": "Dismiss into Dream",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.64,
+    "id": "af4cd7fe-639c-45a5-97af-9529904e3975"
+   },
+   {
+    "name": "Douse",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "93a8d857-184d-4339-88f4-261378e5bd3c"
+   },
+   {
+    "name": "Dream Tides",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "3bd292a0-ec08-4250-8d75-0802e985d6e6"
+   },
+   {
+    "name": "Essence Leak",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "9099b2e6-9ed8-4a9c-97ca-77cc47678228"
+   },
+   {
+    "name": "Insight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.76,
+    "id": "b44a4bbf-2afd-48c5-b6b0-73c32bc3561b"
+   },
+   {
+    "name": "Shifting Sky",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "fed441d0-b8c8-4d63-80ff-cc4fb47d0b26"
+   },
+   {
+    "name": "Tidal Control",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.99,
+    "id": "cb9a7b7d-3d37-4bb6-ab48-1fec2bfb4fdc"
+   },
+   {
+    "name": "Well-Laid Plans",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "1c55eb8f-925a-42c1-9e48-d7f99cab3b01"
+   },
+   {
+    "name": "Aether Gust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "783da808-6698-4e55-9fac-430a6effe2b1"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Blue Elemental Blast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.73,
+    "id": "2f51f88f-f662-4572-a371-9a77718ed079"
+   },
+   {
+    "name": "Brainstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "135275a1-0ce7-417f-813f-5034cff5f119"
+   },
+   {
+    "name": "Change the Equation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "e98db9ed-b43f-4bc1-b7a9-ce03a534d992"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Flash Flood",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": null,
+    "id": "1d0aa638-6e51-4fd0-90e3-685db31b2c7a"
+   },
+   {
+    "name": "Flashfreeze",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "91e37a7e-6093-4ef5-b6e4-4aa800ddfc1b"
+   },
+   {
+    "name": "Gainsay",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "e658939a-fa5a-4497-b35c-b6fbfa3f6882"
+   },
+   {
+    "name": "Hibernation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a33661f0-7dde-4b08-87da-1eeb723ddf9f"
+   },
+   {
+    "name": "High Tide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.38,
+    "id": "babd2248-5517-4b7b-a159-9a1f7b5583c8"
+   },
+   {
+    "name": "Hydroblast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 5.29,
+    "id": "4c9c9b16-5567-4473-95e6-622292f77336"
+   },
+   {
+    "name": "Jaded Response",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "6a9ab1f0-4e75-4165-85bc-6f838c221d6a"
+   },
+   {
+    "name": "Mind Bend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 3.28,
+    "id": "692a5bfa-9a50-4610-acd7-19fc0a53f798"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Quickchange",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "3f90c1a1-679d-45c5-a1d4-53dad05e45fa"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Sleight of Mind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "3cdb4f1c-6754-4269-8fac-d4edc02c8e00"
+   },
+   {
+    "name": "Sway of Illusion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "ff65e386-9aec-4deb-a4ec-d9a97bd87645"
+   },
+   {
+    "name": "Fade Away",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.58,
+    "id": "a6f9103e-dcc2-4f7a-a8ca-eaa831f5f83b"
+   },
+   {
+    "name": "Trait Doctoring",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "e21a7981-5940-4b75-907f-7600a742f946"
+   },
+   {
+    "name": "Treasure Cruise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.36,
+    "id": "42c45880-15c7-4259-8066-c04d031d8216"
+   },
+   {
+    "name": "Wash Out",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "dc468f97-08f7-4103-898f-b14fa61b99bc"
+   }
+  ],
+  "curve": [
+   5,
+   11,
+   20,
+   12,
+   9,
+   3,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 19,
+   "Encantamentos": 11,
+   "Mágicas instantâneas": 20,
+   "Feitiços": 4
+  },
+  "usd": 43,
+  "priced": 60
+ },
+ "upgrades": [
+  {
+   "name": "Painter's Servant",
+   "id": "29e7e04b-2993-416f-b279-732ead8d3c07",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.63,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Glamerdye",
+   "id": "829a0a1c-761f-4a7f-b59a-c889d995f446",
+   "usd": 2.89,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.57,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Training Grounds",
+   "id": "991c27ed-f53c-48c6-8c12-282f44b8d441",
+   "usd": 7.61,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Alter Reality",
+   "id": "64cd68be-6e6a-4577-8465-a892463b6d6c",
+   "usd": 2.14,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.5,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Sword of Feast and Famine",
+   "id": "c7710eb5-c56a-437b-8847-2a829c404d47",
+   "usd": 39.48,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.44,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Whim of Volrath",
+   "id": "e259da60-c8bc-4a77-98ed-e529dc067732",
+   "usd": 11.18,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Arcane Lighthouse",
+   "id": "e2384e42-2442-4b40-9bae-8db470d2fb8c",
+   "usd": 1.98,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Grindstone",
+   "id": "0f15505d-b32f-4b71-8b99-f27bc964c5a8",
+   "usd": null,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Invasion",
+   "setCode": "inv",
+   "released": "2000-10-02",
+   "artist": "Dave Dorman",
+   "illustration": "1d0341b5-935e-422b-a685-4388f527d989",
+   "usd": 0.87,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/inv/47/blind-seer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.jpg?1783945710",
+     "large": "https://cards.scryfall.io/large/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.jpg?1783945710",
+     "png": "https://cards.scryfall.io/png/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.png?1783945710",
+     "art": "https://cards.scryfall.io/art_crop/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.jpg?1783945710",
+     "border": "https://cards.scryfall.io/border_crop/front/5/c/5c54ec26-c7f1-4258-9cc9-1709987f293c.jpg?1783945710"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Blind Seer lidera um deck mono-azul que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Blind Seer custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Blue Elemental Blast, Hydroblast, Douse."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Blue Elemental Blast",
+   "Hydroblast",
+   "Douse",
+   "Sway of Illusion"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "11 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 11,
+   "ramp": 6,
+   "tutor": 2,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 0,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Pagando 2, muda a cor de uma mágica ou permanente.",
+   "use": "Combine com cartas que dependem de cor."
+  }
+ }
+}

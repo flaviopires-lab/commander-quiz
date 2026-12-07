@@ -1,0 +1,891 @@
+{
+ "name": "Damia, Sage of Stone",
+ "slug": "damia-sage-of-stone",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 3541,
+ "type": "Legendary Creature — Gorgon Wizard",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.jpg?1783934781",
+  "art": "https://cards.scryfall.io/art_crop/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.jpg?1783934781",
+  "small": "https://cards.scryfall.io/small/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.jpg?1783934781"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 46,
+ "strategies": {
+  "tokens": 0.18,
+  "stompy": 0.74,
+  "poison": 0.22,
+  "mill": 0.33,
+  "control": 0.68,
+  "theft": 0.1,
+  "combo": 0.45,
+  "spells": 0.17,
+  "reanimator": 0.35
+ },
+ "motors": {
+  "draw": 0.63,
+  "landfall": 1,
+  "counters": 0.06
+ },
+ "table": {
+  "aggro": 0.05,
+  "engine": 0.74,
+  "reactive": 0.68,
+  "politics": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Discard",
+  "Ramp",
+  "Control",
+  "Card Draw",
+  "Combo"
+ ],
+ "oracle": "Deathtouch\nSkip your draw step.\nAt the beginning of your upkeep, if you have fewer than seven cards in hand, draw cards equal to the difference.",
+ "manaCost": "{4}{B}{G}{U}",
+ "scryfall": "https://scryfall.com/card/cm2/2/damia-sage-of-stone?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/damia-sage-of-stone",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Azami, Lady of Scrolls",
+  "Nin, the Pain Artist",
+  "Oona, Queen of the Fae",
+  "Momir Vig, Simic Visionary",
+  "Maelstrom Wanderer",
+  "Kruphix, God of Horizons"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Arboreal Grazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "9eb7b2ae-a364-485b-ae75-10dbb0af5541"
+   },
+   {
+    "name": "Archetype of Finality",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.23,
+    "id": "f326b9c5-063b-4c53-a696-11cd89fc88d8"
+   },
+   {
+    "name": "Budoka Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "58164521-aeec-43fc-9db9-d595432dea6f"
+   },
+   {
+    "name": "Elvish Pioneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "88244522-1cf3-40a6-9ff7-bb78f2151b60"
+   },
+   {
+    "name": "Hythonia the Cruel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "a9fbc814-4281-4ac6-a844-68bcd848f229"
+   },
+   {
+    "name": "Jolrael, Empress of Beasts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.77,
+    "id": "01084157-60e5-4693-bbec-be60b0b4e04f"
+   },
+   {
+    "name": "Keepsake Gorgon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.09,
+    "id": "aa8d2ece-9639-4384-8284-27a1b0475228"
+   },
+   {
+    "name": "Korozda Gorgon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.09,
+    "id": "7006e5b9-d6a3-43ce-904b-b2ac0fea67e5"
+   },
+   {
+    "name": "Llanowar Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "c8026d80-2e91-46f9-ae97-1f137848236c"
+   },
+   {
+    "name": "Patron of the Moon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 5.16,
+    "id": "5e5fcd6f-1653-44bf-a796-4c9ff9adf390"
+   },
+   {
+    "name": "Pharika's Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "5deaa491-d95b-481f-aa47-8e7219174cc5"
+   },
+   {
+    "name": "Pitiless Gorgon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "e77e14e1-326a-45a2-9522-96c61ddb970b"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Reaper of the Wilds",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "016d333a-6a04-42ff-ba65-b3a5d251893e"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Sisters of Stone Death",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 2.22,
+    "id": "d214d25b-96c3-4479-88f0-3996805d6e6f"
+   },
+   {
+    "name": "Skyshroud Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.94,
+    "id": "9a2fd9e5-1986-4998-b08c-80897b9b27e7"
+   },
+   {
+    "name": "Sporemound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "90594c9c-95a5-4d3c-9005-863fa710cdbd"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Venomous Hierophant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "9aefa5cb-8922-422e-b3c7-4cc3a418c373"
+   },
+   {
+    "name": "Visara the Dreadful",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 3.01,
+    "id": "03f66946-ff52-4ce4-af25-b81196fa451b"
+   },
+   {
+    "name": "Walking Atlas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.63,
+    "id": "53515042-e729-4a7c-ac3b-36ef70dbbe8d"
+   },
+   {
+    "name": "Xathrid Gorgon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "e07524e0-303d-465d-b112-ca605b9b27fc"
+   },
+   {
+    "name": "Font of Fertility",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "a8e85cd4-c116-42e2-a94b-2c04b06c4e2b"
+   },
+   {
+    "name": "Khalni Heart Expedition",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "159c309c-568d-4780-9db5-b50a997e7bb2"
+   },
+   {
+    "name": "Null Profusion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.48,
+    "id": "c996792c-0846-4b78-bce5-1c6ad29640f6"
+   },
+   {
+    "name": "Retreat to Coralhelm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "cf8246c1-1db2-409f-9440-222d6dc78297"
+   },
+   {
+    "name": "Retreat to Hagra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.85,
+    "id": "c80046c2-021f-448c-9f54-2a1a100ec0aa"
+   },
+   {
+    "name": "Retreat to Kazandu",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6d33f025-9c5f-4437-8415-397126d1227d"
+   },
+   {
+    "name": "Zendikar's Roil",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.91,
+    "id": "60297593-2438-48d7-9414-48af114a93d2"
+   },
+   {
+    "name": "Zombie Infestation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ef2c8aca-3ade-46b0-8366-ab3b244eca01"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Deathsprout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "26a0ae4f-a48c-4333-a53f-70702b5b4c9e"
+   },
+   {
+    "name": "Empty the Pits",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "e94b1ac7-dd7b-46a1-a74e-aa0563bab3cd"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Killing Glare",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "19c88255-36f2-460c-b6b8-943fa4532a97"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Unwind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.62,
+    "id": "97da6607-9131-4f8b-8af3-63439a59b78b"
+   },
+   {
+    "name": "Vraska the Unseen",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.65,
+    "id": "a6ab9d2b-6cb3-4477-8d0e-712c530383bd"
+   },
+   {
+    "name": "Awaken the Erstwhile",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "ea166114-2f9b-4ca6-b573-1f49f7485580"
+   },
+   {
+    "name": "Broken Bond",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b4dcb59f-2a47-4461-9831-204ad15696b5"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Gaze of Granite",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "97cf4cd8-9cb5-482e-92ca-da657b410e48"
+   },
+   {
+    "name": "Mass Manipulation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.9,
+    "id": "782760d7-59cc-4d40-a885-6a7980094fee"
+   },
+   {
+    "name": "Migration Path",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "21e3dfad-69b6-416c-966b-0d9c876d22fe"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Search for Tomorrow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a0c73a9-38a2-4a3d-938e-b81ba166f0ff"
+   },
+   {
+    "name": "Sylvan Awakening",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.84,
+    "id": "93ac4d3d-064e-459d-b3a4-6c0872a2da8c"
+   },
+   {
+    "name": "Villainous Wealth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a467072c-99d9-4013-8d28-607a06cf50fe"
+   }
+  ],
+  "curve": [
+   3,
+   6,
+   16,
+   13,
+   6,
+   9,
+   6,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 38,
+   "Criaturas": 25,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 1,
+   "Feitiços": 12
+  },
+  "usd": 46,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Azusa, Lost but Seeking",
+   "id": "3ab9ec17-efcf-489d-a2db-52ada3145d61",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Exploration",
+   "id": "188bd186-18f8-4e61-8f85-9487126a1c4d",
+   "usd": 14.63,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.25,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Burgeoning",
+   "id": "6da045f8-6278-4c84-9d39-025adf0789c1",
+   "usd": 37.03,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.27,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Zagoth Triome",
+   "id": "cc520518-2063-4b57-a0d4-10cf62a7175e",
+   "usd": 22.51,
+   "cmc": 0,
+   "type": "Land — Swamp Forest Island",
+   "synergy": 0.12,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Kodama's Reach",
+   "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d",
+   "usd": 2.06,
+   "cmc": 3,
+   "type": "Sorcery — Arcane",
+   "synergy": 0.17,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dryad of the Ilysian Grove",
+   "id": "43be1363-7e73-4862-b45f-07f490ab46be",
+   "usd": 9.75,
+   "cmc": 3,
+   "type": "Enchantment Creature — Nymph Dryad",
+   "synergy": 0.2,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Forbid",
+   "id": "0fc2a6c5-9904-47e0-adec-e9e6e79cd11d",
+   "usd": null,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.22,
+   "inclusion": 0.22,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Nature's Lore",
+   "id": "6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d",
+   "usd": 1.87,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.09,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Anthology Volume II",
+   "setCode": "cm2",
+   "released": "2018-06-08",
+   "artist": "Steve Argyle",
+   "illustration": "a63a8a17-1272-4f86-bb63-3dde071e8790",
+   "usd": 6.01,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cm2/2/damia-sage-of-stone?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.jpg?1783934781",
+     "large": "https://cards.scryfall.io/large/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.jpg?1783934781",
+     "png": "https://cards.scryfall.io/png/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.png?1783934781",
+     "art": "https://cards.scryfall.io/art_crop/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.jpg?1783934781",
+     "border": "https://cards.scryfall.io/border_crop/front/f/9/f9f3869d-dbc1-42bb-aa43-8e4c2e79cfc1.jpg?1783934781"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Damia lidera um deck azul, preto e verde (Sultai) que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Damia custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Psychosis Crawler, Growth Spiral, Villainous Wealth."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Psychosis Crawler",
+   "Growth Spiral",
+   "Villainous Wealth",
+   "Archetype of Finality"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "O próprio comandante faz isso, e mais 1 carta da lista também. Os outros ficam limitados no que podem fazer.",
+    "n": 5
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "22 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 22
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 9,
+   "wipe": 2,
+   "counter": 3,
+   "ramp": 22,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 5,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Você pula a compra normal, mas no início do turno compra até ter 7 cartas.",
+   "use": "Esvazie a mão rápido com cartas baratas. Damia repõe tudo todo turno."
+  }
+ }
+}

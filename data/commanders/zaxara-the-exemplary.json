@@ -1,0 +1,954 @@
+{
+ "name": "Zaxara, the Exemplary",
+ "slug": "zaxara-the-exemplary",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 20682,
+ "type": "Legendary Creature — Nightmare Hydra",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.jpg?1783921401",
+  "art": "https://cards.scryfall.io/art_crop/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.jpg?1783921401",
+  "small": "https://cards.scryfall.io/small/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.jpg?1783921401"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.22,
+  "stompy": 1,
+  "combo": 0.11
+ },
+ "motors": {
+  "counters": 0.69
+ },
+ "table": {
+  "engine": 0.14
+ },
+ "tribes": {
+  "hydras": 0.6
+ },
+ "topTags": [
+  "X Spells",
+  "+1/+1 Counters",
+  "Hydras",
+  "Tokens",
+  "Ramp",
+  "Combo"
+ ],
+ "oracle": "Deathtouch\n{T}: Add two mana of any one color.\nWhenever you cast a spell with {X} in its mana cost, create a 0/0 green Hydra creature token, then put X +1/+1 counters on it.",
+ "manaCost": "{1}{B}{G}{U}",
+ "scryfall": "https://scryfall.com/card/dmc/176/zaxara-the-exemplary?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zaxara-the-exemplary",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Magus Lucea Kane",
+  "Rosheen Meanderer",
+  "Gargos, Vicious Watcher",
+  "Kruphix, God of Horizons",
+  "Polukranos, Unchained",
+  "Vial Smasher the Fierce"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Astral Cornucopia",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "31f19637-c75e-4bcf-b7b7-5da3284d240d"
+   },
+   {
+    "name": "Elementalist's Palette",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "f892e316-95c9-4e68-8eb0-96f71a862f2b"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Island",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of the False God",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "cd5e9799-00e1-41a9-b5b9-5d5164c71561"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Altered Ego",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "d51e076a-be33-4b2b-b52f-fe7b5bc56206"
+   },
+   {
+    "name": "Capricopian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.01,
+    "id": "0b81f82a-f004-44f3-9dad-1675941fe57b"
+   },
+   {
+    "name": "Corpsejack Menace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "29538ff4-e28f-44d9-af23-6796edd56268"
+   },
+   {
+    "name": "Feral Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "45bc8745-9aaf-4b3c-922f-5a577324bb1f"
+   },
+   {
+    "name": "Gargos, Vicious Watcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.33,
+    "id": "4e446e90-6e31-43ed-bcb1-a01422b503c0"
+   },
+   {
+    "name": "Genesis Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "55502dd7-a92b-41bc-b6b1-8e0347649faf"
+   },
+   {
+    "name": "Grakmaw, Skyclave Ravager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "bd227384-e0e3-40ce-98bb-8b7cf1900ad7"
+   },
+   {
+    "name": "Hooded Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "828f752e-cf94-4d0e-913d-aa425a005849"
+   },
+   {
+    "name": "Hungering Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.44,
+    "id": "cce0561d-252a-499f-bfa0-9de59e4ea5ba"
+   },
+   {
+    "name": "Hydroid Krasis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "52e5d3fe-46bc-4014-9819-5aa7c7e64838"
+   },
+   {
+    "name": "Ingenious Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "8d242dc2-5117-4bd6-a0c9-813d36d01e11"
+   },
+   {
+    "name": "Lifeblood Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3431a77c-2027-406b-9230-5d0f8837af62"
+   },
+   {
+    "name": "Mistcutter Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.81,
+    "id": "3c844ed7-8ed2-4a39-9134-e14e476ab0c4"
+   },
+   {
+    "name": "Nimbus Swimmer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "1efbf7be-bc11-4285-a37d-83790b292b3a"
+   },
+   {
+    "name": "Nyxborn Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "902a969e-9f22-4e92-93eb-9d4536ca82e5"
+   },
+   {
+    "name": "Ochre Jelly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "9f23cfb7-c6b6-4f04-abba-5b2a6117ea12"
+   },
+   {
+    "name": "Stonecoil Serpent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "4909ee20-f84e-480e-8215-78946cedf877"
+   },
+   {
+    "name": "The Goose Mother",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "a094fa16-256f-4fb1-9738-3025085d1941"
+   },
+   {
+    "name": "Troyan, Gutsy Explorer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "72968bfe-0fa4-432f-9599-4c32cb143716"
+   },
+   {
+    "name": "Vastwood Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "bfe7139a-3fd5-4574-a26b-75b1b17b2c2f"
+   },
+   {
+    "name": "Vorel of the Hull Clade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "82c8cac8-29ce-43cc-bdb4-428c614d8545"
+   },
+   {
+    "name": "Wildwood Scourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "36359fb6-fb8c-4382-8555-e348422f116c"
+   },
+   {
+    "name": "Wren's Run Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "5198ac65-118c-4616-8315-d71d41b883ad"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Lattice Library",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d09d9228-fb12-45f5-ae43-cb5f4aedc1ce"
+   },
+   {
+    "name": "Mana Bloom",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "03a40bf7-5eb9-4b36-9388-48b482a6fcf2"
+   },
+   {
+    "name": "Simic Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.88,
+    "id": "fec1ffcd-84d3-44b3-b1d5-b33a4fee348a"
+   },
+   {
+    "name": "Unbound Flourishing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "aa5931c8-e453-4bfd-98b2-0baf5c55f1cb"
+   },
+   {
+    "name": "Biomass Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "9894bed2-c5dc-4569-9ed9-1d40df906f58"
+   },
+   {
+    "name": "Black Sun's Twilight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "e5bb4def-c67c-44c2-b3b2-8c53a077432d"
+   },
+   {
+    "name": "Condescend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.51,
+    "id": "5ba16c0f-dd42-4a2a-8f08-bc8c8478952b"
+   },
+   {
+    "name": "Erebos's Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "88e35c80-6cfe-49fc-8138-562233ccf987"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Icy Blast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.59,
+    "id": "b098f029-6b5d-49e4-9a81-f497ebbdb5ce"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Repulsive Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "71701c28-f113-4d38-8fd3-a19cd9749661"
+   },
+   {
+    "name": "Slice from the Shadows",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "317800b3-6b2d-4de6-8e44-7e54dd623055"
+   },
+   {
+    "name": "Syncopate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "83e1cd8d-5b97-427a-be75-2a1947f9c59b"
+   },
+   {
+    "name": "Thassa's Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "2c1241d0-20d4-4eab-970d-74e476f023b4"
+   },
+   {
+    "name": "Nissa, Steward of Elements",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "8d64871b-6ee5-426b-9828-125cb9c7746d"
+   },
+   {
+    "name": "Animist's Awakening",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "d5ace571-0644-40d6-a05f-15f2e47d8861"
+   },
+   {
+    "name": "Blue Sun's Twilight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "3707b0da-dbae-47f3-a317-232db566f745"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Curse of the Swine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "91eb9067-0bc7-4497-ba9c-c1ea41e5a379"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Finale of Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "0a77e063-e8f6-4cb2-954e-74cf41ce73da"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Mind Spring",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "e7e7d174-eb7c-41ad-a241-cfbfdc71e3a7"
+   },
+   {
+    "name": "Open into Wonder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "a921ff16-2cd1-4080-80a9-dd73c4eda5c7"
+   },
+   {
+    "name": "Profane Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "7005bb21-0cec-4c19-a95b-99a1bac25aa4"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Villainous Wealth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a467072c-99d9-4013-8d28-607a06cf50fe"
+   }
+  ],
+  "curve": [
+   8,
+   17,
+   23,
+   11,
+   2,
+   0,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 23,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 13,
+   "Planeswalkers": 1,
+   "Feitiços": 14
+  },
+  "usd": 34,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Primordial Hydra",
+   "id": "29515c55-3b48-4c1d-a10b-b27fd1eb7a93",
+   "usd": 1.28,
+   "cmc": 2,
+   "type": "Creature — Hydra",
+   "synergy": 0.65,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Voracious Hydra",
+   "id": "74bbe44f-864a-446c-bfc9-5f5188e663b8",
+   "usd": 3.71,
+   "cmc": 2,
+   "type": "Creature — Hydra",
+   "synergy": 0.62,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Steelbane Hydra",
+   "id": "c9889a59-519c-4adb-9002-dbed400a0d33",
+   "usd": 0.31,
+   "cmc": 2,
+   "type": "Creature — Turtle Hydra",
+   "synergy": 0.61,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Goldvein Hydra",
+   "id": "3baebc29-bc89-4b56-a821-b5d3ca0cd3b4",
+   "usd": 3.64,
+   "cmc": 1,
+   "type": "Creature — Hydra",
+   "synergy": 0.6,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Doubling Season",
+   "id": "05e65c68-68ad-4369-b4dd-7f1a26ac89ce",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.46,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Branching Evolution",
+   "id": "c0f1a736-8b12-4f58-a031-bf1733f65c51",
+   "usd": 6.42,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.44,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Kalonian Hydra",
+   "id": "1d21ae20-2ef5-4dc0-aced-97497e6a8025",
+   "usd": 6.77,
+   "cmc": 5,
+   "type": "Creature — Hydra",
+   "synergy": 0.47,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Herald of Secret Streams",
+   "id": "e6e1f2ab-e437-444e-9edb-73278d9c7616",
+   "usd": 9.15,
+   "cmc": 4,
+   "type": "Creature — Merfolk Warrior",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Zaxara, the Exemplary",
+    "Freed from the Real"
+   ],
+   "results": [
+    "Infinite colored mana"
+   ],
+   "id": "1835-4222"
+  },
+  {
+   "cards": [
+    "Zaxara, the Exemplary",
+    "Pemmin's Aura"
+   ],
+   "results": [
+    "Infinite colored mana"
+   ],
+   "id": "1835-3525"
+  },
+  {
+   "cards": [
+    "Zaxara, the Exemplary",
+    "Umbral Mantle",
+    "Nyxbloom Ancient"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinitely large creature until end of turn",
+    "Infinite untap of creatures you control"
+   ],
+   "id": "1835-2816-3430"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389",
+   "large": "https://cards.scryfall.io/large/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389",
+   "png": "https://cards.scryfall.io/png/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.png?1783913389",
+   "art": "https://cards.scryfall.io/art_crop/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389",
+   "border": "https://cards.scryfall.io/border_crop/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "CatDirty"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2023-12-08",
+   "artist": "CatDirty",
+   "illustration": "87c36405-4b5a-4f49-885b-4d63179ee94b",
+   "usd": 19.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1333/zaxara-the-exemplary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389",
+     "large": "https://cards.scryfall.io/large/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389",
+     "png": "https://cards.scryfall.io/png/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.png?1783913389",
+     "art": "https://cards.scryfall.io/art_crop/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389",
+     "border": "https://cards.scryfall.io/border_crop/front/4/4/44043b50-9837-40d2-ad08-d515faed216c.jpg?1783913389"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria United Commander",
+   "setCode": "dmc",
+   "released": "2022-09-09",
+   "artist": "Simon Dominic",
+   "illustration": "162f2232-0cfc-4997-be59-278cea05728a",
+   "usd": 2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmc/176/zaxara-the-exemplary?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.jpg?1783921401",
+     "large": "https://cards.scryfall.io/large/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.jpg?1783921401",
+     "png": "https://cards.scryfall.io/png/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.png?1783921401",
+     "art": "https://cards.scryfall.io/art_crop/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.jpg?1783921401",
+     "border": "https://cards.scryfall.io/border_crop/front/6/d/6dc390da-75f8-490a-a724-c12d21cfe578.jpg?1783921401"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zaxara lidera um deck azul, preto e verde (Sultai) de Hidras que coloca em campo monstros que ninguém segura, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zaxara custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Hydroid Krasis, Unbound Flourishing, Hungering Hydra."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Hydroid Krasis",
+   "Unbound Flourishing",
+   "Hungering Hydra",
+   "Exsanguinate"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 2,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 16,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Zaxara gera duas manas de uma cor. Toda vez que você conjura uma mágica com X no custo, cria uma hidra com X marcadores +1/+1.",
+   "use": "Use mágicas com X no custo (que você escolhe quanto pagar). Cada uma vem com uma hidra do mesmo tamanho, e a mana extra de Zaxara deixa o X maior."
+  }
+ }
+}

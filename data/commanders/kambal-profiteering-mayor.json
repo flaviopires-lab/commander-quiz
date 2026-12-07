@@ -1,0 +1,952 @@
+{
+ "name": "Kambal, Profiteering Mayor",
+ "slug": "kambal-profiteering-mayor",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 7149,
+ "type": "Legendary Creature — Human Advisor",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.jpg?1783911793",
+  "art": "https://cards.scryfall.io/art_crop/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.jpg?1783911793",
+  "small": "https://cards.scryfall.io/small/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.jpg?1783911793"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 48,
+ "strategies": {
+  "tokens": 1,
+  "aristocrats": 0.36,
+  "burn": 0.07,
+  "theft": 0.05
+ },
+ "motors": {
+  "permanents": 0.05,
+  "lifegain": 0.21
+ },
+ "table": {
+  "politics": 0.12
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "Aristocrats",
+  "Lifegain",
+  "Lifedrain",
+  "Group Hug",
+  "Group Slug"
+ ],
+ "oracle": "Whenever one or more tokens your opponents control enter, for each of them, create a tapped token that's a copy of it. This ability triggers only once each turn.\nWhenever one or more tokens you control enter, each opponent loses 1 life and you gain 1 life.",
+ "manaCost": "{1}{W}{B}",
+ "scryfall": "https://scryfall.com/card/otj/211/kambal-profiteering-mayor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kambal-profiteering-mayor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Thalisse, Reverent Medium",
+  "Elas il-Kor, Sadistic Pilgrim",
+  "Kambal, Consul of Allocation",
+  "Teysa Karlov",
+  "Elenda, the Dusk Rose",
+  "Karlov of the Ghost Council"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Idol of Oblivion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.6,
+    "id": "cbc25725-1485-4d98-abe1-906520f868d8"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Transmogrifying Wand",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "30bbb789-82e3-4c41-997f-2dc829e2a29d"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Vault of the Archangel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.73,
+    "id": "8f203f04-bd73-4d88-bb5e-aab63507dbd1"
+   },
+   {
+    "name": "Akroan Horse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "31a8954f-467d-4eb9-8a48-d25bae9529b8"
+   },
+   {
+    "name": "Baron Bertram Graywater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "e9da18b4-1efc-44b7-8001-a2cfd44c69bf"
+   },
+   {
+    "name": "Bartolomé del Presidio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "690ccdc7-6c43-4902-9d11-2f07b7a36b11"
+   },
+   {
+    "name": "Bloodvial Purveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3378560e-de65-412b-b5c4-29c517bc8fa8"
+   },
+   {
+    "name": "Clackbridge Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.52,
+    "id": "85929131-4df6-415c-b592-aefb2943c477"
+   },
+   {
+    "name": "Combat Calligrapher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "3c154814-72e4-4cca-a927-66c58602ae80"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Cruel Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.41,
+    "id": "b3f8be99-a398-4664-beb6-3e98d6e62a32"
+   },
+   {
+    "name": "Edgar, Ancient Bloodlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "7c619fed-2394-4efc-8cdc-6df5f51c1f57"
+   },
+   {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.17,
+    "id": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019"
+   },
+   {
+    "name": "Hardened Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "86b225cb-5c45-4da1-a64e-b04091e483e8"
+   },
+   {
+    "name": "Hunted Bonebrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "a4ca0e10-8b7c-4ce2-888b-752fc909757a"
+   },
+   {
+    "name": "Hunted Horror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.56,
+    "id": "02f74866-d0ea-42ce-bc44-500219fb73d4"
+   },
+   {
+    "name": "Hunted Lammasu",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "ea6daa57-1520-40a9-90c7-fa7283f4a687"
+   },
+   {
+    "name": "Keeper of the Accord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "08788504-17b9-47b1-b928-f395d0057eed"
+   },
+   {
+    "name": "Marching Duodrone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "822e46fc-1ebc-4151-bfd3-333fa6b77816"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bc9926d7-91b7-4067-b590-a0430bf68d16"
+   },
+   {
+    "name": "Ox Drover",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "b479be78-da22-41f0-937e-348dc0c7511e"
+   },
+   {
+    "name": "Shadrix Silverquill",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "13da3956-c0f3-4131-be76-5f7683eeb814"
+   },
+   {
+    "name": "Silverquill Lecturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "8a256374-7a0d-4ae2-9c9b-fb962a6d9fc4"
+   },
+   {
+    "name": "Slaughter Specialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.66,
+    "id": "cb83e33c-810e-4de3-800d-2038f38a1eda"
+   },
+   {
+    "name": "Teysa Karlov",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7935ab49-5fdd-4e81-aae3-b25da6d007b9"
+   },
+   {
+    "name": "Teysa, Opulent Oligarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "9b5a13dd-c2fd-432e-bc49-cc62d94d62a0"
+   },
+   {
+    "name": "Thalisse, Reverent Medium",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "f8cd8b55-2927-4e53-be1e-cc33c35f85b7"
+   },
+   {
+    "name": "Welcoming Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.74,
+    "id": "35a69bb5-b8e6-4558-9563-10c7a3662f93"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Curse of Disturbance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2,
+    "id": "80d42b98-62d2-4ca6-8478-36222d709048"
+   },
+   {
+    "name": "Intangible Virtue",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77"
+   },
+   {
+    "name": "Lunar Convocation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.51,
+    "id": "a9ee50d4-c878-457b-964d-29c039ce9852"
+   },
+   {
+    "name": "Muster the Departed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "a37510bb-245c-47bc-bbf3-2b202b67d383"
+   },
+   {
+    "name": "Overencumbered",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "47058eaa-348d-4bbb-8df5-b931eba067f3"
+   },
+   {
+    "name": "The War Games",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "0662fee0-a6bc-4a1c-8a0f-6e7efc6b8a21"
+   },
+   {
+    "name": "Tribute to Horobi",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "54613f38-ca91-4764-b1fe-60cd83707fb4"
+   },
+   {
+    "name": "Angelic Ascension",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e8cca776-b0e4-4cd2-815f-36c1f86cf497"
+   },
+   {
+    "name": "Benevolent Offering",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.63,
+    "id": "d080c35d-f2c6-4f4e-8f7c-305b319d4cde"
+   },
+   {
+    "name": "Bovine Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9fe4ad5a-3337-467a-b857-7297085da11f"
+   },
+   {
+    "name": "Contraband Livestock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "d59299b0-91d9-4131-b8d9-614088e1ccaf"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Fateful Absence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "eca8d6f8-c6f1-437c-99e2-4281eae14a6f"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Parting Gust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.55,
+    "id": "1086e826-94b8-4398-8a38-d8eacca56a43"
+   },
+   {
+    "name": "Rootborn Defenses",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "50f1b7ba-7888-4f0d-a515-23dcf96bf87e"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Elspeth, Sun's Champion",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "23dd121c-0e00-47a1-a722-a5257e2a6abb"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Awaken the Erstwhile",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "ea166114-2f9b-4ca6-b573-1f49f7485580"
+   },
+   {
+    "name": "Excavation Technique",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "32ffc8eb-9518-455c-ada5-8b7596896dcf"
+   },
+   {
+    "name": "Hour of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "14d60131-8715-477d-8a67-5f1f99a906a8"
+   },
+   {
+    "name": "Pitiless Carnage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "fa76fc45-a106-4dc9-9d44-a005eaa2784d"
+   },
+   {
+    "name": "Reduce to Memory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "7bfc408e-34d6-4e94-8678-4cc229cbc6f5"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   8,
+   2,
+   23,
+   14,
+   11,
+   4,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 28,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 12,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 48,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Bennie Bracks, Zoologist",
+   "id": "7654b687-b89a-432b-8083-341534a1fd1a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.53,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Forbidden Orchard",
+   "id": "17db644c-1acf-477d-9c20-f72221f1108a",
+   "usd": 10.68,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Saw in Half",
+   "id": "05e6a7bc-a35a-4e68-99a0-be264553b5de",
+   "usd": 5.88,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.44,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Caretaker's Talent",
+   "id": "ad5ea98a-e36e-4ab9-b4da-cc572f3777db",
+   "usd": 12.47,
+   "cmc": 3,
+   "type": "Enchantment — Class",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.33,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wedding Ring",
+   "id": "7f0b1400-0608-47fd-9c73-b7730bcf6b7f",
+   "usd": 10.49,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Lotho, Corrupt Shirriff",
+   "id": "ce01ff8f-a037-484f-9148-c847ffaabc5a",
+   "usd": 8.11,
+   "cmc": 2,
+   "type": "Legendary Creature — Halfling Rogue",
+   "synergy": 0.34,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Get Lost",
+   "id": "522aa72b-2b8c-484c-872b-f082101cee35",
+   "usd": 2.89,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Warren Soultrader",
+    "Gravecrawler",
+    "Kambal, Profiteering Mayor"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "2577-5468-5670"
+  },
+  {
+   "cards": [
+    "Darien, King of Kjeldor",
+    "Blasting Station",
+    "Kambal, Profiteering Mayor"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "413-1981-5468"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574",
+   "large": "https://cards.scryfall.io/large/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574",
+   "png": "https://cards.scryfall.io/png/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.png?1793103574",
+   "art": "https://cards.scryfall.io/art_crop/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574",
+   "border": "https://cards.scryfall.io/border_crop/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Derek Charm"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-11-09",
+   "artist": "Derek Charm",
+   "illustration": "7fee93c2-f3b3-4f00-8a9d-a1f1eb5b34db",
+   "usd": 29.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2740/kambal-profiteering-mayor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574",
+     "large": "https://cards.scryfall.io/large/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574",
+     "png": "https://cards.scryfall.io/png/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.png?1793103574",
+     "art": "https://cards.scryfall.io/art_crop/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574",
+     "border": "https://cards.scryfall.io/border_crop/front/4/7/477793c6-8c2e-45d7-aa7c-de4c160a2094.jpg?1793103574"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Andreas Zafiratos",
+   "illustration": "9485b577-19cd-4d73-a471-5f20477d9316",
+   "usd": 9.19,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/353/kambal-profiteering-mayor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/c/8cfd5a0f-8859-4272-a08f-13b788422f4c.jpg?1783911738",
+     "large": "https://cards.scryfall.io/large/front/8/c/8cfd5a0f-8859-4272-a08f-13b788422f4c.jpg?1783911738",
+     "png": "https://cards.scryfall.io/png/front/8/c/8cfd5a0f-8859-4272-a08f-13b788422f4c.png?1783911738",
+     "art": "https://cards.scryfall.io/art_crop/front/8/c/8cfd5a0f-8859-4272-a08f-13b788422f4c.jpg?1783911738",
+     "border": "https://cards.scryfall.io/border_crop/front/8/c/8cfd5a0f-8859-4272-a08f-13b788422f4c.jpg?1783911738"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Andreas Zafiratos",
+   "illustration": "9485b577-19cd-4d73-a471-5f20477d9316",
+   "usd": 5.36,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/211/kambal-profiteering-mayor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.jpg?1783911793",
+     "large": "https://cards.scryfall.io/large/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.jpg?1783911793",
+     "png": "https://cards.scryfall.io/png/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.png?1783911793",
+     "art": "https://cards.scryfall.io/art_crop/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.jpg?1783911793",
+     "border": "https://cards.scryfall.io/border_crop/front/d/5/d53a775d-5898-41a8-b404-9b7d4721c6ba.jpg?1783911793"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kambal lidera um deck branco e preto (Orzhov) que vence com um exército de criaturas, ganhando vida a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kambal custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Marching Duodrone, Mirkwood Bats, Bovine Intervention."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Marching Duodrone",
+   "Mirkwood Bats",
+   "Bovine Intervention",
+   "Hunted Horror"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 13
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. O campo enche rápido.",
+    "n": 16
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "15 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 15,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 16,
+   "lifegain": 13
+  },
+  "ability": {
+   "does": "Uma vez por turno, quando os oponentes criam fichas, você cria cópias delas. Toda vez que você cria fichas, cada oponente perde 1 de vida e você ganha 1.",
+   "use": "Use cartas que criam fichas. Aproveite as fichas dos oponentes também, drenando vida a cada uma."
+  }
+ }
+}

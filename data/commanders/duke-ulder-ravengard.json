@@ -1,0 +1,921 @@
+{
+ "name": "Duke Ulder Ravengard",
+ "slug": "duke-ulder-ravengard",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1515,
+ "type": "Legendary Creature — Human Noble Soldier",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.jpg?1783922694",
+  "art": "https://cards.scryfall.io/art_crop/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.jpg?1783922694",
+  "small": "https://cards.scryfall.io/small/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.jpg?1783922694"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 43,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.06,
+  "combat": 0.3,
+  "burn": 0.15,
+  "theft": 0.22,
+  "combo": 0.1
+ },
+ "motors": {
+  "landfall": 0.09,
+  "blink": 0.7,
+  "permanents": 0.33
+ },
+ "table": {
+  "aggro": 0.66,
+  "engine": 0.13
+ },
+ "tribes": {},
+ "topTags": [
+  "Myriad",
+  "Tokens",
+  "ETB",
+  "Aggro",
+  "Blink",
+  "Treasure"
+ ],
+ "oracle": "At the beginning of combat on your turn, another target creature you control gains haste and myriad until end of turn. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
+ "manaCost": "{4}{R}{W}",
+ "scryfall": "https://scryfall.com/card/clb/272/duke-ulder-ravengard?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/duke-ulder-ravengard",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Rionya, Fire Dancer",
+  "Delina, Wild Mage",
+  "Commander Liara Portyr",
+  "Otharri, Suns' Glory",
+  "Neyali, Suns' Vanguard",
+  "Isshin, Two Heavens as One"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sacred Peaks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "ee2d6798-b19d-4628-bb57-05663ab4af68"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Aerial Extortionist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 4.92,
+    "id": "5353bcb9-800d-4d74-95fa-42350a0f25de"
+   },
+   {
+    "name": "Agrus Kos, Eternal Soldier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.51,
+    "id": "ea531418-6c7c-4e23-b681-6bfdd4a3eb79"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Charming Scoundrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "c8090bcf-e17a-4110-a518-77ccd045b18f"
+   },
+   {
+    "name": "Circuit Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "defaeb68-3f8a-4740-b13f-8c71c7e9c8b4"
+   },
+   {
+    "name": "Combat Thresher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.25,
+    "id": "74dfabfd-e13b-4512-a733-abe514be6404"
+   },
+   {
+    "name": "Combustible Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "c80e620e-bece-4c48-9dd6-7bcdacabf521"
+   },
+   {
+    "name": "Duergar Hedge-Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "a55e7048-4532-443b-9480-a139069ecf0a"
+   },
+   {
+    "name": "Esgaroth Garrison",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "573f67b0-6ce8-4857-a703-4a5728640736"
+   },
+   {
+    "name": "Fear of Burning Alive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "b282f8e3-8b79-47e9-8c18-62284211442b"
+   },
+   {
+    "name": "Flametongue Kavu",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "1b3a5139-3341-409e-be33-184897c7398e"
+   },
+   {
+    "name": "Helpful Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1b9a0e91-80b5-428f-8f08-931d0631be14"
+   },
+   {
+    "name": "Inferno Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 8.31,
+    "id": "f839aadb-084e-4ddc-ba62-d654a695cc6b"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Kindly Customer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "84332812-367a-4ac4-9be5-2adc57562c9d"
+   },
+   {
+    "name": "Kor Cartographer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "6226b346-ca4c-45ea-871c-1a8fb7f9be0d"
+   },
+   {
+    "name": "Loyal Warhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "f408c5e4-e18d-4e4d-959a-f41df4c3019c"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Molten Gatekeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "9f5ba065-2806-4e99-a330-168cfe76250f"
+   },
+   {
+    "name": "Myr Battlesphere",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d"
+   },
+   {
+    "name": "Patron of the Arts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "10b2b8ca-7433-4bfe-abab-e19128e46a1d"
+   },
+   {
+    "name": "Plundering Barbarian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "d875881c-c285-47f1-8a37-e4a0239d47ec"
+   },
+   {
+    "name": "Plundering Pirate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "5bb2552f-8370-4931-83e1-93706d51413a"
+   },
+   {
+    "name": "Priest of Ancient Lore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "8b6f7b89-1648-4c2b-8d68-88ad43267c6f"
+   },
+   {
+    "name": "Rapacious Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "1098504a-977a-4733-a1ee-086461113a84"
+   },
+   {
+    "name": "Red Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "7cf57369-b8e2-481c-89d4-c83c617499a3"
+   },
+   {
+    "name": "Redcap Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "cda6bdeb-a0d6-46ca-ba8c-317ee0096416"
+   },
+   {
+    "name": "Roving Harper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "c6b0ed9c-9a99-4a50-80a9-396420a8dcf9"
+   },
+   {
+    "name": "Rumor Gatherer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5402543-0f0b-4301-8784-473b54aae4b3"
+   },
+   {
+    "name": "Scampering Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "afcb2a90-d4c0-4c83-8ee7-2ac3a23b4402"
+   },
+   {
+    "name": "Skyclave Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e671de25-c47c-48a1-919b-6aa30dab142f"
+   },
+   {
+    "name": "Skyscanner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "cab69fbd-0179-4b02-adba-71d2a0eeea5c"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Witty Roastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "71d13f19-482b-4a2e-9692-b7d7caf2f9f5"
+   },
+   {
+    "name": "Legion Loyalty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 0.47,
+    "id": "11681eae-f5bd-4e78-a980-5ab58db0d9f3"
+   },
+   {
+    "name": "Outpost Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "a9f75fce-f0a1-4dec-982d-a86925c6e9d4"
+   },
+   {
+    "name": "Valor in Akros",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "7e7428ad-4bd4-401d-a45c-3900bb05a3f7"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Rootborn Defenses",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "50f1b7ba-7888-4f0d-a515-23dcf96bf87e"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Your Temple Is Under Attack",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "7ad8aa76-b643-4bd2-aaeb-036c1d50db54"
+   },
+   {
+    "name": "Ascend from Avernus",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.79,
+    "id": "6b26c05b-f166-40ab-9693-2129b4bf75e9"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Cleansing Nova",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "670e4457-927e-42ed-a36f-28b60c2f7566"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   }
+  ],
+  "curve": [
+   5,
+   4,
+   10,
+   19,
+   7,
+   5,
+   6,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 38,
+   "Criaturas": 38,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 4
+  },
+  "usd": 43,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Blade of Selves",
+   "id": "d0ca6a34-724f-47bb-b12d-c4998ffc3bf7",
+   "usd": 3.3,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.56,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.45,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Trumpeting Carnosaur",
+   "id": "edc035ca-f0a3-4814-9405-d6dc6f048315",
+   "usd": 2.75,
+   "cmc": 6,
+   "type": "Creature — Dinosaur",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ironwill Forger",
+   "id": "53398f76-7c8a-4009-8f28-9ce586e2c7e4",
+   "usd": 0.3,
+   "cmc": 4,
+   "type": "Creature — Orc Artificer",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Knight of the White Orchid",
+   "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d",
+   "usd": 3.32,
+   "cmc": 2,
+   "type": "Creature — Human Knight",
+   "synergy": 0.32,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Battle Angels of Tyr",
+   "id": "4c91dbf4-94fa-45d0-b8ed-a778b11d789b",
+   "usd": 23.25,
+   "cmc": 4,
+   "type": "Creature — Angel Knight",
+   "synergy": 0.33,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Elturel Survivors",
+   "id": "e376b59a-5702-4706-b713-01cab4e253cc",
+   "usd": 0.66,
+   "cmc": 4,
+   "type": "Creature — Tiefling Peasant",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Terror of the Peaks",
+   "id": "904ff94a-4db4-44a6-8593-89c32905b3fc",
+   "usd": 32.51,
+   "cmc": 5,
+   "type": "Creature — Dragon",
+   "synergy": 0.32,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Duke Ulder Ravengard",
+    "Éomer, Marshal of Rohan"
+   ],
+   "results": [
+    "Near-infinite creature ETB",
+    "Near-infinite creature LTB",
+    "Near-infinite death triggers"
+   ],
+   "id": "3951-4989"
+  },
+  {
+   "cards": [
+    "Duke Ulder Ravengard",
+    "Port Razer"
+   ],
+   "results": [
+    "Near-infinite combat damage",
+    "Near-infinite combat phases",
+    "Near-infinite creature ETB"
+   ],
+   "id": "1548-4989"
+  },
+  {
+   "cards": [
+    "Duke Ulder Ravengard",
+    "Blightsteel Colossus"
+   ],
+   "results": [
+    "Each opponent loses the game"
+   ],
+   "id": "1571-4989"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629",
+   "large": "https://cards.scryfall.io/large/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629",
+   "png": "https://cards.scryfall.io/png/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.png?1783922629",
+   "art": "https://cards.scryfall.io/art_crop/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629",
+   "border": "https://cards.scryfall.io/border_crop/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629"
+  },
+  "set": "Commander Legends: Battle for Baldur's Gate",
+  "artist": "Jeff Dee"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Jeff Dee",
+   "illustration": "60923971-62cd-49b5-9217-267cc3bc11c8",
+   "usd": 0.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/420/duke-ulder-ravengard?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629",
+     "large": "https://cards.scryfall.io/large/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629",
+     "png": "https://cards.scryfall.io/png/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.png?1783922629",
+     "art": "https://cards.scryfall.io/art_crop/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629",
+     "border": "https://cards.scryfall.io/border_crop/front/f/d/fd153bb9-6b47-4d27-9928-82b6cc3d6d02.jpg?1783922629"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Eric Deschamps",
+   "illustration": "cfec28d9-12de-487c-8e12-54a450a19b02",
+   "usd": 0.24,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/272/duke-ulder-ravengard?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.jpg?1783922694",
+     "large": "https://cards.scryfall.io/large/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.jpg?1783922694",
+     "png": "https://cards.scryfall.io/png/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.png?1783922694",
+     "art": "https://cards.scryfall.io/art_crop/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.jpg?1783922694",
+     "border": "https://cards.scryfall.io/border_crop/front/0/8/082a8ffc-a052-498f-b457-8d70ea18a943.jpg?1783922694"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Duke Ulder Ravengard lidera um deck branco e vermelho (Boros) que vence com um exército de criaturas, fazendo criaturas saírem e voltarem do campo. Também pode atacar mais de uma vez por turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Duke Ulder Ravengard custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Legion Loyalty, Solemn Simulacrum, Inspiring Overseer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Legion Loyalty",
+   "Solemn Simulacrum",
+   "Inspiring Overseer",
+   "Spirited Companion"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "11 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 11
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "18 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 18,
+   "removal": 11,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "No combate, uma criatura sua ganha ímpeto e miríade (cópias atacam cada oponente).",
+   "use": "Use criaturas com efeitos ao atacar. Cada cópia ativa de novo."
+  }
+ }
+}

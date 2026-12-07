@@ -1,0 +1,917 @@
+{
+ "name": "Florian, Voldaren Scion",
+ "slug": "florian-voldaren-scion",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1128,
+ "type": "Legendary Creature — Vampire Noble",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.jpg?1783909594",
+  "art": "https://cards.scryfall.io/art_crop/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.jpg?1783909594",
+  "small": "https://cards.scryfall.io/small/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.jpg?1783909594"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 21,
+ "strategies": {
+  "burn": 1,
+  "control": 0.06,
+  "combo": 0.27,
+  "spells": 0.31
+ },
+ "motors": {
+  "counters": 0.1,
+  "lifegain": 0.06
+ },
+ "table": {
+  "aggro": 0.3,
+  "engine": 0.15,
+  "reactive": 0.06
+ },
+ "tribes": {
+  "vampires": 0.26
+ },
+ "topTags": [
+  "Burn",
+  "Group Slug",
+  "Obosh Companion",
+  "Spellslinger",
+  "Aggro",
+  "Dragon's Approach"
+ ],
+ "oracle": "First strike\nAt the beginning of each of your postcombat main phases, look at the top X cards of your library, where X is the total amount of life your opponents lost this turn. Exile one of those cards and put the rest on the bottom of your library in a random order. You may play the exiled card this turn.",
+ "manaCost": "{1}{B}{R}",
+ "scryfall": "https://scryfall.com/card/dsc/217/florian-voldaren-scion?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/florian-voldaren-scion",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ob Nixilis, Captive Kingpin",
+  "Prosper, Tome-Bound",
+  "Strefan, Maurer Progenitor",
+  "Rakdos, Lord of Riots",
+  "Sygg, River Cutthroat",
+  "Anje Falkenrath"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Blood Fountain",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "1b0c4931-3260-411a-9c7d-b67c87e7aecc"
+   },
+   {
+    "name": "Ceremonial Knife",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "9ccb4b1e-ef8f-4c5f-8b5b-6148455442f7"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wedding Invitation",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "ddc22ff6-4081-47ce-bc8a-e063f5f4d044"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Mountain",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Anje, Maid of Dishonor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6638bd77-49b3-4e6e-9f81-8bcbe1c6ded6"
+   },
+   {
+    "name": "Belligerent Guest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "801741b8-b3a6-4f4a-9955-f3c29408b919"
+   },
+   {
+    "name": "Blood Petal Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "96db3d95-c0b8-42ff-956c-837f5f9cd40d"
+   },
+   {
+    "name": "Bloodcrazed Socialite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "8b12c378-1103-4a50-88fa-cf5a2deef463"
+   },
+   {
+    "name": "Bloodlord of Vaasgoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "510c65ea-7c9f-461f-b038-ef119db1ca30"
+   },
+   {
+    "name": "Bloodtithe Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "37931135-100d-4a23-a6e3-baf90fb259ee"
+   },
+   {
+    "name": "Crossway Troublemakers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "38a61199-7471-4568-bc86-b8cc48b91c2c"
+   },
+   {
+    "name": "Dominating Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "4b11d234-c6e4-45b2-a3c2-dcacc77cc084"
+   },
+   {
+    "name": "Falkenrath Celebrants",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "073b711e-65b3-46dd-8c0e-e8a61e8b0908"
+   },
+   {
+    "name": "Falkenrath Forebear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3cf56aa5-1249-4746-8d22-bc93e6dc2839"
+   },
+   {
+    "name": "Falkenrath Noble",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2d97757e-f1fb-4ce6-9e14-3deedda7a03a"
+   },
+   {
+    "name": "Falkenrath Perforator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "c40998e0-d7d0-4d79-a40a-9a381debd2cb"
+   },
+   {
+    "name": "Famished Foragers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "fdbe6937-ceda-4367-a101-562fd5e0e09d"
+   },
+   {
+    "name": "Fireglass Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "b78fbaa3-c580-4290-9c28-b74169aab2fc"
+   },
+   {
+    "name": "Gluttonous Guest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "25e98125-6c36-4571-afc5-2d018750eb57"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Immersturm Predator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "52dfc234-e87a-4594-8dcf-0a2f95eedc97"
+   },
+   {
+    "name": "Markov Baron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "a1dc6b0f-09bb-4489-8022-42c700eb1191"
+   },
+   {
+    "name": "Panicked Altisaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "ad371c97-a266-4a88-9d28-2e889a37ba00"
+   },
+   {
+    "name": "Pulse Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.43,
+    "id": "7bc1441e-7d75-4a74-8733-19077dfa69b2"
+   },
+   {
+    "name": "Rakish Heir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0da15652-8207-4be1-b821-3fb3dad66e37"
+   },
+   {
+    "name": "Rix Maadi Reveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "c40396da-18e2-42ca-a78c-4838a38f68b8"
+   },
+   {
+    "name": "Shadow Alley Denizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b2bfa6f0-05d9-4a15-b65c-e40eca10fbfa"
+   },
+   {
+    "name": "Strefan, Maurer Progenitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "8f54c6ce-fde4-47ef-a106-5c68b4397f99"
+   },
+   {
+    "name": "Stromkirk Bloodthief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "485d6a5a-2054-47d5-91b8-71ce308ed4dc"
+   },
+   {
+    "name": "Vampire Interloper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ac01d4eb-10ec-4bda-aa9b-04c74dabfcaf"
+   },
+   {
+    "name": "Vampire Nighthawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7aff07f9-9528-4149-9af0-f4e3c66c9dc5"
+   },
+   {
+    "name": "Vampire Socialite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "f07cbf04-2864-4407-800e-4d55c10d3426"
+   },
+   {
+    "name": "Voldaren Bloodcaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "4b4390f4-451f-4575-96e0-dc4dcb45ad8f"
+   },
+   {
+    "name": "Voldaren Epicure",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "e8fe855c-fe94-4de7-a033-9892a9d6ee0e"
+   },
+   {
+    "name": "Arterial Alchemy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "afe2dba0-55f4-460c-aa89-3921414e7ea1"
+   },
+   {
+    "name": "Dead Weight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "82e6b971-3f5b-47e7-8209-98d72ee781fc"
+   },
+   {
+    "name": "Fire-Rim Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "32dc1bf4-a135-449f-848f-361a5360fae1"
+   },
+   {
+    "name": "Kumano Faces Kakkazan",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "28d92cad-45b0-479d-97fc-c175f3a3f259"
+   },
+   {
+    "name": "Stensia Masquerade",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "faaf031f-2c77-4248-8a29-f47e64773cfd"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Kolaghan's Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a0dab027-a475-481b-b012-b6a76e21e494"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Tragic Slip",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "132ccc20-cb42-4474-b747-7e41a661060e"
+   },
+   {
+    "name": "Vampires' Vengeance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "bdcfd9ee-9553-4080-a25c-d3552ddc7e82"
+   },
+   {
+    "name": "Duress",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "34c3a894-ee75-4db9-a69f-711bb3cc150a"
+   },
+   {
+    "name": "Eaten Alive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "143d278d-d99b-42da-9fbd-9ab70526d53a"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Grab the Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "50895202-f1a1-4840-a11a-55b78b8b5929"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Skewer the Critics",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "43ca8f80-e9ed-483f-a8a7-ad6149811df9"
+   },
+   {
+    "name": "Vampire's Kiss",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "974bf8cc-4259-48cc-8e7f-1580bb010d3f"
+   },
+   {
+    "name": "Vicious Rumors",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b1939952-608e-4786-beeb-a6ff0fa36624"
+   }
+  ],
+  "curve": [
+   9,
+   13,
+   17,
+   15,
+   5,
+   3,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 11
+  },
+  "usd": 21,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Neheb, the Eternal",
+   "id": "1b182626-5090-4393-9cc0-ca172285624d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.39,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Loyal Subordinate",
+   "id": "7dce1768-41de-439f-a17e-77ffd84cd13f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Creeping Bloodsucker",
+   "id": "d9f12481-e4dd-4a44-910f-e0d263de14ae",
+   "usd": 5.84,
+   "cmc": 2,
+   "type": "Creature — Vampire",
+   "synergy": 0.27,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Flame Rift",
+   "id": "e63ed449-d249-4639-85d2-f8fe75496d5c",
+   "usd": 0.28,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.26,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Thermo-Alchemist",
+   "id": "78b194b3-108a-4152-bd37-52c302e25ad6",
+   "usd": 0.35,
+   "cmc": 2,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.24,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Stormfist Crusader",
+   "id": "0b420ce8-3dd1-430b-a090-4b4e8dcb6aa9",
+   "usd": 0.79,
+   "cmc": 2,
+   "type": "Creature — Human Knight",
+   "synergy": 0.21,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dragon's Approach",
+   "id": "0cb504a0-1dfb-49d0-84c3-7bd318d55481",
+   "usd": 1.89,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.24,
+   "inclusion": 0.24,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Descent into Avernus",
+   "id": "faadf72f-b2d5-4271-8d5c-a586acf63453",
+   "usd": 12.41,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.2,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515",
+   "large": "https://cards.scryfall.io/large/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515",
+   "png": "https://cards.scryfall.io/png/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.png?1783925515",
+   "art": "https://cards.scryfall.io/art_crop/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515",
+   "border": "https://cards.scryfall.io/border_crop/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515"
+  },
+  "set": "Innistrad: Midnight Hunt",
+  "artist": "DZO"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "DZO",
+   "illustration": "b1bf126f-0f5c-4155-bd1d-4de3cf5e387a",
+   "usd": 0.37,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/318/florian-voldaren-scion?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515",
+     "large": "https://cards.scryfall.io/large/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515",
+     "png": "https://cards.scryfall.io/png/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.png?1783925515",
+     "art": "https://cards.scryfall.io/art_crop/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515",
+     "border": "https://cards.scryfall.io/border_crop/front/7/4/74b100ae-5795-4583-88a1-a428b090a80f.jpg?1783925515"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Duskmourn: House of Horror Commander",
+   "setCode": "dsc",
+   "released": "2024-09-27",
+   "artist": "Justine Cruz",
+   "illustration": "dfb6002e-f8f7-4b11-8b0e-95b502d505da",
+   "usd": 0.49,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsc/217/florian-voldaren-scion?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.jpg?1783909594",
+     "large": "https://cards.scryfall.io/large/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.jpg?1783909594",
+     "png": "https://cards.scryfall.io/png/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.png?1783909594",
+     "art": "https://cards.scryfall.io/art_crop/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.jpg?1783909594",
+     "border": "https://cards.scryfall.io/border_crop/front/3/3/3377d600-e43f-4cce-ae3f-541e519ee4ad.jpg?1783909594"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Double Feature",
+   "setCode": "dbl",
+   "released": "2022-01-28",
+   "artist": "Justine Cruz",
+   "illustration": "0f7e8dfb-22f6-4d18-98a0-3b9dbb72ca75",
+   "usd": 0.8,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dbl/223/florian-voldaren-scion?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/7/37fd06c9-0656-43b3-93ab-ca378f3065a7.jpg?1783924342",
+     "large": "https://cards.scryfall.io/large/front/3/7/37fd06c9-0656-43b3-93ab-ca378f3065a7.jpg?1783924342",
+     "png": "https://cards.scryfall.io/png/front/3/7/37fd06c9-0656-43b3-93ab-ca378f3065a7.png?1783924342",
+     "art": "https://cards.scryfall.io/art_crop/front/3/7/37fd06c9-0656-43b3-93ab-ca378f3065a7.jpg?1783924342",
+     "border": "https://cards.scryfall.io/border_crop/front/3/7/37fd06c9-0656-43b3-93ab-ca378f3065a7.jpg?1783924342"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Florian lidera um deck preto e vermelho (Rakdos) que causa dano a todos os oponentes ao mesmo tempo, fazendo as criaturas crescerem a cada turno. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Florian custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Guttersnipe, Voldaren Epicure, Pulse Tracker."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Guttersnipe",
+   "Voldaren Epicure",
+   "Pulse Tracker",
+   "Grab the Prize"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "12 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 12
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 2
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 10,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 2,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 12,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Golpeia primeiro. Depois do combate, olha cartas iguais à vida perdida pelos oponentes e pode jogar uma.",
+   "use": "Ataque todo turno para ver mais cartas."
+  }
+ }
+}

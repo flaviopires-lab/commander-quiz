@@ -1,0 +1,962 @@
+{
+ "name": "Alaundo the Seer",
+ "slug": "alaundo-the-seer",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 3274,
+ "type": "Legendary Creature — Human Shaman",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/2/b22c33bb-47fe-4334-9105-00f4b87811bd.jpg?1783922697",
+  "art": "https://cards.scryfall.io/art_crop/front/b/2/b22c33bb-47fe-4334-9105-00f4b87811bd.jpg?1783922697",
+  "small": "https://cards.scryfall.io/small/front/b/2/b22c33bb-47fe-4334-9105-00f4b87811bd.jpg?1783922697"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.11,
+  "voltron": 0.19,
+  "stompy": 0.26,
+  "control": 0.11,
+  "combo": 0.85,
+  "spells": 0.31
+ },
+ "motors": {
+  "draw": 0.34,
+  "counters": 0.17
+ },
+ "table": {
+  "aggro": 0.07,
+  "engine": 0.22,
+  "reactive": 0.11
+ },
+ "tribes": {},
+ "topTags": [
+  "Time Counters",
+  "Suspend",
+  "Combo",
+  "Tap / Untap",
+  "Card Draw",
+  "Storm"
+ ],
+ "oracle": "{T}: Draw a card, then exile a card from your hand and put a number of time counters on it equal to its mana value. It gains \"When the last time counter is removed from this card, if it's exiled, you may cast it without paying its mana cost. If you cast a creature spell this way, it gains haste until end of turn.\" Then remove a time counter from each other card you own in exile.",
+ "manaCost": "{2}{G}{U}",
+ "scryfall": "https://scryfall.com/card/clb/264/alaundo-the-seer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/alaundo-the-seer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jacob Hauken, Inspector",
+  "Jhoira of the Ghitu",
+  "The Tenth Doctor",
+  "Rashmi, Eternities Crafter",
+  "Imoti, Celebrant of Bounty",
+  "Vega, the Watcher"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sol Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.85,
+    "id": "a51fb64d-cc0c-400d-971f-78c28d42043b"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Tangled Islet",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "bb1920f1-aab3-4066-8be9-029102886d03"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Aeon Chronicler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "5cec8dcc-8ebb-4640-a5f3-90e6e62c27e5"
+   },
+   {
+    "name": "Aggressive Mammoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "7724b978-999b-4654-96f3-58e28aa7cb34"
+   },
+   {
+    "name": "Arcanis the Omnipotent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "9d31e3e3-f398-4c0e-a2c9-4c614a4d41de"
+   },
+   {
+    "name": "Clever Conjurer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "b9784c97-3839-4a4b-ae8a-965844dbeb70"
+   },
+   {
+    "name": "Copperhorn Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "fd900b70-0957-4d81-ae25-dfa9343bd174"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Epochrasite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "6d4fafc8-3466-42f7-9d8d-8c6250da7bd5"
+   },
+   {
+    "name": "Fatestitcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.71,
+    "id": "7e4becff-8280-4e29-a370-bf82fb6734d5"
+   },
+   {
+    "name": "Forensic Researcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "1384df5d-d705-49cb-a982-1588cbf303d8"
+   },
+   {
+    "name": "Giant Ankheg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.21,
+    "id": "bc420f2c-09fa-4f90-a1c3-7d151ecaa8b3"
+   },
+   {
+    "name": "Ioreth of the Healing House",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "03ab74cd-978a-49eb-9d38-bc8b472b3cef"
+   },
+   {
+    "name": "Jhoira's Timebug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "35d14746-3b57-4f8e-8155-e578cc84850d"
+   },
+   {
+    "name": "Kelpie Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0112ebfb-55ad-401c-9dc5-ffd829f5b5bf"
+   },
+   {
+    "name": "Kiora's Follower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "3666d3eb-fc62-4966-9149-aa3435650c29"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Murkfiend Liege",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.79,
+    "id": "16677645-f635-4183-8afc-056520b94122"
+   },
+   {
+    "name": "Niblis of the Breath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "0686843d-6d1e-4488-8c17-7c986a154195"
+   },
+   {
+    "name": "Nimbleclaw Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "0df69a02-0b89-46af-abbc-51d1c419daed"
+   },
+   {
+    "name": "Rift Sower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "97dbd212-f1e8-429a-bf00-b2ea966d880e"
+   },
+   {
+    "name": "Seeker of Skybreak",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.38,
+    "id": "d1f20175-8bfa-417a-912b-d6d472f091ab"
+   },
+   {
+    "name": "Simic Sky Swallower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "f791b7fa-3d12-409d-b017-cb9fd8b71af7"
+   },
+   {
+    "name": "Stinging Lionfish",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "cd8f628e-d49e-4ea8-824b-9b79282e04a8"
+   },
+   {
+    "name": "Teardrop Kami",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "b015ae03-c083-4e4a-b4a2-88e55aef9001"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "The Thirteenth Doctor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "0dc4ec90-1650-4b98-9350-66341394cf0b"
+   },
+   {
+    "name": "Tidal Force",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.48,
+    "id": "13e2658d-28d7-4e22-ad44-03ab92ff666d"
+   },
+   {
+    "name": "Tideforce Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "f23e758d-c9a4-4f8e-b366-634f8c451b61"
+   },
+   {
+    "name": "Tolarian Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "99fcbf8d-5755-482d-bd21-bcdae73ce98e"
+   },
+   {
+    "name": "Vizier of Tumbling Sands",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "a9aef509-50f0-4848-87d5-3c169453186f"
+   },
+   {
+    "name": "Watcher of Hours",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "d827fc3c-bc86-4ee9-9db9-461cb0276f6b"
+   },
+   {
+    "name": "Abundance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.3,
+    "id": "9bc359b0-8886-415b-a497-e98a2241084e"
+   },
+   {
+    "name": "Crab Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "3fe6e1ce-bc46-4f86-9504-f8cc062ed3c6"
+   },
+   {
+    "name": "Instill Energy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": null,
+    "id": "a7d5d27f-759f-4e99-8ac4-e4b40865d557"
+   },
+   {
+    "name": "Retreat to Coralhelm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "cf8246c1-1db2-409f-9440-222d6dc78297"
+   },
+   {
+    "name": "Thought Reflection",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 1.03,
+    "id": "e169e197-5ef4-454d-a31f-fcadedb74cfc"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Burst of Strength",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "d1cbd617-9f2e-4882-b8f0-dfc2fced2281"
+   },
+   {
+    "name": "Dramatic Reversal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "2ad14406-4504-4951-83f0-82c298964d6c"
+   },
+   {
+    "name": "Emerald Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "b5862e38-b48b-45e1-b0f6-d1d0d1124e50"
+   },
+   {
+    "name": "Gift of the Viper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "17fa0b62-d474-4dc7-9631-9d0a9d99e5e2"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Magic Damper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "44921b2e-5938-4f63-92b9-0b719a2f8c68"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Octopus Form",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "ce96a826-53a0-4029-bf34-46779d133b13"
+   },
+   {
+    "name": "Refocus",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "35c78973-f2ae-4c76-802f-793d1022fcbd"
+   },
+   {
+    "name": "Shore Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "4dc3b49e-3674-494c-bdea-4374cefd10f4"
+   },
+   {
+    "name": "Stony Strength",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "c68038be-cf6b-4fca-8cca-430d41dc83be"
+   },
+   {
+    "name": "Sudden Spinnerets",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "3730996a-96d2-4311-a4dc-0045a2f8ccc9"
+   },
+   {
+    "name": "Twiddle",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "1b25858a-ab2d-441a-a3fe-6d5ecd7f05be"
+   },
+   {
+    "name": "Vitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.32,
+    "id": "435a4569-fa62-4e1a-b837-f68159cb270d"
+   },
+   {
+    "name": "Kiora, Behemoth Beckoner",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "7a61b1a6-a75f-47b0-b215-de9708b6d773"
+   },
+   {
+    "name": "All of History, All at Once",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "bb6c639c-0b8a-4369-b7d0-57aa1f83279a"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Hidden Strings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "216e8047-6f54-49ce-bf86-27dc8fc8c8f7"
+   },
+   {
+    "name": "Inevitable Betrayal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": 0.75,
+    "id": "71725895-38cd-4017-bbf0-0b7dc9b5db60"
+   },
+   {
+    "name": "Inspiring Refrain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "a66076f9-c1b0-4718-8609-3e2efe6114ab"
+   },
+   {
+    "name": "Reality Strobe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.33,
+    "id": "8e6d881a-f7b1-471f-bc0b-64a79bb491c9"
+   },
+   {
+    "name": "Search for Tomorrow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a0c73a9-38a2-4a3d-938e-b81ba166f0ff"
+   },
+   {
+    "name": "Venture Forth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "bb4db814-3821-47ea-9e33-0e9f49128a36"
+   },
+   {
+    "name": "Wibbly-wobbly, Timey-wimey",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "55412d31-fba2-46fd-b1a1-d47fb41c4b8d"
+   }
+  ],
+  "curve": [
+   6,
+   16,
+   12,
+   13,
+   5,
+   3,
+   6,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 33,
+   "Criaturas": 31,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 14,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 34,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Chakram Retriever",
+   "id": "b57d518c-21bb-4451-8248-9ee838460c09",
+   "usd": 4.84,
+   "cmc": 5,
+   "type": "Creature — Elemental Dog",
+   "synergy": 0.58,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Marvin, Murderous Mimic",
+   "id": "5b2495c8-76c1-4b5b-885e-8597013438c6",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thousand-Year Elixir",
+   "id": "d8dab1c6-e82f-41b1-abd7-178dc265bf9d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.45,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Freed from the Real",
+   "id": "c47ee6f6-50c1-4f56-b9ce-4c309bfb92ca",
+   "usd": 7.36,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Teferi's Ageless Insight",
+   "id": "b4077e58-a497-4c8f-8e58-919c3204ad52",
+   "usd": 5.75,
+   "cmc": 4,
+   "type": "Legendary Enchantment",
+   "synergy": 0.43,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Aphetto Alchemist",
+   "id": "dfd2628f-63c4-4e19-83ea-26041650faab",
+   "usd": 7.86,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.44,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Illusionist's Bracers",
+   "id": "9dd8d940-a973-4469-bf78-90318d98f3ab",
+   "usd": 6.37,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.44,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Ancestral Vision",
+   "id": "9ec075ba-db56-4dcf-b1dc-fe6270b7ab36",
+   "usd": 0.31,
+   "cmc": 0,
+   "type": "Sorcery",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Alaundo the Seer",
+    "Tolarian Kraken",
+    "Teferi's Ageless Insight"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite untap of creatures you control"
+   ],
+   "id": "1029-2784-5042"
+  },
+  {
+   "cards": [
+    "Alaundo the Seer",
+    "Chakram Retriever",
+    "Inspiring Refrain",
+    "Venture Forth",
+    "Reality Strobe"
+   ],
+   "results": [
+    "Cast a portion of the cards in your library and hand without paying their mana costs",
+    "Near-infinite card draw",
+    "Near-infinite draw triggers"
+   ],
+   "id": "80-2784-2806-3019-3152"
+  },
+  {
+   "cards": [
+    "Alaundo the Seer",
+    "Tolarian Kraken",
+    "Thought Reflection"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite untap of creatures you control"
+   ],
+   "id": "1029-2784-3384"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632",
+   "large": "https://cards.scryfall.io/large/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632",
+   "png": "https://cards.scryfall.io/png/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.png?1783922632",
+   "art": "https://cards.scryfall.io/art_crop/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632",
+   "border": "https://cards.scryfall.io/border_crop/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632"
+  },
+  "set": "Commander Legends: Battle for Baldur's Gate",
+  "artist": "Jeff Dee"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Jeff Dee",
+   "illustration": "733ab9c7-3043-429e-8f3b-81f0cf2ea57e",
+   "usd": 0.2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/412/alaundo-the-seer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632",
+     "large": "https://cards.scryfall.io/large/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632",
+     "png": "https://cards.scryfall.io/png/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.png?1783922632",
+     "art": "https://cards.scryfall.io/art_crop/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632",
+     "border": "https://cards.scryfall.io/border_crop/front/8/b/8b95de91-03bf-48a2-9947-b818ac78dec6.jpg?1783922632"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Aurore Folny",
+   "illustration": "c245c775-6b93-4890-ae1d-acfd9a2acb48",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/523/alaundo-the-seer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/e/8e31d6fa-187f-4163-af23-aea86bc2e5cb.jpg?1783922585",
+     "large": "https://cards.scryfall.io/large/front/8/e/8e31d6fa-187f-4163-af23-aea86bc2e5cb.jpg?1783922585",
+     "png": "https://cards.scryfall.io/png/front/8/e/8e31d6fa-187f-4163-af23-aea86bc2e5cb.png?1783922585",
+     "art": "https://cards.scryfall.io/art_crop/front/8/e/8e31d6fa-187f-4163-af23-aea86bc2e5cb.jpg?1783922585",
+     "border": "https://cards.scryfall.io/border_crop/front/8/e/8e31d6fa-187f-4163-af23-aea86bc2e5cb.jpg?1783922585"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Alaundo the Seer lidera um deck azul e verde (Simic) que monta uma combinação de cartas que vence de uma vez, comprando muitas cartas. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Alaundo the Seer custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Ioreth of the Healing House, Kiora's Follower, Vizier of Tumbling Sands."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Ioreth of the Healing House",
+   "Kiora's Follower",
+   "Vizier of Tumbling Sands",
+   "Inspiring Refrain"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. A mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 2,
+   "wipe": 0,
+   "counter": 1,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 0,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Virando, compra uma carta e exila outra da mão com marcadores de tempo igual ao custo; quando acabam, conjura de graça. Cada uso também tira um marcador de todas as outras exiladas.",
+   "use": "Exile cartas caras. Use Alaundo todo turno para acelerar a contagem."
+  }
+ }
+}

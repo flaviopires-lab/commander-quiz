@@ -1,0 +1,934 @@
+{
+ "name": "Sephiroth, Planet's Heir",
+ "slug": "sephiroth-planets-heir",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 3773,
+ "type": "Legendary Creature — Human Avatar Soldier",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.jpg?1783906437",
+  "art": "https://cards.scryfall.io/art_crop/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.jpg?1783906437",
+  "small": "https://cards.scryfall.io/small/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.jpg?1783906437"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 14,
+ "strategies": {
+  "tokens": 0.05,
+  "voltron": 0.24,
+  "poison": 0.05,
+  "aristocrats": 0.26,
+  "burn": 0.06,
+  "mill": 0.05,
+  "control": 0.94,
+  "theft": 0.34,
+  "combo": 0.2,
+  "spells": 0.18,
+  "reanimator": 0.35
+ },
+ "motors": {
+  "blink": 1,
+  "counters": 0.83,
+  "permanents": 0.09,
+  "lifegain": 0.12
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.16,
+  "reactive": 0.94
+ },
+ "tribes": {},
+ "topTags": [
+  "Blink",
+  "-1/-1 Counters",
+  "Control",
+  "+1/+1 Counters",
+  "Reanimator",
+  "Clones"
+ ],
+ "oracle": "Vigilance (Attacking doesn't cause this creature to tap.)\nWhen Sephiroth enters, creatures your opponents control get -2/-2 until end of turn.\nWhenever a creature an opponent controls dies, put a +1/+1 counter on Sephiroth.",
+ "manaCost": "{4}{U}{B}",
+ "scryfall": "https://scryfall.com/card/fin/553/sephiroth-planets-heir?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sephiroth-planets-heir",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Toxrill, the Corrosive",
+  "Grimgrin, Corpse-Born",
+  "Thraximundar",
+  "Yahenni, Undying Partisan",
+  "Sengir, the Dark Baron",
+  "Kalitas, Traitor of Ghet"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Black Mage's Rod",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "35e8f140-055f-4fc7-a765-fb030d828214"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Magitek Scythe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "8b691d42-3498-4d47-9a46-f7c376df8886"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "The Masamune",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.79,
+    "id": "fc408575-8ef7-4043-b6b7-b38cef7c97d1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Swamp",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Thriving Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "58a3b5a5-eba0-4b4e-869a-5387ec7dd2b8"
+   },
+   {
+    "name": "Treno, Dark City",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "f6285535-bc44-4274-a886-b14d7c7aaba8"
+   },
+   {
+    "name": "Aerial Doombot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "e727ec1c-dc3b-4f1a-8a62-18549f118b89"
+   },
+   {
+    "name": "Agents of HYDRA",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "857fef2e-df1f-4ec6-a262-f6fa52389cf9"
+   },
+   {
+    "name": "Al Bhed Salvagers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "58ccdcfc-a669-480f-bded-4273cfaf2045"
+   },
+   {
+    "name": "Atlantean Cavalry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "1319bf54-8705-4cc4-8d08-40f05fd09837"
+   },
+   {
+    "name": "Bold Biochemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.05,
+    "id": "10644127-3da0-484e-9afc-de26d9c34390"
+   },
+   {
+    "name": "Giant-Sized Flying Ant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "da529bb3-725b-41aa-ac34-b4117ff5d95b"
+   },
+   {
+    "name": "Hydraulic Helper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "06d8a2a0-775b-4813-973f-8b15612b38d1"
+   },
+   {
+    "name": "Il Mheg Pixie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "ae612312-3a8e-495f-8730-deaaf7505ca1"
+   },
+   {
+    "name": "Jecht, Reluctant Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "4ec91fe8-b3da-47fa-b45e-94b62a260aba"
+   },
+   {
+    "name": "Locke Cole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "bf158578-1959-4dee-9d11-d50d06bacbe6"
+   },
+   {
+    "name": "Madame Masque",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "f54197b8-6279-43ee-9340-69bd22cf3775"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Project Deathlok Soldier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "5c21a120-4ec7-46ec-974a-2204edb92abb"
+   },
+   {
+    "name": "Red Room Recruit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "f52a5ba3-a618-4f52-9d33-ba85345eb627"
+   },
+   {
+    "name": "Reno and Rude",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "b5eb0064-c7c4-4e3e-add2-b86269de3fb9"
+   },
+   {
+    "name": "Sahagin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "516940c7-c271-4f64-af75-c7ba98548382"
+   },
+   {
+    "name": "Seymour Flux",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "c5fdc78e-0815-443c-8c26-35387b6f4f37"
+   },
+   {
+    "name": "Shambling Cie'th",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "f02ce338-4fe2-44b0-a896-3ed7e6c874a3"
+   },
+   {
+    "name": "Shinra Reinforcements",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "7367b257-1a8c-4593-a307-7116e36e0342"
+   },
+   {
+    "name": "Tonberry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "1a9b8723-4383-4c14-b24d-52863af8703d"
+   },
+   {
+    "name": "Ultimecia, Temporal Threat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "b64e4475-f1c6-4d85-b42f-6d84d06855bb"
+   },
+   {
+    "name": "Ultimecia, Time Sorceress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "2d6a2b68-5407-464e-a335-7866fd969c30"
+   },
+   {
+    "name": "Undercity Dire Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "274788f4-fbf3-4a15-bdc0-f513a2fde30d"
+   },
+   {
+    "name": "Vincent Valentine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.48,
+    "id": "028ef608-acfe-4e9d-90db-eca4411ba78a"
+   },
+   {
+    "name": "Xande, Dark Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "1caed9a8-b73b-470e-b9d8-8c3b7cac3eee"
+   },
+   {
+    "name": "Frozen in Ice",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "a990260b-39b7-4799-930a-bf9ac208d9ed"
+   },
+   {
+    "name": "HYDRA Infiltration",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "c2e446e1-e384-4d5f-8099-544f78c08510"
+   },
+   {
+    "name": "Secret Invasion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "e361b2f4-cd2f-44e9-a56d-c1d6b5ae742d"
+   },
+   {
+    "name": "Stuck in Summoner's Sanctum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "6678501e-6349-4e37-ab4c-a31a3d408d52"
+   },
+   {
+    "name": "Brush Off",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "151eab82-d20f-433b-b3bb-1d44e2871d5c"
+   },
+   {
+    "name": "Chase Inspiration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "06f9f257-c7ef-44b7-8b2b-f038fba900af"
+   },
+   {
+    "name": "Depower",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "36e9a6e9-1f9d-4860-97ee-f01e66f8eb4d"
+   },
+   {
+    "name": "Dragon's Prey",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "7a6004ff-4180-4332-8b51-960f8c7521d9"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Fight On!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "e1b0739a-dcc4-4034-96d7-69e551b2f36b"
+   },
+   {
+    "name": "Magic Damper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "44921b2e-5938-4f63-92b9-0b719a2f8c68"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Overkill",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ae075e71-d33d-4d6c-b4a5-0b47dd6fd196"
+   },
+   {
+    "name": "Quick Study",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "2d4f0bc7-da7c-4749-a24c-b01f3eb5860c"
+   },
+   {
+    "name": "Sephiroth's Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "cf7df82f-937a-443f-813f-2bcc6944c5c0"
+   },
+   {
+    "name": "Vayne's Treachery",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "6de6d23b-7d42-41c1-be1c-010fe43ee586"
+   },
+   {
+    "name": "Vincent's Limit Break",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0502c426-5271-4989-8598-5bc159afe79c"
+   },
+   {
+    "name": "Widow's Bite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.05,
+    "id": "dbee18af-9ade-4251-81a1-f6e7ffbf480f"
+   },
+   {
+    "name": "Cemetery Recruitment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "34a80873-86d7-44a9-894b-65e8f77dd2ea"
+   },
+   {
+    "name": "Combat Tutorial",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "ec195607-ac30-4931-acfd-f9d8ac8b047f"
+   },
+   {
+    "name": "Deadly Embrace",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "a11cb85c-85dd-435c-8303-4d0d18bdb1e9"
+   },
+   {
+    "name": "Evil Reawakened",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "eb98cbc3-749c-44f4-974c-00be1286d69e"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Gnashing of Teeth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "5d485d70-c7b9-40a4-9089-5e7f1c2b9213"
+   },
+   {
+    "name": "Relm's Sketching",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "6aedac12-3714-4a81-bd4d-1d2555c66f78"
+   },
+   {
+    "name": "Resentful Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "945006ea-c6a1-4ee5-abb2-387c2b6d3123"
+   },
+   {
+    "name": "Retrieve the Esper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "ebd733f0-8883-434a-b36c-ef76b091fe8e"
+   },
+   {
+    "name": "Stir Up Trouble",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "fd145e3a-c889-4390-accb-863dbcc845ce"
+   },
+   {
+    "name": "The Final Days",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "bbf01770-6d0f-4015-b4b4-a74a53cb767a"
+   }
+  ],
+  "curve": [
+   6,
+   7,
+   17,
+   16,
+   11,
+   5,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 25,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 16,
+   "Feitiços": 11
+  },
+  "usd": 14,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Massacre Wurm",
+   "id": "670a36cc-34e1-4d11-808e-1b6bc88eb5d8",
+   "usd": 2.96,
+   "cmc": 6,
+   "type": "Creature — Phyrexian Wurm",
+   "synergy": 0.56,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Maha, Its Feathers Night",
+   "id": "cf3320ec-c4e8-405a-982d-e009c58c9e21",
+   "usd": 17.79,
+   "cmc": 5,
+   "type": "Legendary Creature — Elemental Bird",
+   "synergy": 0.52,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Massacre Girl",
+   "id": "59957c45-4672-4650-80b1-70e4a60b429e",
+   "usd": 0.46,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Assassin",
+   "synergy": 0.48,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blood Artist",
+   "id": "ca71a9fb-f169-4804-8275-985d941bbb97",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.45,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Flatline",
+   "id": "baea4cd3-cc62-4138-ac2e-5c96c70bbcce",
+   "usd": 0.45,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Massacre Girl, Known Killer",
+   "id": "8ef53e5e-709c-4613-a5ab-6bf12961b2e1",
+   "usd": 0.83,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Assassin",
+   "synergy": 0.43,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sephiroth, Fabled SOLDIER",
+   "id": "213c5d4c-20d3-4e86-b0b1-d572b468fd7b",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Agatha's Soul Cauldron",
+    "Walking Ballista",
+    "Sephiroth, Planet's Heir"
+   ],
+   "results": [
+    "Destroy each creature that enters the battlefield under an opponent's control",
+    "Destroy all creatures opponents control",
+    "Lock"
+   ],
+   "id": "3693-4613-6342--87"
+  },
+  {
+   "cards": [
+    "Agatha's Soul Cauldron",
+    "Triskelion",
+    "Sephiroth, Planet's Heir"
+   ],
+   "results": [
+    "Destroy each creature that enters the battlefield under an opponent's control",
+    "Destroy all creatures opponents control",
+    "Lock"
+   ],
+   "id": "1495-4613-6342--87"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458",
+   "large": "https://cards.scryfall.io/large/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458",
+   "png": "https://cards.scryfall.io/png/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.png?1783906458",
+   "art": "https://cards.scryfall.io/art_crop/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458",
+   "border": "https://cards.scryfall.io/border_crop/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458"
+  },
+  "set": "Final Fantasy",
+  "artist": "Magali Villeneuve"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Magali Villeneuve",
+   "illustration": "414fa232-881e-4914-874c-1f66557e26c6",
+   "usd": 8.94,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/505/sephiroth-planets-heir?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458",
+     "large": "https://cards.scryfall.io/large/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458",
+     "png": "https://cards.scryfall.io/png/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.png?1783906458",
+     "art": "https://cards.scryfall.io/art_crop/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458",
+     "border": "https://cards.scryfall.io/border_crop/front/b/0/b03e29e2-cfda-4284-8d30-0686c01e861e.jpg?1783906458"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Magali Villeneuve",
+   "illustration": "414fa232-881e-4914-874c-1f66557e26c6",
+   "usd": 0.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/553/sephiroth-planets-heir?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.jpg?1783906437",
+     "large": "https://cards.scryfall.io/large/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.jpg?1783906437",
+     "png": "https://cards.scryfall.io/png/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.png?1783906437",
+     "art": "https://cards.scryfall.io/art_crop/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.jpg?1783906437",
+     "border": "https://cards.scryfall.io/border_crop/front/a/b/abd73e52-62f0-4e89-9dc6-90ff0bc2a9b7.jpg?1783906437"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sephiroth lidera um deck azul e preto (Dimir) que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sephiroth custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: The Masamune, Overkill, Sephiroth's Intervention."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "The Masamune",
+   "Overkill",
+   "Sephiroth's Intervention",
+   "Vincent Valentine"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "9 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 9
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   },
+   {
+    "id": "extraTurn",
+    "title": "Turnos extras",
+    "text": "Uma carta dá turnos a mais pra você.",
+    "n": 1
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "15 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 2
+   }
+  ],
+  "roles": {
+   "draw": 15,
+   "removal": 10,
+   "wipe": 0,
+   "counter": 2,
+   "ramp": 2,
+   "tutor": 0,
+   "graveyard": 9,
+   "selfmill": 4,
+   "extraTurn": 1,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Ao entrar, criaturas dos oponentes ganham -2/-2 no turno. Cada criatura de oponente que morre dá marcador +1/+1 a ele.",
+   "use": "Use remoções e efeitos que encolhem criaturas. Sephiroth cresce enquanto a mesa inimiga se esvazia."
+  }
+ }
+}

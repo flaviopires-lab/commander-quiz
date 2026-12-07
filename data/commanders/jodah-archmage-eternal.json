@@ -1,0 +1,964 @@
+{
+ "name": "Jodah, Archmage Eternal",
+ "slug": "jodah-archmage-eternal",
+ "colors": [
+  "B",
+  "G",
+  "R",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 9637,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/3/73c18cb4-96b1-4af2-912e-974e22877ede.jpg?1783921824",
+  "art": "https://cards.scryfall.io/art_crop/front/7/3/73c18cb4-96b1-4af2-912e-974e22877ede.jpg?1783921824",
+  "small": "https://cards.scryfall.io/small/front/7/3/73c18cb4-96b1-4af2-912e-974e22877ede.jpg?1783921824"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "stompy": 1,
+  "control": 0.09,
+  "combo": 0.25,
+  "spells": 0.18,
+  "chaos": 0.17
+ },
+ "motors": {
+  "landfall": 0.1,
+  "counters": 0.07,
+  "permanents": 0.1
+ },
+ "table": {
+  "aggro": 0.06,
+  "engine": 0.5,
+  "reactive": 0.09
+ },
+ "tribes": {
+  "eldrazi": 0.15
+ },
+ "topTags": [
+  "Big Mana",
+  "Good Stuff",
+  "Cascade",
+  "Ramp",
+  "Combo",
+  "Extra Turns"
+ ],
+ "oracle": "Flying\nYou may pay {W}{U}{B}{R}{G} rather than pay the mana cost for spells you cast.",
+ "manaCost": "{1}{U}{R}{W}",
+ "scryfall": "https://scryfall.com/card/2x2/233/jodah-archmage-eternal?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/jodah-archmage-eternal",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Morophon, the Boundless",
+  "Esika, God of the Tree",
+  "Ramos, Dragon Engine",
+  "Jodah, the Unifier",
+  "Kenrith, the Returned King",
+  "Sisay, Weatherlight Captain"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Chromatic Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8443993-4b8e-4f97-aa1a-c884c6e12998"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Jodah's Codex",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "d636da1e-4cc6-40a1-bd83-cc0dd761b1cc"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Frontier Bivouac",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "48810b27-0646-4ff9-9d4d-c6d09b2e0267"
+   },
+   {
+    "name": "Island",
+    "qty": 4,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Mountain",
+    "qty": 4,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Mystic Monastery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "df73f8dd-5b01-4602-83f2-d336f75871d4"
+   },
+   {
+    "name": "Nomad Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "69cb108d-0ab0-46a4-b4f2-a86988b820d3"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 4,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sandsteppe Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "e7482def-e87e-4a7f-9c18-7859483b2a66"
+   },
+   {
+    "name": "Seaside Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "3a2bb545-87c2-4c09-b56d-8f2a2bf9f9e5"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 4,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Artisan of Kozilek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.49,
+    "id": "9312fada-fc31-46ac-b6a1-cfffd776856f"
+   },
+   {
+    "name": "Desolation Twin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 0.89,
+    "id": "935ad5f7-f86c-4fea-94fe-d111d4435ac4"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Imoti, Celebrant of Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "8afceb13-877a-4256-9ba6-851b6924ffd9"
+   },
+   {
+    "name": "Jegantha, the Wellspring",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "79ec30d9-daf7-4f1d-ac16-4d11e8160d97"
+   },
+   {
+    "name": "Jenson Carthalion, Druid Exile",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "6a67f32c-4c9a-4bda-92f4-037b99999777"
+   },
+   {
+    "name": "Maelstrom Archangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.25,
+    "id": "95ea2a05-207d-4330-bcbe-bcaacd6657f4"
+   },
+   {
+    "name": "Magmablood Archaic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a089d264-8e4b-48d1-991a-c261818d48eb"
+   },
+   {
+    "name": "Myojin of Blooming Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.34,
+    "id": "afd718b5-040b-4bb7-9f0c-b72373d786d4"
+   },
+   {
+    "name": "Myojin of Cryptic Dreams",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5cf5673-0bd1-4cfb-a16e-3c547c7e720b"
+   },
+   {
+    "name": "Myojin of Grim Betrayal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0d191a47-5bf8-48e3-b956-eff48bf6be2b"
+   },
+   {
+    "name": "Myojin of Night's Reach",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.18,
+    "id": "73bc5505-7fa0-4ebf-a691-b4ca5f52b019"
+   },
+   {
+    "name": "Myojin of Roaring Blades",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.32,
+    "id": "1b948181-4688-455c-97ae-990d0ec50f1d"
+   },
+   {
+    "name": "Myojin of Towering Might",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.28,
+    "id": "54803ba5-a2d7-4997-8e76-298aff6e1aff"
+   },
+   {
+    "name": "Primeval Spawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 0.41,
+    "id": "cfa77c4f-b20b-40cc-9dc4-276be75109a8"
+   },
+   {
+    "name": "Rancorous Archaic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.06,
+    "id": "2565e16a-ed31-4867-adb8-f1633d580397"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Sundering Archaic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.11,
+    "id": "c35b57e4-2358-46c0-8f09-cd27c10eaf2d"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Transcendent Archaic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.13,
+    "id": "1624c680-502b-474a-b9b2-888fe3ca008c"
+   },
+   {
+    "name": "Ulamog's Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "699c0f6f-b26b-4741-8140-8a6030cad127"
+   },
+   {
+    "name": "Wildgrowth Archaic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "0e6e2188-7203-4d10-a838-27233f283cd5"
+   },
+   {
+    "name": "Zacama, Primal Calamity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 1.95,
+    "id": "05c5a9a8-badd-43ab-8408-a13e75407681"
+   },
+   {
+    "name": "Zetalpa, Primal Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "78c71a23-8e73-406e-bbd0-4474c17c1d04"
+   },
+   {
+    "name": "Leyline Immersion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "197f5adc-e14b-4c84-896f-ef5f01f7ff57"
+   },
+   {
+    "name": "Leyline of Mutation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2359b670-41f0-4ec7-8db9-3f87f7577bc3"
+   },
+   {
+    "name": "Prismatic Undercurrents",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "bb7490f2-1425-495f-b7d4-2f1e0df7490e"
+   },
+   {
+    "name": "Sunbird's Invocation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "75c1eb6a-2183-4f60-b075-f7289df35be7"
+   },
+   {
+    "name": "Swarm Intelligence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.38,
+    "id": "2c573d12-4c69-4a54-b1b9-236c003ba98a"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Emergency Powers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.55,
+    "id": "6473a93f-879f-4f44-8650-ee05a647c763"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Roiling Regrowth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "2c446dbb-b883-47e9-aab3-ac921ff218f8"
+   },
+   {
+    "name": "Sylvan Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "f51c70bf-cae2-49e1-988e-c9fb3ea5f370"
+   },
+   {
+    "name": "Unite the Coalition",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 1.25,
+    "id": "e5ec8ad6-57ad-4bce-9c5e-a7205d5f4bea"
+   },
+   {
+    "name": "Cruel Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "f3e7d4b4-d6fe-4f42-ab9e-efb4ee884bbf"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Duneblast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "4a38e37b-d458-402a-8b36-13a0e0a115ce"
+   },
+   {
+    "name": "Emergent Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.4,
+    "id": "3a6a52ab-6d38-4429-9969-90064e615152"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Grow from the Ashes",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "42525f8a-aee7-4811-8f05-471b559c2c4a"
+   },
+   {
+    "name": "Inspired Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "dd64f064-8f05-41ef-b95b-1b723137f846"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Search for Tomorrow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a0c73a9-38a2-4a3d-938e-b81ba166f0ff"
+   },
+   {
+    "name": "Together as One",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "ac2a8a66-e38c-42ab-83e1-d2d99ee48861"
+   },
+   {
+    "name": "Treacherous Terrain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.18,
+    "id": "5fb6efb3-bde3-4e29-8637-265e5c1da616"
+   },
+   {
+    "name": "Violent Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "7e6ac9ce-e163-426f-8fbd-5ee1ec177dc1"
+   },
+   {
+    "name": "Volcanic Vision",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.48,
+    "id": "f973e1a6-c6f9-47f5-9bf0-b7fa06959bd4"
+   }
+  ],
+  "curve": [
+   8,
+   1,
+   7,
+   9,
+   4,
+   6,
+   4,
+   21
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 39,
+   "Criaturas": 25,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 15
+  },
+  "usd": 32,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Omniscience",
+   "id": "d33d91d0-1506-45e4-9def-975bf901815e",
+   "usd": 5.1,
+   "cmc": 10,
+   "type": "Enchantment",
+   "synergy": 0.54,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Fist of Suns",
+   "id": "2a499b65-8a7e-4fbc-a09b-826b8454d857",
+   "usd": 4.4,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ruinous Ultimatum",
+   "id": "e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0",
+   "usd": 0.33,
+   "cmc": 7,
+   "type": "Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Apex Devastator",
+   "id": "8fa281e1-5c48-4bba-b8e9-88c6f5f53abb",
+   "usd": 7.51,
+   "cmc": 10,
+   "type": "Creature — Chimera Hydra",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Conflux",
+   "id": "83777ac9-93d9-4097-96ca-a8a6a79b84e2",
+   "usd": 2.13,
+   "cmc": 8,
+   "type": "Sorcery",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Genesis Ultimatum",
+   "id": "556dfe7a-43e8-4801-ad79-89ab2148eca6",
+   "usd": 0.52,
+   "cmc": 7,
+   "type": "Sorcery",
+   "synergy": 0.38,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "One with the Multiverse",
+   "id": "1c85ae22-ccd0-4649-a736-1915043daae7",
+   "usd": 2.02,
+   "cmc": 8,
+   "type": "Enchantment",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Maelstrom Wanderer",
+   "id": "55140afa-572d-480e-8eb7-12c9702c0f8c",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Morophon, the Boundless",
+    "Sliver Overlord",
+    "Jodah, Archmage Eternal",
+    "Mana Echoes"
+   ],
+   "results": [
+    "Cast all Sliver creature cards in your hand and library",
+    "Near-infinite colorless mana"
+   ],
+   "id": "877-2273-2440-4254"
+  },
+  {
+   "cards": [
+    "Morophon, the Boundless",
+    "Jodah, Archmage Eternal",
+    "Venser, Shaper Savant"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite storm count"
+   ],
+   "id": "877-3634-4254"
+  },
+  {
+   "cards": [
+    "Morophon, the Boundless",
+    "Jodah, Archmage Eternal",
+    "Spider-Man 2099, Miguel O'Hara"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite storm count"
+   ],
+   "id": "877-4254-6844"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Double Masters 2022",
+   "setCode": "2x2",
+   "released": "2022-07-08",
+   "artist": "Yongjae Choi",
+   "illustration": "f0f9b9f0-9461-4d5e-9529-07ebe2f2b179",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/2x2/509/jodah-archmage-eternal?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/c/5c06cb72-ccbc-4efe-9457-dd76f503fa34.jpg?1783921709",
+     "large": "https://cards.scryfall.io/large/front/5/c/5c06cb72-ccbc-4efe-9457-dd76f503fa34.jpg?1783921709",
+     "png": "https://cards.scryfall.io/png/front/5/c/5c06cb72-ccbc-4efe-9457-dd76f503fa34.png?1783921709",
+     "art": "https://cards.scryfall.io/art_crop/front/5/c/5c06cb72-ccbc-4efe-9457-dd76f503fa34.jpg?1783921709",
+     "border": "https://cards.scryfall.io/border_crop/front/5/c/5c06cb72-ccbc-4efe-9457-dd76f503fa34.jpg?1783921709"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Jodah lidera um deck de cinco cores que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Jodah custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Zacama, Primal Calamity, Emergent Ultimatum, Jegantha, the Wellspring."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Zacama, Primal Calamity",
+   "Emergent Ultimatum",
+   "Jegantha, the Wellspring",
+   "Leyline of Mutation"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "16 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "mana",
+    "title": "Mana mais instável",
+    "text": "Com tantas cores, às vezes falta a cor certa na hora certa."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 7,
+   "wipe": 0,
+   "counter": 1,
+   "ramp": 16,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Você pode pagar uma mana de cada cor no lugar do custo de qualquer mágica.",
+   "use": "Encha o deck de mágicas muito caras. Com Jodah em campo, todas custam 5."
+  }
+ }
+}

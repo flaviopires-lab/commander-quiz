@@ -1,0 +1,843 @@
+{
+ "name": "Tinybones, the Pickpocket",
+ "slug": "tinybones-the-pickpocket",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 2368,
+ "type": "Legendary Creature — Skeleton Rogue",
+ "cmc": 1,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/d/3d3025a2-4a17-4137-ba0b-bd676c6f5f88.jpg?1783911826",
+  "art": "https://cards.scryfall.io/art_crop/front/3/d/3d3025a2-4a17-4137-ba0b-bd676c6f5f88.jpg?1783911826",
+  "small": "https://cards.scryfall.io/small/front/3/d/3d3025a2-4a17-4137-ba0b-bd676c6f5f88.jpg?1783911826"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 49,
+ "strategies": {
+  "voltron": 0.15,
+  "mill": 0.46,
+  "control": 0.09,
+  "theft": 0.74,
+  "combo": 0.07,
+  "reanimator": 0.43
+ },
+ "motors": {
+  "permanents": 0.15
+ },
+ "table": {
+  "aggro": 0.07,
+  "reactive": 0.09
+ },
+ "tribes": {},
+ "topTags": [
+  "Discard",
+  "Theft",
+  "Mill",
+  "Reanimator",
+  "Graveyard",
+  "Equipment"
+ ],
+ "oracle": "Deathtouch\nWhenever Tinybones deals combat damage to a player, you may cast target nonland permanent card from that player's graveyard, and mana of any type can be spent to cast that spell.",
+ "manaCost": "{B}",
+ "scryfall": "https://scryfall.com/card/otj/109/tinybones-the-pickpocket?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/tinybones-the-pickpocket",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ragavan, Nimble Pilferer",
+  "Gonti, Lord of Luxury",
+  "Tergrid, God of Fright",
+  "Mari, the Killing Quill",
+  "Gisa, Glorious Resurrector",
+  "Nashi, Moon Sage's Scion"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Prowler's Helm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "c100a22c-bf34-42b7-9339-4733698c0935"
+   },
+   {
+    "name": "Skeleton Key",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "3168317b-b166-483e-9d9a-20cdfcdc255c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Thieves' Tools",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7c3faae3-a117-4d59-bc19-c85ceffe6021"
+   },
+   {
+    "name": "Whispersilk Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.08,
+    "id": "a3f31ac4-09ca-4712-a311-50d28824bfad"
+   },
+   {
+    "name": "Zephyr Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "4d0566fd-3775-48f1-ba22-6e659558c3d3"
+   },
+   {
+    "name": "Access Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.47,
+    "id": "4bef5957-71a4-4fe0-b2ce-dff8e8690bd9"
+   },
+   {
+    "name": "Adventurer's Inn",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "f0da2ee1-986e-4cbf-92eb-d96fdb572ca5"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Swamp",
+    "qty": 33,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Burglar Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "de1c8758-ce3d-49cf-8173-c0eb46f5e7bc"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Danitha, Spear of Agony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "6489814b-3d10-423e-988c-324740d36748"
+   },
+   {
+    "name": "Desperate Bloodseeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "a59da027-b5dd-4920-b3a1-9da05fcb1977"
+   },
+   {
+    "name": "Elderfang Disciple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "419ade82-9767-405a-a4a0-15f413f9efb0"
+   },
+   {
+    "name": "Eye Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "374b02bb-8dc7-45ec-8c6b-4b9dfb52795f"
+   },
+   {
+    "name": "Forsaken Miner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.2,
+    "id": "1679f74d-00f8-436c-9f8c-aa3f843a546c"
+   },
+   {
+    "name": "Hecteyes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "8680d052-c07b-4d9b-bda9-b5f69f44f424"
+   },
+   {
+    "name": "June, Bounty Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "148bbaab-bc7b-46ab-8e18-ade69d71d847"
+   },
+   {
+    "name": "Mindslicer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.71,
+    "id": "afc86134-8af6-4355-b1ad-96917c99ff3c"
+   },
+   {
+    "name": "Mindwrack Harpy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "2dabd3ef-eac8-48ed-b2c1-f4ce8adcedf5"
+   },
+   {
+    "name": "Necrogoyf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "f200ea9a-198b-4ba2-ad2b-ea4a133b7f40"
+   },
+   {
+    "name": "Nezumi Informant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0b29e988-cae2-4e96-b726-7166a94e3a92"
+   },
+   {
+    "name": "Pirate Peddlers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "5c998994-6c3b-4f34-9b31-babba2b17266"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Rankle, Master of Pranks",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.66,
+    "id": "4821d865-2a46-4611-ab93-1a9fdde08302"
+   },
+   {
+    "name": "Refurbished Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "b338e078-629c-4cac-bd1d-e1f0a132728d"
+   },
+   {
+    "name": "Sangromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.84,
+    "id": "63472b56-cbf0-4474-b8c2-c3a3d9ec242a"
+   },
+   {
+    "name": "Stronghold Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "87761f00-bfbc-42dc-b96d-9f4258b43a8b"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "The Raven Man",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "6e761fb2-ae4f-4d72-a142-f7e9bd681303"
+   },
+   {
+    "name": "Thieves' Guild Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "331a66e3-301c-4f91-9076-46f7634419c0"
+   },
+   {
+    "name": "Thieving Varmint",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.96,
+    "id": "8e66d567-9f06-47c1-aa9f-f29ba5e9906a"
+   },
+   {
+    "name": "Tinybones, Pocket Nuisance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "2f47ddf7-35b6-4205-8045-f057914c5f64"
+   },
+   {
+    "name": "Virus Beetle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "e96c986c-684c-4546-a9c9-b6b903bda101"
+   },
+   {
+    "name": "Bandit's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "485dc8d8-9e44-4a0f-9ff6-fa448e232290"
+   },
+   {
+    "name": "Megrim",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.79,
+    "id": "3b04fca4-b4de-4343-ba58-d8aea39edc19"
+   },
+   {
+    "name": "Raiders' Wake",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "fd81dd41-a982-46d2-a572-432580be73c5"
+   },
+   {
+    "name": "Tinybones Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.11,
+    "id": "5724a15f-0ba0-421a-9cd4-a2b701e6141f"
+   },
+   {
+    "name": "Consuming Corruption",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "9068b3a4-9130-42d8-a26b-52010b7daa8b"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Defile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.28,
+    "id": "5bcb4398-edd1-41a7-a496-b12bce22ceb6"
+   },
+   {
+    "name": "Doom Blade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.72,
+    "id": "5dcd0c4e-4047-47a2-8969-c62616d457c2"
+   },
+   {
+    "name": "Fake Your Own Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "693635a6-df50-44c5-9598-0c79b45d4df4"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Hero's Downfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "ad2c01d9-8f54-46c0-9dc9-d4d4764ce1c9"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Unseal the Necropolis",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9f9825ac-c186-4a10-b9e3-e73b10f75ed9"
+   },
+   {
+    "name": "Cruelclaw's Heist",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "84344ded-b5e4-42f6-8583-2a66d1f6ef50"
+   },
+   {
+    "name": "Day of Black Sun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.39,
+    "id": "d0e24797-3e45-4c2b-b4b0-1ef44d42eaee"
+   },
+   {
+    "name": "Dread Summons",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "dfb5dd33-6e5b-4d78-92fa-678c9f01c606"
+   },
+   {
+    "name": "Duress",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "34c3a894-ee75-4db9-a69f-711bb3cc150a"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Pilfer",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8c7c88b5-6d09-453b-b9c1-7dcbba8f1080"
+   },
+   {
+    "name": "Rankle's Prank",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "e8a9bdcf-160a-48c9-9750-778c910b805d"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Rush of Dread",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "721c7122-91b6-45ea-ba28-de0246a2fc1b"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Syphon Mind",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "be3f418b-25c3-4370-a1de-50e8e88c2ef6"
+   },
+   {
+    "name": "Vicious Rumors",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b1939952-608e-4786-beeb-a6ff0fa36624"
+   }
+  ],
+  "curve": [
+   6,
+   10,
+   24,
+   12,
+   8,
+   2,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 37,
+   "Criaturas": 26,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 12
+  },
+  "usd": 49,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Waste Not",
+   "id": "c77cddce-4e99-4e90-94be-287c8a0ec5f3",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.49,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Tinybones, Bauble Burglar",
+   "id": "ff3d85bc-ef2d-4251-baf4-a14bd0cee61e",
+   "usd": 1.09,
+   "cmc": 2,
+   "type": "Legendary Creature — Skeleton Rogue",
+   "synergy": 0.43,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tinybones, Trinket Thief",
+   "id": "4063be5b-bfd9-43c5-bc39-09a40bc793bf",
+   "usd": 16.84,
+   "cmc": 2,
+   "type": "Legendary Creature — Skeleton Rogue",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dark Deal",
+   "id": "d6f0fcd5-232f-4e99-8cfc-ea0fe9c915a6",
+   "usd": 2.49,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.35,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Mindcrank",
+   "id": "8858a941-8175-476d-8177-2db4ffdcb3ad",
+   "usd": 10.99,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.37,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Geth's Grimoire",
+   "id": "0a21d76d-d86c-4348-be45-f65167d2b5a9",
+   "usd": 8.49,
+   "cmc": 4,
+   "type": "Artifact — Book",
+   "synergy": 0.36,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Breach the Multiverse",
+   "id": "daf51a76-7a57-4462-ae18-a19e817e49e5",
+   "usd": 7,
+   "cmc": 7,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Rise of the Dark Realms",
+   "id": "8645bf0c-631f-4003-bd24-3e069ae23513",
+   "usd": 6.8,
+   "cmc": 9,
+   "type": "Sorcery",
+   "synergy": 0.31,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355",
+   "large": "https://cards.scryfall.io/large/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355",
+   "png": "https://cards.scryfall.io/png/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.png?1787575355",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355",
+   "border": "https://cards.scryfall.io/border_crop/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Tyler Walpole"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-09-14",
+   "artist": "Tyler Walpole",
+   "illustration": "52a32df0-b3dd-4d1e-963a-7f1747258f0b",
+   "usd": 6.56,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2773/tinybones-the-pickpocket?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355",
+     "large": "https://cards.scryfall.io/large/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355",
+     "png": "https://cards.scryfall.io/png/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.png?1787575355",
+     "art": "https://cards.scryfall.io/art_crop/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355",
+     "border": "https://cards.scryfall.io/border_crop/front/0/5/05adb3cf-0804-490a-92a0-baadfb11439d.jpg?1787575355"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Michael Walsh",
+   "illustration": "b3c310d4-646a-40c8-adf5-141e52f50b43",
+   "usd": 10.57,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/290/tinybones-the-pickpocket?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/b/1b2a3962-315d-48df-9af5-7cb4dd2040de.jpg?1783911766",
+     "large": "https://cards.scryfall.io/large/front/1/b/1b2a3962-315d-48df-9af5-7cb4dd2040de.jpg?1783911766",
+     "png": "https://cards.scryfall.io/png/front/1/b/1b2a3962-315d-48df-9af5-7cb4dd2040de.png?1783911766",
+     "art": "https://cards.scryfall.io/art_crop/front/1/b/1b2a3962-315d-48df-9af5-7cb4dd2040de.jpg?1783911766",
+     "border": "https://cards.scryfall.io/border_crop/front/1/b/1b2a3962-315d-48df-9af5-7cb4dd2040de.jpg?1783911766"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Ekaterina Burmak",
+   "illustration": "6d18b77c-5e00-4ade-8bf7-a01870554a99",
+   "usd": 3.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/OTJ-109/tinybones-the-pickpocket?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/2/f2996206-cfa8-4956-9f45-d04d2a5f0f1a.jpg?1787700603",
+     "large": "https://cards.scryfall.io/large/front/f/2/f2996206-cfa8-4956-9f45-d04d2a5f0f1a.jpg?1787700603",
+     "png": "https://cards.scryfall.io/png/front/f/2/f2996206-cfa8-4956-9f45-d04d2a5f0f1a.png?1787700603",
+     "art": "https://cards.scryfall.io/art_crop/front/f/2/f2996206-cfa8-4956-9f45-d04d2a5f0f1a.jpg?1787700603",
+     "border": "https://cards.scryfall.io/border_crop/front/f/2/f2996206-cfa8-4956-9f45-d04d2a5f0f1a.jpg?1787700603"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Tinybones lidera um deck mono-preto que usa as cartas dos próprios oponentes contra eles, acumulando artefatos e encantamentos. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Tinybones custa 1 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Tinybones Joins Up, Whispersilk Cloak, Vicious Rumors."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Tinybones Joins Up",
+   "Whispersilk Cloak",
+   "Vicious Rumors",
+   "Rankle, Master of Pranks"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Tem toque mortífero. Quando causa dano de combate a um jogador, você pode conjurar uma permanente do cemitério dele.",
+   "use": "Ataque com Tinybones e use cartas que enchem o cemitério dos oponentes."
+  }
+ }
+}

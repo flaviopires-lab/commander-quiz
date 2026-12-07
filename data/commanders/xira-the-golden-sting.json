@@ -1,0 +1,922 @@
+{
+ "name": "Xira, the Golden Sting",
+ "slug": "xira-the-golden-sting",
+ "colors": [
+  "B",
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 3507,
+ "type": "Legendary Creature — Insect Assassin",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.jpg?1783921457",
+  "art": "https://cards.scryfall.io/art_crop/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.jpg?1783921457",
+  "small": "https://cards.scryfall.io/small/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.jpg?1783921457"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 42,
+ "strategies": {
+  "tokens": 0.96,
+  "stompy": 0.07,
+  "combat": 0.09,
+  "aristocrats": 1,
+  "control": 0.11,
+  "theft": 0.05,
+  "combo": 0.07,
+  "reanimator": 0.14
+ },
+ "motors": {
+  "counters": 0.16
+ },
+ "table": {
+  "aggro": 0.21,
+  "engine": 0.12,
+  "reactive": 0.11,
+  "politics": 0.05
+ },
+ "tribes": {},
+ "topTags": [
+  "Aristocrats",
+  "Tokens",
+  "Insects",
+  "-1/-1 Counters",
+  "Sacrifice",
+  "Eggs"
+ ],
+ "oracle": "Flying, haste\nWhenever Xira attacks, put an egg counter on another target creature without an egg counter on it. When that creature dies, if it has an egg counter on it, draw a card and create a 1/1 black Insect creature token with flying.",
+ "manaCost": "{1}{B}{R}{G}",
+ "scryfall": "https://scryfall.com/card/dmc/48/xira-the-golden-sting?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/xira-the-golden-sting",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Xira Arien",
+  "Wasitora, Nekoru Queen",
+  "Vaevictis Asmadi, the Dire",
+  "Ognis, the Dragon's Lash",
+  "Thantis, the Warweaver",
+  "Korvold, Fae-Cursed King"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Savage Lands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "428df1ff-e13e-48a3-bcc9-301bdc9470fb"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Twisted Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2"
+   },
+   {
+    "name": "Aatchik, Emerald Radian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "dbd2e500-27f6-4da0-810a-3bae98e62424"
+   },
+   {
+    "name": "Agitator Ant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "bc63ff71-ff42-4baf-977b-55f69c8e122f"
+   },
+   {
+    "name": "Ant Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.59,
+    "id": "499cc16c-9ead-45b9-b56c-7512cd54cf7c"
+   },
+   {
+    "name": "Blightbeetle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "bd43d44b-de27-4139-9cb8-b1f4c04fb87e"
+   },
+   {
+    "name": "Blood Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ca71a9fb-f169-4804-8275-985d941bbb97"
+   },
+   {
+    "name": "Broodhatch Nantuko",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "73788eac-a95f-4492-b1aa-de57125cde8f"
+   },
+   {
+    "name": "Caustic Caterpillar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "f03d4e0d-bddd-4835-91b8-11c2f15e54c3"
+   },
+   {
+    "name": "Crash of Rhino Beetles",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "e7b17222-db06-41cc-a4d2-aae625cb1929"
+   },
+   {
+    "name": "Dragonlair Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.11,
+    "id": "a9e2bb08-9be0-4046-9c22-7b132ce5f506"
+   },
+   {
+    "name": "Garna, Bloodfist of Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e7fe2e22-ce4e-4406-b03c-efc28e561c81"
+   },
+   {
+    "name": "Giant Adephage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.57,
+    "id": "893b22a7-b46c-4473-8d88-11ddf4406af1"
+   },
+   {
+    "name": "Giant Ankheg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.21,
+    "id": "bc420f2c-09fa-4f90-a1c3-7d151ecaa8b3"
+   },
+   {
+    "name": "Haywire Mite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.52,
+    "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7"
+   },
+   {
+    "name": "Hornet Nest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "cc4693c6-f532-4726-b51a-21b04f820448"
+   },
+   {
+    "name": "Hornet Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "b2af9184-df81-413b-abcf-331c4471e6d4"
+   },
+   {
+    "name": "Ignoble Hierarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.18,
+    "id": "e802cfe1-45e0-47cd-8745-363ccc0f2af8"
+   },
+   {
+    "name": "Infestation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "d40c73de-7a5f-46f2-a70b-449bc8ecfe24"
+   },
+   {
+    "name": "Izoni, Thousand-Eyed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "75955b0e-12d6-40ba-aab5-b7b7e2bde121"
+   },
+   {
+    "name": "Living Hive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 1.28,
+    "id": "54e4017b-51b1-47b0-90a6-47d680bac963"
+   },
+   {
+    "name": "Mahadi, Emporium Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.03,
+    "id": "c3da2b1a-76c5-4d36-bdf8-025b86f61eb5"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Necrosquito",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "72af72d2-5995-4cad-82f1-e2d0c465d6f1"
+   },
+   {
+    "name": "Radiant Performer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.78,
+    "id": "e8faedf4-1178-4f5d-8f46-7277dfe1ae2c"
+   },
+   {
+    "name": "Saber Ants",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "e9269f52-1002-475d-a0f3-d652630591ca"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Scute Mob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.72,
+    "id": "28d10cf2-c40d-4748-add0-f9cdd606030c"
+   },
+   {
+    "name": "Scute Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.51,
+    "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277"
+   },
+   {
+    "name": "Spring-Leaf Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "74b1ba9c-ee62-461f-8422-f791274e2f1c"
+   },
+   {
+    "name": "The Swarmweaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "dcf3b17b-f2f6-4702-864d-8c96100b0563"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Xira Arien",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "ce050d13-7897-4889-a514-a7617a1ed686"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Crawling Infestation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "3a404d9b-02dd-45bc-b3eb-bc28452da22e"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "The Hunger Tide Rises",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "4b44f01b-17e8-4d49-8f38-fd1128114b2f"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Deathsprout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "26a0ae4f-a48c-4333-a53f-70702b5b4c9e"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Riveteers Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "784a5915-bc42-49d6-8a1b-45da7749f03a"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Decimate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "cf0e68bc-8de8-4ff8-a39a-8da95f71d843"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   6,
+   8,
+   12,
+   14,
+   9,
+   5,
+   2,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 38,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 9
+  },
+  "usd": 42,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Swarmyard",
+   "id": "b89329f2-d386-40a7-9098-6d80beeb8843",
+   "usd": 5.43,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.54,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.46,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Fumulus, the Infestation",
+   "id": "ee5e47c2-7648-4218-b42c-ed9650e12914",
+   "usd": 4.93,
+   "cmc": 4,
+   "type": "Legendary Creature — Vampire Insect",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mazirek, Kraul Death Priest",
+   "id": "940ae3c2-7ac2-412b-afd0-c8b0099bc3aa",
+   "usd": 0.31,
+   "cmc": 5,
+   "type": "Legendary Creature — Insect Shaman",
+   "synergy": 0.33,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Grist, the Hunger Tide",
+   "id": "1925dc45-4dee-4772-aa16-3b4ca54be6c7",
+   "usd": 0.56,
+   "cmc": 3,
+   "type": "Legendary Planeswalker — Grist",
+   "synergy": 0.37,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Zask, Skittering Swarmlord",
+   "id": "4eafc507-973a-4aec-91b9-c29d70b0e25d",
+   "usd": 21.18,
+   "cmc": 5,
+   "type": "Legendary Creature — Insect",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Goblin Bombardment",
+   "id": "e262f55e-9239-4a97-a19e-9b08fb34502e",
+   "usd": 4.3,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Amzu, Swarm's Hunger",
+   "id": "634f6f70-347e-436f-abf9-4a573472e2c8",
+   "usd": 18.3,
+   "cmc": 5,
+   "type": "Legendary Creature — Insect Shaman",
+   "synergy": 0.32,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Xira, the Golden Sting",
+    "Breath of Fury",
+    "Anger"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite combat damage"
+   ],
+   "id": "2563-3259-4068"
+  },
+  {
+   "cards": [
+    "Xira, the Golden Sting",
+    "Breath of Fury",
+    "Fervor"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite combat damage"
+   ],
+   "id": "969-2563-3259"
+  },
+  {
+   "cards": [
+    "Xira, the Golden Sting",
+    "Breath of Fury",
+    "Urabrask the Hidden"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite combat damage"
+   ],
+   "id": "647-2563-3259"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria United Commander",
+   "setCode": "dmc",
+   "released": "2022-09-09",
+   "artist": "Mila Pesic",
+   "illustration": "37c53bd6-6f9c-49b1-a846-57465cc6695b",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmc/48/xira-the-golden-sting?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.jpg?1783921457",
+     "large": "https://cards.scryfall.io/large/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.jpg?1783921457",
+     "png": "https://cards.scryfall.io/png/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.png?1783921457",
+     "art": "https://cards.scryfall.io/art_crop/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.jpg?1783921457",
+     "border": "https://cards.scryfall.io/border_crop/front/4/8/48e60dff-8ac0-4e70-a7a8-a177e9e6847b.jpg?1783921457"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Xira lidera um deck preto, vermelho e verde (Jund) que sacrifica as próprias criaturas pra drenar a vida dos outros, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Xira custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Hornet Queen, Hornet Nest, Dragonlair Spider."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Hornet Queen",
+   "Hornet Nest",
+   "Dragonlair Spider",
+   "The Swarmweaver"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 17 cartas da lista também. O campo enche rápido.",
+    "n": 21
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 6,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 21,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Quando ataca, coloca um ovo em outra criatura. Quando ela morre, você compra uma carta e cria um inseto 1/1 voador.",
+   "use": "Marque criaturas que vão morrer, suas ou dos oponentes. Cada uma vira carta e criatura."
+  }
+ }
+}

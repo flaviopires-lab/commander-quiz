@@ -1,0 +1,948 @@
+{
+ "name": "Tidus, Blitzball Star",
+ "slug": "tidus-blitzball-star",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1087,
+ "type": "Legendary Creature — Human Warrior",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.jpg?1783906562",
+  "art": "https://cards.scryfall.io/art_crop/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.jpg?1783906562",
+  "small": "https://cards.scryfall.io/small/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.jpg?1783906562"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 22,
+ "strategies": {
+  "tokens": 0.16,
+  "voltron": 0.38,
+  "combo": 0.06
+ },
+ "motors": {
+  "counters": 0.52,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.09
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "+1/+1 Counters",
+  "Voltron",
+  "Equipment",
+  "Tokens",
+  "Aggro"
+ ],
+ "oracle": "Whenever an artifact you control enters, put a +1/+1 counter on Tidus.\nWhenever Tidus attacks, tap target creature an opponent controls.",
+ "manaCost": "{1}{W}{U}",
+ "scryfall": "https://scryfall.com/card/fin/246/tidus-blitzball-star?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/tidus-blitzball-star",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Malcator, Purity Overseer",
+  "Rhoda, Geist Avenger",
+  "Hylda of the Icy Crown",
+  "Urza, Prince of Kroog",
+  "Timin, Youthful Geist",
+  "Akiri, Line-Slinger"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adventurer's Airship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "0a1d6dcd-bd41-4f57-a35b-6613811fe4d4"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Astrologian's Planisphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "b3cdbce0-eba7-4be8-b6fc-b7fdd2a435eb"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Biorganic Carapace",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9658fdab-9702-4e13-bc53-01a25a2ed41a"
+   },
+   {
+    "name": "Blitzball",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "92f4ad73-42bf-45c0-8bb6-0b44043c81ef"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dancer's Chakrams",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "27ec595f-406b-4539-8d2e-eb98df1a0fc9"
+   },
+   {
+    "name": "Dragoon's Lance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "96630531-8eb7-4e3e-8d63-60c562a5571b"
+   },
+   {
+    "name": "Ether",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "896ee6e9-15a9-4974-b576-50f4759fac38"
+   },
+   {
+    "name": "Illvoi Light Jammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "efb3d961-543c-4404-b4ed-1cb28ee411b3"
+   },
+   {
+    "name": "Midnight Clock",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "0b3c33b7-5b15-4b61-bfd6-1ffa823eb28a"
+   },
+   {
+    "name": "Plate Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "37132291-e1f5-4db1-aabb-58c1b1890875"
+   },
+   {
+    "name": "Quick-Draw Katana",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "69beec98-c89c-4673-953c-8b3ef3d81560"
+   },
+   {
+    "name": "Short Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "51d8b72b-fa8f-48d3-bddc-d3ce9b8ba2ea"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Stormbeacon Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f2f12684-c80a-422b-9c3f-ed4f31742b9d"
+   },
+   {
+    "name": "Tamiyo's Logbook",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "0edb2d01-9a94-410c-8ab7-ca1b404ab5f0"
+   },
+   {
+    "name": "Traveler's Amulet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "26a7e5f0-0d60-4118-ad10-b27c7382511a"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "White Mage's Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "30db372e-0b4c-4e16-9667-bf3fda666f72"
+   },
+   {
+    "name": "World Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "70d9ab99-ec8a-402e-ba1d-ffa6c4c84a3f"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "North Pole Gates",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "bcf7b9da-d35d-4338-b4d9-83e47dc058ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Sejiri Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06"
+   },
+   {
+    "name": "Sharlayan, Nation of Scholars",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "7a745b5e-cdb8-4d05-ac5c-87be69536da6"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Thriving Heath",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "bb089097-1eed-4e72-a715-579ddd8307a0"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Adelbert Steiner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1a67a991-1e52-4676-a2e3-2bc7aa943ab3"
+   },
+   {
+    "name": "Ashe, Princess of Dalmasca",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "ffe0596f-ef99-4862-9386-0fe455259995"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Clockwork Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.06,
+    "id": "c3af5942-d171-401a-9444-3b59c579e4db"
+   },
+   {
+    "name": "Corridor Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "df3f6598-18a7-472d-8d05-715203379089"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Fugitive Droid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "50c4e65f-00dc-4fc5-bd5c-8482c2848f4c"
+   },
+   {
+    "name": "Guidelight Optimizer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "e9fc07dd-05b1-49ed-a3ee-46c31b8e0a3d"
+   },
+   {
+    "name": "Junk Diver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "6b5d53cb-bf80-43b0-b839-b11a64ff4c1b"
+   },
+   {
+    "name": "Kid Loki",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "5c9ff69e-6489-49f3-b401-64856f0b7c11"
+   },
+   {
+    "name": "Mendicant Core, Guidelight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "f434b103-490f-424e-a0a1-efb1b931c8e6"
+   },
+   {
+    "name": "Moonlit Scavengers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.1,
+    "id": "6a658bbd-8d64-460b-87ae-ec8054204794"
+   },
+   {
+    "name": "Roadkill Rodney",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "3fc23e7a-5059-4c8d-85bd-224f4c1bfc1c"
+   },
+   {
+    "name": "Rook Turret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "4572884d-0c0e-41e7-b219-f76b95fdbd01"
+   },
+   {
+    "name": "SP//dr, Piloted by Peni",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "c47c1d83-e76d-4939-9ed6-05a9e709dea1"
+   },
+   {
+    "name": "Scorpion Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "08ab5220-e5c1-472e-8217-97fd60e1773c"
+   },
+   {
+    "name": "Shinechaser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "f6d5314b-4994-4cd0-a680-12e56be7c1e2"
+   },
+   {
+    "name": "Shuri, Wakandan Inventor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "65005522-555e-4479-939c-be16e0262f6f"
+   },
+   {
+    "name": "Silver Raven",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "a671ec19-32f4-4fde-8ee0-1224471e79db"
+   },
+   {
+    "name": "Vengeful Villagers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "8cabb6ed-5c80-4dab-b96c-9d4d9fe72db7"
+   },
+   {
+    "name": "Voyager Quickwelder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "f6dcdc8c-fba1-4ea1-bf93-65072d10f0da"
+   },
+   {
+    "name": "Weapons Vendor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "c9e6b374-3e44-4df7-b0a3-4ef98dc08267"
+   },
+   {
+    "name": "Mirrormade",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.85,
+    "id": "a26cbfbe-fbb8-4804-b065-ab2c42ddad9b"
+   },
+   {
+    "name": "Pacifism",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "433eed50-81af-4a59-b624-57b6f5f1bb0f"
+   },
+   {
+    "name": "Stormplain Detainment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "39f3aab5-7b54-4b55-8114-c6f9f79c255d"
+   },
+   {
+    "name": "Stuck in Summoner's Sanctum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "6678501e-6349-4e37-ab4c-a31a3d408d52"
+   },
+   {
+    "name": "Warrior's Resolve",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.83,
+    "id": "7263ef64-dc8d-4a58-91b9-ff4f718e53ae"
+   },
+   {
+    "name": "Absorb",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "21892cbc-1af2-4ea1-8907-cec514b53004"
+   },
+   {
+    "name": "Divert Disaster",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "c5f7d2fe-628b-4493-8281-0e5f91ce5d61"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Ice Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "9dabd626-7ec3-4913-babb-d5d3fd5e32d5"
+   },
+   {
+    "name": "Magic Damper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "44921b2e-5938-4f63-92b9-0b719a2f8c68"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Planar Incision",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "9163cb04-ee28-4127-b53a-89c546996d7d"
+   },
+   {
+    "name": "Slash of Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "da6d9529-3cb0-4adc-8209-b9b02db3bf54"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Wanderer's Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "43708ec9-a85a-4244-86b4-67b30b41d854"
+   },
+   {
+    "name": "You're Not Alone",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "1867b5cb-2bb0-4f49-b302-036fdffa2344"
+   },
+   {
+    "name": "Brilliant Restoration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "4e11f17a-2e95-4068-b2ea-5091eccb1ff3"
+   },
+   {
+    "name": "Combat Tutorial",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "ec195607-ac30-4931-acfd-f9d8ac8b047f"
+   },
+   {
+    "name": "Retrieve the Esper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "ebd733f0-8883-434a-b36c-ef76b091fe8e"
+   }
+  ],
+  "curve": [
+   6,
+   7,
+   22,
+   18,
+   8,
+   1,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 22,
+   "Terrenos": 36,
+   "Criaturas": 22,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 3
+  },
+  "usd": 22,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Seat of the Synod",
+   "id": "57a194b3-2899-4dee-977a-c77df0b94dfe",
+   "usd": 1.43,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.41,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Sai, Master Thopterist",
+   "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08",
+   "usd": 0.38,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.42,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Etherium Sculptor",
+   "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b",
+   "usd": 0.8,
+   "cmc": 2,
+   "type": "Artifact Creature — Vedalken Artificer",
+   "synergy": 0.37,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.26,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Thopter Spy Network",
+   "id": "babc5799-31f3-452e-a61d-5c11f9f81bf9",
+   "usd": 0.44,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.32,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ornithopter of Paradise",
+   "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4",
+   "usd": 0.54,
+   "cmc": 2,
+   "type": "Artifact Creature — Thopter",
+   "synergy": 0.3,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Efficient Construction",
+   "id": "af4d2f70-816c-4410-b3a3-9b9a4b69df52",
+   "usd": 0.46,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.32,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Dispatch",
+   "id": "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77",
+   "usd": 0.48,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.28,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Tidus, Blitzball Star",
+    "Animation Module",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "2034-3490-6638"
+  },
+  {
+   "cards": [
+    "Tidus, Blitzball Star",
+    "Animation Module",
+    "Krark-Clan Ironworks"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "3490-4659-6638"
+  },
+  {
+   "cards": [
+    "Tidus, Blitzball Star",
+    "Animation Module",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "3490-4050-6638"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456",
+   "large": "https://cards.scryfall.io/large/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456",
+   "png": "https://cards.scryfall.io/png/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.png?1783906456",
+   "art": "https://cards.scryfall.io/art_crop/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456",
+   "border": "https://cards.scryfall.io/border_crop/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456"
+  },
+  "set": "Final Fantasy",
+  "artist": "Nakamura8"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Nakamura8",
+   "illustration": "bed761f3-9faa-40ac-9e1f-b06ead188cdb",
+   "usd": 1.72,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/512/tidus-blitzball-star?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456",
+     "large": "https://cards.scryfall.io/large/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456",
+     "png": "https://cards.scryfall.io/png/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.png?1783906456",
+     "art": "https://cards.scryfall.io/art_crop/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456",
+     "border": "https://cards.scryfall.io/border_crop/front/c/f/cfe3a1fa-d885-48c0-aa47-bfd8d340bf8e.jpg?1783906456"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Nakamura8",
+   "illustration": "bed761f3-9faa-40ac-9e1f-b06ead188cdb",
+   "usd": 0.23,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/246/tidus-blitzball-star?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.jpg?1783906562",
+     "large": "https://cards.scryfall.io/large/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.jpg?1783906562",
+     "png": "https://cards.scryfall.io/png/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.png?1783906562",
+     "art": "https://cards.scryfall.io/art_crop/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.jpg?1783906562",
+     "border": "https://cards.scryfall.io/border_crop/front/a/a/aa851d68-a7a4-48c0-9cd7-d3d2e079f3a1.jpg?1783906562"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Tidus lidera um deck branco e azul (Azorius) que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Tidus custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Blitzball, Foundry Inspector, Voyager Quickwelder."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Blitzball",
+   "Foundry Inspector",
+   "Voyager Quickwelder",
+   "Mendicant Core, Guidelight"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 4,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Todo artefato que entra dá marcador a Tidus. Quando ataca, vira uma criatura de oponente.",
+   "use": "Jogue artefatos e ataque todo turno."
+  }
+ }
+}

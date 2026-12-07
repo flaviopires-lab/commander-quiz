@@ -1,0 +1,904 @@
+{
+ "name": "Prime Speaker Zegana",
+ "slug": "prime-speaker-zegana",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1120,
+ "type": "Legendary Creature — Merfolk Wizard",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.jpg?1783908909",
+  "art": "https://cards.scryfall.io/art_crop/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.jpg?1783908909",
+  "small": "https://cards.scryfall.io/small/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.jpg?1783908909"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 19,
+ "strategies": {
+  "stompy": 0.37,
+  "control": 0.14,
+  "theft": 0.18,
+  "combo": 0.24
+ },
+ "motors": {
+  "draw": 0.37,
+  "landfall": 0.06,
+  "blink": 0.24,
+  "counters": 1
+ },
+ "table": {
+  "engine": 0.37,
+  "reactive": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Card Draw",
+  "Ramp",
+  "Blink",
+  "Combo",
+  "Clones"
+ ],
+ "oracle": "Prime Speaker Zegana enters with X +1/+1 counters on it, where X is the greatest power among other creatures you control.\nWhen Prime Speaker Zegana enters, draw cards equal to its power.",
+ "manaCost": "{2}{G}{G}{U}{U}",
+ "scryfall": "https://scryfall.com/card/fdn/664/prime-speaker-zegana?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/prime-speaker-zegana",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tishana, Voice of Thunder",
+  "Zegana, Utopian Speaker",
+  "Kumena, Tyrant of Orazca",
+  "Hakbal of the Surging Soul",
+  "Pir, Imaginative Rascal",
+  "Ezuri, Claw of Progress"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Simic Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "96590855-1ee5-4d69-9070-776e23f71976"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Thriving Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "58a3b5a5-eba0-4b4e-869a-5387ec7dd2b8"
+   },
+   {
+    "name": "Arcanis the Omnipotent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "9d31e3e3-f398-4c0e-a2c9-4c614a4d41de"
+   },
+   {
+    "name": "Brineborn Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "acf7aafb-931f-49e5-8691-eab8cb34b05e"
+   },
+   {
+    "name": "Bugenhagen, Wise Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "99155fae-507a-4eab-918a-bdee021e2262"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Clinquant Skymage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "36012810-0e83-4640-8ba7-7262229f1b84"
+   },
+   {
+    "name": "Dwynen, Gilt-Leaf Daen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "01c00d7b-7fac-4f8c-a1ea-de2cf4d06627"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Elvish Regrower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "2694e3cd-26ed-4a10-ae55-fb84d7800253"
+   },
+   {
+    "name": "Fierce Empath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "28a1dd7f-2e42-4062-a941-b489b98a49fc"
+   },
+   {
+    "name": "Fog Bank",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "18748b1d-4161-482c-a726-8762b4c1819c"
+   },
+   {
+    "name": "Gigantosaurus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.97,
+    "id": "c1db84d8-d426-4c0d-b44e-5be7b0f5f5bf"
+   },
+   {
+    "name": "Great Forest Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "8793a19e-6743-4031-86d9-2ff55f384549"
+   },
+   {
+    "name": "Harbinger of the Tides",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9ca4f70d-ec17-49a4-8968-598ecdbe8243"
+   },
+   {
+    "name": "Heroes' Bane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "7f83195c-5150-4763-a2e1-5b109d185d55"
+   },
+   {
+    "name": "Imperious Perfect",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "83b4a09f-ea53-42b4-a41a-4299192a6fd3"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Mindful Biomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "2c3a6eb8-ce0c-4dc8-9ed6-d2a9223eef53"
+   },
+   {
+    "name": "Mocking Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d52d16be-c74b-4e40-94f9-2ffa497b6337"
+   },
+   {
+    "name": "Paradox Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "d7cb1af2-0302-46ff-8303-ae9d07541a01"
+   },
+   {
+    "name": "Pelakka Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "304c635c-de4d-46ee-8ab0-e5c4d55b61b3"
+   },
+   {
+    "name": "Predator Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "333b3cca-ebbf-4ceb-a6a5-3d49cb2e143a"
+   },
+   {
+    "name": "Quakestrider Ceratops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "067f72c2-ead6-4879-bc9d-696c9f87c0b2"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Spellbook Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "cc44eaa4-59a4-419e-b1d1-d92f354ff588"
+   },
+   {
+    "name": "Sphinx of the Final Word",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.64,
+    "id": "6071239e-0b85-4c54-bef8-d9456eb8d8fc"
+   },
+   {
+    "name": "Surrak, the Hunt Caller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "deb328c7-fdda-4d63-9fe4-0482c1de6098"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Tolarian Terror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "2569d4f3-55ed-4f99-9592-34c7df0aab72"
+   },
+   {
+    "name": "Trygon Predator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "cdb88a22-8086-4bf7-89e8-cce929440dd8"
+   },
+   {
+    "name": "Voracious Greatshark",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "c27b40dd-9b2a-4a99-a984-ee9cfdb091a1"
+   },
+   {
+    "name": "Wildborn Preserver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "8a249d1c-a5fe-48e5-bd9b-e50d8eea391b"
+   },
+   {
+    "name": "Wildwood Scourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "36359fb6-fb8c-4382-8555-e348422f116c"
+   },
+   {
+    "name": "Additive Evolution",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "b44ec684-d558-45eb-bcd6-8119428634c2"
+   },
+   {
+    "name": "Confiscate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "a98a1553-e5f3-4c9c-833d-579e82e1708f"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Ordeal of Nylea",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "1a70424d-86a7-44a3-acda-4463d7ac503b"
+   },
+   {
+    "name": "Primeval Bounty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.38,
+    "id": "332c9742-dc3b-48e5-8736-7724fae1b4c4"
+   },
+   {
+    "name": "Shimmerwilds Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "c122719c-f0d1-4170-a0d1-d62172df1d21"
+   },
+   {
+    "name": "Bite Down",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "f8d70b3b-f6f9-4b3c-ad70-0ce369e812b5"
+   },
+   {
+    "name": "Broken Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "1d7d5b71-7c1b-4fc2-a5ec-7285e17ffe0f"
+   },
+   {
+    "name": "Dive Down",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "65d5cff9-a3ec-432d-9ce5-68949e524279"
+   },
+   {
+    "name": "Essence Scatter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "32840097-0531-4c43-b6a8-e76c17420b04"
+   },
+   {
+    "name": "Fractal Anomaly",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "e1975a61-aef0-49a6-a6d6-c3a37e2e2b22"
+   },
+   {
+    "name": "Giant Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "fd1f95bf-48ea-455a-8a6c-0249b11c8900"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Refute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": null,
+    "id": "b3ef9271-f16e-4912-9e92-75c3777b4102"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Think Twice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "85835de4-66ea-4ba1-87ca-6bcec2a8660a"
+   },
+   {
+    "name": "Unforgiving Aim",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "0bef3905-24f8-419b-aeca-396adfc6d0dc"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Chart a Course",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7599d459-fe71-48f4-8c65-0f519bb63a68"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Oracle's Restoration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "9facea92-be2c-4e24-9813-e8a1ffa03f01"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Primal Might",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "69b3f7b9-9499-4883-b5c5-c5474e470b21"
+   },
+   {
+    "name": "Rite of Replication",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "5032d71d-d9f8-498c-97d1-271c2e9c1c47"
+   },
+   {
+    "name": "River's Rebuke",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.76,
+    "id": "32ae984e-5d1e-4497-9a71-7406f78c09f3"
+   }
+  ],
+  "curve": [
+   8,
+   8,
+   14,
+   12,
+   7,
+   6,
+   6,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 35,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 8
+  },
+  "usd": 19,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Reliquary Tower",
+   "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9",
+   "usd": 2.67,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.16,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Chasm Skulker",
+   "id": "794e01e7-430c-43cf-ba2b-1028cd088148",
+   "usd": 0.46,
+   "cmc": 3,
+   "type": "Creature — Squid Horror",
+   "synergy": 0.28,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Managorger Hydra",
+   "id": "e9c124d7-b4b1-43cf-9830-1244053cc056",
+   "usd": 1.36,
+   "cmc": 3,
+   "type": "Creature — Hydra",
+   "synergy": 0.28,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Psychosis Crawler",
+   "id": "89bfac37-0007-4e24-92e2-7a2447d02f67",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thought Vessel",
+   "id": "df44b703-e025-480d-9c7b-55873407bdf4",
+   "usd": 1.95,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.21,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Master Biomancer",
+   "id": "6f4436d1-7c6a-4ad2-8eba-d5949f960650",
+   "usd": 0.82,
+   "cmc": 4,
+   "type": "Creature — Elf Wizard",
+   "synergy": 0.26,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Fathom Mage",
+   "id": "22be6c55-f95e-498e-b6d2-65b7ed57d2d3",
+   "usd": 0.67,
+   "cmc": 4,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.25,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Forgotten Ancient",
+   "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479",
+   "usd": 0.35,
+   "cmc": 4,
+   "type": "Creature — Elemental",
+   "synergy": 0.21,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167",
+   "large": "https://cards.scryfall.io/large/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167",
+   "png": "https://cards.scryfall.io/png/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.png?1783913167",
+   "art": "https://cards.scryfall.io/art_crop/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167",
+   "border": "https://cards.scryfall.io/border_crop/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167"
+  },
+  "set": "Ravnica Remastered",
+  "artist": "I☆LA"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Ravnica Remastered",
+   "setCode": "rvr",
+   "released": "2024-01-12",
+   "artist": "I☆LA",
+   "illustration": "e464cbfa-eaee-476f-bbe3-55aedc8b0ab8",
+   "usd": 1.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/rvr/439/prime-speaker-zegana?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167",
+     "large": "https://cards.scryfall.io/large/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167",
+     "png": "https://cards.scryfall.io/png/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.png?1783913167",
+     "art": "https://cards.scryfall.io/art_crop/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167",
+     "border": "https://cards.scryfall.io/border_crop/front/4/f/4f0a166b-eb00-489d-b4eb-44ec2f0bad32.jpg?1783913167"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Ravnica Remastered",
+   "setCode": "rvr",
+   "released": "2024-01-12",
+   "artist": "Willian Murai",
+   "illustration": "30d074ba-d4c2-459a-8ca1-634c0dfbdf7d",
+   "usd": 0.38,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/rvr/377/prime-speaker-zegana?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/1/e11f5f45-0f33-416b-a8bd-1e839efa02a9.jpg?1783913200",
+     "large": "https://cards.scryfall.io/large/front/e/1/e11f5f45-0f33-416b-a8bd-1e839efa02a9.jpg?1783913200",
+     "png": "https://cards.scryfall.io/png/front/e/1/e11f5f45-0f33-416b-a8bd-1e839efa02a9.png?1783913200",
+     "art": "https://cards.scryfall.io/art_crop/front/e/1/e11f5f45-0f33-416b-a8bd-1e839efa02a9.jpg?1783913200",
+     "border": "https://cards.scryfall.io/border_crop/front/e/1/e11f5f45-0f33-416b-a8bd-1e839efa02a9.jpg?1783913200"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Foundations",
+   "setCode": "fdn",
+   "released": "2024-11-15",
+   "artist": "Willian Murai",
+   "illustration": "30d074ba-d4c2-459a-8ca1-634c0dfbdf7d",
+   "usd": 0.16,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fdn/664/prime-speaker-zegana?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.jpg?1783908909",
+     "large": "https://cards.scryfall.io/large/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.jpg?1783908909",
+     "png": "https://cards.scryfall.io/png/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.png?1783908909",
+     "art": "https://cards.scryfall.io/art_crop/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.jpg?1783908909",
+     "border": "https://cards.scryfall.io/border_crop/front/d/2/d2f007b0-b578-44f8-be65-cd9e2ac56e09.jpg?1783908909"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Prime Speaker Zegana lidera um deck azul e verde (Simic) que coloca em campo monstros que ninguém segura, fazendo as criaturas crescerem a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Prime Speaker Zegana custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Rite of Replication, Garruk's Uprising, Trygon Predator."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Rite of Replication",
+   "Garruk's Uprising",
+   "Trygon Predator",
+   "Reclamation Sage"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 4,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Entra com marcadores iguais à sua maior criatura e compra cartas iguais ao poder.",
+   "use": "Jogue Zegana depois de uma criatura grande."
+  }
+ }
+}

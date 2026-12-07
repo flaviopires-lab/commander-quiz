@@ -1,0 +1,817 @@
+{
+ "name": "Wrexial, the Risen Deep",
+ "slug": "wrexial-the-risen-deep",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 681,
+ "type": "Legendary Creature — Kraken",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.jpg?1783923218",
+  "art": "https://cards.scryfall.io/art_crop/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.jpg?1783923218",
+  "small": "https://cards.scryfall.io/small/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.jpg?1783923218"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "mill": 1,
+  "control": 0.11,
+  "theft": 0.18,
+  "spells": 0.16,
+  "reanimator": 0.26
+ },
+ "motors": {},
+ "table": {
+  "reactive": 0.11
+ },
+ "tribes": {},
+ "topTags": [
+  "Mill",
+  "Gyruda Companion",
+  "Reanimator",
+  "Discard",
+  "Graveyard",
+  "Theft"
+ ],
+ "oracle": "Islandwalk, swampwalk (This creature can't be blocked as long as defending player controls an Island or a Swamp.)\nWhenever Wrexial deals combat damage to a player, you may cast target instant or sorcery card from that player's graveyard without paying its mana cost. If that spell would be put into a graveyard, exile it instead.",
+ "manaCost": "{3}{U}{U}{B}",
+ "scryfall": "https://scryfall.com/card/ncc/359/wrexial-the-risen-deep?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/wrexial-the-risen-deep",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Lazav, Dimir Mastermind",
+  "Captain N'ghathrod",
+  "The Scarab God",
+  "Mirko Vosk, Mind Drinker",
+  "Tasha, the Witch Queen",
+  "Xanathar, Guild Kingpin"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cryptcaller Chariot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "a0c8259c-055e-4bff-b945-c0ecb057a8f0"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Drowned Catacomb",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "7f6615d6-4307-43fe-a9a1-d2ef956246d0"
+   },
+   {
+    "name": "Island",
+    "qty": 19,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Vibrant Cityscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "b5e7cdb4-7b4d-4c6c-b016-d6cd3f9a04f2"
+   },
+   {
+    "name": "Cheerful Osteomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "3c34660c-25e3-4ff5-9b2b-5554ded2bcc3"
+   },
+   {
+    "name": "Consuming Aberration",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "497fba45-201d-4688-b420-d093beb4e8f4"
+   },
+   {
+    "name": "Cruel Somnophage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "39b11ff0-9946-4337-86fb-42e967f3d2e4"
+   },
+   {
+    "name": "Diviner of Mist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "c2880977-4e68-4f04-9218-e6ade72238f6"
+   },
+   {
+    "name": "Etrata, the Silencer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.6,
+    "id": "fa36b142-e67e-49da-9080-c5994e275266"
+   },
+   {
+    "name": "Fiend of the Shadows",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "373f24b1-e763-475c-9760-aefae4be3ea0"
+   },
+   {
+    "name": "Geth, Lord of the Vault",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.74,
+    "id": "920d56a4-fc94-43d8-9d65-361b66172a5f"
+   },
+   {
+    "name": "Ghostly Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "7d9f1fda-8a94-48fe-9682-5b2fdbc31bad"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Gyruda, Doom of Depths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.54,
+    "id": "97eb1804-6fd8-4917-af36-87fdfce39d3a"
+   },
+   {
+    "name": "Halo Forager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "edb5f0cc-c826-4e7b-882c-63f6e51fa932"
+   },
+   {
+    "name": "House Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "45ee7bc8-d5cf-47b1-93c2-7e1d5f536c85"
+   },
+   {
+    "name": "Lazav, Dimir Mastermind",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "003dc436-a3af-4e65-b4f8-387155fbcb85"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Nighthawk Scavenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3246089d-9540-433b-b845-5bc7c3798f65"
+   },
+   {
+    "name": "Nighthowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "b76dab3d-1788-4ab7-8d2b-70f7787cf935"
+   },
+   {
+    "name": "Order of Midnight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "84c63c27-6095-4fbc-9064-0ef602e1ced8"
+   },
+   {
+    "name": "Pitiless Vizier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.05,
+    "id": "22eb0615-d1b2-4128-bad5-bcff83672f6b"
+   },
+   {
+    "name": "Sewer Nemesis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.38,
+    "id": "cdb8d320-fecc-42c2-b9d8-a9f6dd44b36d"
+   },
+   {
+    "name": "Shadowmage Infiltrator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "2ac920d7-013f-40ad-b79f-0bb59062d42a"
+   },
+   {
+    "name": "Snooping Newsie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "bed1e957-3df1-4640-9980-783817826602"
+   },
+   {
+    "name": "The Ancient One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "66dd43d7-76a7-46ea-b431-097fcea417af"
+   },
+   {
+    "name": "Vengeful Bloodwitch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bd0c12dd-f138-45c0-9614-d83a1d8e8399"
+   },
+   {
+    "name": "Vohar, Vodalian Desecrator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "807c7812-c108-45a7-a5b2-08cc693bc500"
+   },
+   {
+    "name": "Wall of Lost Thoughts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "cf0937c0-fe01-49e7-8f69-a0942bdeca22"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Blanket of Night",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.32,
+    "id": "fe012fd0-9ff0-4436-a890-3ab436e42201"
+   },
+   {
+    "name": "Curious Obsession",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.42,
+    "id": "04cf3030-dc92-45ab-9c26-f2e6aef67e56"
+   },
+   {
+    "name": "Reconnaissance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9fdd83d4-b473-498f-b45e-174f025e1259"
+   },
+   {
+    "name": "Spreading Seas",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "37454c1c-4098-4ac2-884e-3f65f1384bdb"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Cancel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "475bff39-220a-4490-9c2e-d311e306a6db"
+   },
+   {
+    "name": "Death in the Family",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "2e4f2148-d398-4f3d-9c59-81c87b6a4588"
+   },
+   {
+    "name": "Didn't Say Please",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "77500b53-0852-4d6a-bfe3-b1e8ef5a12cd"
+   },
+   {
+    "name": "Doom Blade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.72,
+    "id": "5dcd0c4e-4047-47a2-8969-c62616d457c2"
+   },
+   {
+    "name": "Drown in Dreams",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "af4d5acb-12d6-46d7-aaf9-3ace1520825a"
+   },
+   {
+    "name": "Drown in the Loch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.45,
+    "id": "eb7b9762-740b-4c1c-a411-20dbf023aea5"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Price of Fame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "e9054114-6740-4e2d-ae40-ccfb5e497d67"
+   },
+   {
+    "name": "Psychic Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "0d87927c-80a6-4146-92a5-58c510ce7958"
+   },
+   {
+    "name": "Waterlogged Teachings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "060f9675-4921-4cbb-bae2-54c85c679fd4"
+   },
+   {
+    "name": "Afterlife from the Loam",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.84,
+    "id": "9361b548-a8d9-4e57-98cf-0c464742e1c9"
+   },
+   {
+    "name": "Arcane Heist",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 3.55,
+    "id": "3ceb13f4-ac9e-4ddd-9170-545f8d37b87a"
+   },
+   {
+    "name": "Cut Your Losses",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.78,
+    "id": "31184dd0-4080-44c1-a3e0-f6d10a4d1fcb"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Extract from Darkness",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "e0769e3f-d27d-4aff-8da0-f03c10b8650b"
+   },
+   {
+    "name": "Fractured Sanity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.38,
+    "id": "81875876-c1a0-4f64-8dfc-39217b5e4020"
+   },
+   {
+    "name": "Mass Diminish",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.91,
+    "id": "762a0e40-af3c-4ef9-a9fc-0414a1758385"
+   },
+   {
+    "name": "Paranoid Delusions",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "af406038-91ce-41fe-8b6d-55408a96d0a2"
+   },
+   {
+    "name": "Singularity Rupture",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.72,
+    "id": "a34012e3-ec7a-4713-a2c2-f8efff49e364"
+   },
+   {
+    "name": "Stolen Identity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.55,
+    "id": "2831fe77-ea98-4334-a78e-01580fb002c0"
+   },
+   {
+    "name": "The Final Days",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "bbf01770-6d0f-4015-b4b4-a74a53cb767a"
+   }
+  ],
+  "curve": [
+   4,
+   2,
+   20,
+   10,
+   14,
+   4,
+   5,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 39,
+   "Criaturas": 25,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 11
+  },
+  "usd": 36,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Stormtide Leviathan",
+   "id": "996bb4c0-dc72-4233-9f44-2e25aef71ad7",
+   "usd": 1.72,
+   "cmc": 8,
+   "type": "Creature — Leviathan",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nemesis of Reason",
+   "id": "022aacc6-2d82-43c0-ac08-ba9b20578929",
+   "usd": 3.13,
+   "cmc": 5,
+   "type": "Creature — Leviathan Horror",
+   "synergy": 0.44,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ruin Crab",
+   "id": "738ce273-c938-42d2-83b2-c4f5f4000b0b",
+   "usd": 1.41,
+   "cmc": 1,
+   "type": "Creature — Crab",
+   "synergy": 0.4,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Whelming Wave",
+   "id": "ddb863a0-3ff8-42a3-a151-4ea9aa433336",
+   "usd": 1.35,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.4,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Memory Plunder",
+   "id": "4d9b3d8d-4941-44ca-b829-d53242feba1e",
+   "usd": 1.52,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Maddening Cacophony",
+   "id": "10a79733-702c-4611-b073-71db7f1158b2",
+   "usd": 7.22,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.33,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mindcrank",
+   "id": "8858a941-8175-476d-8177-2db4ffdcb3ad",
+   "usd": 10.99,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.3,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Mind Grind",
+   "id": "671eb9e8-1a69-4570-8972-2e7de371cef4",
+   "usd": 2.59,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.31,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "New Capenna Commander",
+   "setCode": "ncc",
+   "released": "2022-04-29",
+   "artist": "Eric Deschamps",
+   "illustration": "896b617c-1676-43ab-9c4e-5808658ecc8b",
+   "usd": 2.07,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ncc/359/wrexial-the-risen-deep?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.jpg?1783923218",
+     "large": "https://cards.scryfall.io/large/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.jpg?1783923218",
+     "png": "https://cards.scryfall.io/png/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.png?1783923218",
+     "art": "https://cards.scryfall.io/art_crop/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.jpg?1783923218",
+     "border": "https://cards.scryfall.io/border_crop/front/c/9/c96b11ad-67fd-4a2b-89ea-e9df9c50731e.jpg?1783923218"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2021-08-24",
+   "artist": "Alexandre Chaudret",
+   "illustration": "1cc2f2ca-a8ba-43ee-80ef-02d059f0ee8b",
+   "usd": 10.98,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/584/wrexial-the-risen-deep?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/9/d9f621e8-4787-42ce-828d-72cec68acc6c.jpg?1783925896",
+     "large": "https://cards.scryfall.io/large/front/d/9/d9f621e8-4787-42ce-828d-72cec68acc6c.jpg?1783925896",
+     "png": "https://cards.scryfall.io/png/front/d/9/d9f621e8-4787-42ce-828d-72cec68acc6c.png?1783925896",
+     "art": "https://cards.scryfall.io/art_crop/front/d/9/d9f621e8-4787-42ce-828d-72cec68acc6c.jpg?1783925896",
+     "border": "https://cards.scryfall.io/border_crop/front/d/9/d9f621e8-4787-42ce-828d-72cec68acc6c.jpg?1783925896"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Wrexial lidera um deck azul e preto (Dimir) que esvazia o grimório dos oponentes. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Wrexial custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Mande cartas do grimório dos oponentes direto pro cemitério. Cartas que brilham aqui: Consuming Aberration, Extract from Darkness, Fractured Sanity."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Quem não tiver carta pra comprar perde o jogo."
+   }
+  ],
+  "keyCards": [
+   "Consuming Aberration",
+   "Extract from Darkness",
+   "Fractured Sanity",
+   "Spreading Seas"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "7 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 7
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 8,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 4,
+   "ramp": 7,
+   "tutor": 1,
+   "graveyard": 7,
+   "selfmill": 5,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Não pode ser bloqueado por quem tem ilha ou pântano. Quando causa dano, conjura uma mágica do cemitério do oponente.",
+   "use": "Ataque e use as mágicas deles."
+  }
+ }
+}

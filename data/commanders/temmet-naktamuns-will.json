@@ -1,0 +1,978 @@
+{
+ "name": "Temmet, Naktamun's Will",
+ "slug": "temmet-naktamuns-will",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 14853,
+ "type": "Legendary Creature — Zombie Wizard",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+  "art": "https://cards.scryfall.io/art_crop/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+  "small": "https://cards.scryfall.io/small/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 53,
+ "strategies": {
+  "tokens": 0.53,
+  "aristocrats": 0.06,
+  "combo": 0.06,
+  "reanimator": 0.28
+ },
+ "motors": {
+  "draw": 0.32,
+  "counters": 0.15
+ },
+ "table": {
+  "aggro": 0.14,
+  "engine": 0.08
+ },
+ "tribes": {
+  "zombies": 1
+ },
+ "topTags": [
+  "Zombies",
+  "Tokens",
+  "Card Draw",
+  "Reanimator",
+  "Discard",
+  "+1/+1 Counters"
+ ],
+ "oracle": "Vigilance, menace\nWhenever you attack, draw a card, then discard a card.\nWhenever you draw a card, Zombies you control get +1/+1 until end of turn.",
+ "manaCost": "{2}{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/drc/4/temmet-naktamuns-will?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/temmet-naktamuns-will",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Varina, Lich Queen",
+  "Raffine, Scheming Seer",
+  "Kamiz, Obscura Oculus",
+  "Toluz, Clever Conductor",
+  "Nevinyrral, Urborg Tyrant",
+  "Sefris of the Hidden Ways"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bontu's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 4.14,
+    "id": "171a9a3f-6278-4921-9848-2b8459869d6c"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Crowded Crypt",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "3d6114bd-d5d3-441a-80a5-67eb7a355506"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Gate to the Afterlife",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "8b544a59-86b9-447d-b54d-b94a262b6866"
+   },
+   {
+    "name": "God-Pharaoh's Gift",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 0.24,
+    "id": "b2e85a9e-4c37-4721-b7ea-de3413ec39df"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Accursed Duneyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "bd9e6ba8-1c5e-4416-8bff-90db3b3b1f41"
+   },
+   {
+    "name": "Adarkar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.48,
+    "id": "42e0aa15-639a-4e88-9bd8-ce5e7c7d7649"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Desert of the Glorified",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.15,
+    "id": "04a19aea-209d-4354-8c59-d08244185eb8"
+   },
+   {
+    "name": "Desert of the Mindful",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "517f71a7-ec5b-46a6-b5ff-8c06abf0a630"
+   },
+   {
+    "name": "Drowned Catacomb",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "7f6615d6-4307-43fe-a9a1-d2ef956246d0"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Fetid Pools",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3a9ef172-58c3-4854-a3d5-cd467d38b1ba"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Irrigated Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f94855f6-9aa8-4635-a1c1-8713f9d7aa13"
+   },
+   {
+    "name": "Island",
+    "qty": 4,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 4,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Underground River",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "e0747d8a-c878-496f-bdb0-0dddae536e7c"
+   },
+   {
+    "name": "Unholy Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 5.27,
+    "id": "52f464a9-586c-4cf3-894b-b407c9f4dcb8"
+   },
+   {
+    "name": "Angel of Sanctions",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "f3f7f258-7ac0-4149-9d8c-712b5ea7f0a8"
+   },
+   {
+    "name": "Archfiend of Ifnir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "83057af6-cb88-4401-92ef-5b5d10463140"
+   },
+   {
+    "name": "Binding Mummy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "fae54072-ae27-4aae-a2b7-71f4551934f6"
+   },
+   {
+    "name": "Cemetery Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "9008e94a-cfec-473f-ae75-57586e45098d"
+   },
+   {
+    "name": "Champion of Wits",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "489e339b-3bc6-4221-9734-d796b65910d2"
+   },
+   {
+    "name": "Corpse Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "14fc0dfb-663a-4713-902e-96dbecc404b7"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Cryptbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.03,
+    "id": "629e37d1-c0f3-44f2-926e-41eb3687c1d9"
+   },
+   {
+    "name": "Eternal Skylord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "d48d37d2-d776-41b4-9d20-7d2f5c51f814"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Forgotten Creation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "1d314354-1fb1-498c-8342-ecafac9ff37a"
+   },
+   {
+    "name": "Gempalm Polluter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "8e9943ac-9e3f-4ee0-b5fd-3b0fb17097d8"
+   },
+   {
+    "name": "Gleaming Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "94fa19ef-3e27-43a6-ac19-c4f532dfac8d"
+   },
+   {
+    "name": "God-Eternal Oketra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.79,
+    "id": "df70f155-2336-421c-8a9d-69772d2b51a8"
+   },
+   {
+    "name": "Grave Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "3b4faa6e-5013-4c59-80f5-662a386672eb"
+   },
+   {
+    "name": "Gravecrawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.03,
+    "id": "6987d609-ba0f-42bf-9b61-bdfb943c03b5"
+   },
+   {
+    "name": "Hashaton, Scarab's Fist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.39,
+    "id": "02645651-cd55-4bd0-8a4d-fa257270a0e0"
+   },
+   {
+    "name": "Lazotep Chancellor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "82e68f3d-ef94-4651-a256-c72017f64b21"
+   },
+   {
+    "name": "Lord of the Accursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "20bfecb3-2dc8-4549-9297-413131de8fdc"
+   },
+   {
+    "name": "Lost Monarch of Ifnir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "cae37ab0-9d60-45e9-98cb-e7427e508bc5"
+   },
+   {
+    "name": "Midnight Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f229b0e6-1ffd-410e-b04b-a0afc179c58c"
+   },
+   {
+    "name": "Murderous Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "80fffad3-2486-4350-8dff-54a215ebfc28"
+   },
+   {
+    "name": "Plague Belcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.65,
+    "id": "280ae211-f025-4971-83e6-118ca08a1911"
+   },
+   {
+    "name": "Priest of the Crossing",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "f0740a86-84eb-4720-b4d7-c5f5e561ddc7"
+   },
+   {
+    "name": "Prophet of the Scarab",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "0208b947-78d9-45bd-855f-846d9a7c547d"
+   },
+   {
+    "name": "Rhet-Tomb Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "131a68e6-09ee-4afd-a0e1-d63bbc0775e8"
+   },
+   {
+    "name": "Rot Hulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 3.41,
+    "id": "ce9cf26d-f214-4e76-b000-8dd895cce8d9"
+   },
+   {
+    "name": "The Scarab God",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.54,
+    "id": "f4f414ef-84a2-4694-9e98-51bee4576c84"
+   },
+   {
+    "name": "Twisted Abomination",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.09,
+    "id": "7bcaee2c-fad7-4ee2-8fe7-20b2c1eee5c5"
+   },
+   {
+    "name": "Undead Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "9c3baad6-d087-436f-a9f4-c138639e3422"
+   },
+   {
+    "name": "Vizier of Many Faces",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "f4f5deae-3fa7-4c06-abe1-753d94158a0a"
+   },
+   {
+    "name": "Wayward Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "e9e00112-8c6c-4551-ad68-389e315fe148"
+   },
+   {
+    "name": "Wizened Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "f903afd3-01b5-4892-bd78-8da1d2f36252"
+   },
+   {
+    "name": "Zombie Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": null,
+    "id": "c25eb8c9-4209-4fe4-8b02-be16d7d7bdf5"
+   },
+   {
+    "name": "Cast Out",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "4b491874-4be1-496a-bf04-abe1f5af4482"
+   },
+   {
+    "name": "Dreadhorde Invasion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "9bbfad2d-a3b5-4119-aea4-0793b7a9da88"
+   },
+   {
+    "name": "On Wings of Gold",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "d5e247d3-8542-4e6c-b256-5ae216eeceb0"
+   },
+   {
+    "name": "Renewed Solidarity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 4.54,
+    "id": "9a72b230-dbb0-4d38-ba7a-fb0bd03b6c47"
+   },
+   {
+    "name": "Rooftop Storm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 2.4,
+    "id": "31146f03-cb5e-4f33-aad7-ce970b914d90"
+   },
+   {
+    "name": "Brainstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "135275a1-0ce7-417f-813f-5034cff5f119"
+   },
+   {
+    "name": "Commence the Endgame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "209d70a2-c8c1-4072-ab1f-57804b55a09a"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Liliana, Death's Majesty",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.67,
+    "id": "69264ed3-b31f-4b92-aec1-e46f91b2068d"
+   },
+   {
+    "name": "Damn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.26,
+    "id": "84056124-1a6f-4274-bee2-74cf0debddb5"
+   },
+   {
+    "name": "Distant Melody",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad"
+   },
+   {
+    "name": "Dread Summons",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "dfb5dd33-6e5b-4d78-92fa-678c9f01c606"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Never // Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.19,
+    "id": "a4b32135-7061-4278-a01a-4fcbaadc9706"
+   }
+  ],
+  "curve": [
+   4,
+   3,
+   17,
+   13,
+   8,
+   7,
+   5,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 38,
+   "Criaturas": 34,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 5,
+   "Planeswalkers": 1,
+   "Feitiços": 5
+  },
+  "usd": 53,
+  "priced": 79
+ },
+ "upgrades": [
+  {
+   "name": "Varina, Lich Queen",
+   "id": "f1caccc8-4f33-4ae3-a09a-b41b9c4663a1",
+   "usd": 3.72,
+   "cmc": 4,
+   "type": "Legendary Creature — Zombie Wizard",
+   "synergy": 0.61,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Zul Ashur, Lich Lord",
+   "id": "34ad4fdb-9805-45b3-ba20-e47a15d6ff38",
+   "usd": 0.63,
+   "cmc": 2,
+   "type": "Legendary Creature — Zombie Warlock",
+   "synergy": 0.55,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Necroduality",
+   "id": "6385509a-6814-4039-83fb-1fa5a7439696",
+   "usd": 8.53,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.52,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Diregraf Colossus",
+   "id": "02351d67-2d73-43e3-82f7-5277c532d7ac",
+   "usd": 1.81,
+   "cmc": 3,
+   "type": "Creature — Zombie Giant",
+   "synergy": 0.51,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Death Baron",
+   "id": "34a27142-cf45-4164-9e10-373e5c8bf7c6",
+   "usd": 3.44,
+   "cmc": 3,
+   "type": "Creature — Zombie Wizard",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Diregraf Captain",
+   "id": "158407ad-35a9-40e1-9762-1c0572b56ecb",
+   "usd": 0.37,
+   "cmc": 3,
+   "type": "Creature — Zombie Soldier",
+   "synergy": 0.44,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kindred Discovery",
+   "id": "9b71f369-4ec8-4718-9daa-56b80731bce7",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.37,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Wilhelt, the Rotcleaver",
+   "id": "2501a911-d072-436d-ae3b-a5164e3b30aa",
+   "usd": 9.31,
+   "cmc": 4,
+   "type": "Legendary Creature — Zombie Warrior",
+   "synergy": 0.36,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+   "large": "https://cards.scryfall.io/large/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+   "png": "https://cards.scryfall.io/png/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.png?1783907753",
+   "art": "https://cards.scryfall.io/art_crop/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+   "border": "https://cards.scryfall.io/border_crop/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753"
+  },
+  "set": "Aetherdrift Commander",
+  "artist": "Douglas Shuler"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Aetherdrift Commander",
+   "setCode": "drc",
+   "released": "2025-02-14",
+   "artist": "Douglas Shuler",
+   "illustration": "ea047d42-16bb-4e2a-bd0f-e259d46c7c59",
+   "usd": 0.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/drc/4/temmet-naktamuns-will?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+     "large": "https://cards.scryfall.io/large/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+     "png": "https://cards.scryfall.io/png/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.png?1783907753",
+     "art": "https://cards.scryfall.io/art_crop/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+     "border": "https://cards.scryfall.io/border_crop/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Temmet lidera um deck branco, azul e preto (Esper) de Zumbis que vence com um exército de criaturas, comprando muitas cartas. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Temmet custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: God-Eternal Oketra, Wayward Servant, On Wings of Gold."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "God-Eternal Oketra",
+   "Wayward Servant",
+   "On Wings of Gold",
+   "Zombie Master"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "19 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 19
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 9,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 19,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Toda vez que você ataca, compra uma carta e descarta uma. E toda carta comprada dá +1/+1 aos seus zumbis até o fim do turno.",
+   "use": "Jogue zumbis e cartas que compram várias cartas por turno. Ataque todo turno para escolher melhor as cartas, e o time fica mais forte a cada compra."
+  }
+ }
+}

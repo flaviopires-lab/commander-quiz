@@ -1,0 +1,916 @@
+{
+ "name": "Dragonlord Dromoka",
+ "slug": "dragonlord-dromoka",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 712,
+ "type": "Legendary Creature — Elder Dragon",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.jpg?1783907031",
+  "art": "https://cards.scryfall.io/art_crop/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.jpg?1783907031",
+  "small": "https://cards.scryfall.io/small/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.jpg?1783907031"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.11,
+  "voltron": 0.11,
+  "stompy": 0.09,
+  "control": 0.46,
+  "combo": 0.11,
+  "spells": 0.06
+ },
+ "motors": {
+  "counters": 0.63,
+  "permanents": 0.26,
+  "lifegain": 1
+ },
+ "table": {
+  "aggro": 0.11,
+  "engine": 0.14,
+  "reactive": 0.46
+ },
+ "tribes": {
+  "dragons": 0.31
+ },
+ "topTags": [
+  "Lifegain",
+  "+1/+1 Counters",
+  "Hatebears",
+  "Dragons",
+  "Control",
+  "Enchantress"
+ ],
+ "oracle": "This spell can't be countered.\nFlying, lifelink\nYour opponents can't cast spells during your turn.",
+ "manaCost": "{4}{G}{W}",
+ "scryfall": "https://scryfall.com/card/tdc/286/dragonlord-dromoka?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/dragonlord-dromoka",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kutzil, Malamet Exemplar",
+  "Sigarda, Host of Herons",
+  "Shalai, Voice of Plenty",
+  "Dromoka, the Eternal",
+  "Myrel, Shield of Argive",
+  "Dosan the Falling Leaf"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dragonstorm Globe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "7f50aa6e-ce6a-4479-9725-202926245f2c"
+   },
+   {
+    "name": "Dromoka Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "d4df975f-b6ef-4e8e-8be8-529c0ffd8a37"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "World Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "70d9ab99-ec8a-402e-ba1d-ffa6c4c84a3f"
+   },
+   {
+    "name": "Wurm's Tooth",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "da965767-a8b1-4725-ae20-65c18e37ad27"
+   },
+   {
+    "name": "Accursed Duneyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "bd9e6ba8-1c5e-4416-8bff-90db3b3b1f41"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Horizon Canopy",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 4.63,
+    "id": "93f7c880-9bae-4d29-b7b6-b6be6b2ffa89"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Apothecary Geist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "a79df1a1-6d60-4e5f-b4d8-668155836bb6"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Blossom Prancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "d26abdf2-efd7-40e5-bfc6-d75fcadd26f8"
+   },
+   {
+    "name": "Bounteous Kirin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "1d7fe65e-81b1-4e69-913a-25fc99d96d81"
+   },
+   {
+    "name": "Circuit Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "defaeb68-3f8a-4740-b13f-8c71c7e9c8b4"
+   },
+   {
+    "name": "Dromoka, the Eternal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.56,
+    "id": "b8db6ab8-cd12-431a-bf18-28464cf03509"
+   },
+   {
+    "name": "Eidolon of Rhetoric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "c3bc8b9e-4d22-41ba-b593-d383fd301ef9"
+   },
+   {
+    "name": "Enduring Scalelord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "c0ee001b-6ddb-478e-a407-58bcc2bf7c30"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Frog Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "d1a72d09-9cfc-463a-a9ec-3359003d54da"
+   },
+   {
+    "name": "Healer's Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "069cfaa5-bba4-4503-b54e-b98fa9f0a0fc"
+   },
+   {
+    "name": "Jugan, the Rising Star",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.25,
+    "id": "d897caab-3720-4f1a-bf38-4ba266352567"
+   },
+   {
+    "name": "Juniper Order Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "9f299f1e-2694-44e6-aad4-1f29c2ee5553"
+   },
+   {
+    "name": "Kappa Tech-Wrecker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "d3a7bc69-4500-4e7e-94e4-67b85597bd82"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Lathiel, the Bounteous Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "29d3484f-abd1-43fe-99f8-e0fa0a7b6692"
+   },
+   {
+    "name": "Living Hive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 1.28,
+    "id": "54e4017b-51b1-47b0-90a6-47d680bac963"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Nykthos Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "8885ac9f-5dfd-4a3b-847e-90252a2ef631"
+   },
+   {
+    "name": "Protector of the Wastes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "fd68208b-761f-4aa0-bc8e-59977d784211"
+   },
+   {
+    "name": "Scaled Nurturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "84ae5a76-b8b9-431d-8060-a6a96f5d1e0b"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Seven-Tail Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "9d77d1e6-c804-46f7-ba00-6df6bca2ae08"
+   },
+   {
+    "name": "Spring-Leaf Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "74b1ba9c-ee62-461f-8422-f791274e2f1c"
+   },
+   {
+    "name": "Studious First-Year",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "24f888dd-785c-4089-a89c-03f9080130ed"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Thousand-legged Kami",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.11,
+    "id": "5c88355e-dff0-4d51-a33c-08e14d6217d4"
+   },
+   {
+    "name": "Tolsimir Wolfblood",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.24,
+    "id": "d027f4be-e24f-4960-97bd-554e147df7a5"
+   },
+   {
+    "name": "Wardscale Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "d4290215-3aec-40b8-aac5-e5c39c035cfe"
+   },
+   {
+    "name": "Worldsoul Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "b5186304-b0fb-44a6-ba61-0265b7f42da4"
+   },
+   {
+    "name": "Additive Evolution",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "b44ec684-d558-45eb-bcd6-8119428634c2"
+   },
+   {
+    "name": "Ajani's Mantra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "de4da30d-5c72-4323-b305-7277038b4a05"
+   },
+   {
+    "name": "Blanchwood Armor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "1fd7ec1a-dafa-42ca-bc25-f6848fb03f60"
+   },
+   {
+    "name": "Colossification",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.92,
+    "id": "c2cad902-ffd2-4bab-b114-b4b6df2ac6b3"
+   },
+   {
+    "name": "Market Festival",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "c3a70329-ecae-4647-b912-75d936a6c8c5"
+   },
+   {
+    "name": "Teeming Dragonstorm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "3b9d771f-24dc-4ed6-8051-62df576a2ba5"
+   },
+   {
+    "name": "Unflinching Courage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a1201875-b3d8-4f95-801e-bf18ee77919b"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Dromoka's Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.68,
+    "id": "43571705-6d53-4ec1-9159-c9c98771b3b6"
+   },
+   {
+    "name": "Dromoka's Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "a356afb6-19d7-459a-84ca-090924d45387"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Nourishing Shoal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "9472cd09-0b0a-49c9-ab10-ec5b73ddb74b"
+   },
+   {
+    "name": "Ray of Revelation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "d7e2c5a4-cf92-46bd-9033-8036436488cb"
+   },
+   {
+    "name": "Release to Memory",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "b45c4bbf-2c61-4d49-96c8-34a0fb0d6d02"
+   },
+   {
+    "name": "Return to Dust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "624ee214-6dd2-4857-bd1e-3ad971b74ae6"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Spiritual Visit",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "c4e4866e-13a8-4130-9895-60e762b7efea"
+   },
+   {
+    "name": "Titanic Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "46917de3-5e98-4dd6-8950-fc10338515df"
+   },
+   {
+    "name": "Ajani, the Greathearted",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.18,
+    "id": "6cc78151-8cb0-4521-9674-fb0c67e24a17"
+   },
+   {
+    "name": "Alive // Well",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "db84415e-048a-4cfc-9121-5ae17a412198"
+   },
+   {
+    "name": "Bramblecrush",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "2e1bd3ff-f3cd-4e9d-ae2e-2c51d0aaec7f"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Nissa's Pilgrimage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ccf744d0-4349-4338-99aa-db0780c7296f"
+   },
+   {
+    "name": "Rabid Bite",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "53a73200-b798-4bfd-a431-8b94e17b70be"
+   },
+   {
+    "name": "Reclaiming Vines",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.06,
+    "id": "18be4c1a-58d7-409e-b7e0-aadb5ccf814d"
+   },
+   {
+    "name": "Search for Tomorrow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a0c73a9-38a2-4a3d-938e-b81ba166f0ff"
+   },
+   {
+    "name": "Skyshroud Claim",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "71081c50-6498-4d45-a60a-6ec6e192d89f"
+   }
+  ],
+  "curve": [
+   5,
+   8,
+   13,
+   11,
+   10,
+   8,
+   7,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 33,
+   "Criaturas": 31,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 11,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 32,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Sunscorch Regent",
+   "id": "da6b530c-5a56-4dc1-8d36-6ed8d2c158a9",
+   "usd": 0.37,
+   "cmc": 5,
+   "type": "Creature — Dragon",
+   "synergy": 0.35,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Shalai, Voice of Plenty",
+   "id": "53876046-cdb8-4157-96cd-7832d3ad2549",
+   "usd": 1.28,
+   "cmc": 4,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.24,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cultivate",
+   "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba",
+   "usd": 0.38,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.13,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sigarda, Host of Herons",
+   "id": "8f7a6f6d-dfe3-40d3-90dc-58baa8924baf",
+   "usd": 2.94,
+   "cmc": 5,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.28,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Swords to Plowshares",
+   "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0",
+   "usd": 1.42,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.02,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Yasharn, Implacable Earth",
+   "id": "12878fbd-dbe5-44bc-9f34-38fd374ec10a",
+   "usd": 0.35,
+   "cmc": 4,
+   "type": "Legendary Creature — Elemental Boar",
+   "synergy": 0.25,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Temple Garden",
+   "id": "b9b0589d-f327-46a7-8bac-06b7654c547a",
+   "usd": 5.78,
+   "cmc": 0,
+   "type": "Land — Forest Plains",
+   "synergy": 0.06,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Path to Exile",
+   "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca",
+   "usd": 0.79,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.03,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762",
+   "large": "https://cards.scryfall.io/large/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762",
+   "png": "https://cards.scryfall.io/png/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.png?1783921762",
+   "art": "https://cards.scryfall.io/art_crop/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762",
+   "border": "https://cards.scryfall.io/border_crop/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762"
+  },
+  "set": "Double Masters 2022",
+  "artist": "Richard Kane Ferguson"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Double Masters 2022",
+   "setCode": "2x2",
+   "released": "2022-07-08",
+   "artist": "Richard Kane Ferguson",
+   "illustration": "4b36b723-d9a1-47a7-baef-779518d924d6",
+   "usd": 9.13,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/2x2/376/dragonlord-dromoka?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762",
+     "large": "https://cards.scryfall.io/large/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762",
+     "png": "https://cards.scryfall.io/png/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.png?1783921762",
+     "art": "https://cards.scryfall.io/art_crop/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762",
+     "border": "https://cards.scryfall.io/border_crop/front/c/6/c6a6236c-0148-48de-be63-6ddbb34f9a2a.jpg?1783921762"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Tarkir: Dragonstorm Commander",
+   "setCode": "tdc",
+   "released": "2025-04-11",
+   "artist": "Eric Deschamps",
+   "illustration": "a3265734-74a3-4d35-ad0b-731b43419b9d",
+   "usd": 1.86,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tdc/286/dragonlord-dromoka?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.jpg?1783907031",
+     "large": "https://cards.scryfall.io/large/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.jpg?1783907031",
+     "png": "https://cards.scryfall.io/png/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.png?1783907031",
+     "art": "https://cards.scryfall.io/art_crop/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.jpg?1783907031",
+     "border": "https://cards.scryfall.io/border_crop/front/4/4/4452d99e-23c2-408d-9eb8-ef31aefafa9d.jpg?1783907031"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Dragonlord Dromoka lidera um deck branco e verde (Selesnya) que controla a mesa e deixa os outros sem saída, ganhando vida a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Dragonlord Dromoka custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Dromoka's Command, Dromoka, the Eternal, Enduring Scalelord."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Dromoka's Command",
+   "Dromoka, the Eternal",
+   "Enduring Scalelord",
+   "Lathiel, the Bounteous Dawn"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "O próprio comandante faz isso, e mais 2 cartas da lista também. Os outros ficam limitados no que podem fazer.",
+    "n": 6
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 15
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 8,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 6,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 15
+  },
+  "ability": {
+   "does": "Não pode ser anulado. Voa e tem vínculo. Os oponentes não conjuram mágicas no seu turno.",
+   "use": "Jogue seu turno sem medo de respostas."
+  }
+ }
+}

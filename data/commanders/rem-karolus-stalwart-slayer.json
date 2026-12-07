@@ -1,0 +1,873 @@
+{
+ "name": "Rem Karolus, Stalwart Slayer",
+ "slug": "rem-karolus-stalwart-slayer",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 797,
+ "type": "Legendary Creature — Human Knight",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.jpg?1783925556",
+  "art": "https://cards.scryfall.io/art_crop/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.jpg?1783925556",
+  "small": "https://cards.scryfall.io/small/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.jpg?1783925556"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 30,
+ "strategies": {
+  "burn": 1,
+  "control": 0.11,
+  "combo": 0.08,
+  "spells": 0.31
+ },
+ "motors": {},
+ "table": {
+  "aggro": 0.09,
+  "reactive": 0.11
+ },
+ "tribes": {},
+ "topTags": [
+  "Burn",
+  "Spellslinger",
+  "Control",
+  "Aggro",
+  "Combo",
+  "Group Slug"
+ ],
+ "oracle": "Flying, haste\nIf a spell would deal damage to you or another permanent you control, prevent that damage.\nIf a spell would deal damage to an opponent or a permanent an opponent controls, it deals that much damage plus 1 instead.",
+ "manaCost": "{1}{R}{W}",
+ "scryfall": "https://scryfall.com/card/mid/235/rem-karolus-stalwart-slayer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/rem-karolus-stalwart-slayer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Gisela, Blade of Goldnight",
+  "Tajic, Legion's Edge",
+  "Torbran, Thane of Red Fell",
+  "Solphim, Mayhem Dominus",
+  "Firesong and Sunspeaker",
+  "Ojer Axonil, Deepest Might"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Quietus Spike",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.23,
+    "id": "7dc8e9cc-1aac-4709-9629-9f4318c86cb0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Glittering Massif",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "937f5a2b-2516-47a8-9cdb-4d115f46bc3e"
+   },
+   {
+    "name": "Mountain",
+    "qty": 18,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rugged Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "6bd21c9e-de16-4ee9-ae16-6e82b490109d"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Adeline, Resplendent Cathar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.31,
+    "id": "1de30c12-2011-495a-be25-f7a46b23e142"
+   },
+   {
+    "name": "Angrath's Marauders",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.53,
+    "id": "cf0a0bef-ed72-4fdf-9799-6f6430c8a8a7"
+   },
+   {
+    "name": "Bedlam Reveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.3,
+    "id": "4780d9d6-b5a2-4646-bd63-48ec58fea6b2"
+   },
+   {
+    "name": "Blaze Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.09,
+    "id": "5e179f0d-2965-44e4-8483-67b330a8608c"
+   },
+   {
+    "name": "Blazing Bomb",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "70f47277-ca47-428a-808f-0fb32e820a71"
+   },
+   {
+    "name": "Boar-q-pine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "087a445c-5f63-45d6-83e8-20d22650db20"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Charmbreaker Devils",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "179eb5aa-3882-4dea-9ddf-beb09f4b7d97"
+   },
+   {
+    "name": "Fire Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "f3af0acc-258e-4979-bab7-7792006ec7bc"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Flame Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "be91fcba-4599-4ecb-824d-55112096c34a"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Hanweir Garrison",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.43,
+    "id": "1811b4fa-fed6-46ea-a6de-bb7624a5b1de"
+   },
+   {
+    "name": "Heartflame Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "811b283f-22f3-47b1-a802-11dc8c25d0ee"
+   },
+   {
+    "name": "Momo, Friendly Flier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.58,
+    "id": "c472ef84-a632-4ad7-853c-60588a7a4b12"
+   },
+   {
+    "name": "Mysidian Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "6bc39af4-be19-4889-b930-df7ebf7b9481"
+   },
+   {
+    "name": "Practiced Scrollsmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "40075e3f-58b3-47fd-8fbe-4b301e9ce7a1"
+   },
+   {
+    "name": "Radiant Scrollwielder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "c8152ab0-c6fc-4568-b837-4e84129e7b57"
+   },
+   {
+    "name": "Rough Rhino Cavalry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.13,
+    "id": "a8bc29cf-f6f8-4bb8-b722-f016b58b6d2d"
+   },
+   {
+    "name": "Sunrise Cavalier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3bc59f1e-e5f4-42ee-9064-652461a32af0"
+   },
+   {
+    "name": "Taii Wakeen, Perfect Shot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "1643af0b-fcbf-4636-8c50-77ec77eaa34d"
+   },
+   {
+    "name": "Tajic, Blade of the Legion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "eea2cdad-529a-499f-8be7-53f939153b7e"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Zookeeper Mechan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "8d5cd0be-4337-4aba-a4f6-5adab7735a73"
+   },
+   {
+    "name": "Gleam of Battle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.14,
+    "id": "e5f0feef-1a71-4c8c-9fd1-f5cbe718a988"
+   },
+   {
+    "name": "Noble Stand",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "5f53ab12-7c16-43b1-b9f9-a5e523cf431b"
+   },
+   {
+    "name": "Reverberating Summons",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "1af19ce8-bc0c-420c-9e3b-9059b4df32cb"
+   },
+   {
+    "name": "Soaring Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "7f6c24b1-af9d-4a9c-9167-faa8a397a361"
+   },
+   {
+    "name": "Summoner's Sending",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "8150be1a-4bac-4c67-9165-9d6fc04a69cc"
+   },
+   {
+    "name": "The Flame of Keld",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "324399ed-3d6e-4b4c-8f3d-b7802e2ecadf"
+   },
+   {
+    "name": "Wedding Announcement",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "4e6f365d-c5c4-4fd6-94cb-833b89239d73"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Fast // Furious",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 8,
+    "usd": 0.2,
+    "id": "5b209759-6215-49e8-a6a0-a6c94040adb2"
+   },
+   {
+    "name": "Increasing Vengeance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "2a362d78-76a1-4dbc-80cc-0360e98ba280"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Lightning Helix",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "4101e3fe-b0e7-4f0f-b9ac-9b61a4d628b3"
+   },
+   {
+    "name": "Play with Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "a177351c-3a73-4b10-9c1f-a47c4bdf8b78"
+   },
+   {
+    "name": "Sacred Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c0b1dcd7-6dd9-4134-bc6c-9dc7754006a2"
+   },
+   {
+    "name": "Searing Blaze",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.09,
+    "id": "f659d464-13dd-49e2-a842-098dcba49659"
+   },
+   {
+    "name": "Shock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b23900fb-efe9-43ab-9f67-4545dd01fb9c"
+   },
+   {
+    "name": "Tweeze",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "3ceab0e6-1bb8-487d-ab4b-2da8457b970a"
+   },
+   {
+    "name": "Twin Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "688d8e93-d071-4089-9ef9-565ac4ae9ae0"
+   },
+   {
+    "name": "Twinferno",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cee71274-4386-4920-a28b-579b88797533"
+   },
+   {
+    "name": "Wear // Tear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 2.72,
+    "id": "e01cc65a-0e38-4f41-b9ed-796ef0355d0b"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Earthquake",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "7cf2f3c7-66b2-48f6-97ef-09150903df7e"
+   },
+   {
+    "name": "Fiery Confluence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "85d431c2-e4fa-426d-83cb-ecb782e7e87d"
+   },
+   {
+    "name": "Flame Rift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e63ed449-d249-4639-85d2-f8fe75496d5c"
+   },
+   {
+    "name": "Grab the Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "50895202-f1a1-4840-a11a-55b78b8b5929"
+   },
+   {
+    "name": "Grapeshot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "e3e2d90a-3557-49d5-9986-cb50fd31f396"
+   },
+   {
+    "name": "No Admittance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "11ba4fdd-cc03-4bb6-a493-91a9785771d0"
+   },
+   {
+    "name": "Pursue the Past",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5926af99-efd4-4872-8b5f-8e730d76f91e"
+   },
+   {
+    "name": "Pyroclasm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "4391b0af-2f26-4a45-9e2a-5bd8e9838107"
+   },
+   {
+    "name": "Slagstorm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "9db2e3a9-b90d-44cd-a2bd-eeb7dbe255b0"
+   },
+   {
+    "name": "Tome Blast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "72a3b17d-1e00-48e9-8402-c81bacd595a7"
+   }
+  ],
+  "curve": [
+   6,
+   6,
+   24,
+   11,
+   3,
+   5,
+   2,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 38,
+   "Criaturas": 24,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 11
+  },
+  "usd": 30,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Chain Reaction",
+   "id": "b829eace-9765-4e9a-939b-25b97baa8b76",
+   "usd": 0.24,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.58,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Repercussion",
+   "id": "d0f3c78e-16c0-4fbc-8ef4-fbf610f9d464",
+   "usd": 16.26,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.54,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Torbran, Thane of Red Fell",
+   "id": "79f591cd-d277-4ba5-b1bf-1c09cac9cb8a",
+   "usd": 3.14,
+   "cmc": 4,
+   "type": "Legendary Creature — Dwarf Noble",
+   "synergy": 0.47,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Price of Progress",
+   "id": "b1342144-7a15-438b-a848-3196238a79e8",
+   "usd": 8.51,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Firesong and Sunspeaker",
+   "id": "4d5edf4f-5695-42fc-9e57-c4faef60fbc3",
+   "usd": 0.34,
+   "cmc": 6,
+   "type": "Legendary Creature — Minotaur Cleric",
+   "synergy": 0.46,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Acidic Soil",
+   "id": "790157c9-b1ed-4da5-9d50-e99e0dd807b7",
+   "usd": 1,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.46,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Molten Disaster",
+   "id": "17ca6865-e894-4390-ba27-b7cc8b03a424",
+   "usd": 0.53,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.45,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Tajic, Legion's Edge",
+   "id": "45c4c3b3-be18-4d74-99d8-f137498673d7",
+   "usd": 0.38,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Soldier",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510",
+   "large": "https://cards.scryfall.io/large/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510",
+   "png": "https://cards.scryfall.io/png/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.png?1783925510",
+   "art": "https://cards.scryfall.io/art_crop/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510",
+   "border": "https://cards.scryfall.io/border_crop/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510"
+  },
+  "set": "Innistrad: Midnight Hunt",
+  "artist": "Andy Brase"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "Andy Brase",
+   "illustration": "94999160-18e1-4a5e-a3b9-282a0edf5c7d",
+   "usd": 0.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/322/rem-karolus-stalwart-slayer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510",
+     "large": "https://cards.scryfall.io/large/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510",
+     "png": "https://cards.scryfall.io/png/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.png?1783925510",
+     "art": "https://cards.scryfall.io/art_crop/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510",
+     "border": "https://cards.scryfall.io/border_crop/front/e/5/e54105a7-c369-40a8-8b37-610821c0fd08.jpg?1783925510"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Double Feature",
+   "setCode": "dbl",
+   "released": "2022-01-28",
+   "artist": "Francisco Miyara",
+   "illustration": "d0536d9c-e786-4747-8a22-0079f3eb54f0",
+   "usd": 0.45,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dbl/235/rem-karolus-stalwart-slayer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/7/a71f079c-9e92-4e66-9f76-4c26b25de8ad.jpg?1783924339",
+     "large": "https://cards.scryfall.io/large/front/a/7/a71f079c-9e92-4e66-9f76-4c26b25de8ad.jpg?1783924339",
+     "png": "https://cards.scryfall.io/png/front/a/7/a71f079c-9e92-4e66-9f76-4c26b25de8ad.png?1783924339",
+     "art": "https://cards.scryfall.io/art_crop/front/a/7/a71f079c-9e92-4e66-9f76-4c26b25de8ad.jpg?1783924339",
+     "border": "https://cards.scryfall.io/border_crop/front/a/7/a71f079c-9e92-4e66-9f76-4c26b25de8ad.jpg?1783924339"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "Francisco Miyara",
+   "illustration": "f673c159-a61b-479f-aaf8-746109d199c8",
+   "usd": 0.38,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/235/rem-karolus-stalwart-slayer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.jpg?1783925556",
+     "large": "https://cards.scryfall.io/large/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.jpg?1783925556",
+     "png": "https://cards.scryfall.io/png/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.png?1783925556",
+     "art": "https://cards.scryfall.io/art_crop/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.jpg?1783925556",
+     "border": "https://cards.scryfall.io/border_crop/front/b/3/b31e307a-9689-4e11-8c5f-96b7a4b50bed.jpg?1783925556"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Rem Karolus lidera um deck branco e vermelho (Boros) que causa dano a todos os oponentes ao mesmo tempo. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Rem Karolus custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Earthquake, Radiant Scrollwielder, Heartflame Duelist."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Earthquake",
+   "Radiant Scrollwielder",
+   "Heartflame Duelist",
+   "Fiery Confluence"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "6 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 6
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "15 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 2
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 15,
+   "wipe": 6,
+   "counter": 0,
+   "ramp": 2,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Voa e ímpeto. Mágicas não causam dano a você nem às suas permanentes, e causam 1 a mais nos oponentes.",
+   "use": "Use mágicas de dano em massa sem medo: elas não ferem você nem suas permanentes, e batem mais forte nos oponentes."
+  }
+ }
+}

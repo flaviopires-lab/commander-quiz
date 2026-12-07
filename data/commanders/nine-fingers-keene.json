@@ -1,0 +1,986 @@
+{
+ "name": "Nine-Fingers Keene",
+ "slug": "nine-fingers-keene",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 6243,
+ "type": "Legendary Creature — Human Rogue",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.jpg?1783922686",
+  "art": "https://cards.scryfall.io/art_crop/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.jpg?1783922686",
+  "small": "https://cards.scryfall.io/small/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.jpg?1783922686"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 44,
+ "strategies": {
+  "voltron": 0.13,
+  "stompy": 0.3,
+  "combo": 0.09
+ },
+ "motors": {
+  "landfall": 1
+ },
+ "table": {
+  "engine": 0.3
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Guildgates",
+  "Ramp",
+  "Landfall",
+  "Voltron",
+  "Combo"
+ ],
+ "oracle": "Menace\nWard—Pay 9 life.\nWhenever Nine-Fingers Keene deals combat damage to a player, look at the top nine cards of your library. You may put a Gate card from among them onto the battlefield. Then if you control nine or more Gates, put the rest into your hand. Otherwise, put the rest on the bottom of your library in a random order.",
+ "manaCost": "{1}{B}{G}{U}",
+ "scryfall": "https://scryfall.com/card/clb/289/nine-fingers-keene?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/nine-fingers-keene",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Archelos, Lagoon Mystic",
+  "Yarok, the Desecrated",
+  "Tasigur, the Golden Fang",
+  "Muldrotha, the Gravetide",
+  "Damia, Sage of Stone",
+  "Sidisi, Brood Tyrant"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Expedition Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "08e66835-c228-48fa-bcaa-eb96edbd4f5a"
+   },
+   {
+    "name": "Fireshrieker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "484fbce6-71bd-40eb-a71b-86958a094708"
+   },
+   {
+    "name": "Glaive of the Guildpact",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "e19723ad-7bd2-49ee-a57a-ece99018f4e8"
+   },
+   {
+    "name": "Navigation Orb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "d512a77e-2435-4695-9408-df8e17dd1fbd"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Vorrac Battlehorns",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.16,
+    "id": "b1b19949-90c9-46f1-85d4-d6eda0b7977e"
+   },
+   {
+    "name": "Baldur's Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 3.83,
+    "id": "2436aa14-9200-4295-8041-b682cf3c4216"
+   },
+   {
+    "name": "Basilisk Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "4a306025-d429-4006-b7ed-bdb287e83f57"
+   },
+   {
+    "name": "Black Dragon Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.48,
+    "id": "c4ceb589-c741-44ac-98c8-3d997953ee61"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Gateway Plaza",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.18,
+    "id": "81d69cf2-8643-4926-857e-febbd54d870f"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "92d4646c-a375-4835-aa58-8bb77d1a5abf"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Gond Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.96,
+    "id": "746672d9-7c6b-415e-9f34-3cc3ac557008"
+   },
+   {
+    "name": "Heap Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "68489d65-1978-48b1-a903-2ef38c583239"
+   },
+   {
+    "name": "Island",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Manor Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.68,
+    "id": "793d4978-9e00-453d-8dc2-6d51ad6c26b7"
+   },
+   {
+    "name": "Maze's End",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "ea9a4d1a-79dd-4b15-8e3b-f111f16d6bfc"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Plaza of Harmony",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "07f2ae00-206d-4984-84eb-d10ab75d3791"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Sea Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.67,
+    "id": "d97f31e1-bcaf-4316-a2de-49e2cf7566ec"
+   },
+   {
+    "name": "Simic Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "96590855-1ee5-4d69-9070-776e23f71976"
+   },
+   {
+    "name": "Swamp",
+    "qty": 3,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Thespian's Stage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.44,
+    "id": "269a926d-7788-4668-8bd8-7572dbf5f5eb"
+   },
+   {
+    "name": "Thran Portal",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cc6406aa-516e-40e6-abab-20f5a7851180"
+   },
+   {
+    "name": "Archelos, Lagoon Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "d45ec78e-6190-46af-8057-834f5ca41ec8"
+   },
+   {
+    "name": "Avenger of Zendikar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.59,
+    "id": "c6f1e60f-a195-4590-80b0-86767de6c423"
+   },
+   {
+    "name": "Bonny Pall, Clearcutter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.44,
+    "id": "4383ae7c-58ea-4354-93e4-677ad185c3bb"
+   },
+   {
+    "name": "Clifftop Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "662d3bcc-65f3-4c69-8ea1-446870a1193d"
+   },
+   {
+    "name": "Coiling Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "559ff1b1-018c-4e08-9531-8af20af47d05"
+   },
+   {
+    "name": "District Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "c150deec-3287-40ef-9b9c-c22bf5d70b02"
+   },
+   {
+    "name": "Elvish Rejuvenator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "03ef5cff-2e2b-4096-8310-4c5aabcb0eac"
+   },
+   {
+    "name": "Gate Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.16,
+    "id": "bc49d9cb-8c7a-4a8f-96ea-bbe6ade8ae00"
+   },
+   {
+    "name": "Gatebreaker Ram",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "5ef592d1-e5e1-4252-8741-402c32d65dfd"
+   },
+   {
+    "name": "Gatecreeper Vine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "e1ebaed7-b3d5-4eb8-93f7-3a65fd7b89b6"
+   },
+   {
+    "name": "Gateway Sneak",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "3834176f-29c5-4511-87d6-75d0c348a770"
+   },
+   {
+    "name": "Greenside Watcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.05,
+    "id": "e825cb2d-98d7-423d-9ba1-b4d04027027e"
+   },
+   {
+    "name": "Gretchen Titchwillow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "3c8b248e-1460-4650-9721-85c134c21b89"
+   },
+   {
+    "name": "Krydle of Baldur's Gate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "75f4d622-2d50-4e6e-87a5-5a1cc65d6919"
+   },
+   {
+    "name": "Llanowar Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "c8026d80-2e91-46f9-ae97-1f137848236c"
+   },
+   {
+    "name": "Omo, Queen of Vesuva",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "e5d1c814-4c22-4917-95ae-dffaf491db32"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Realm Seekers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8170ef25-bd23-4cd6-830e-fdf4a4057878"
+   },
+   {
+    "name": "Sage of the Maze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "d420385a-3f20-411c-b686-fecdbae29717"
+   },
+   {
+    "name": "Skyshroud Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.94,
+    "id": "9a2fd9e5-1986-4998-b08c-80897b9b27e7"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Ulvenwald Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.45,
+    "id": "0700d1c1-faab-4a1a-b55d-a2fa4582a2b4"
+   },
+   {
+    "name": "Zimone, Quandrix Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "5a9a9f44-479e-47ca-afc4-d8372a11c9b3"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Familiar Ground",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a26e990d-726c-4b3b-84b4-9c15a5c4be8c"
+   },
+   {
+    "name": "Guild Summit",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "d952259f-9e0a-49af-9dfb-3cad1a1bb3a8"
+   },
+   {
+    "name": "Retreat to Coralhelm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "cf8246c1-1db2-409f-9440-222d6dc78297"
+   },
+   {
+    "name": "Sword Coast Sailor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "704f8ab7-63fd-4963-bacd-0076fffb34a1"
+   },
+   {
+    "name": "Way of the Thief",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "b249ca81-bd8d-4d3d-81d6-15e8d669c416"
+   },
+   {
+    "name": "Crop Rotation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 3.49,
+    "id": "523414cb-f8db-407a-808a-01454e03d8b9"
+   },
+   {
+    "name": "Eureka Moment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2e3c4532-62e9-4029-b0a5-1bf1a3424654"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Joint Exploration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b25ab334-1060-457e-b212-3d7a697c545e"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Planar Genesis",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7fc9a10b-c9f9-4129-a671-ced0917ce78b"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Sultai Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "72af6c1f-33a0-4e02-95b7-74ecaa6a6d87"
+   },
+   {
+    "name": "Tear Asunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "e408c673-4a1f-45db-827a-75c501e1b3d6"
+   },
+   {
+    "name": "Broken Bond",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b4dcb59f-2a47-4461-9831-204ad15696b5"
+   },
+   {
+    "name": "Circuitous Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "a806dec2-d4f9-4f8d-a1dd-170777941131"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Disorienting Choice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "a756a35d-a630-41a2-8b3d-6f1bafd7409a"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Explore the Underdark",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "0cbf06f5-d1c7-474c-8f09-72f5ad0c8120"
+   },
+   {
+    "name": "Nylea's Intervention",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "daa2f963-9d16-4224-b24e-b6a79f2b9d75"
+   },
+   {
+    "name": "Open the Gates",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "0daa4f17-149a-4304-a488-8874ebe045e9"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Sylvan Scrying",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "d1b93087-e6a0-4ba9-83ba-a0ed2e396dc7"
+   },
+   {
+    "name": "Tempt with Discovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.89,
+    "id": "79248b68-4fab-46da-ab15-5c71c1f68d4b"
+   },
+   {
+    "name": "Titania's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.76,
+    "id": "753567c7-c484-4c0d-8128-7710e23c428f"
+   },
+   {
+    "name": "Urban Evolution",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "85df7b1b-7cd6-499d-aa9d-5599a79a3512"
+   },
+   {
+    "name": "Villainous Wealth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a467072c-99d9-4013-8d28-607a06cf50fe"
+   }
+  ],
+  "curve": [
+   4,
+   5,
+   23,
+   16,
+   5,
+   3,
+   4,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 37,
+   "Criaturas": 23,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 14
+  },
+  "usd": 44,
+  "priced": 79
+ },
+ "upgrades": [
+  {
+   "name": "The Black Gate",
+   "id": "46418186-c215-47c4-9d0a-d15a1d8ca613",
+   "usd": 10.23,
+   "cmc": 0,
+   "type": "Legendary Land — Gate",
+   "synergy": 0.74,
+   "inclusion": 0.77,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Spelunking",
+   "id": "d3be4257-2316-4a2e-b347-f71c0368a947",
+   "usd": 4.49,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.58,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Reshape the Earth",
+   "id": "ada14bc8-4549-4a73-8cbb-9a43698deb36",
+   "usd": 9.67,
+   "cmc": 9,
+   "type": "Sorcery",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Azusa, Lost but Seeking",
+   "id": "3ab9ec17-efcf-489d-a2db-52ada3145d61",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.38,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "id": "5dbc2162-238d-492b-b629-94f771230d92",
+   "usd": 3.14,
+   "cmc": 3,
+   "type": "Creature — Elf Scout",
+   "synergy": 0.38,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Aesi, Tyrant of Gyre Strait",
+   "id": "673c21f8-02b6-4ac4-b2fc-df065b4ac662",
+   "usd": 13.47,
+   "cmc": 6,
+   "type": "Legendary Creature — Serpent",
+   "synergy": 0.35,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Scute Swarm",
+   "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277",
+   "usd": 3.51,
+   "cmc": 3,
+   "type": "Creature — Insect",
+   "synergy": 0.34,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Oracle of Mul Daya",
+   "id": "ab19808f-a5b8-4dfd-800e-2064cd6538c8",
+   "usd": 3.53,
+   "cmc": 4,
+   "type": "Creature — Elf Shaman",
+   "synergy": 0.36,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622",
+   "large": "https://cards.scryfall.io/large/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622",
+   "png": "https://cards.scryfall.io/png/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.png?1783922622",
+   "art": "https://cards.scryfall.io/art_crop/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622",
+   "border": "https://cards.scryfall.io/border_crop/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622"
+  },
+  "set": "Commander Legends: Battle for Baldur's Gate",
+  "artist": "Justine Jones"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Justine Jones",
+   "illustration": "e3997497-7791-433d-ba1c-0435643a38ec",
+   "usd": 0.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/435/nine-fingers-keene?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622",
+     "large": "https://cards.scryfall.io/large/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622",
+     "png": "https://cards.scryfall.io/png/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.png?1783922622",
+     "art": "https://cards.scryfall.io/art_crop/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622",
+     "border": "https://cards.scryfall.io/border_crop/front/3/3/33ac9e11-0fa8-4a58-8268-b46ad18c75c2.jpg?1783922622"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Nils Hamm",
+   "illustration": "c03e8b09-f26f-4cb3-9cce-5d42b138cb90",
+   "usd": 0.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/289/nine-fingers-keene?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.jpg?1783922686",
+     "large": "https://cards.scryfall.io/large/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.jpg?1783922686",
+     "png": "https://cards.scryfall.io/png/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.png?1783922686",
+     "art": "https://cards.scryfall.io/art_crop/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.jpg?1783922686",
+     "border": "https://cards.scryfall.io/border_crop/front/5/4/5480ac0a-883a-4f73-8e7c-56d64be410a3.jpg?1783922686"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Nine-Fingers Keene lidera um deck azul, preto e verde (Sultai) que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Nine-Fingers Keene custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Circuitous Route, Open the Gates, Guild Summit."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Circuitous Route",
+   "Open the Gates",
+   "Guild Summit",
+   "Gatecreeper Vine"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "5 cartas procuram no deck exatamente o que você precisa.",
+    "n": 5
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "27 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 27
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 1,
+   "ramp": 27,
+   "tutor": 5,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Quando causa dano a um jogador, olha as 9 cartas do topo e pode colocar um portão em campo. Com nove portões, pega todas as outras cartas.",
+   "use": "Encha o deck de portões (terrenos especiais). Cada ataque traz um e, no fim, enche sua mão."
+  }
+ }
+}

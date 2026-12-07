@@ -1,0 +1,924 @@
+{
+ "name": "Evelyn, the Covetous",
+ "slug": "evelyn-the-covetous",
+ "colors": [
+  "B",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 4348,
+ "type": "Legendary Creature — Vampire Rogue",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg?1783923087",
+  "art": "https://cards.scryfall.io/art_crop/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg?1783923087",
+  "small": "https://cards.scryfall.io/small/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg?1783923087"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 40,
+ "strategies": {
+  "tokens": 0.08,
+  "aristocrats": 0.08,
+  "mill": 0.05,
+  "control": 0.16,
+  "theft": 0.88,
+  "combo": 0.21,
+  "spells": 0.07,
+  "reanimator": 0.09
+ },
+ "motors": {
+  "blink": 0.21,
+  "lifegain": 0.09
+ },
+ "table": {
+  "aggro": 0.06,
+  "engine": 0.11,
+  "reactive": 0.16
+ },
+ "tribes": {
+  "vampires": 1
+ },
+ "topTags": [
+  "Vampires",
+  "Theft",
+  "Blink",
+  "Combo",
+  "Control",
+  "Exile"
+ ],
+ "oracle": "Flash\nWhenever Evelyn or another Vampire you control enters, exile the top card of each player's library with a collection counter on it.\nOnce each turn, you may play a card from exile with a collection counter on it if it was exiled by an ability you controlled, and you may spend mana as though it were mana of any color to cast it.",
+ "manaCost": "{2}{U/B}{B}{B/R}",
+ "scryfall": "https://scryfall.com/card/snc/184/evelyn-the-covetous?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/evelyn-the-covetous",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jeleva, Nephalia's Scourge",
+  "Don Andres, the Renegade",
+  "Prosper, Tome-Bound",
+  "Lord Xander, the Collector",
+  "Anhelo, the Painter",
+  "Cormela, Glamour Thief"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Glass-Cast Heart",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f36a4054-903c-468a-877b-0ba43a403cc1"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Maestros Theater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "d4087ba6-8227-4ec3-a989-0833ad6c8788"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Unclaimed Territory",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d3782952-3839-4a94-95bc-716611d3ece6"
+   },
+   {
+    "name": "Voldaren Estate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "1fcbc704-4fb3-49c3-9040-aa1681e86e2c"
+   },
+   {
+    "name": "Anje, Maid of Dishonor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6638bd77-49b3-4e6e-9f81-8bcbe1c6ded6"
+   },
+   {
+    "name": "Belligerent Guest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "801741b8-b3a6-4f4a-9955-f3c29408b919"
+   },
+   {
+    "name": "Blood Petal Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "96db3d95-c0b8-42ff-956c-837f5f9cd40d"
+   },
+   {
+    "name": "Blood Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "fe88cbee-5f6c-47e0-8a84-192c4c2ca984"
+   },
+   {
+    "name": "Bloodline Necromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "6b1e719c-4679-4cf0-8ca4-ae740eb0ba92"
+   },
+   {
+    "name": "Bloodtithe Harvester",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "ae4aec0d-c853-44e6-9f51-cbecf413ea14"
+   },
+   {
+    "name": "Callous Bloodmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "81358736-65cf-44d8-819e-d0268d14cc76"
+   },
+   {
+    "name": "Champion of Dusk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "5fa1674a-86cc-4fdf-8671-860b2bf5043d"
+   },
+   {
+    "name": "Cordial Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3,
+    "id": "0d91e61d-e3bf-4ddc-9f01-18b1abe35a61"
+   },
+   {
+    "name": "Cormela, Glamour Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "34f32baf-4903-40fc-b118-8edffe7a6597"
+   },
+   {
+    "name": "Corpse Appraiser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "e0f254bb-ec77-4147-ab9c-559bc7fba8cd"
+   },
+   {
+    "name": "Crossway Troublemakers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "38a61199-7471-4568-bc86-b8cc48b91c2c"
+   },
+   {
+    "name": "Dominating Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "4b11d234-c6e4-45b2-a3c2-dcacc77cc084"
+   },
+   {
+    "name": "Don Andres, the Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "3cf9f3ae-694d-4d37-9498-4bdd1723a55e"
+   },
+   {
+    "name": "Dusk Legion Sergeant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5bfc9243-7aec-48e6-9f3b-1bbbb5370063"
+   },
+   {
+    "name": "Dusk Legion Zealot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "72048624-e3fd-4e9b-91a9-996ea3a1a74f"
+   },
+   {
+    "name": "Florian, Voldaren Scion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "3377d600-e43f-4cce-ae3f-541e519ee4ad"
+   },
+   {
+    "name": "Glamorous Outlaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.18,
+    "id": "452abab0-cf23-4b9d-831a-7b9fa1fd582a"
+   },
+   {
+    "name": "Gluttonous Guest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "25e98125-6c36-4571-afc5-2d018750eb57"
+   },
+   {
+    "name": "Indulgent Aristocrat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "07015524-874f-4856-a5c1-3148bd126886"
+   },
+   {
+    "name": "Insolent Neonate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "94fbaaaf-9687-43b3-b127-a94c60f38f68"
+   },
+   {
+    "name": "Maestros Diabolist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "7206db10-e248-420d-bf92-4d57bc72da56"
+   },
+   {
+    "name": "Markov Baron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "a1dc6b0f-09bb-4489-8022-42c700eb1191"
+   },
+   {
+    "name": "Rakish Heir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0da15652-8207-4be1-b821-3fb3dad66e37"
+   },
+   {
+    "name": "Sanctum Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "fef94159-c0ad-4731-bff8-dd33439db8c3"
+   },
+   {
+    "name": "Scion of Opulence",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "d5af4995-f29f-4c4a-a2ed-a0e6ba94f334"
+   },
+   {
+    "name": "Stromkirk Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.45,
+    "id": "2f053406-d2e4-4443-81f1-025e3b27c65a"
+   },
+   {
+    "name": "Vampire Nighthawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7aff07f9-9528-4149-9af0-f4e3c66c9dc5"
+   },
+   {
+    "name": "Vampire Socialite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "f07cbf04-2864-4407-800e-4d55c10d3426"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Voldaren Epicure",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "e8fe855c-fe94-4de7-a033-9892a9d6ee0e"
+   },
+   {
+    "name": "Call the Bloodline",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "3ec85cca-ac2c-4b1b-850b-6a762df72bd0"
+   },
+   {
+    "name": "Gift of Fangs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "ee9cb082-a74d-448e-a37b-d0c30601e6af"
+   },
+   {
+    "name": "Reflections of Littjara",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.69,
+    "id": "578a1846-8c1a-4013-b669-1d3f4ddbbaa3"
+   },
+   {
+    "name": "Stensia Masquerade",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "faaf031f-2c77-4248-8a29-f47e64773cfd"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Fake Your Own Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "693635a6-df50-44c5-9598-0c79b45d4df4"
+   },
+   {
+    "name": "Maestros Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "3dcdedb6-3c24-4a29-b9b9-27cc47d8ee56"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Neonate's Rush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "1d623e71-05bd-46d6-b831-2c8dcff7ab45"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Urge to Feed",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "6f56b179-dedf-44fc-952a-dec22f30af49"
+   },
+   {
+    "name": "Vampires' Vengeance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "bdcfd9ee-9553-4080-a25c-d3552ddc7e82"
+   },
+   {
+    "name": "Victim of Night",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "c128272d-4611-477c-84b9-081bddcc7188"
+   },
+   {
+    "name": "Crippling Fear",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.72,
+    "id": "713a28c0-0d12-4c62-bc91-59c2ddfc9ef8"
+   },
+   {
+    "name": "Cruel Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "f3e7d4b4-d6fe-4f42-ab9e-efb4ee884bbf"
+   },
+   {
+    "name": "Distant Melody",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad"
+   },
+   {
+    "name": "Dream Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "a4ebc0e7-02d7-4d38-9376-a39963e6d3fa"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Hungry for More",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ce09c0df-d022-4ebf-8f7f-8a913249e75f"
+   },
+   {
+    "name": "Olivia's Wrath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.99,
+    "id": "3eb5cc8d-a198-43cd-a2bd-9c9414d815b2"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   }
+  ],
+  "curve": [
+   8,
+   6,
+   20,
+   17,
+   4,
+   4,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 31,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 8
+  },
+  "usd": 40,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Bloodline Keeper",
+   "id": "a85e6c5e-3895-4b26-a6e6-e08c2bc00821",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.52,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Captivating Vampire",
+   "id": "0f87aadf-7638-4691-b5a5-86f928e98462",
+   "usd": 2.92,
+   "cmc": 3,
+   "type": "Creature — Vampire",
+   "synergy": 0.52,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blood Artist",
+   "id": "ca71a9fb-f169-4804-8275-985d941bbb97",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Malakir Bloodwitch",
+   "id": "b91ceead-5071-43e8-bf90-f379d683acdf",
+   "usd": 3.52,
+   "cmc": 5,
+   "type": "Creature — Vampire Shaman",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Patron of the Vein",
+   "id": "a70d7b65-77d0-41d3-9735-d64b9288fde1",
+   "usd": 0.35,
+   "cmc": 6,
+   "type": "Creature — Vampire Shaman",
+   "synergy": 0.33,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Preacher of the Schism",
+   "id": "89345f55-2b32-4356-945a-d56dded39909",
+   "usd": 1,
+   "cmc": 3,
+   "type": "Creature — Vampire Cleric",
+   "synergy": 0.32,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vampire of the Dire Moon",
+   "id": "adc8b892-d2d9-49aa-8e3a-4c60fad49496",
+   "usd": 0.42,
+   "cmc": 1,
+   "type": "Creature — Vampire",
+   "synergy": 0.31,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ghostly Flicker",
+   "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082",
+   "usd": 1.35,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.27,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031",
+   "large": "https://cards.scryfall.io/large/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031",
+   "png": "https://cards.scryfall.io/png/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.png?1783923031",
+   "art": "https://cards.scryfall.io/art_crop/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031",
+   "border": "https://cards.scryfall.io/border_crop/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031"
+  },
+  "set": "Streets of New Capenna",
+  "artist": "Julie Dillon"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Julie Dillon",
+   "illustration": "ba394612-0a71-41e3-a250-ed222198503e",
+   "usd": 0.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/306/evelyn-the-covetous?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031",
+     "large": "https://cards.scryfall.io/large/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031",
+     "png": "https://cards.scryfall.io/png/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.png?1783923031",
+     "art": "https://cards.scryfall.io/art_crop/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031",
+     "border": "https://cards.scryfall.io/border_crop/front/7/a/7abd914b-4f66-4b80-8249-86f2e77f0452.jpg?1783923031"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Marta Nael",
+   "illustration": "f010b09e-97a2-45a1-b253-9a5a3572f97b",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/184/evelyn-the-covetous?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg?1783923087",
+     "large": "https://cards.scryfall.io/large/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg?1783923087",
+     "png": "https://cards.scryfall.io/png/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.png?1783923087",
+     "art": "https://cards.scryfall.io/art_crop/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg?1783923087",
+     "border": "https://cards.scryfall.io/border_crop/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg?1783923087"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Evelyn lidera um deck azul, preto e vermelho (Grixis) de Vampiros que usa as cartas dos próprios oponentes contra eles, fazendo criaturas saírem e voltarem do campo. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Evelyn custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Cordial Vampire, Don Andres, the Renegade, Stromkirk Captain."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Cordial Vampire",
+   "Don Andres, the Renegade",
+   "Stromkirk Captain",
+   "Glass-Cast Heart"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "12 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 12
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "14 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 7,
+   "wipe": 0,
+   "counter": 1,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 14,
+   "lifegain": 12
+  },
+  "ability": {
+   "does": "Quando Evelyn ou outro vampiro entra, exila a carta do topo de cada jogador. Uma vez por turno, você pode jogar uma dessas cartas usando qualquer mana.",
+   "use": "Jogue vampiros. Cada um mostra cartas de todos, e você usa a melhor."
+  }
+ }
+}

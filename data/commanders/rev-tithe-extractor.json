@@ -1,0 +1,822 @@
+{
+ "name": "Rev, Tithe Extractor",
+ "slug": "rev-tithe-extractor",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 4201,
+ "type": "Legendary Creature — Human Rogue",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/b/8bf88010-799d-4217-8e79-308bec7ad2ff.jpg?1783908857",
+  "art": "https://cards.scryfall.io/art_crop/front/8/b/8bf88010-799d-4217-8e79-308bec7ad2ff.jpg?1783908857",
+  "small": "https://cards.scryfall.io/small/front/8/b/8bf88010-799d-4217-8e79-308bec7ad2ff.jpg?1783908857"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 63,
+ "strategies": {
+  "tokens": 0.15,
+  "aristocrats": 0.08,
+  "control": 0.06,
+  "theft": 0.93,
+  "combo": 0.06,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.18,
+  "engine": 0.07,
+  "reactive": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Treasure",
+  "Theft",
+  "Aggro",
+  "Tokens",
+  "Unblockable",
+  "Artifacts"
+ ],
+ "oracle": "Whenever you attack, target creature gains deathtouch until end of turn.\nWhenever one or more creatures you control deal combat damage to a player, create a Treasure token, then look at the top card of that player's library and exile it face down. You may cast that card for as long as it remains exiled. (A Treasure token is an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+ "manaCost": "{3}{B}",
+ "scryfall": "https://scryfall.com/card/j25/45/rev-tithe-extractor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/rev-tithe-extractor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Mari, the Killing Quill",
+  "Gonti, Lord of Luxury",
+  "Tinybones, the Pickpocket",
+  "Nashi, Moon Sage's Scion",
+  "Gix, Yawgmoth Praetor",
+  "Arvinox, the Mind Flail"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Chromatic Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8443993-4b8e-4f97-aa1a-c884c6e12998"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Goldvein Pick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a241317d-2277-467e-a8f9-aa71c944e244"
+   },
+   {
+    "name": "Mask of Memory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Quick-Draw Katana",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "69beec98-c89c-4673-953c-8b3ef3d81560"
+   },
+   {
+    "name": "Rogue's Gloves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "794fe9d4-2af4-40b0-bbb2-8015b6206972"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Thieves' Tools",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7c3faae3-a117-4d59-bc19-c85ceffe6021"
+   },
+   {
+    "name": "Access Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.47,
+    "id": "4bef5957-71a4-4fe0-b2ce-dff8e8690bd9"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Realm of Koh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "061ac694-610c-479f-b038-a4ef5270d5d7"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Swamp",
+    "qty": 30,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Audacious Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "541b52de-e347-4ce2-b207-8079be664f9e"
+   },
+   {
+    "name": "Battlefly Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "3c6b4a2d-0bc0-4a54-9c78-712b48ad6be1"
+   },
+   {
+    "name": "Black Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "db593d4f-d3c1-48ae-a55d-4b61d2cb5cc2"
+   },
+   {
+    "name": "Blackbloom Rogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "32779721-b021-4bd4-95d1-4a19b78d9faa"
+   },
+   {
+    "name": "Changeling Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.37,
+    "id": "ab499df5-ed76-43ad-81b3-70afd0487ccd"
+   },
+   {
+    "name": "Dauthi Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "127b8994-fff8-4500-8ab4-244eeb3ed110"
+   },
+   {
+    "name": "Dauthi Horror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "7c41afe6-7eed-4cf5-9bbb-ccc9f82cb4fa"
+   },
+   {
+    "name": "Dauthi Slayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "c289baab-04ee-4639-bc9b-9f032752fa69"
+   },
+   {
+    "name": "Dauthi Warlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "d7679a92-52a1-4b8f-99e6-564ac14b0cce"
+   },
+   {
+    "name": "Drana, Liberator of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.98,
+    "id": "0850b41d-3589-40cd-ae22-cc5b4ddee1c4"
+   },
+   {
+    "name": "Etherium Pteramander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "3abd093b-c1d6-400e-bc26-1aa045fe47b8"
+   },
+   {
+    "name": "Eye Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "374b02bb-8dc7-45ec-8c6b-4b9dfb52795f"
+   },
+   {
+    "name": "Eyetwitch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4"
+   },
+   {
+    "name": "Faerie Dreamthief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "57ca2ec5-442d-4909-be28-93c50fbc5f7a"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Gonti, Night Minister",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d87556a9-22d7-4337-b98f-82a681f764ac"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Gurmag Swiftwing",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6e068e80-ab5d-41b8-add9-bd49905e4992"
+   },
+   {
+    "name": "Hoard Robber",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "96c515fa-dadc-4525-b8db-e38ae7d8693b"
+   },
+   {
+    "name": "Infestation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "d40c73de-7a5f-46f2-a70b-449bc8ecfe24"
+   },
+   {
+    "name": "Knight of Malice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "bb678e10-e5a4-4143-8e49-7b523118674e"
+   },
+   {
+    "name": "Mabel, Bitter Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "b2a412b0-2ae4-4552-bc5e-70654b6b9b4e"
+   },
+   {
+    "name": "Mastermind Plum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.85,
+    "id": "df81568b-c66a-49c6-bd48-7df98ea00117"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Pilfering Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ec0c3959-9946-4df8-80cc-63b567077f6d"
+   },
+   {
+    "name": "Prickly Boggart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "55121b63-22a6-4923-82e9-c55f66742980"
+   },
+   {
+    "name": "Rankle, Master of Pranks",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.66,
+    "id": "4821d865-2a46-4611-ab93-1a9fdde08302"
+   },
+   {
+    "name": "Shadow Alley Denizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b2bfa6f0-05d9-4a15-b65c-e40eca10fbfa"
+   },
+   {
+    "name": "Stirge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "4b1d59fb-c3ff-4995-a695-51f2a4dae404"
+   },
+   {
+    "name": "Thieving Varmint",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.96,
+    "id": "8e66d567-9f06-47c1-aa9f-f29ba5e9906a"
+   },
+   {
+    "name": "Tormented Soul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.56,
+    "id": "63492d71-c891-4c70-b050-ceb361e0844d"
+   },
+   {
+    "name": "Vampire Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "954d53f3-ebbe-48e0-9e1a-7019d2b0740c"
+   },
+   {
+    "name": "Cunning Rhetoric",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.47,
+    "id": "4a163794-db93-4cf6-a2ea-1af288109dc1"
+   },
+   {
+    "name": "Kaya's Ghostform",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.23,
+    "id": "98f3be88-24e2-433f-9138-f0cb59d09a0f"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48"
+   },
+   {
+    "name": "Consuming Corruption",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "9068b3a4-9130-42d8-a26b-52010b7daa8b"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Defile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.28,
+    "id": "5bcb4398-edd1-41a7-a496-b12bce22ceb6"
+   },
+   {
+    "name": "Fake Your Own Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "693635a6-df50-44c5-9598-0c79b45d4df4"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Blood Money",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 3.15,
+    "id": "bbbc5c9d-110a-44cd-a2c9-8bad7dac4b5f"
+   },
+   {
+    "name": "Decree of Pain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "bfdcc324-311a-4a76-aa14-0c02487c0df3"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Tegwyll's Scouring",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.09,
+    "id": "8c50b2f9-036d-424c-9661-5cb56b8cddfd"
+   }
+  ],
+  "curve": [
+   9,
+   18,
+   23,
+   7,
+   3,
+   1,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 36,
+   "Criaturas": 34,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 7
+  },
+  "usd": 63,
+  "priced": 58
+ },
+ "upgrades": [
+  {
+   "name": "Grim Hireling",
+   "id": "38326f48-548c-4b18-9ad2-0b7c23385deb",
+   "usd": 11.66,
+   "cmc": 4,
+   "type": "Creature — Tiefling Rogue",
+   "synergy": 0.68,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dauthi Voidwalker",
+   "id": "3573b9a2-7911-475c-8ae7-25bd0dbb7159",
+   "usd": 5.57,
+   "cmc": 2,
+   "type": "Creature — Dauthi Rogue",
+   "synergy": 0.56,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Tinybones, the Pickpocket",
+   "id": "184d7990-b315-46d8-b6f9-affbf2d61365",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.54,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nether Traitor",
+   "id": "fae5d1cb-ead9-41e1-84ce-2f06dc8cf6ba",
+   "usd": 0.97,
+   "cmc": 2,
+   "type": "Creature — Spirit",
+   "synergy": 0.48,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Brainstealer Dragon",
+   "id": "b746bd4a-4f47-4b23-8c77-f9bc97fc0be4",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Orochi Soul-Reaver",
+   "id": "ec8f372a-d8c7-4f5d-a91d-ec7e5eb17104",
+   "usd": 6.79,
+   "cmc": 6,
+   "type": "Creature — Snake Ninja Rogue",
+   "synergy": 0.45,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Revel in Riches",
+   "id": "79b0e035-8716-469d-99ae-a530cd96ef09",
+   "usd": 20.17,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.42,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Black Market Connections",
+   "id": "9d9ca869-e68a-4f53-9f52-85c714dac6f3",
+   "usd": 14.16,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "M.Matsumoto",
+   "illustration": "6f7fd432-f88b-4c44-8640-1fc0dc7132dc",
+   "usd": 21.56,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/J25-45/rev-tithe-extractor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/4/34d75399-02e1-4ab8-9493-70c1d9d28b42.jpg?1787681169",
+     "large": "https://cards.scryfall.io/large/front/3/4/34d75399-02e1-4ab8-9493-70c1d9d28b42.jpg?1787681169",
+     "png": "https://cards.scryfall.io/png/front/3/4/34d75399-02e1-4ab8-9493-70c1d9d28b42.png?1787681169",
+     "art": "https://cards.scryfall.io/art_crop/front/3/4/34d75399-02e1-4ab8-9493-70c1d9d28b42.jpg?1787681169",
+     "border": "https://cards.scryfall.io/border_crop/front/3/4/34d75399-02e1-4ab8-9493-70c1d9d28b42.jpg?1787681169"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Rev lidera um deck mono-preto que usa as cartas dos próprios oponentes contra eles, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Rev custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Changeling Outcast, Tormented Soul, Thieving Varmint."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Changeling Outcast",
+   "Tormented Soul",
+   "Thieving Varmint",
+   "Gonti, Night Minister"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. O campo enche rápido.",
+    "n": 12
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 5,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 12,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Quando você ataca, uma criatura ganha toque mortífero. Quando suas criaturas causam dano a um jogador, você cria um tesouro e exila a carta do topo dele para conjurar depois.",
+   "use": "Ataque com criaturas evasivas todo turno. Cada golpe dá mana e uma carta do oponente."
+  }
+ }
+}

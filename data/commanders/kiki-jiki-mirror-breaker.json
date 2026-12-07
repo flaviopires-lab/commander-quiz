@@ -1,0 +1,943 @@
+{
+ "name": "Kiki-Jiki, Mirror Breaker",
+ "slug": "kiki-jiki-mirror-breaker",
+ "colors": [
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1003,
+ "type": "Legendary Creature — Goblin Shaman",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/2/a2ff0ee3-9600-4c7d-acec-6ec90595384e.jpg?1783935527",
+  "art": "https://cards.scryfall.io/art_crop/front/a/2/a2ff0ee3-9600-4c7d-acec-6ec90595384e.jpg?1783935527",
+  "small": "https://cards.scryfall.io/small/front/a/2/a2ff0ee3-9600-4c7d-acec-6ec90595384e.jpg?1783935527"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 42,
+ "strategies": {
+  "tokens": 0.47,
+  "stompy": 0.06,
+  "combat": 0.23,
+  "aristocrats": 0.1,
+  "burn": 0.26,
+  "theft": 0.81,
+  "combo": 1
+ },
+ "motors": {
+  "blink": 0.19,
+  "permanents": 0.15
+ },
+ "table": {
+  "aggro": 0.34,
+  "engine": 0.1
+ },
+ "tribes": {
+  "goblins": 0.29
+ },
+ "topTags": [
+  "Combo",
+  "Clones",
+  "Tokens",
+  "Aggro",
+  "Goblins",
+  "Burn"
+ ],
+ "oracle": "Haste\n{T}: Create a token that's a copy of target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",
+ "manaCost": "{2}{R}{R}{R}",
+ "scryfall": "https://scryfall.com/card/ima/136/kiki-jiki-mirror-breaker?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kiki-jiki-mirror-breaker",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Feldon of the Third Path",
+  "Rionya, Fire Dancer",
+  "Delina, Wild Mage",
+  "Orthion, Hero of Lavabrink",
+  "Jaxis, the Troublemaker",
+  "Krenko, Mob Boss"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Culling Dais",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "54dc8c2a-928d-465e-8f76-82a90cc66854"
+   },
+   {
+    "name": "Cursed Mirror",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "1e82aa17-1eac-49e8-8a63-50357e564997"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Idol of Oblivion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.6,
+    "id": "cbc25725-1485-4d98-abe1-906520f868d8"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sting, the Glinting Dagger",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.65,
+    "id": "afbec7e7-f5b9-407e-bf96-2e088710e791"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Worn Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "ace686ad-9e3f-41b3-b8eb-d1b6d45eb4e1"
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "def316dd-0fed-4595-9c8d-23a0123d8d20"
+   },
+   {
+    "name": "Mountain",
+    "qty": 34,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Scavenger Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4412554b-73a3-4ca6-b8db-6d8466b60db5"
+   },
+   {
+    "name": "Clone Shell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "6c627ec9-f75c-4a9d-8a4f-1f632a67e17b"
+   },
+   {
+    "name": "Coercive Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "16a1d084-34f1-4278-ae54-d0dac288b1da"
+   },
+   {
+    "name": "Combat Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "ee9d77bb-ed05-49d9-8ced-d956101d3c65"
+   },
+   {
+    "name": "Combustible Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "c80e620e-bece-4c48-9dd6-7bcdacabf521"
+   },
+   {
+    "name": "Dire Fleet Daredevil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9de2ad47-c6d5-4cd8-ae32-66ae167e25a0"
+   },
+   {
+    "name": "Dragon Trainer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "91bd75a1-cb54-4e38-9ce1-e8f32a73c6eb"
+   },
+   {
+    "name": "Dualcaster Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.66,
+    "id": "defcc4a3-40e0-4f5d-b23c-6cd6a614abc1"
+   },
+   {
+    "name": "Duplicant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "9ecb184f-c282-42f3-9576-09781a116352"
+   },
+   {
+    "name": "Everquill Phoenix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "333db3bc-98e9-4635-b1b0-a7e57ee59165"
+   },
+   {
+    "name": "Fanatic of Mogis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "581eaadb-442b-40c9-b8f9-9e19d5eba824"
+   },
+   {
+    "name": "Firbolg Flutist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.38,
+    "id": "73255900-11ac-4a82-bd30-2dc24addd8e6"
+   },
+   {
+    "name": "Flametongue Kavu",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "1b3a5139-3341-409e-be33-184897c7398e"
+   },
+   {
+    "name": "Humble Defector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d17c10a1-12fe-4a58-81ed-03a8bdd06686"
+   },
+   {
+    "name": "Jaxis, the Troublemaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.8,
+    "id": "78127c0c-672f-4e4b-9c23-6a5f237228fd"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Mindclaw Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "0f342fe9-aa73-4222-b908-d4035b5746be"
+   },
+   {
+    "name": "Palladium Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "f7c6aba3-38c3-45d1-83e1-40829eb07862"
+   },
+   {
+    "name": "Patron of the Arts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "10b2b8ca-7433-4bfe-abab-e19128e46a1d"
+   },
+   {
+    "name": "Plundering Barbarian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "d875881c-c285-47f1-8a37-e4a0239d47ec"
+   },
+   {
+    "name": "Priest of Urabrask",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "d0a9f49c-f15c-4b2d-b6a5-8efc3c430d87"
+   },
+   {
+    "name": "Reptilian Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "81dec453-c9d7-42cb-980a-c82f82bede76"
+   },
+   {
+    "name": "Sandstone Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "c7333ea3-2c98-405a-a5cc-eecba9b14a00"
+   },
+   {
+    "name": "Siege-Gang Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "7d67e614-03d2-4034-b82f-25962fc378d4"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Treasure Keeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2ceb7d1b-01b5-4d6a-817d-4776d58f4bab"
+   },
+   {
+    "name": "Trumpeting Carnosaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.75,
+    "id": "edc035ca-f0a3-4814-9405-d6dc6f048315"
+   },
+   {
+    "name": "Zealous Conscripts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e2801ee0-d217-4df8-88a8-df967188fb20"
+   },
+   {
+    "name": "_____ Goblin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "5819e3f3-da49-4003-88ce-f3b7bb495787"
+   },
+   {
+    "name": "Industrial Advancement",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 5.91,
+    "id": "81f1416c-48bd-4168-aacd-a9b0a3afb8bc"
+   },
+   {
+    "name": "Outpost Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "a9f75fce-f0a1-4dec-982d-a86925c6e9d4"
+   },
+   {
+    "name": "Powerbalance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "aff7c0bb-1210-4aeb-b5f8-1387eb633b0f"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Ricochet Trap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.01,
+    "id": "5d782375-9192-4ed0-bd79-f3404e5a1b01"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Wild Magic Surge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.22,
+    "id": "c4c89d88-9d40-46b6-bee0-6bc2e2ca8ba1"
+   },
+   {
+    "name": "Wild Ricochet",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "8d3dddfa-9579-42d7-867b-7e37b83b3eeb"
+   },
+   {
+    "name": "Zoyowa's Justice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "04839717-d2f9-481d-9d13-e4038dbcbb0e"
+   },
+   {
+    "name": "Koth, Fire of Resistance",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "555bcc67-cc74-4f84-b00b-170480cce839"
+   },
+   {
+    "name": "Act of Treason",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "a1a9d323-fb40-411b-a0e7-64024bc6ba58"
+   },
+   {
+    "name": "Cathartic Reunion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "3b76c53f-f88c-4f7f-9710-6d0effb80249"
+   },
+   {
+    "name": "Claim the Firstborn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "feaf1e6c-c7d9-4ac7-9aeb-c4b5d61548ec"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Harness by Force",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "9bde89c1-aafa-43d9-adbf-671fa2b52d4f"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   },
+   {
+    "name": "Song-Mad Treachery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "782ca27f-9f18-476c-b582-89c06fb2e322"
+   },
+   {
+    "name": "Tormenting Voice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "6da46103-a14c-4aa2-92fc-fd758335caf4"
+   },
+   {
+    "name": "Wrangle",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "5ea93a49-5a7c-4d15-8548-a57c9460e0f0"
+   }
+  ],
+  "curve": [
+   10,
+   3,
+   14,
+   13,
+   9,
+   7,
+   5,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 13,
+   "Terrenos": 36,
+   "Criaturas": 28,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 42,
+  "priced": 56
+ },
+ "upgrades": [
+  {
+   "name": "Goblin Bombardment",
+   "id": "e262f55e-9239-4a97-a19e-9b08fb34502e",
+   "usd": 4.3,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.45,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Thornbite Staff",
+   "id": "c1ab3225-64a9-411e-b22b-1869e958b8e5",
+   "usd": 17.85,
+   "cmc": 2,
+   "type": "Kindred Artifact — Shaman Equipment",
+   "synergy": 0.46,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Fable of the Mirror-Breaker",
+   "id": "24c0d87b-0049-4beb-b9cb-6f813b7aa7dc",
+   "usd": 5.72,
+   "cmc": 3,
+   "type": "Enchantment — Saga // Enchantment Creature — Goblin Shaman",
+   "synergy": 0.43,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Impact Tremors",
+   "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07",
+   "usd": 3.84,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Splinter Twin",
+   "id": "580fbbf8-ba7e-4889-a5ea-d066f3ea8cea",
+   "usd": 7.02,
+   "cmc": 4,
+   "type": "Enchantment — Aura",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Imperial Recruiter",
+   "id": "05bd329b-5707-42fc-af1c-084cc604e805",
+   "usd": 11.98,
+   "cmc": 3,
+   "type": "Creature — Human Advisor",
+   "synergy": 0.33,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Port Razer",
+   "id": "eb32429a-7ef9-418f-baf8-fed9aa010c9e",
+   "usd": 2.36,
+   "cmc": 5,
+   "type": "Creature — Orc Pirate",
+   "synergy": 0.34,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Helm of the Host",
+   "id": "6e792098-93c0-4c62-9c89-5d6562ae3732",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Kiki-Jiki, Mirror Breaker",
+    "Zealous Conscripts"
+   ],
+   "results": [
+    "Infinite creature tokens with haste",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "618-1537"
+  },
+  {
+   "cards": [
+    "Conspicuous Snoop",
+    "Kiki-Jiki, Mirror Breaker",
+    "Goblin Recruiter"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature tokens with haste"
+   ],
+   "id": "618-2240-2943"
+  },
+  {
+   "cards": [
+    "Combat Celebrant",
+    "Kiki-Jiki, Mirror Breaker"
+   ],
+   "results": [
+    "Infinite combat phases",
+    "Infinite creature tokens with haste",
+    "Infinite creature ETB"
+   ],
+   "id": "618-2105"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-07-29",
+   "artist": "Ema Gaspar",
+   "illustration": "28aca2ca-dd4a-448f-bf08-c2efd7dfaebc",
+   "usd": 18.66,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1659/kiki-jiki-mirror-breaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/e/8ec4694a-ac36-497c-a3f4-09d3f69939fe.jpg?1783910875",
+     "large": "https://cards.scryfall.io/large/front/8/e/8ec4694a-ac36-497c-a3f4-09d3f69939fe.jpg?1783910875",
+     "png": "https://cards.scryfall.io/png/front/8/e/8ec4694a-ac36-497c-a3f4-09d3f69939fe.png?1783910875",
+     "art": "https://cards.scryfall.io/art_crop/front/8/e/8ec4694a-ac36-497c-a3f4-09d3f69939fe.jpg?1783910875",
+     "border": "https://cards.scryfall.io/border_crop/front/8/e/8ec4694a-ac36-497c-a3f4-09d3f69939fe.jpg?1783910875"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Time Spiral Remastered",
+   "setCode": "tsr",
+   "released": "2021-03-19",
+   "artist": "Pete Venters",
+   "illustration": "2f24da4d-3bdd-4bbc-95bc-4bafbce23f50",
+   "usd": 14.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tsr/346/kiki-jiki-mirror-breaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/a/8a30fe7c-3c6b-4d05-adb7-9f87df29cd3b.jpg?1787740403",
+     "large": "https://cards.scryfall.io/large/front/8/a/8a30fe7c-3c6b-4d05-adb7-9f87df29cd3b.jpg?1787740403",
+     "png": "https://cards.scryfall.io/png/front/8/a/8a30fe7c-3c6b-4d05-adb7-9f87df29cd3b.png?1787740403",
+     "art": "https://cards.scryfall.io/art_crop/front/8/a/8a30fe7c-3c6b-4d05-adb7-9f87df29cd3b.jpg?1787740403",
+     "border": "https://cards.scryfall.io/border_crop/front/8/a/8a30fe7c-3c6b-4d05-adb7-9f87df29cd3b.jpg?1787740403"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Jumpstart 2022",
+   "setCode": "j22",
+   "released": "2022-12-02",
+   "artist": "Ishikawa Kenta",
+   "illustration": "471febb2-f917-48e2-8c05-47c6179d9f24",
+   "usd": 15.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/j22/79/kiki-jiki-mirror-breaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/e/0e6fc996-17ba-4090-bf82-0c2eba93a81e.jpg?1783919163",
+     "large": "https://cards.scryfall.io/large/front/0/e/0e6fc996-17ba-4090-bf82-0c2eba93a81e.jpg?1783919163",
+     "png": "https://cards.scryfall.io/png/front/0/e/0e6fc996-17ba-4090-bf82-0c2eba93a81e.png?1783919163",
+     "art": "https://cards.scryfall.io/art_crop/front/0/e/0e6fc996-17ba-4090-bf82-0c2eba93a81e.jpg?1783919163",
+     "border": "https://cards.scryfall.io/border_crop/front/0/e/0e6fc996-17ba-4090-bf82-0c2eba93a81e.jpg?1783919163"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2022-02-18",
+   "artist": "Pete Venters",
+   "illustration": "2f24da4d-3bdd-4bbc-95bc-4bafbce23f50",
+   "usd": 14.75,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/CHK-175/kiki-jiki-mirror-breaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/3/e30104b1-5ba7-42aa-944a-499ab53cf1c8.jpg?1783924030",
+     "large": "https://cards.scryfall.io/large/front/e/3/e30104b1-5ba7-42aa-944a-499ab53cf1c8.jpg?1783924030",
+     "png": "https://cards.scryfall.io/png/front/e/3/e30104b1-5ba7-42aa-944a-499ab53cf1c8.png?1783924030",
+     "art": "https://cards.scryfall.io/art_crop/front/e/3/e30104b1-5ba7-42aa-944a-499ab53cf1c8.jpg?1783924030",
+     "border": "https://cards.scryfall.io/border_crop/front/e/3/e30104b1-5ba7-42aa-944a-499ab53cf1c8.jpg?1783924030"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2019-11-07",
+   "artist": "Steven Belledin",
+   "illustration": "203931d3-6a4b-4440-97ee-aee4f236934b",
+   "usd": 7.53,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/MM2-121/kiki-jiki-mirror-breaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/9/a9814393-05f0-4b99-a599-0c62f0dc9c1d.jpg?1783931849",
+     "large": "https://cards.scryfall.io/large/front/a/9/a9814393-05f0-4b99-a599-0c62f0dc9c1d.jpg?1783931849",
+     "png": "https://cards.scryfall.io/png/front/a/9/a9814393-05f0-4b99-a599-0c62f0dc9c1d.png?1783931849",
+     "art": "https://cards.scryfall.io/art_crop/front/a/9/a9814393-05f0-4b99-a599-0c62f0dc9c1d.jpg?1783931849",
+     "border": "https://cards.scryfall.io/border_crop/front/a/9/a9814393-05f0-4b99-a599-0c62f0dc9c1d.jpg?1783931849"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kiki-Jiki lidera um deck mono-vermelho que monta uma combinação de cartas que vence de uma vez, fazendo criaturas saírem e voltarem do campo. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kiki-Jiki custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Zealous Conscripts, Coercive Recruiter, Combat Celebrant."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Zealous Conscripts",
+   "Coercive Recruiter",
+   "Combat Celebrant",
+   "Solemn Simulacrum"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "theft",
+    "title": "Usa as cartas dos oponentes",
+    "text": "6 cartas roubam ou copiam o que os outros jogam.",
+    "n": 6
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. O campo enche rápido.",
+    "n": 12
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 9,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 0,
+   "stax": 0,
+   "theft": 6,
+   "tokens": 12,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Ímpeto. Virando, copia uma criatura não lendária sua com ímpeto até o fim do turno.",
+   "use": "Copie criaturas com efeitos ao entrar."
+  }
+ }
+}

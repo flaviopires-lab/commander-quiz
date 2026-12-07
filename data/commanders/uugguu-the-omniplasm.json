@@ -1,0 +1,969 @@
+{
+ "name": "Uugguu, the Omniplasm",
+ "slug": "uugguu-the-omniplasm",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 6197,
+ "type": "Legendary Creature — Ooze",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800",
+  "art": "https://cards.scryfall.io/art_crop/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800",
+  "small": "https://cards.scryfall.io/small/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 64,
+ "strategies": {
+  "tokens": 1,
+  "aristocrats": 0.21,
+  "theft": 0.88,
+  "combo": 0.13,
+  "reanimator": 0.26
+ },
+ "motors": {
+  "counters": 0.45
+ },
+ "table": {
+  "engine": 0.05
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "Clones",
+  "Oozes",
+  "+1/+1 Counters",
+  "Reanimator",
+  "Umori Companion"
+ ],
+ "oracle": "Whenever another nontoken Ooze creature you control dies, create two tokens that are copies of that creature, except they're 2/2 and they aren't legendary.",
+ "manaCost": "{B}{G}{U}",
+ "scryfall": "https://scryfall.com/card/mbc/54/uugguu-the-omniplasm?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/uugguu-the-omniplasm",
+ "decksOnEdhrec": null,
+ "similar": [
+  "The Mimeoplasm",
+  "Ratadrabik of Urborg",
+  "Hofri Ghostforge",
+  "Aeve, Progenitor Ooze",
+  "Myrkul, Lord of Bones",
+  "Experiment Kraj"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cauldron of Essence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.05,
+    "id": "b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Curiosity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "8388c4e8-bda1-47e5-8df2-ddec5babcaf9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dreamroot Cascade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.39,
+    "id": "ef662b92-5a7f-48c9-bcc1-14b55e091aef"
+   },
+   {
+    "name": "Drowned Catacomb",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "7f6615d6-4307-43fe-a9a1-d2ef956246d0"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Foreboding Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cf53f97c-dd4c-44bd-93ba-faa6d64c985a"
+   },
+   {
+    "name": "Forest",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Sodden Verdure",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "0fc67df2-8bd9-427d-94c5-14c733d9dcd2"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Twilight Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "3cc8186b-b46f-46c0-8dfb-9e423e430048"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.16,
+    "id": "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Aeve, Progenitor Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "dfe9b1b8-dffe-427d-be1e-2c6b8395bd54"
+   },
+   {
+    "name": "Biogenic Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0e850205-d010-49af-b68b-262360751b70"
+   },
+   {
+    "name": "Biowaste Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "8bbf476f-ccc8-42ac-8d01-64bb85552acd"
+   },
+   {
+    "name": "Clone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.63,
+    "id": "5e648262-3b9b-4c58-8e29-48356e3cb064"
+   },
+   {
+    "name": "Consuming Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.5,
+    "id": "4540fa4b-93e8-4749-a839-9a6e816c1145"
+   },
+   {
+    "name": "Expanding Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "bbdb095d-b826-4e3e-8c61-0d408e52d6b8"
+   },
+   {
+    "name": "Experiment Kraj",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.38,
+    "id": "6d938197-2557-421a-985e-5add932d4bac"
+   },
+   {
+    "name": "Experiment One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "3b551403-47dd-4c2b-95c8-0e2e674d6fcf"
+   },
+   {
+    "name": "Gelatinous Cube",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "03f32eb1-0521-47f7-a7c3-a98a6cac55fe"
+   },
+   {
+    "name": "Gobbling Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "465d8a63-0ced-4aec-be34-2098b72c8af6"
+   },
+   {
+    "name": "Graveshifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "dadb02b9-d3a0-4b51-bbc3-53b2316cd70d"
+   },
+   {
+    "name": "Green Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.09,
+    "id": "b1beaaae-9406-4beb-8e74-d278822434c7"
+   },
+   {
+    "name": "Hecteyes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "8680d052-c07b-4d9b-bda9-b5f69f44f424"
+   },
+   {
+    "name": "Inexorable Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "0210ff44-19d9-4d24-9d32-f1f9f219d9e0"
+   },
+   {
+    "name": "Mirror Image",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "5b3ffc69-f21b-410e-8993-8c1b4669fc19"
+   },
+   {
+    "name": "Mitotic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "8aacf055-e36f-4428-8a3c-f73fa4b4307c"
+   },
+   {
+    "name": "Naga Fleshcrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "5df17423-9fdd-4432-8660-1d267c685595"
+   },
+   {
+    "name": "Necrotic Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.24,
+    "id": "acc3557d-49c6-49cd-a540-1b24897f4e86"
+   },
+   {
+    "name": "Ochre Jelly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "9f23cfb7-c6b6-4f04-abba-5b2a6117ea12"
+   },
+   {
+    "name": "Omni-Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "f29ce8f9-42a3-43fa-8197-666cc26e2c76"
+   },
+   {
+    "name": "Oran-Rief Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "88874c5c-249f-4560-a05a-64bd1d8db83f"
+   },
+   {
+    "name": "Predator Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "333b3cca-ebbf-4ceb-a6a5-3d49cb2e143a"
+   },
+   {
+    "name": "Prime Speaker Vannifar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 7.89,
+    "id": "84abfc59-10a7-4cb5-9cdd-81797116c810"
+   },
+   {
+    "name": "Ravenous Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.87,
+    "id": "528d8f5e-2d58-4526-875b-21d199267210"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Slurrk, All-Ingesting",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.65,
+    "id": "8107fd21-7d34-44ce-afb8-920eab3b924e"
+   },
+   {
+    "name": "Temperamental Oozewagg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "6625df2e-7046-411a-ae86-c46ac0953a0b"
+   },
+   {
+    "name": "The Mimeoplasm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "998b86f3-e53f-4ebb-b111-6f14577fded1"
+   },
+   {
+    "name": "Uchuulon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 10.17,
+    "id": "ecef5fca-72ec-4aee-af6e-ee5d6f6bc567"
+   },
+   {
+    "name": "Umori, the Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "75ac31e0-ac70-4ee6-b2b1-cc445ffa1da9"
+   },
+   {
+    "name": "Corrupted Zendikon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "0ce7d93d-3998-4486-b277-e4f91f6e3feb"
+   },
+   {
+    "name": "Evolutionary Leap",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.77,
+    "id": "4d007d3c-3356-4394-9bcd-2b2c1031c20b"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Gutter Grime",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "a9d007a2-163d-4e09-a70b-280a6fa3203b"
+   },
+   {
+    "name": "March of the World Ooze",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 2.58,
+    "id": "b1964ec5-0dd1-4b54-917c-cbeab05aba79"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Harmonized Crescendo",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.68,
+    "id": "2715e0c0-9913-4bea-9a42-ad1164f6130a"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Revitalizing Repast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.2,
+    "id": "03522b6b-31ec-4126-8885-5dbb2248688b"
+   },
+   {
+    "name": "Undying Malice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "97b3cf11-e352-4ee1-8c03-13898f576ef9"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Voidslime",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "87e802b0-52a1-4108-ab4c-cb8ddc27e000"
+   },
+   {
+    "name": "Bloodline Bidding",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 2.12,
+    "id": "877d9b75-ad2f-45a6-94d8-68e80d7db789"
+   },
+   {
+    "name": "Convert to Slime",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "a4dfb147-10f6-49f1-b777-12125e87189b"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Distant Melody",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Gelatinous Genesis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "4e5c2be0-76ab-4873-a1fc-9ff65a9347c7"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   5,
+   6,
+   11,
+   14,
+   10,
+   11,
+   4,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 31,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 10
+  },
+  "usd": 64,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Phyrexian Metamorph",
+   "id": "a564c2e8-f49f-4ed7-850f-7c8bc92e4926",
+   "usd": 2.53,
+   "cmc": 4,
+   "type": "Artifact Creature — Phyrexian Shapeshifter",
+   "synergy": 0.52,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Phantasmal Image",
+   "id": "c1c080cf-a5e8-4d9d-af49-f78588971e87",
+   "usd": 4.52,
+   "cmc": 2,
+   "type": "Creature — Illusion",
+   "synergy": 0.51,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mutable Explorer",
+   "id": "e5cc9c4e-8a3a-40ef-9f1b-4c59e0b8b697",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Glasspool Mimic",
+   "id": "5adcb500-8c77-4925-8e2c-1243502827d1",
+   "usd": 5.66,
+   "cmc": 3,
+   "type": "Creature — Shapeshifter Rogue // Land",
+   "synergy": 0.46,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Roaming Throne",
+   "id": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
+   "usd": 51.94,
+   "cmc": 4,
+   "type": "Artifact Creature — Golem",
+   "synergy": 0.44,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Saw in Half",
+   "id": "05e6a7bc-a35a-4e68-99a0-be264553b5de",
+   "usd": 5.88,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.42,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Clever Impersonator",
+   "id": "c0516453-3e6a-4b7f-8df6-72a6e207169a",
+   "usd": 3.68,
+   "cmc": 4,
+   "type": "Creature — Shapeshifter",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kindred Discovery",
+   "id": "9b71f369-4ec8-4718-9daa-56b80731bce7",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.4,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Uugguu, the Omniplasm",
+    "Spellseeker",
+    "Culling the Weak",
+    "Unearth",
+    "Eternal Witness",
+    "Tendrils of Agony",
+    "Entomb",
+    "Leyline of Transformation"
+   ],
+   "results": [
+    "Infinite black mana",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "864-2081-3077-3890-4062-5929-8463-8464"
+  },
+  {
+   "cards": [
+    "Uugguu, the Omniplasm",
+    "Spellseeker",
+    "Culling the Weak",
+    "Unearth",
+    "Eternal Witness",
+    "Tendrils of Agony",
+    "Entomb",
+    "Maskwood Nexus"
+   ],
+   "results": [
+    "Infinite black mana",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "643-864-2081-3077-3890-4062-8463-8464"
+  },
+  {
+   "cards": [
+    "Uugguu, the Omniplasm",
+    "Spellseeker",
+    "Culling the Weak",
+    "Unearth",
+    "Eternal Witness",
+    "Tendrils of Agony",
+    "Entomb",
+    "Arcane Adaptation"
+   ],
+   "results": [
+    "Infinite black mana",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "803-864-2081-3077-3890-4062-8463-8464"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster Commander Edition",
+   "setCode": "mbc",
+   "released": "2026-10-19",
+   "artist": "Franz Vohwinkel",
+   "illustration": "16f3d37b-c798-4775-a34c-bcdce29adaa3",
+   "usd": 42.72,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mbc/54/uugguu-the-omniplasm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800",
+     "large": "https://cards.scryfall.io/large/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800",
+     "png": "https://cards.scryfall.io/png/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.png?1792741800",
+     "art": "https://cards.scryfall.io/art_crop/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800",
+     "border": "https://cards.scryfall.io/border_crop/front/c/a/caa3e9e4-e1d9-4896-9a66-493e7446aca0.jpg?1792741800"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Uugguu lidera um deck azul, preto e verde (Sultai) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Uugguu custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Biowaste Blob, Biogenic Ooze, March of the World Ooze."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Biowaste Blob",
+   "Biogenic Ooze",
+   "March of the World Ooze",
+   "Acidic Slime"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. O campo enche rápido.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 2,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 16,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Quando outro limo seu que não é ficha morre, você cria duas cópias 2/2 dele.",
+   "use": "Jogue limos com efeitos fortes ao entrar ou morrer. Cada um que cai volta em dobro."
+  }
+ }
+}

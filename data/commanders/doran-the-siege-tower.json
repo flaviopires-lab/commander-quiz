@@ -1,0 +1,990 @@
+{
+ "name": "Doran, the Siege Tower",
+ "slug": "doran-the-siege-tower",
+ "colors": [
+  "B",
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4623,
+ "type": "Legendary Creature — Treefolk Shaman",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/0/e0ad8e7f-cda0-4529-94fc-dd3709158a94.jpg?1783921840",
+  "art": "https://cards.scryfall.io/art_crop/front/e/0/e0ad8e7f-cda0-4529-94fc-dd3709158a94.jpg?1783921840",
+  "small": "https://cards.scryfall.io/small/front/e/0/e0ad8e7f-cda0-4529-94fc-dd3709158a94.jpg?1783921840"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 41,
+ "strategies": {
+  "voltron": 0.06,
+  "stompy": 0.1
+ },
+ "motors": {
+  "lifegain": 0.15
+ },
+ "table": {
+  "aggro": 0.12,
+  "engine": 0.12
+ },
+ "tribes": {},
+ "topTags": [
+  "Toughness Matters",
+  "Treefolk",
+  "Defenders",
+  "Lifegain",
+  "Aggro",
+  "Midrange"
+ ],
+ "oracle": "Each creature assigns combat damage equal to its toughness rather than its power.",
+ "manaCost": "{W}{B}{G}",
+ "scryfall": "https://scryfall.com/card/2x2/201/doran-the-siege-tower?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/doran-the-siege-tower",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Phenax, God of Deception",
+  "Sapling of Colfenor",
+  "Trostani, Selesnya's Voice",
+  "Ayli, Eternal Pilgrim",
+  "Ikra Shidiqi, the Usurper",
+  "Kambal, Consul of Allocation"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Slagwurm Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": null,
+    "id": "8a4a4d2d-7080-404c-83ca-90a584aa02c8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Deceptive Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ba863744-929b-43f3-a773-342ba3437b18"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Murmuring Bosk",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "5aca73a9-e90d-48c6-bdd9-9a3f4f552de3"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sandsteppe Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "e7482def-e87e-4a7f-9c18-7859483b2a66"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Abzan Beastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "219c4ab2-1f7c-469b-a72a-d435213f130c"
+   },
+   {
+    "name": "Ancient Lumberknot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "22264087-bac4-4746-b6ce-0d44cce163e6"
+   },
+   {
+    "name": "Bedrock Tortoise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.98,
+    "id": "701bd623-3100-44dc-adec-53fa3a95ab19"
+   },
+   {
+    "name": "Black Poplar Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "11a1fc03-5719-49ed-9d53-d8ea5693373e"
+   },
+   {
+    "name": "Bosk Banneret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "203f41a7-ecf5-4757-9162-01ffd2a42ee9"
+   },
+   {
+    "name": "Catapult Fodder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "e61b3afa-66e0-4f7b-84bc-7ae2cc6d28d4"
+   },
+   {
+    "name": "Colfenor, the Last Yew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.38,
+    "id": "afa3b31a-b52a-43c0-9084-e0535e1bd871"
+   },
+   {
+    "name": "Doran, Besieged by Time",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "568aa70a-6765-486a-bd37-5d38b16c46de"
+   },
+   {
+    "name": "Everbark Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "077ae521-a176-4d93-92b1-89ba674f86e4"
+   },
+   {
+    "name": "Fangorn, Tree Shepherd",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.36,
+    "id": "0fb0f946-2127-4aa3-88ac-9bd2e94d8983"
+   },
+   {
+    "name": "Giant Ox",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "fc71d8ca-c613-4534-bc9d-bc1e13202a2c"
+   },
+   {
+    "name": "Great Forest Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "8793a19e-6743-4031-86d9-2ff55f384549"
+   },
+   {
+    "name": "Grizzled Leotau",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "2b388381-9e13-4ce7-b5b3-56a74cc23d93"
+   },
+   {
+    "name": "Ikra Shidiqi, the Usurper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "a6fd7a8c-e0cd-4fb5-b492-8f3ef7579682"
+   },
+   {
+    "name": "Indomitable Ancients",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "a4e20d78-8c01-40ed-bc69-89d4d5028552"
+   },
+   {
+    "name": "Magnigoth Treefolk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "90c2869b-43cf-4d5e-8a54-9ae200f5bff9"
+   },
+   {
+    "name": "Nemata, Primeval Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.71,
+    "id": "adcd556d-351f-4faf-9456-0e47def69a69"
+   },
+   {
+    "name": "Nyx-Fleece Ram",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "771fcea9-1007-4ff6-8000-99017978ac1c"
+   },
+   {
+    "name": "Oathsworn Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.42,
+    "id": "2c342b0f-a8a5-4991-a0a2-fd75b54e1de2"
+   },
+   {
+    "name": "Orchard Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.73,
+    "id": "7a4e2c5c-26ad-4b13-934b-e545038b6729"
+   },
+   {
+    "name": "Quickbeam, Upstart Ent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "b889037f-b95f-4756-80aa-04097d2818c3"
+   },
+   {
+    "name": "Sapling of Colfenor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 4.61,
+    "id": "33c19062-9e1c-4cae-bb97-7ca9e4523593"
+   },
+   {
+    "name": "Silklash Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.88,
+    "id": "0edd614b-f85f-476c-bf55-ad2db5c30cd7"
+   },
+   {
+    "name": "Skinshifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "d56c82ad-5eb1-4653-8f02-e9bb1f6f3154"
+   },
+   {
+    "name": "Treebeard, Gracious Host",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.08,
+    "id": "cf6be41a-1acd-4668-8f13-ccd495fbc7bd"
+   },
+   {
+    "name": "Treefolk Harbinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 5.49,
+    "id": "9ef45cdc-2e1c-40c7-8978-b09a50f511fb"
+   },
+   {
+    "name": "Ulvenwald Observer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "7a9d23d5-2f94-48e6-824f-f1de8f742989"
+   },
+   {
+    "name": "Unhallowed Phalanx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "d5ec541b-1799-4c0e-a3fb-c008cf2eb911"
+   },
+   {
+    "name": "Wall of Blossoms",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "df901113-e273-4fe0-a264-8e9e26e70905"
+   },
+   {
+    "name": "Zetalpa, Primal Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "78c71a23-8e73-406e-bbd0-4474c17c1d04"
+   },
+   {
+    "name": "Assault Formation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "40452217-9d8c-48e7-b5b4-2740b97bea2a"
+   },
+   {
+    "name": "Behind the Scenes",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "514d1c07-e559-49c7-a95c-2fa55fa65042"
+   },
+   {
+    "name": "Brave the Sands",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 6,
+    "id": "09ab8b60-cdb1-43a8-b180-b562bb89b5a1"
+   },
+   {
+    "name": "Dormant Grove",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "e7d3012e-1798-4f72-8d9a-b2d16f817502"
+   },
+   {
+    "name": "Eland Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "f3a2ec16-bee4-4dfd-81cb-cb81b017170c"
+   },
+   {
+    "name": "Stoneskin",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "16b9fdaa-9da9-48ff-b271-e6a41aabf073"
+   },
+   {
+    "name": "Treefolk Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "677166cf-4e1e-43ac-a67b-afaf33c0d14e"
+   },
+   {
+    "name": "Abzan Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "bd5b386e-e71e-492d-8456-6cd178ef5b3d"
+   },
+   {
+    "name": "Bar the Door",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "b593f544-2d82-4237-b9a9-88503b5036cc"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Reach of Branches",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "034215f1-62f5-49ce-a818-44577138b508"
+   },
+   {
+    "name": "Ready // Willing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.25,
+    "id": "22081f95-dc8e-41ed-b609-b6a22ee5428b"
+   },
+   {
+    "name": "Refuse to Yield",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "a7b597b3-5792-49e4-9bcb-74012e4e9cb6"
+   },
+   {
+    "name": "Shape the Sands",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.07,
+    "id": "0243dde4-29c9-4e47-9129-8e01296851cc"
+   },
+   {
+    "name": "Solidarity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "7810eec1-9bb4-480f-9074-712ad9eb8fba"
+   },
+   {
+    "name": "Tower Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "adacc68a-0bc5-49ee-b5f8-d61024952ce9"
+   },
+   {
+    "name": "Huatli, the Sun's Heart",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d709742c-82a2-457e-9991-85e98d78029d"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Expel the Interlopers",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "bbdf088c-3067-4df2-92f7-95fed5b304b8"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kin-Tree Invocation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "926b49a1-f220-41ab-8c67-8354a91a15e8"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Slaughter the Strong",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "9b4a42d9-4568-414d-8caf-9a7c33073059"
+   }
+  ],
+  "curve": [
+   2,
+   3,
+   17,
+   14,
+   9,
+   9,
+   6,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 41,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Timber Protector",
+   "id": "14b93784-cbe5-437a-8235-f6864e413b41",
+   "usd": 25.06,
+   "cmc": 5,
+   "type": "Creature — Treefolk Warrior",
+   "synergy": 0.58,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Leaf-Crowned Elder",
+   "id": "c666dc97-8780-4982-b9e7-7d4a358f922c",
+   "usd": 7.54,
+   "cmc": 4,
+   "type": "Creature — Treefolk Shaman",
+   "synergy": 0.56,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Faeburrow Elder",
+   "id": "145dcac4-2c53-4ae9-9ede-24dc07474b01",
+   "usd": 0.68,
+   "cmc": 3,
+   "type": "Creature — Treefolk Druid",
+   "synergy": 0.44,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Last March of the Ents",
+   "id": "7f1b99e0-ffb7-4f98-8ee5-4357bb79dd2e",
+   "usd": 18.44,
+   "cmc": 8,
+   "type": "Sorcery",
+   "synergy": 0.44,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Unstoppable Ash",
+   "id": "c9de6380-6203-41ae-b134-8633eb5df076",
+   "usd": 1.09,
+   "cmc": 4,
+   "type": "Creature — Treefolk Warrior",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Dauntless Dourbark",
+   "id": "ad87cb77-6b49-4e93-9151-29f53b48dd4b",
+   "usd": 4.95,
+   "cmc": 4,
+   "type": "Creature — Treefolk Warrior",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Tree of Perdition",
+   "id": "750b4c88-26c7-43ec-b6b9-ece3263dfd59",
+   "usd": 3.57,
+   "cmc": 4,
+   "type": "Creature — Plant",
+   "synergy": 0.37,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Trostani, Selesnya's Voice",
+   "id": "34ea44f2-cb2f-4b86-83fc-fe507f05bb9d",
+   "usd": 5.37,
+   "cmc": 4,
+   "type": "Legendary Creature — Dryad",
+   "synergy": 0.3,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Doran, the Siege Tower",
+    "Angelic Protector",
+    "Lightning Greaves"
+   ],
+   "results": [
+    "Infinite combat damage to one opponent"
+   ],
+   "id": "876-1666-1709"
+  },
+  {
+   "cards": [
+    "Doran, the Siege Tower",
+    "Task Force",
+    "Lightning Greaves"
+   ],
+   "results": [
+    "Infinite combat damage to one opponent"
+   ],
+   "id": "651-876-1709"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840",
+   "large": "https://cards.scryfall.io/large/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840",
+   "png": "https://cards.scryfall.io/png/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.png?1790772840",
+   "art": "https://cards.scryfall.io/art_crop/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840",
+   "border": "https://cards.scryfall.io/border_crop/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Ashley Dreyfus"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-10-12",
+   "artist": "Ashley Dreyfus",
+   "illustration": "793fbd81-ab94-4409-bab7-0d01c4ee710f",
+   "usd": 13.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2767/doran-the-siege-tower?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840",
+     "large": "https://cards.scryfall.io/large/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840",
+     "png": "https://cards.scryfall.io/png/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.png?1790772840",
+     "art": "https://cards.scryfall.io/art_crop/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840",
+     "border": "https://cards.scryfall.io/border_crop/front/6/8/68c0c7a5-da01-46d9-99f1-6f48cee7b8c1.jpg?1790772840"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Tales of Middle-earth Commander",
+   "setCode": "ltc",
+   "released": "2023-11-03",
+   "artist": "Greg Hildebrandt & Tim Hildebrandt",
+   "illustration": "6a121dd7-4924-4027-97e2-fbe4e1119f77",
+   "usd": 22.42,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ltc/517/doran-the-siege-tower?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/a/5a64bedc-313e-43d2-9d77-6111b00ad991.jpg?1783914191",
+     "large": "https://cards.scryfall.io/large/front/5/a/5a64bedc-313e-43d2-9d77-6111b00ad991.jpg?1783914191",
+     "png": "https://cards.scryfall.io/png/front/5/a/5a64bedc-313e-43d2-9d77-6111b00ad991.png?1783914191",
+     "art": "https://cards.scryfall.io/art_crop/front/5/a/5a64bedc-313e-43d2-9d77-6111b00ad991.jpg?1783914191",
+     "border": "https://cards.scryfall.io/border_crop/front/5/a/5a64bedc-313e-43d2-9d77-6111b00ad991.jpg?1783914191"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Double Masters 2022",
+   "setCode": "2x2",
+   "released": "2022-07-08",
+   "artist": "Mark Zug",
+   "illustration": "bac2c9eb-e8d2-4624-a573-a8592a98b255",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/2x2/486/doran-the-siege-tower?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/e/3e221061-7317-4cac-a909-610533c06b68.jpg?1783921718",
+     "large": "https://cards.scryfall.io/large/front/3/e/3e221061-7317-4cac-a909-610533c06b68.jpg?1783921718",
+     "png": "https://cards.scryfall.io/png/front/3/e/3e221061-7317-4cac-a909-610533c06b68.png?1783921718",
+     "art": "https://cards.scryfall.io/art_crop/front/3/e/3e221061-7317-4cac-a909-610533c06b68.jpg?1783921718",
+     "border": "https://cards.scryfall.io/border_crop/front/3/e/3e221061-7317-4cac-a909-610533c06b68.jpg?1783921718"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Judge Gift Cards 2017",
+   "setCode": "j17",
+   "released": "2017-01-01",
+   "artist": "Rob Alexander",
+   "illustration": "0986aaed-9712-4ba2-880e-20522bee3ac1",
+   "usd": 49.78,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/j17/5/doran-the-siege-tower?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/9/e9e032a9-40fa-45b8-be3d-f2fc8a38e0e6.jpg?1783936791",
+     "large": "https://cards.scryfall.io/large/front/e/9/e9e032a9-40fa-45b8-be3d-f2fc8a38e0e6.jpg?1783936791",
+     "png": "https://cards.scryfall.io/png/front/e/9/e9e032a9-40fa-45b8-be3d-f2fc8a38e0e6.png?1783936791",
+     "art": "https://cards.scryfall.io/art_crop/front/e/9/e9e032a9-40fa-45b8-be3d-f2fc8a38e0e6.jpg?1783936791",
+     "border": "https://cards.scryfall.io/border_crop/front/e/9/e9e032a9-40fa-45b8-be3d-f2fc8a38e0e6.jpg?1783936791"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Doran lidera um deck branco, preto e verde (Abzan) que coloca em campo monstros que ninguém segura, ganhando vida a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Doran custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Sapling of Colfenor, Treefolk Harbinger, Colfenor, the Last Yew."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Sapling of Colfenor",
+   "Treefolk Harbinger",
+   "Colfenor, the Last Yew",
+   "Fangorn, Tree Shepherd"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 3,
+   "wipe": 4,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Todas as criaturas causam dano de combate igual à resistência, não ao poder.",
+   "use": "Jogue criaturas com muita resistência e pouco poder. Elas viram ameaças enormes."
+  }
+ }
+}

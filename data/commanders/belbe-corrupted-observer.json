@@ -1,0 +1,848 @@
+{
+ "name": "Belbe, Corrupted Observer",
+ "slug": "belbe-corrupted-observer",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 4602,
+ "type": "Legendary Creature — Phyrexian Zombie Elf",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.jpg?1783928776",
+  "art": "https://cards.scryfall.io/art_crop/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.jpg?1783928776",
+  "small": "https://cards.scryfall.io/small/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.jpg?1783928776"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "tokens": 0.07,
+  "voltron": 0.08,
+  "stompy": 1,
+  "aristocrats": 0.23,
+  "burn": 0.71,
+  "control": 0.35,
+  "combo": 0.26,
+  "reanimator": 0.08
+ },
+ "motors": {
+  "counters": 0.08,
+  "permanents": 0.24,
+  "lifegain": 0.23
+ },
+ "table": {
+  "aggro": 0.37,
+  "engine": 0.9,
+  "reactive": 0.35,
+  "politics": 0.44
+ },
+ "tribes": {
+  "eldrazi": 0.74
+ },
+ "topTags": [
+  "Big Mana",
+  "Ramp",
+  "Eldrazi",
+  "Group Slug",
+  "Group Hug",
+  "Aggro"
+ ],
+ "oracle": "At the beginning of each postcombat main phase, the active player adds {C}{C} for each of your opponents who lost life this turn. (Damage causes loss of life.)",
+ "manaCost": "{B}{G}",
+ "scryfall": "https://scryfall.com/card/cmr/270/belbe-corrupted-observer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/belbe-corrupted-observer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Rakdos, Lord of Riots",
+  "Neheb, the Eternal",
+  "Yurlok of Scorch Thrash",
+  "Klothys, God of Destiny",
+  "Rowan, Scion of War",
+  "Ob Nixilis, Captive Kingpin"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cryptolith Fragment",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "262b7b55-0b32-4c4f-a2ca-02f0b83fa7a2"
+   },
+   {
+    "name": "Dreamstone Hedron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "d0a27816-7ee9-4fa1-aa01-78796ad62337"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "God-Pharaoh's Statue",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.77,
+    "id": "7dce06ba-c1e1-45ec-82a7-fc10b0fa8870"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Horizon Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 1.16,
+    "id": "6affd9c6-f7ab-488e-85fa-2a3a48383414"
+   },
+   {
+    "name": "Moss Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "96fcae3a-d58c-4832-8280-3f65b5dfd853"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "eff598b0-0b32-41d0-b980-584576e58626"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Leechridden Swamp",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.14,
+    "id": "a07a0e31-ace6-40ad-8700-2d58135b5320"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Swamp",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Archers' Parapet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "64ac0667-8ecc-4034-89bb-dce0af531014"
+   },
+   {
+    "name": "Artisan of Kozilek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.49,
+    "id": "9312fada-fc31-46ac-b6a1-cfffd776856f"
+   },
+   {
+    "name": "Bane of Bala Ged",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.47,
+    "id": "c3cb0fff-da50-40b9-9839-68cdf25a0193"
+   },
+   {
+    "name": "Bladegriff Prototype",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "0093bdcf-6626-40ab-9b87-8ab9e4a306a4"
+   },
+   {
+    "name": "Breaker of Armies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.24,
+    "id": "784e843e-7010-466d-adbd-1dd1595aead1"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Desolation Twin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 0.89,
+    "id": "935ad5f7-f86c-4fea-94fe-d111d4435ac4"
+   },
+   {
+    "name": "Endbringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "fa4ecacf-f036-45ea-8aa7-f012120429d3"
+   },
+   {
+    "name": "Fierce Empath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "28a1dd7f-2e42-4062-a941-b489b98a49fc"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Loyal Subordinate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7dce1768-41de-439f-a17e-77ffd84cd13f"
+   },
+   {
+    "name": "Maelstrom Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.54,
+    "id": "d7e724d7-05e7-4717-b4d9-dc7a5cf00e3b"
+   },
+   {
+    "name": "Mardu Shadowspear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "c1f55b50-b3b1-4336-914c-1cc2669b8fac"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Myr Battlesphere",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d"
+   },
+   {
+    "name": "Night Market Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "4edb03b7-e5a2-4ba1-b0ec-bfbfeaa94efd"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Pulse Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.43,
+    "id": "7bc1441e-7d75-4a74-8733-19077dfa69b2"
+   },
+   {
+    "name": "Sandstone Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "c7333ea3-2c98-405a-a5cc-eecba9b14a00"
+   },
+   {
+    "name": "Sanguine Syphoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b1daf5bb-c8e9-4e79-a532-ca92a9a885cd"
+   },
+   {
+    "name": "Screeching Soulbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "738667a1-c184-43ea-829f-49fbb69b6fc0"
+   },
+   {
+    "name": "Shepherd of Rot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.6,
+    "id": "6ee5a529-3223-4982-83d1-eb517c2a258c"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Steel Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "548cbc66-d915-4b94-86da-4c909a1ce645"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Thornbow Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.09,
+    "id": "3290c60a-f9a0-464d-a15e-8473a6d50d96"
+   },
+   {
+    "name": "Ulamog's Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "699c0f6f-b26b-4741-8140-8a6030cad127"
+   },
+   {
+    "name": "Vampire Neonate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "c7649d57-3537-45a2-b57e-98e7d32025c9"
+   },
+   {
+    "name": "Vicious Conquistador",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "29ea5874-becd-4c6b-9638-5c075b52079e"
+   },
+   {
+    "name": "Ferocity of the Hunt",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "56e498a3-b747-4549-957a-f3199c9337bc"
+   },
+   {
+    "name": "Ill-Gotten Inheritance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "abf2a55e-3112-452c-ac6a-6a3b9986ca99"
+   },
+   {
+    "name": "Okiba Reckoner Raid",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "4f0582b4-d951-4450-b158-4a34109e48cd"
+   },
+   {
+    "name": "Retreat to Hagra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.85,
+    "id": "c80046c2-021f-448c-9f54-2a1a100ec0aa"
+   },
+   {
+    "name": "Sanctum of Stone Fangs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.92,
+    "id": "d1439412-618c-483d-89b9-5ea37f0f1edc"
+   },
+   {
+    "name": "Sandwurm Convergence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 0.41,
+    "id": "3ad9cb61-4072-449b-9b32-83e2192cb292"
+   },
+   {
+    "name": "Armor of Shadows",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "32f5d5be-777f-4e7b-b18c-ce4a9cedb7d0"
+   },
+   {
+    "name": "Crushing Disappointment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "7fbe8cf1-11df-4ca4-9a6b-265193c49250"
+   },
+   {
+    "name": "Doom Blade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.72,
+    "id": "5dcd0c4e-4047-47a2-8969-c62616d457c2"
+   },
+   {
+    "name": "Heartless Act",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "b57c57a8-d72b-4c6c-a2db-a7ef61190f42"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Cast Away Doubt",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "ebd78109-74c9-40ed-b12f-ac46c98269d2"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Cut of the Profits",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "80e86078-1629-40dc-88a9-102c543255b8"
+   },
+   {
+    "name": "Damnable Pact",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.05,
+    "id": "17fa6dc2-5a2e-4758-9ca4-e020eb032d74"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "In Garruk's Wake",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 2.71,
+    "id": "57a6f727-8239-45e6-9dbb-67d2d3c9239d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Syphon Mind",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "be3f418b-25c3-4370-a1de-50e8e88c2ef6"
+   },
+   {
+    "name": "Vicious Rumors",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b1939952-608e-4786-beeb-a6ff0fa36624"
+   }
+  ],
+  "curve": [
+   7,
+   10,
+   13,
+   8,
+   6,
+   3,
+   4,
+   12
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 10
+  },
+  "usd": 35,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Creeping Bloodsucker",
+   "id": "d9f12481-e4dd-4a44-910f-e0d263de14ae",
+   "usd": 5.84,
+   "cmc": 2,
+   "type": "Creature — Vampire",
+   "synergy": 0.6,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kozilek, the Great Distortion",
+   "id": "c41554e7-2a07-4cc7-b01b-44deed08e588",
+   "usd": 5.6,
+   "cmc": 10,
+   "type": "Legendary Creature — Eldrazi",
+   "synergy": 0.45,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ugin, the Ineffable",
+   "id": "2eb7e322-aba0-42f5-80a1-267f3444ac4d",
+   "usd": 2.07,
+   "cmc": 6,
+   "type": "Legendary Planeswalker — Ugin",
+   "synergy": 0.44,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Conduit of Ruin",
+   "id": "4bc855d3-817c-4748-a7f5-1533d8b0e930",
+   "usd": 5.09,
+   "cmc": 6,
+   "type": "Creature — Eldrazi",
+   "synergy": 0.4,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Exsanguinate",
+   "id": "48e18dd3-8ce8-4415-9709-9d110a86049f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Apex Devastator",
+   "id": "8fa281e1-5c48-4bba-b8e9-88c6f5f53abb",
+   "usd": 7.51,
+   "cmc": 10,
+   "type": "Creature — Chimera Hydra",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Wandering Archaic",
+   "id": "18a2bdc8-b705-4eb5-b3a5-ff2e2ab8f312",
+   "usd": 7.93,
+   "cmc": 5,
+   "type": "Creature — Avatar // Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Up the Beanstalk",
+   "id": "2d5e991f-23b2-4db0-a452-7755125b1fd2",
+   "usd": 1.82,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends",
+   "setCode": "cmr",
+   "released": "2020-11-20",
+   "artist": "Igor Kieryluk",
+   "illustration": "fc5bb0ad-430f-4f6f-9666-6b62aa0d4aea",
+   "usd": 0.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmr/270/belbe-corrupted-observer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.jpg?1783928776",
+     "large": "https://cards.scryfall.io/large/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.jpg?1783928776",
+     "png": "https://cards.scryfall.io/png/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.png?1783928776",
+     "art": "https://cards.scryfall.io/art_crop/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.jpg?1783928776",
+     "border": "https://cards.scryfall.io/border_crop/front/b/4/b4427e73-8c60-490d-8ae3-53e872a5163e.jpg?1783928776"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Belbe lidera um deck preto e verde (Golgari) de Eldrazi que coloca em campo monstros que ninguém segura, acumulando artefatos e encantamentos. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Belbe custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Mardu Shadowspear, Vicious Conquistador, Night Market Lookout."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Mardu Shadowspear",
+   "Vicious Conquistador",
+   "Night Market Lookout",
+   "Pulse Tracker"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 7,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 9
+  },
+  "ability": {
+   "does": "Depois do combate, o jogador do turno ganha duas manas incolores para cada oponente seu que perdeu vida no turno.",
+   "use": "Cause dano a vários oponentes todo turno. A mana extra paga cartas grandes depois do ataque."
+  }
+ }
+}

@@ -1,0 +1,899 @@
+{
+ "name": "Elesh Norn, Mother of Machines",
+ "slug": "elesh-norn-mother-of-machines",
+ "colors": [
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 8271,
+ "type": "Legendary Creature — Phyrexian Praetor",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/4/44dcab01-1d13-4dfc-ae2f-fbaa3dd35087.jpg?1783918082",
+  "art": "https://cards.scryfall.io/art_crop/front/4/4/44dcab01-1d13-4dfc-ae2f-fbaa3dd35087.jpg?1783918082",
+  "small": "https://cards.scryfall.io/small/front/4/4/44dcab01-1d13-4dfc-ae2f-fbaa3dd35087.jpg?1783918082"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 53,
+ "strategies": {
+  "tokens": 0.44,
+  "poison": 0.11,
+  "control": 0.21,
+  "combo": 0.11
+ },
+ "motors": {
+  "landfall": 0.06,
+  "blink": 1,
+  "counters": 0.1,
+  "lifegain": 0.16
+ },
+ "table": {
+  "engine": 0.07,
+  "reactive": 0.21
+ },
+ "tribes": {},
+ "topTags": [
+  "Blink",
+  "Tokens",
+  "ETB",
+  "Stax",
+  "Control",
+  "Lifegain"
+ ],
+ "oracle": "Vigilance\nIf a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.\nPermanents entering don't cause abilities of permanents your opponents control to trigger.",
+ "manaCost": "{4}{W}",
+ "scryfall": "https://scryfall.com/card/one/10/elesh-norn-mother-of-machines?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/elesh-norn-mother-of-machines",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Yarok, the Desecrated",
+  "Gandalf the White",
+  "Preston, the Vanisher",
+  "Brago, King Eternal",
+  "Yorion, Sky Nomad",
+  "Elesh Norn, Grand Cenobite"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Coveted Jewel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "06a7ad3b-87d4-47f0-9450-facac00dfe97"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Panharmonicon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 6.28,
+    "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278"
+   },
+   {
+    "name": "Pearl Medallion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 10.52,
+    "id": "1225264f-b298-4b56-b208-c5da87bd6867"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Veil of Assimilation",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "1f9d8d87-e32f-4ad9-8d72-d1b88cd14510"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "Idyllic Grange",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ca2c611c-3a6f-44b0-9daa-837a465845e0"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "New Benalia",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "a11a0f9c-2253-468f-a9c0-42e1e38aad96"
+   },
+   {
+    "name": "Plains",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "The Fair Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "0482f941-f94d-4e48-929c-1c540e8b980e"
+   },
+   {
+    "name": "Abdel Adrian, Gorion's Ward",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "396f9198-67b6-45d8-91b4-dc853bff9623"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Annex Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "04baad61-1b51-4602-9e33-0de4a9f34793"
+   },
+   {
+    "name": "Basilica Shepherd",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "81ef3cfa-63e6-4450-af65-da7f05d13cf3"
+   },
+   {
+    "name": "Blade Splicer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "3dac9526-388d-487e-a790-066f83050794"
+   },
+   {
+    "name": "Charming Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "aa7b47e1-7e32-4f2f-aecf-bac7ca197081"
+   },
+   {
+    "name": "Dack Fayden, Helping Hand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.38,
+    "id": "b0db02cb-d029-46d5-9df2-dee980047758"
+   },
+   {
+    "name": "Dawnbringer Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "201f06ef-c180-4ce3-afaf-bec3b14c0222"
+   },
+   {
+    "name": "Daxos, Blessed by the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63"
+   },
+   {
+    "name": "Evangel of Heliod",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "ccc00c82-7c2a-4699-8058-e57f690ece96"
+   },
+   {
+    "name": "Fiend Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.81,
+    "id": "2b497736-e502-4e0c-b5dc-6ce5e9e8d4ab"
+   },
+   {
+    "name": "Flickering Hound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1744ae3c-29b9-4488-9f71-7930034627c6"
+   },
+   {
+    "name": "Flickerwisp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "f6cccf30-2025-49bb-9b1e-240bbef03f27"
+   },
+   {
+    "name": "Helpful Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1b9a0e91-80b5-428f-8f08-931d0631be14"
+   },
+   {
+    "name": "Indoctrination Attendant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "d051bfc7-b402-444d-896e-c3a9562cdb0d"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Knight of the White Orchid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.32,
+    "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d"
+   },
+   {
+    "name": "Kor Cartographer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "6226b346-ca4c-45ea-871c-1a8fb7f9be0d"
+   },
+   {
+    "name": "Koth of the Homestead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "920703fd-2a2f-454b-8829-af8f2afda4f4"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Priest of Ancient Lore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "8b6f7b89-1648-4c2b-8d68-88ad43267c6f"
+   },
+   {
+    "name": "Rescue Girl, First Responder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "699874e3-1ccf-4a6c-8371-61040de82d08"
+   },
+   {
+    "name": "Restoration Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "f17f85d3-58e5-4128-90c5-98b524256af8"
+   },
+   {
+    "name": "Reverent Hoplite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "54153b9c-483e-4e5c-a1ab-b1c8a7a657d4"
+   },
+   {
+    "name": "Rumor Gatherer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5402543-0f0b-4301-8784-473b54aae4b3"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Suture Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.14,
+    "id": "430b96aa-7bb0-4d2b-b265-9c4987db28a2"
+   },
+   {
+    "name": "Unflinching Hortimancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "63f82985-c9c2-4d0a-ac4f-560166bebd9f"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Yoshimaru, Beloved Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "384f3b7d-8d7f-41bf-bebd-64e8babe7fca"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "Celebrate the Mountain-king",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "42fbd61d-e1a6-465d-b1a3-f5ee0869d3af"
+   },
+   {
+    "name": "Far Traveler",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "cabc3688-2362-4757-a5be-087e577c4691"
+   },
+   {
+    "name": "Felidar Retreat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.96,
+    "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74"
+   },
+   {
+    "name": "Ossification",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "0da03224-c1af-438f-96c2-b0e41e1070b7"
+   },
+   {
+    "name": "Retreat to Emeria",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "9f18221f-e900-48ef-9b8e-e8ee52b31939"
+   },
+   {
+    "name": "Seal from Existence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "2ccc29cc-025d-402e-9fe3-75998eb290c9"
+   },
+   {
+    "name": "Way of the Mentor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "1a59d5b1-12d6-486b-bd29-ca371359addd"
+   },
+   {
+    "name": "Cloudshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.44,
+    "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d"
+   },
+   {
+    "name": "Ephemerate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "dfde3f35-7993-45cd-9e08-4246cae3885a"
+   },
+   {
+    "name": "Flicker of Fate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "59e19bac-176c-4e37-bfc8-27c00de7c37f"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Scrollshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6fc278d1-2ea4-4fbc-95cd-a9cd48c3c630"
+   },
+   {
+    "name": "Semester's End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.44,
+    "id": "db2bb091-ac6d-4c99-bdf6-70ffb6291ef0"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "The Eternal Wanderer",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 6,
+    "usd": 2.17,
+    "id": "905f0dd4-0197-45f8-8e7f-396d6dcef600"
+   },
+   {
+    "name": "Against All Odds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "3cd8dd4e-6892-49d7-8fae-97d04f9f6c84"
+   },
+   {
+    "name": "Another Round",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "4f8dc511-e307-4412-bb79-375a6077312d"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "White Sun's Twilight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "ae7a778c-f4a7-447f-90f0-146997e03398"
+   }
+  ],
+  "curve": [
+   6,
+   3,
+   16,
+   17,
+   11,
+   4,
+   5,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 36,
+   "Criaturas": 33,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 4
+  },
+  "usd": 53,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Teleportation Circle",
+   "id": "90140bc0-4a9c-4422-b07c-3400c7ccde56",
+   "usd": 11.26,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.53,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Eerie Interlude",
+   "id": "4ba9f15f-00d2-4797-9228-91b320e85705",
+   "usd": 7.02,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.44,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Felidar Guardian",
+   "id": "44bdbed8-5d21-4bf5-8a32-9623b1139c85",
+   "usd": 2.53,
+   "cmc": 4,
+   "type": "Creature — Cat Beast",
+   "synergy": 0.44,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Conjurer's Closet",
+   "id": "af2115e4-009e-4432-99bb-05e844bc18b6",
+   "usd": 3.89,
+   "cmc": 5,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Elesh Norn, Grand Cenobite",
+   "id": "78c2bfef-06a5-4c7f-8283-ea3fb673b7a1",
+   "usd": 20.14,
+   "cmc": 7,
+   "type": "Legendary Creature — Phyrexian Praetor",
+   "synergy": 0.39,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.32,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Grasp of Fate",
+   "id": "43787574-7700-47ab-b57c-98ef968cce71",
+   "usd": 0.41,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Skyclave Apparition",
+   "id": "e671de25-c47c-48a1-919b-6aa30dab142f",
+   "usd": 0.32,
+   "cmc": 3,
+   "type": "Creature — Kor Spirit",
+   "synergy": 0.32,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915",
+   "large": "https://cards.scryfall.io/large/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915",
+   "png": "https://cards.scryfall.io/png/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.png?1783917915",
+   "art": "https://cards.scryfall.io/art_crop/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915",
+   "border": "https://cards.scryfall.io/border_crop/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915"
+  },
+  "set": "Phyrexia: All Will Be One",
+  "artist": "Dominik Mayer"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Dominik Mayer",
+   "illustration": "cbce85db-0fb3-4696-8ba6-5ce683ee3685",
+   "usd": 63.77,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/420/elesh-norn-mother-of-machines?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915",
+     "large": "https://cards.scryfall.io/large/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915",
+     "png": "https://cards.scryfall.io/png/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.png?1783917915",
+     "art": "https://cards.scryfall.io/art_crop/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915",
+     "border": "https://cards.scryfall.io/border_crop/front/0/8/0835e3b2-7836-47b2-905d-5660a718387c.jpg?1783917915"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Pedro Potier",
+   "illustration": "c1eb529f-9e80-4227-9c4d-df8558f22f43",
+   "usd": 84.43,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/345/elesh-norn-mother-of-machines?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/2/124ceaf6-b22d-4a4f-aa04-41202d72b379.jpg?1783917943",
+     "large": "https://cards.scryfall.io/large/front/1/2/124ceaf6-b22d-4a4f-aa04-41202d72b379.jpg?1783917943",
+     "png": "https://cards.scryfall.io/png/front/1/2/124ceaf6-b22d-4a4f-aa04-41202d72b379.png?1783917943",
+     "art": "https://cards.scryfall.io/art_crop/front/1/2/124ceaf6-b22d-4a4f-aa04-41202d72b379.jpg?1783917943",
+     "border": "https://cards.scryfall.io/border_crop/front/1/2/124ceaf6-b22d-4a4f-aa04-41202d72b379.jpg?1783917943"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Richard Whitters",
+   "illustration": "bd54a42c-d036-4908-87aa-d8ef195a14b4",
+   "usd": 84.74,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/421/elesh-norn-mother-of-machines?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/3/835ba56b-6a8f-4ca7-be05-baedfa3451c0.jpg?1783917913",
+     "large": "https://cards.scryfall.io/large/front/8/3/835ba56b-6a8f-4ca7-be05-baedfa3451c0.jpg?1783917913",
+     "png": "https://cards.scryfall.io/png/front/8/3/835ba56b-6a8f-4ca7-be05-baedfa3451c0.png?1783917913",
+     "art": "https://cards.scryfall.io/art_crop/front/8/3/835ba56b-6a8f-4ca7-be05-baedfa3451c0.jpg?1783917913",
+     "border": "https://cards.scryfall.io/border_crop/front/8/3/835ba56b-6a8f-4ca7-be05-baedfa3451c0.jpg?1783917913"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Junji Ito",
+   "illustration": "d3c71d5d-db89-45ee-9069-b0889e80f7f0",
+   "usd": 136.1,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/415/elesh-norn-mother-of-machines?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/6/8673ccb2-e960-44a9-917b-c53c91e61a94.jpg?1783917914",
+     "large": "https://cards.scryfall.io/large/front/8/6/8673ccb2-e960-44a9-917b-c53c91e61a94.jpg?1783917914",
+     "png": "https://cards.scryfall.io/png/front/8/6/8673ccb2-e960-44a9-917b-c53c91e61a94.png?1783917914",
+     "art": "https://cards.scryfall.io/art_crop/front/8/6/8673ccb2-e960-44a9-917b-c53c91e61a94.jpg?1783917914",
+     "border": "https://cards.scryfall.io/border_crop/front/8/6/8673ccb2-e960-44a9-917b-c53c91e61a94.jpg?1783917914"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Martina Fačková",
+   "illustration": "3307a662-2303-4846-9e2f-21fdfb46c805",
+   "usd": 22.47,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/ONE-10/elesh-norn-mother-of-machines?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/0/e034a0ae-23ff-4435-8f4f-d3f7d988a49f.jpg?1787700398",
+     "large": "https://cards.scryfall.io/large/front/e/0/e034a0ae-23ff-4435-8f4f-d3f7d988a49f.jpg?1787700398",
+     "png": "https://cards.scryfall.io/png/front/e/0/e034a0ae-23ff-4435-8f4f-d3f7d988a49f.png?1787700398",
+     "art": "https://cards.scryfall.io/art_crop/front/e/0/e034a0ae-23ff-4435-8f4f-d3f7d988a49f.jpg?1787700398",
+     "border": "https://cards.scryfall.io/border_crop/front/e/0/e034a0ae-23ff-4435-8f4f-d3f7d988a49f.jpg?1787700398"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Elesh Norn lidera um deck mono-branco que vence com um exército de criaturas, fazendo criaturas saírem e voltarem do campo. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Elesh Norn custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Panharmonicon, Ephemerate, Spirited Companion."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Panharmonicon",
+   "Ephemerate",
+   "Spirited Companion",
+   "Restoration Angel"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "19 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 10,
+   "removal": 19,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 2,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Toda habilidade sua que dispara quando uma permanente entra, dispara duas vezes. As habilidades dos oponentes que dispararia nesse caso não disparam.",
+   "use": "Use criaturas com efeitos fortes ao entrar. Os seus valem dobrado e os dos oponentes deixam de funcionar."
+  }
+ }
+}

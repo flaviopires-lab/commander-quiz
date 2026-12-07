@@ -1,0 +1,833 @@
+{
+ "name": "Zell Dincht",
+ "slug": "zell-dincht",
+ "colors": [
+  "R"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1339,
+ "type": "Legendary Creature — Human Monk",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.jpg?1783906593",
+  "art": "https://cards.scryfall.io/art_crop/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.jpg?1783906593",
+  "small": "https://cards.scryfall.io/small/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.jpg?1783906593"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 37,
+ "strategies": {
+  "voltron": 0.21,
+  "stompy": 0.31,
+  "combat": 0.08,
+  "burn": 0.29,
+  "control": 0.06
+ },
+ "motors": {
+  "landfall": 1,
+  "permanents": 0.06
+ },
+ "table": {
+  "aggro": 0.11,
+  "engine": 0.31
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Landfall",
+  "Ramp",
+  "Burn",
+  "Voltron",
+  "Aggro"
+ ],
+ "oracle": "You may play an additional land on each of your turns.\nZell Dincht gets +1/+0 for each land you control.\nAt the beginning of your end step, return a land you control to its owner's hand.",
+ "manaCost": "{2}{R}",
+ "scryfall": "https://scryfall.com/card/fin/170/zell-dincht?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zell-dincht",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Mina and Denn, Wildborn",
+  "Radha, Heart of Keld",
+  "Multani, Yavimaya's Avatar",
+  "Azusa, Lost but Seeking",
+  "Moraug, Fury of Akoum",
+  "Molimo, Maro-Sorcerer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adventuring Gear",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "361f9b99-5b5d-40da-b4b9-5ad90f6280ee"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Explorer's Scope",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "be120499-fe2f-4c21-982c-566d0dbbddff"
+   },
+   {
+    "name": "Ghirapur Orrery",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "c9bff744-873b-4fa1-8088-5f28bbcdc7b8"
+   },
+   {
+    "name": "Navigation Orb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "d512a77e-2435-4695-9408-df8e17dd1fbd"
+   },
+   {
+    "name": "Seer's Sundial",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "491b8613-d5cd-4749-9c1b-d27a388c616a"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sword of the Animist",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 4.05,
+    "id": "64401acc-d080-4763-b67a-95164c11c69e"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Weather Maker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.53,
+    "id": "aaba62c1-760b-491b-8047-869bb1d3f67e"
+   },
+   {
+    "name": "World Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "70d9ab99-ec8a-402e-ba1d-ffa6c4c84a3f"
+   },
+   {
+    "name": "Conduit Pylons",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "5ffa48cc-b991-4d47-b7ec-cf678915c758"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Ghost Quarter",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "9ad0ff87-81cf-494c-8690-e8602c0a930c"
+   },
+   {
+    "name": "Mountain",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Rumble Arena",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "3f5d2c38-663c-4f64-8cfc-c102462e82ef"
+   },
+   {
+    "name": "Terrain Generator",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.6,
+    "id": "f40e9f0f-8c0d-4bfd-9872-370ce3763006"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Akoum Hellhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "3a5ad1c8-3d70-43ed-9539-2aa6289c5c4a"
+   },
+   {
+    "name": "Akoum Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.42,
+    "id": "f6ba0c10-6707-40f4-8f01-387532df9958"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Captain Michael Burnham",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "e10d6d71-9360-4ecf-97c8-22afb22aaeb7"
+   },
+   {
+    "name": "Cosi's Ravager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "cab3f6db-862f-4d85-9879-6f1b74e67a6a"
+   },
+   {
+    "name": "Dragonmaster Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "a485edea-07cd-48dd-97e7-daeba85553d6"
+   },
+   {
+    "name": "Embodiment of Fury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "92f385d1-a6c5-40b7-bc90-6f71b6f815e7"
+   },
+   {
+    "name": "Koth, the Geomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "54f64e95-5a97-4d7c-9939-7f33a3165562"
+   },
+   {
+    "name": "Molten Man, Inferno Incarnate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "f469d621-25d0-4d8e-909f-47dac0b9c5b0"
+   },
+   {
+    "name": "Moraug, Fury of Akoum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "64213cc2-e8f3-431c-841b-3686e08cada2"
+   },
+   {
+    "name": "Nesting Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "626db678-2dec-4026-af5a-83e834692ba0"
+   },
+   {
+    "name": "Omnath, Locus of the Void",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.7,
+    "id": "727511d8-be1a-4c2e-92f6-5cc9d67a2b0c"
+   },
+   {
+    "name": "Planetary Patrol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "163f5474-138d-4b47-a6f5-b1a0974e56a4"
+   },
+   {
+    "name": "Plated Geopede",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "80d5fa13-1dc3-4f10-860e-70902aca7ac9"
+   },
+   {
+    "name": "PuPu UFO",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "989b52f7-d8a5-4488-9a5d-f14a1d48686d"
+   },
+   {
+    "name": "Sabotender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "12df1295-8b08-4c8e-bac9-55b4f514c0be"
+   },
+   {
+    "name": "Sardian Cliffstomper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "c1c42d56-5b0e-4624-8831-77280f8d56cf"
+   },
+   {
+    "name": "Scampering Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "afcb2a90-d4c0-4c83-8ee7-2ac3a23b4402"
+   },
+   {
+    "name": "Scaretiller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "23eb0fce-2e69-4280-8ee3-85736765fbbd"
+   },
+   {
+    "name": "Skyclave Geopede",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "db9103c9-084f-4ad2-8b7b-ca52be97619d"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spitfire Lagac",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "30f600cd-b696-4f49-9cbc-5a33aa43d04c"
+   },
+   {
+    "name": "Tunneling Geopede",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "d4071152-5e64-4133-88a2-8fa5cb0eeb6c"
+   },
+   {
+    "name": "Valakut Predator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.03,
+    "id": "88318272-8192-4d6d-a22a-eca87abb480d"
+   },
+   {
+    "name": "Burn, Burn, Tree and Fern",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "fceb1a2d-121e-49ad-acf2-1bb5aebec116"
+   },
+   {
+    "name": "Claws of Valakut",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "1bd90bc0-93b6-427f-96ad-b303dcc0383f"
+   },
+   {
+    "name": "Granite Grip",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "908c8414-5eff-4887-9007-43050058c2d0"
+   },
+   {
+    "name": "Retreat to Valakut",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "f7a9ce97-ef6d-468c-b389-8d19c76174c2"
+   },
+   {
+    "name": "Seismic Assault",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "6b2eb4e6-4ce1-4f72-9b3d-b6a44b22bd2e"
+   },
+   {
+    "name": "Valakut Exploration",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.82,
+    "id": "18cb7bf6-9c7c-4e62-a678-7b75862e2f64"
+   },
+   {
+    "name": "Zektar Shrine Expedition",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "f12d2c01-0ef2-40e6-8c7d-8512e2c8c074"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Downhill Charge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "8d7ef860-f248-4b14-8080-592121983d83"
+   },
+   {
+    "name": "Seismic Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "972d0b03-8602-4ada-86b9-4262941bae67"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Ajani Unrelenting",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 6,
+    "usd": 6.95,
+    "id": "bc3c096f-7f6c-474c-a2c8-75d3e6ddd6f5"
+   },
+   {
+    "name": "Koth, Fire of Resistance",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "555bcc67-cc74-4f84-b00b-170480cce839"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Call the Mountain Chocobo",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "b2e1986c-2852-4843-bdc4-eddb727ba3d4"
+   },
+   {
+    "name": "Choco-Comet",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "8d8d3903-a7f4-4cd8-8d29-b4a173e4fbb2"
+   },
+   {
+    "name": "Cleansing Wildfire",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "492d77e5-acc6-41b8-8930-f39d69234919"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Mizzium Mortars",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "544b2931-0af1-4743-b7c1-91e1dc9294d5"
+   },
+   {
+    "name": "Spitting Earth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "de1aa8f9-8200-4ddd-9ab5-1a8181cc1792"
+   },
+   {
+    "name": "Suplex",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f61693a2-7042-44e0-85ba-9bf12ab94e7e"
+   }
+  ],
+  "curve": [
+   5,
+   7,
+   15,
+   17,
+   10,
+   1,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 40,
+   "Criaturas": 24,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 2,
+   "Feitiços": 8
+  },
+  "usd": 37,
+  "priced": 60
+ },
+ "upgrades": [
+  {
+   "name": "Geode Rager",
+   "id": "1c5974dd-78fc-4bfb-8678-72041c797584",
+   "usd": 1.41,
+   "cmc": 6,
+   "type": "Creature — Elemental",
+   "synergy": 0.69,
+   "inclusion": 0.71,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Valakut, the Molten Pinnacle",
+   "id": "37bce60d-2cb0-4772-9f5c-122a7ed426a0",
+   "usd": 21.06,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.56,
+   "inclusion": 0.81,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Crucible of Worlds",
+   "id": "7f4893ef-f983-418b-b7a4-5f073c844545",
+   "usd": 33.73,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.62,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Walking Atlas",
+   "id": "53515042-e729-4a7c-ac3b-36ef70dbbe8d",
+   "usd": 1.63,
+   "cmc": 2,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.62,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Expedition Map",
+   "id": "08e66835-c228-48fa-bcaa-eb96edbd4f5a",
+   "usd": 1.42,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.58,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Desert Were-Worm",
+   "id": "fc12c22a-11ff-4fb0-bc42-dd8490b8efb7",
+   "usd": 0.36,
+   "cmc": 6,
+   "type": "Creature — Dragon Wurm",
+   "synergy": 0.5,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nahiri's Lithoforming",
+   "id": "06bb4bc1-6ef9-4015-9f5f-36f51dbac87e",
+   "usd": 0.59,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.51,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Last Light of Durin's Day",
+   "id": "df29484b-de4b-4bab-995a-7605745780d9",
+   "usd": 0.31,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.49,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475",
+   "large": "https://cards.scryfall.io/large/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475",
+   "png": "https://cards.scryfall.io/png/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.png?1783906475",
+   "art": "https://cards.scryfall.io/art_crop/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475",
+   "border": "https://cards.scryfall.io/border_crop/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475"
+  },
+  "set": "Final Fantasy",
+  "artist": "Kevin Sidharta"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kevin Sidharta",
+   "illustration": "4ebe55f8-1eff-43de-b700-7cb4790b82a0",
+   "usd": 2.04,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/468/zell-dincht?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475",
+     "large": "https://cards.scryfall.io/large/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475",
+     "png": "https://cards.scryfall.io/png/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.png?1783906475",
+     "art": "https://cards.scryfall.io/art_crop/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475",
+     "border": "https://cards.scryfall.io/border_crop/front/2/5/25d28011-f0a6-4d7b-ab87-aae0fe354d9e.jpg?1783906475"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kevin Sidharta",
+   "illustration": "4ebe55f8-1eff-43de-b700-7cb4790b82a0",
+   "usd": 0.45,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/170/zell-dincht?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.jpg?1783906593",
+     "large": "https://cards.scryfall.io/large/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.jpg?1783906593",
+     "png": "https://cards.scryfall.io/png/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.png?1783906593",
+     "art": "https://cards.scryfall.io/art_crop/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.jpg?1783906593",
+     "border": "https://cards.scryfall.io/border_crop/front/1/3/135d6b27-9168-4513-9d7d-56edae048857.jpg?1783906593"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zell Dincht lidera um deck mono-vermelho que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zell Dincht custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Sabotender, Valakut Exploration, Tunneling Geopede."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Sabotender",
+   "Valakut Exploration",
+   "Tunneling Geopede",
+   "Koth, the Geomancer"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 15 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 8,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 19,
+   "tutor": 2,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Você joga um terreno extra por turno e Zell ganha +1/+0 por terreno. No fim do turno, devolve um terreno à mão.",
+   "use": "Use terrenos com efeitos ao entrar. Jogue de novo todo turno."
+  }
+ }
+}

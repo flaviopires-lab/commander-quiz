@@ -1,0 +1,919 @@
+{
+ "name": "The Mycotyrant",
+ "slug": "the-mycotyrant",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 9345,
+ "type": "Legendary Creature — Elder Fungus",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.jpg?1783913730",
+  "art": "https://cards.scryfall.io/art_crop/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.jpg?1783913730",
+  "small": "https://cards.scryfall.io/small/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.jpg?1783913730"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 33,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.06,
+  "aristocrats": 0.33,
+  "mill": 1,
+  "combo": 0.08,
+  "reanimator": 0.74
+ },
+ "motors": {
+  "counters": 0.06
+ },
+ "table": {
+  "engine": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Mill",
+  "Tokens",
+  "Self-Mill",
+  "Dredge",
+  "Reanimator",
+  "Graveyard"
+ ],
+ "oracle": "Trample\nThe Mycotyrant's power and toughness are each equal to the number of creatures you control that are Fungi and/or Saprolings.\nAt the beginning of your end step, create X 1/1 black Fungus creature tokens with \"This token can't block,\" where X is the number of times you descended this turn. (You descend each time a permanent card is put into your graveyard from anywhere.)",
+ "manaCost": "{1}{B}{G}",
+ "scryfall": "https://scryfall.com/card/lci/235/the-mycotyrant?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-mycotyrant",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Slimefoot, the Stowaway",
+  "Nemata, Primeval Warden",
+  "Ghave, Guru of Spores",
+  "Izoni, Thousand-Eyed",
+  "Old Rutstein",
+  "Grist, the Hunger Tide"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Perpetual Timepiece",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "6edbedf9-273f-4d7f-80a2-705858bd4d6d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.16,
+    "id": "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8"
+   },
+   {
+    "name": "Akawalli, the Seething Tower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "3ee62dd1-97d0-4e5d-8937-26c9e51e9414"
+   },
+   {
+    "name": "Brightcap Badger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.61,
+    "id": "0e843102-b8cc-4bc8-872e-79924197f4cc"
+   },
+   {
+    "name": "Broodrage Mycoid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "08318a16-a9ed-42c8-9433-876b7a72e368"
+   },
+   {
+    "name": "Cankerbloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "89b39293-6f57-4294-85fc-c718bdbb4d40"
+   },
+   {
+    "name": "Deathbloom Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "dc4513e1-9978-44ce-b7a5-4e2b5b63ad9e"
+   },
+   {
+    "name": "Deathbonnet Sprout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "a2cda10b-7cd5-4cf5-87bd-c3b8c6aa2b47"
+   },
+   {
+    "name": "Deathcap Marionette",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ccc9d22c-dfce-4136-aed8-a5fe9bb852f2"
+   },
+   {
+    "name": "Deathspore Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "74c1b368-6fb0-4430-807e-d124f3077361"
+   },
+   {
+    "name": "Golgari Thug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "6a8c5d3b-71b4-4e99-82e9-dfc0b98698b0"
+   },
+   {
+    "name": "Insidious Fungus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.5,
+    "id": "d60d2e62-06da-410a-81ed-6cebb2632fb6"
+   },
+   {
+    "name": "Kagha, Shadow Archdruid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "6351adc8-2e44-4e5c-ae58-975b7332155e"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Mycoloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "924976cf-9b46-4cbf-ab27-07ca72a21608"
+   },
+   {
+    "name": "Myconid Spore Tender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "70408d70-1e4b-41f0-80b1-0d37b3a3918c"
+   },
+   {
+    "name": "Nemata, Primeval Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.71,
+    "id": "adcd556d-351f-4faf-9456-0e47def69a69"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Old Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "625b8023-2ef1-4b7b-9e48-4f774fee14e0"
+   },
+   {
+    "name": "Rot Shambler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "6e13e1c2-376f-4ce6-bdc0-e000e99e5b9c"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Skull Prophet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126"
+   },
+   {
+    "name": "Slimefoot, the Stowaway",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "cb12173d-3afb-4e8b-b612-fa7737a8c6c2"
+   },
+   {
+    "name": "Splinterfright",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d4d5aafc-b1a6-4387-b9bf-59fca23fff94"
+   },
+   {
+    "name": "Sporecrown Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "c777a938-c413-4eb5-a5fe-c1710dc18ab0"
+   },
+   {
+    "name": "Sporemound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "90594c9c-95a5-4d3c-9005-863fa710cdbd"
+   },
+   {
+    "name": "Sporoloth Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "57a96041-1b20-464e-9119-93c19675ac46"
+   },
+   {
+    "name": "Stinkweed Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.63,
+    "id": "2ab08d69-210b-4b06-88a2-45281a1a4e1e"
+   },
+   {
+    "name": "Synapse Necromage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "efeb22a4-37bf-487a-9cf4-74de4cbbc0a3"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Tendril of the Mycotyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "afa464fe-978f-43de-ac35-79be4b12f0d9"
+   },
+   {
+    "name": "Thallid Soothsayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "ff6c08d7-9b2d-475f-9acb-f8a995e7e804"
+   },
+   {
+    "name": "Undercellar Myconid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "fbd215e0-0de9-4382-9d8f-9b8d1ec5449d"
+   },
+   {
+    "name": "Utopia Mycon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.7,
+    "id": "5664e121-d3f1-4ff5-9576-ef515e22bde7"
+   },
+   {
+    "name": "Cemetery Tampering",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "b6d4cf14-c43e-454b-ae76-3678617067f8"
+   },
+   {
+    "name": "Crawling Infestation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "3a404d9b-02dd-45bc-b3eb-bc28452da22e"
+   },
+   {
+    "name": "Crawling Sensation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d60bde4-5418-483f-9a75-17cf61927749"
+   },
+   {
+    "name": "Fungal Plots",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "cc306b05-d991-4048-8390-6f404268d249"
+   },
+   {
+    "name": "Insidious Roots",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.96,
+    "id": "0bb91a22-2040-4a37-85f8-5f22de8c5907"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "The Mending of Dominaria",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "6887f55f-7ac0-49b3-a3ed-6cdbd0ce7fe0"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Another Chance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "20d9eb9f-2fcc-49f0-99c1-bad748239466"
+   },
+   {
+    "name": "Fungal Rebirth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "52abf994-78d6-40dd-9d43-19ae8176e3bd"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Join the Dead",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "b5bf6c25-a7d7-40b6-aa19-f852d348967f"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Fungal Sprouting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "97413ae3-037e-4786-85a3-e92604acd771"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Saproling Migration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "52589a1d-bb98-4af2-8813-8598fb20b4f2"
+   },
+   {
+    "name": "Saproling Symbiosis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 1.47,
+    "id": "64ae774a-c1de-4c9e-a2ec-86d71cb2d1db"
+   },
+   {
+    "name": "Squirming Emergence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "8ee16629-f9be-4cdb-bf52-1d640781ee00"
+   }
+  ],
+  "curve": [
+   3,
+   6,
+   19,
+   18,
+   10,
+   6,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 8
+  },
+  "usd": 33,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Golgari Grave-Troll",
+   "id": "d332acbc-6224-43bc-a509-3a7edc877423",
+   "usd": 2.11,
+   "cmc": 5,
+   "type": "Creature — Troll Skeleton",
+   "synergy": 0.51,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ripples of Undeath",
+   "id": "a201d1bc-e3fe-4f59-bd48-3683996ac308",
+   "usd": 9.11,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Stitcher's Supplier",
+   "id": "2edcde06-b326-476e-884d-770187c785fe",
+   "usd": 0.35,
+   "cmc": 1,
+   "type": "Creature — Zombie",
+   "synergy": 0.46,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Aftermath Analyst",
+   "id": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259",
+   "usd": 2.05,
+   "cmc": 2,
+   "type": "Creature — Elf Detective",
+   "synergy": 0.45,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.31,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hedge Shredder",
+   "id": "39e83502-2ffd-4169-94e3-116701323ed5",
+   "usd": 3.78,
+   "cmc": 4,
+   "type": "Artifact — Vehicle",
+   "synergy": 0.38,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Dakmor Salvage",
+   "id": "72474b66-1dda-409d-8703-b026c1777081",
+   "usd": 0.33,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Ayara, First of Locthwain",
+   "id": "ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1",
+   "usd": 5.18,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Noble",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "The Mycotyrant",
+    "Morality Shift",
+    "Epic Struggle"
+   ],
+   "results": [
+    "Near-infinite creature tokens",
+    "Near-infinite creature ETB",
+    "Near-infinitely large creature"
+   ],
+   "id": "3244-4688-5171"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704",
+   "large": "https://cards.scryfall.io/large/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704",
+   "png": "https://cards.scryfall.io/png/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.png?1783913704",
+   "art": "https://cards.scryfall.io/art_crop/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704",
+   "border": "https://cards.scryfall.io/border_crop/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704"
+  },
+  "set": "The Lost Caverns of Ixalan",
+  "artist": "Andy Brase"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "The Lost Caverns of Ixalan",
+   "setCode": "lci",
+   "released": "2023-11-17",
+   "artist": "Andy Brase",
+   "illustration": "975e30ea-bac6-477a-95f3-8b1845c989af",
+   "usd": 2.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lci/305/the-mycotyrant?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704",
+     "large": "https://cards.scryfall.io/large/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704",
+     "png": "https://cards.scryfall.io/png/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.png?1783913704",
+     "art": "https://cards.scryfall.io/art_crop/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704",
+     "border": "https://cards.scryfall.io/border_crop/front/b/2/b27e6494-6f64-4adf-96ca-65a17100b8fe.jpg?1783913704"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The Lost Caverns of Ixalan",
+   "setCode": "lci",
+   "released": "2023-11-17",
+   "artist": "Chase Stone",
+   "illustration": "8b99ea9d-061a-49f3-90f7-37282610d5aa",
+   "usd": 1.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lci/235/the-mycotyrant?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.jpg?1783913730",
+     "large": "https://cards.scryfall.io/large/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.jpg?1783913730",
+     "png": "https://cards.scryfall.io/png/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.png?1783913730",
+     "art": "https://cards.scryfall.io/art_crop/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.jpg?1783913730",
+     "border": "https://cards.scryfall.io/border_crop/front/c/a/caef93cc-70d0-4cce-9aaa-13c0931b2ef7.jpg?1783913730"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Mycotyrant lidera um deck preto e verde (Golgari) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Mycotyrant custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Skull Prophet, Mycoloth, Cankerbloom."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Skull Prophet",
+   "Mycoloth",
+   "Cankerbloom",
+   "Nyx Weaver"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 21 cartas da lista também. O campo enche rápido.",
+    "n": 25
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 13,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 17,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 25,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "É do tamanho do número de fungos e saprolingues que você tem. No fim do turno, cria fungos 1/1 igual ao número de permanentes que foram para o seu cemitério no turno.",
+   "use": "Use cartas que enchem o cemitério de permanentes. Cada uma vira um fungo, e Mycotyrant cresce junto."
+  }
+ }
+}

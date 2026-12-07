@@ -1,0 +1,953 @@
+{
+ "name": "Xanathar, Guild Kingpin",
+ "slug": "xanathar-guild-kingpin",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 2883,
+ "type": "Legendary Creature — Beholder",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.jpg?1783926441",
+  "art": "https://cards.scryfall.io/art_crop/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.jpg?1783926441",
+  "small": "https://cards.scryfall.io/small/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.jpg?1783926441"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 58,
+ "strategies": {
+  "mill": 0.21,
+  "control": 0.51,
+  "theft": 1,
+  "combo": 0.07
+ },
+ "motors": {
+  "permanents": 0.06
+ },
+ "table": {
+  "engine": 0.05,
+  "reactive": 0.51
+ },
+ "tribes": {},
+ "topTags": [
+  "Theft",
+  "Control",
+  "Mill",
+  "Exile",
+  "Combo",
+  "Artifacts"
+ ],
+ "oracle": "At the beginning of your upkeep, choose target opponent. Until end of turn, that player can't cast spells, you may look at the top card of their library any time, you may play the top card of their library, and you may spend mana as though it were mana of any color to cast spells this way.",
+ "manaCost": "{4}{U}{B}",
+ "scryfall": "https://scryfall.com/card/afr/239/xanathar-guild-kingpin?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/xanathar-guild-kingpin",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tasha, the Witch Queen",
+  "Sen Triplets",
+  "Captain N'ghathrod",
+  "Evelyn, the Covetous",
+  "Gonti, Lord of Luxury",
+  "Jeleva, Nephalia's Scourge"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Codex Shredder",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4f5a3293-f3e7-4f68-af6a-b478959226c1"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Ghoulcaller's Bell",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "863e7c2a-698c-4dce-a10b-ca58e4affa57"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Lantern of Insight",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 2.9,
+    "id": "cb0e4c78-75fe-4692-b177-974b148f0614"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Neurok Stealthsuit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": null,
+    "id": "d5e58c74-0ba6-452a-94a6-8256c4f6aba8"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Thran Dynamo",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 4.44,
+    "id": "7ce5f12e-fc02-42f8-a5ca-b523050d4650"
+   },
+   {
+    "name": "Worn Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "ace686ad-9e3f-41b3-b8eb-d1b6d45eb4e1"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Duskmantle, House of Shadow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "2d3c85e2-58a5-4469-85ea-7e89268f310c"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jwar Isle Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "6d103181-25a1-4928-ac37-adf11038d5b5"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Cathartic Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "8e63626d-f55c-4155-9712-511f591c0614"
+   },
+   {
+    "name": "Dakra Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "8e5f71ca-e7d9-4f9a-adf1-40353693deea"
+   },
+   {
+    "name": "Elder Brain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.67,
+    "id": "b82a13bf-da32-4c12-a9dd-271d8ca45c21"
+   },
+   {
+    "name": "Evil Twin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "7b1969ce-3bf1-4beb-bbf8-22edfda8e3f8"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Hostage Taker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "c168af49-acae-45de-8c62-0e6d1006f325"
+   },
+   {
+    "name": "Intellect Devourer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f143c057-3a35-4cb9-ad13-54e7667f4896"
+   },
+   {
+    "name": "Lazav, Dimir Mastermind",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "003dc436-a3af-4e65-b4f8-387155fbcb85"
+   },
+   {
+    "name": "Mind Flayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2ae53d84-208e-4db8-bf07-4026261601f7"
+   },
+   {
+    "name": "Nightveil Specter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.53,
+    "id": "e3754b8c-16d2-41e3-b41b-4b2e70833e82"
+   },
+   {
+    "name": "Palladium Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "f7c6aba3-38c3-45d1-83e1-40829eb07862"
+   },
+   {
+    "name": "Scrib Nibblers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "4170ddd3-53bd-4ec7-82c0-4fb48f400aa5"
+   },
+   {
+    "name": "Sphinx of the Second Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 5.72,
+    "id": "be2d74cd-76fb-4bca-99b5-07749aef4d06"
+   },
+   {
+    "name": "Thief of Sanity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.5,
+    "id": "94946d6c-1edb-46e9-a5ae-0ca2a016a7cd"
+   },
+   {
+    "name": "Thieving Amalgam",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.8,
+    "id": "c6225b97-396f-4969-954c-f2885da70c1b"
+   },
+   {
+    "name": "Thieving Skydiver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "06996ff1-7f57-4e73-940a-a58c4482cadd"
+   },
+   {
+    "name": "Thieving Varmint",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.96,
+    "id": "8e66d567-9f06-47c1-aa9f-f29ba5e9906a"
+   },
+   {
+    "name": "Trinket Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.59,
+    "id": "9a7800f7-95cd-4f5c-b054-4afad8924367"
+   },
+   {
+    "name": "Wizened Snitches",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "bf35807a-a003-4a99-a883-03b8e097f1b2"
+   },
+   {
+    "name": "Control Magic",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.65,
+    "id": "84992800-9bad-4598-afd4-f1e59d2e0956"
+   },
+   {
+    "name": "Curator's Ward",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "10cc417f-0ea7-47a8-b7d0-aa8d20168faf"
+   },
+   {
+    "name": "Jace's Erasure",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "970f4f34-f834-41a7-aff1-7cef82cefc74"
+   },
+   {
+    "name": "Paradox Haze",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 4.67,
+    "id": "a7c74def-83e5-4420-989d-2304bf4743ae"
+   },
+   {
+    "name": "Psychic Surgery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "51ea9a6d-d6ca-48cb-adac-958ad0e7440c"
+   },
+   {
+    "name": "Telepathy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.06,
+    "id": "ce03b4b4-612b-4fc9-b063-b0d367712eaf"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Aetherspouts",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.72,
+    "id": "b5cb6da6-d43b-4ad1-bb77-9eeb6d15240c"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Dramatic Reversal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "2ad14406-4504-4951-83f0-82c298964d6c"
+   },
+   {
+    "name": "Expel from Orazca",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "64f5119f-3921-48a5-a8fb-0cb1bbabde30"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Hinder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6ebaedfd-3f65-4867-bb59-df548a6eb113"
+   },
+   {
+    "name": "Memory Lapse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6e42ae5d-aa09-4087-98ec-4da31a95b2a5"
+   },
+   {
+    "name": "Memory Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.52,
+    "id": "4d9b3d8d-4941-44ca-b829-d53242feba1e"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Predict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.96,
+    "id": "349ac7e6-af38-4dc3-abfe-369564c75630"
+   },
+   {
+    "name": "Siphon Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "28a6b23f-a854-469a-9b06-119507dd9d42"
+   },
+   {
+    "name": "Thought Scour",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "4afee6b3-55a4-44e5-b08c-85e0c813cd09"
+   },
+   {
+    "name": "Vanishment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "dece40c1-790c-4471-a790-1d356b345603"
+   },
+   {
+    "name": "Tasha, the Witch Queen",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 5.58,
+    "id": "b1c5f679-82d0-4434-9f13-d39ad57282b8"
+   },
+   {
+    "name": "Cruelclaw's Heist",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "84344ded-b5e4-42f6-8583-2a66d1f6ef50"
+   },
+   {
+    "name": "Extract Brain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c3a4a44-5e75-42a4-8140-2105c2becff9"
+   },
+   {
+    "name": "Extract from Darkness",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "e0769e3f-d27d-4aff-8da0-f03c10b8650b"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Inevitable Betrayal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": 0.75,
+    "id": "71725895-38cd-4017-bbf0-0b7dc9b5db60"
+   },
+   {
+    "name": "Pilfered Plans",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "c4628454-65f0-4cf7-82b5-3c33e0b3a705"
+   },
+   {
+    "name": "Portent",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "5b360632-9c81-4b9c-8b9f-ac0b51c974a0"
+   },
+   {
+    "name": "Set Adrift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.09,
+    "id": "cdad122d-a872-449f-9a7c-0f054b711d11"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   }
+  ],
+  "curve": [
+   10,
+   8,
+   17,
+   10,
+   11,
+   4,
+   1,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 15,
+   "Terrenos": 35,
+   "Criaturas": 19,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 14,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 58,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Bribery",
+   "id": "f6f35500-8d62-40cf-859d-a63f6973221a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.55,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Agent of Treachery",
+   "id": "cc6686e6-4535-49be-b0b3-e76464656cd2",
+   "usd": 6.36,
+   "cmc": 7,
+   "type": "Creature — Human Rogue",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Drown in the Loch",
+   "id": "eb7b9762-740b-4c1c-a411-20dbf023aea5",
+   "usd": 1.45,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.3,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Brainstealer Dragon",
+   "id": "b746bd4a-4f47-4b23-8c77-f9bc97fc0be4",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Notion Thief",
+   "id": "f675f509-4343-4568-96dd-265626cb6c2b",
+   "usd": 1.45,
+   "cmc": 4,
+   "type": "Creature — Human Rogue",
+   "synergy": 0.32,
+   "inclusion": 0.43,
+   "gameChanger": true,
+   "list": "Creatures"
+  },
+  {
+   "name": "Gríma, Saruman's Footman",
+   "id": "a3eb7d7f-7548-47e8-a4a7-09385a4777e9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Cunning Rhetoric",
+   "id": "4a163794-db93-4cf6-a2ea-1af288109dc1",
+   "usd": 2.47,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Baleful Strix",
+   "id": "be8439e6-f779-49f0-806a-b04995697a6a",
+   "usd": 6.23,
+   "cmc": 2,
+   "type": "Artifact Creature — Bird",
+   "synergy": 0.23,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711",
+   "large": "https://cards.scryfall.io/large/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711",
+   "png": "https://cards.scryfall.io/png/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.png?1783909711",
+   "art": "https://cards.scryfall.io/art_crop/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711",
+   "border": "https://cards.scryfall.io/border_crop/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Ricardo Cavolo"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-08-27",
+   "artist": "Ricardo Cavolo",
+   "illustration": "4a135ad6-e94f-41cf-a342-d24c93731007",
+   "usd": 8.52,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1785/xanathar-guild-kingpin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711",
+     "large": "https://cards.scryfall.io/large/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711",
+     "png": "https://cards.scryfall.io/png/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.png?1783909711",
+     "art": "https://cards.scryfall.io/art_crop/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711",
+     "border": "https://cards.scryfall.io/border_crop/front/3/e/3e3f1cd3-e93b-4b59-bcf2-e1c850ef7572.jpg?1783909711"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Adventures in the Forgotten Realms",
+   "setCode": "afr",
+   "released": "2021-07-23",
+   "artist": "Kieran Yanner",
+   "illustration": "e4d909a0-bf42-493c-a16a-4bf3b079bbe2",
+   "usd": 2.61,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/afr/391/xanathar-guild-kingpin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/5/85d4caf8-06cf-4320-a744-988a551d23e5.jpg?1783926383",
+     "large": "https://cards.scryfall.io/large/front/8/5/85d4caf8-06cf-4320-a744-988a551d23e5.jpg?1783926383",
+     "png": "https://cards.scryfall.io/png/front/8/5/85d4caf8-06cf-4320-a744-988a551d23e5.png?1783926383",
+     "art": "https://cards.scryfall.io/art_crop/front/8/5/85d4caf8-06cf-4320-a744-988a551d23e5.jpg?1783926383",
+     "border": "https://cards.scryfall.io/border_crop/front/8/5/85d4caf8-06cf-4320-a744-988a551d23e5.jpg?1783926383"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Adventures in the Forgotten Realms",
+   "setCode": "afr",
+   "released": "2021-07-23",
+   "artist": "Kieran Yanner",
+   "illustration": "e4d909a0-bf42-493c-a16a-4bf3b079bbe2",
+   "usd": 2.21,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/afr/239/xanathar-guild-kingpin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.jpg?1783926441",
+     "large": "https://cards.scryfall.io/large/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.jpg?1783926441",
+     "png": "https://cards.scryfall.io/png/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.png?1783926441",
+     "art": "https://cards.scryfall.io/art_crop/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.jpg?1783926441",
+     "border": "https://cards.scryfall.io/border_crop/front/5/b/5bc58050-a615-4090-9cf5-cd49ccb4e2c6.jpg?1783926441"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Xanathar lidera um deck azul e preto (Dimir) que usa as cartas dos próprios oponentes contra eles, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Xanathar custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Thief of Sanity, Tasha, the Witch Queen, Lantern of Insight."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Thief of Sanity",
+   "Tasha, the Witch Queen",
+   "Lantern of Insight",
+   "Gonti, Lord of Luxury"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "O próprio comandante faz isso. Os outros ficam limitados no que podem fazer.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 10,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 4,
+   "theft": 1,
+   "tokens": 1,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "No início do seu turno, um oponente não pode conjurar mágicas no turno e você pode jogar as cartas do topo do deck dele.",
+   "use": "Proteja Xanathar. Todo turno você trava um oponente e usa as cartas dele."
+  }
+ }
+}

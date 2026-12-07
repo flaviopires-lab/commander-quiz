@@ -1,0 +1,854 @@
+{
+ "name": "Zuko, Conflicted",
+ "slug": "zuko-conflicted",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "avatar",
+ "popularity": 429,
+ "type": "Legendary Creature — Human Rogue",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.jpg?1783904917",
+  "art": "https://cards.scryfall.io/art_crop/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.jpg?1783904917",
+  "small": "https://cards.scryfall.io/small/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.jpg?1783904917"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 33,
+ "strategies": {
+  "stompy": 0.5,
+  "combat": 0.56,
+  "aristocrats": 0.19,
+  "burn": 1,
+  "control": 0.13,
+  "theft": 0.5,
+  "combo": 0.19,
+  "spells": 0.06,
+  "reanimator": 0.13,
+  "chaos": 0.31
+ },
+ "motors": {
+  "draw": 0.06,
+  "counters": 0.19
+ },
+ "table": {
+  "aggro": 0.25,
+  "engine": 0.44,
+  "reactive": 0.13,
+  "politics": 0.56
+ },
+ "tribes": {},
+ "topTags": [
+  "Group Slug",
+  "Forced Combat",
+  "Group Hug",
+  "Big Mana",
+  "Donate",
+  "Burn"
+ ],
+ "oracle": "At the beginning of your first main phase, choose one that hasn't been chosen and you lose 2 life —\n• Draw a card.\n• Put a +1/+1 counter on Zuko.\n• Add {R}.\n• Exile Zuko, then return him to the battlefield under an opponent's control.",
+ "manaCost": "{B}{R}",
+ "scryfall": "https://scryfall.com/card/tla/253/zuko-conflicted?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zuko-conflicted",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Blim, Comedic Genius",
+  "Xantcha, Sleeper Agent",
+  "Jon Irenicus, Shattered One",
+  "Zedruu the Greathearted",
+  "The Beamtown Bullies",
+  "Khârn the Betrayer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Blinkmoth Urn",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 2.32,
+    "id": "3879faf0-6e39-4275-82f6-7fb5c70fc6ce"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "God-Pharaoh's Statue",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.77,
+    "id": "7dce06ba-c1e1-45ec-82a7-fc10b0fa8870"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Hithlain Rope",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "bbe6e907-eafb-402c-8b8f-4c01fb168a0b"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Boiling Rock Prison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "1c2e2220-54d1-4180-93a0-964e3b0ba8b8"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Fire Nation Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.26,
+    "id": "c91ac3f2-9fcd-4b41-a168-ae7f70b67d3c"
+   },
+   {
+    "name": "Molten Slagheap",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.15,
+    "id": "4d952491-3a33-42af-9748-d2cb9c5a2f76"
+   },
+   {
+    "name": "Mountain",
+    "qty": 17,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Akroan Horse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "31a8954f-467d-4eb9-8a48-d25bae9529b8"
+   },
+   {
+    "name": "Alexios, Deimos of Kosmos",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "e81b94b2-4052-4686-a788-9baf0fa0f81a"
+   },
+   {
+    "name": "Aurora Phoenix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "f9a9e74f-8090-4314-9361-97777fb7b63a"
+   },
+   {
+    "name": "Bladegriff Prototype",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "0093bdcf-6626-40ab-9b87-8ab9e4a306a4"
+   },
+   {
+    "name": "Bloodlust Inciter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "3daa8b57-f669-4b5a-bb27-e84e8e31e307"
+   },
+   {
+    "name": "Bloodvial Purveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3378560e-de65-412b-b5c4-29c517bc8fa8"
+   },
+   {
+    "name": "Boar-q-pine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "087a445c-5f63-45d6-83e8-20d22650db20"
+   },
+   {
+    "name": "Fire Nation Archers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "e83ee667-7726-42e9-9483-6cfc6f9ce638"
+   },
+   {
+    "name": "Fire Nation Cadets",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "1a3a862c-9c9a-41cd-94d1-2d0cff22a6cd"
+   },
+   {
+    "name": "Fire Navy Trebuchet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "e58372cc-9a89-47a4-a0db-df5435e26cd3"
+   },
+   {
+    "name": "Firebending Student",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0aa41062-6c2d-40b4-83e2-cad06ac1e3bf"
+   },
+   {
+    "name": "Gix, Yawgmoth Praetor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.95,
+    "id": "135c5948-4c95-4f24-b648-eda55ab637c8"
+   },
+   {
+    "name": "Humble Defector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d17c10a1-12fe-4a58-81ed-03a8bdd06686"
+   },
+   {
+    "name": "Lavaleaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "82902488-d178-4752-bcfb-dd3050654d23"
+   },
+   {
+    "name": "Lo and Li, Twin Tutors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "cba9260d-ef07-4429-99f9-6004cc1fea0f"
+   },
+   {
+    "name": "Marching Duodrone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "822e46fc-1ebc-4151-bfd3-333fa6b77816"
+   },
+   {
+    "name": "Noxious Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "289c11b7-a460-4a2f-b11a-e1ba54bd1f34"
+   },
+   {
+    "name": "Oft-Nabbed Goat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "4030bfab-867c-4724-904e-3e8b631f075e"
+   },
+   {
+    "name": "Pirate Peddlers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "5c998994-6c3b-4f34-9b31-babba2b17266"
+   },
+   {
+    "name": "Ran and Shaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "6436e2d0-989f-47e3-90bc-9cde82a2ddb4"
+   },
+   {
+    "name": "Rankle and Torbran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "32316153-e57b-45a2-a0fb-153426c5735e"
+   },
+   {
+    "name": "Sandstone Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "c7333ea3-2c98-405a-a5cc-eecba9b14a00"
+   },
+   {
+    "name": "Steel Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "548cbc66-d915-4b94-86da-4c909a1ce645"
+   },
+   {
+    "name": "Underworld Cerberus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "3a078c3d-88db-4459-9667-ce610ae2f660"
+   },
+   {
+    "name": "Zuko, Exiled Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "6a73b372-9c0e-4a85-89d2-440163330687"
+   },
+   {
+    "name": "Fervor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 4.09,
+    "id": "a88515c2-4b4f-4d16-9f50-149ef012e961"
+   },
+   {
+    "name": "Obsessive Pursuit",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "76c0043c-5599-4463-9a2f-94ec801c1706"
+   },
+   {
+    "name": "Rune of Speed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "47faee66-b274-466a-890e-bb396dda943d"
+   },
+   {
+    "name": "Spiteful Visions",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.62,
+    "id": "3be610eb-790f-4f47-a92a-34fe704cc8e0"
+   },
+   {
+    "name": "The Eldest Reborn",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "4d29351e-5608-40e8-8220-6c9635d48ad4"
+   },
+   {
+    "name": "Turf War",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "5e7fecbd-66f6-44b7-8fe4-b9b5bfce3e2c"
+   },
+   {
+    "name": "Underworld Connections",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "1df71add-7bb6-4687-bb69-cf4450adb7dc"
+   },
+   {
+    "name": "Azula Always Lies",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "416b9207-a2af-44d1-9b87-4943f6e46d42"
+   },
+   {
+    "name": "Combustion Technique",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "fdcca576-2ef2-44cc-9944-a92bd146444a"
+   },
+   {
+    "name": "Heartless Act",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "b57c57a8-d72b-4c6c-a2db-a7ef61190f42"
+   },
+   {
+    "name": "How to Start a Riot",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "23b3bf1e-ea85-47f5-8473-4d16615f68d7"
+   },
+   {
+    "name": "Lightning Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+   },
+   {
+    "name": "Roku's Mastery",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "c6d9145b-cef7-4e39-8f62-0e5a6a1f08a3"
+   },
+   {
+    "name": "Sold Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.06,
+    "id": "1affba6d-2cca-4cdf-8690-1e23ffbe8462"
+   },
+   {
+    "name": "Solstice Revelations",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "f22ac19f-66fb-4d54-9f09-495a20a29577"
+   },
+   {
+    "name": "Zuko's Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "ad8933d6-cdc7-4d60-a78e-b43ffecfb136"
+   },
+   {
+    "name": "Zuko's Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "9090b055-3406-4fed-a8c6-3f6353a9600e"
+   },
+   {
+    "name": "Black Sun's Zenith",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "eda98f51-a918-4ef7-a123-7d4200c79620"
+   },
+   {
+    "name": "Deadly Precision",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "4661daf6-d960-4278-8946-70948efaf99d"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Epic Downfall",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "3b4a6804-04f5-4467-bb1c-9466a47bc55f"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Full Throttle",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "6383342f-0559-4f03-81e0-294c9741df27"
+   },
+   {
+    "name": "Irencrag Feat",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "b5bcf822-e129-45f6-9403-310ce9410f3b"
+   },
+   {
+    "name": "Ozai's Cruelty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "22cad680-d46a-4589-a633-b6ee9a78d61e"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Past in Flames",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 3.79,
+    "id": "2b7472f4-37b0-439f-b4ac-80706d40d191"
+   },
+   {
+    "name": "Sozin's Comet",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 3.12,
+    "id": "649e50e5-299b-4191-87a8-36e9378795be"
+   }
+  ],
+  "curve": [
+   10,
+   4,
+   12,
+   10,
+   10,
+   9,
+   4,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 39,
+   "Criaturas": 25,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 11
+  },
+  "usd": 33,
+  "priced": 58
+ },
+ "upgrades": [
+  {
+   "name": "Xantcha, Sleeper Agent",
+   "id": "91316746-ec2b-4c1a-b9c4-a870d6318c33",
+   "usd": 1.46,
+   "cmc": 3,
+   "type": "Legendary Creature — Phyrexian Minion",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kain, Traitorous Dragoon",
+   "id": "f8c86be0-e1b3-4a78-9254-238dd936914b",
+   "usd": 0.22,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Knight",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mai, Scornful Striker",
+   "id": "74dd4c0e-27b8-4c47-b7a6-a281413cd6b4",
+   "usd": 1.04,
+   "cmc": 2,
+   "type": "Legendary Creature — Human Noble Ally",
+   "synergy": 0.33,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Redirect Lightning",
+   "id": "2b5b14a7-1fdd-4efc-b197-cadfa7f7c860",
+   "usd": 12.74,
+   "cmc": 1,
+   "type": "Instant — Lesson",
+   "synergy": 0.28,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Khârn the Betrayer",
+   "id": "c29e6c69-7830-4898-9d1e-97dfc2e868d9",
+   "usd": 5.27,
+   "cmc": 4,
+   "type": "Legendary Creature — Astartes Berserker",
+   "synergy": 0.3,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Homeward Path",
+   "id": "54734347-eee7-4c52-b514-7342afeccabd",
+   "usd": 18.54,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Kardur, Doomscourge",
+   "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9",
+   "usd": 2.32,
+   "cmc": 4,
+   "type": "Legendary Creature — Demon Berserker",
+   "synergy": 0.22,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Curse of Opulence",
+   "id": "494a6f50-9cd3-4bfc-9382-dce4f7047a81",
+   "usd": 4.15,
+   "cmc": 1,
+   "type": "Enchantment — Aura Curse",
+   "synergy": 0.26,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898",
+   "large": "https://cards.scryfall.io/large/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898",
+   "png": "https://cards.scryfall.io/png/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.png?1783904898",
+   "art": "https://cards.scryfall.io/art_crop/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898",
+   "border": "https://cards.scryfall.io/border_crop/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898"
+  },
+  "set": "Avatar: The Last Airbender",
+  "artist": "Toni Infante"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Toni Infante",
+   "illustration": "8708635d-e4af-43c4-b55f-672c3fd1d91b",
+   "usd": 0.86,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/302/zuko-conflicted?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898",
+     "large": "https://cards.scryfall.io/large/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898",
+     "png": "https://cards.scryfall.io/png/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.png?1783904898",
+     "art": "https://cards.scryfall.io/art_crop/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898",
+     "border": "https://cards.scryfall.io/border_crop/front/5/2/52f92b27-6dfe-466f-b68b-f5dc6befa271.jpg?1783904898"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Halil Ural",
+   "illustration": "e1c9949b-dda1-49ec-b027-6e84ddcc9af3",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/253/zuko-conflicted?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.jpg?1783904917",
+     "large": "https://cards.scryfall.io/large/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.jpg?1783904917",
+     "png": "https://cards.scryfall.io/png/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.png?1783904917",
+     "art": "https://cards.scryfall.io/art_crop/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.jpg?1783904917",
+     "border": "https://cards.scryfall.io/border_crop/front/9/d/9d555cab-ec86-4f27-bca2-7d01f79c3f46.jpg?1783904917"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zuko lidera um deck preto e vermelho (Rakdos) que causa dano a todos os oponentes ao mesmo tempo, fazendo as criaturas crescerem a cada turno. Também pode atacar mais de uma vez por turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zuko custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Humble Defector, Alexios, Deimos of Kosmos, Zuko's Conviction."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Humble Defector",
+   "Alexios, Deimos of Kosmos",
+   "Zuko's Conviction",
+   "Gix, Yawgmoth Praetor"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. A mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 10,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "No início do turno, perde 2 de vida e escolhe uma opção nova: comprar, marcador, mana ou passar Zuko a um oponente.",
+   "use": "Aproveite três turnos de efeitos."
+  }
+ }
+}

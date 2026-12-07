@@ -1,0 +1,917 @@
+{
+ "name": "Garland, Knight of Cornelia // Chaos, the Endless",
+ "slug": "garland-knight-of-cornelia",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 0,
+ "type": "Legendary Creature — Human Knight // Legendary Creature — Demon",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+  "art": "https://cards.scryfall.io/art_crop/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+  "small": "https://cards.scryfall.io/small/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 62,
+ "strategies": {
+  "tokens": 0.09,
+  "voltron": 0.12,
+  "stompy": 0.06,
+  "aristocrats": 0.09,
+  "burn": 0.32,
+  "mill": 0.12,
+  "control": 0.15,
+  "combo": 0.47,
+  "spells": 0.5,
+  "reanimator": 1,
+  "chaos": 0.18
+ },
+ "motors": {
+  "draw": 0.06,
+  "permanents": 0.12
+ },
+ "table": {
+  "aggro": 0.15,
+  "engine": 0.06,
+  "reactive": 0.15
+ },
+ "tribes": {
+  "knights": 0.6
+ },
+ "topTags": [
+  "Reanimator",
+  "Spellslinger",
+  "Combo",
+  "Storm",
+  "Burn",
+  "Graveyard"
+ ],
+ "oracle": "Garland, Knight of Cornelia: Whenever you cast a noncreature spell, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\n{3}{B}{B}{R}{R}: Return this card from your graveyard to the battlefield transformed. Activate only as a sorcery.\n\nChaos, the Endless: Flying\nWhen Chaos dies, put it on the bottom of its owner's library.",
+ "manaCost": "{B}{R}",
+ "scryfall": "https://scryfall.com/card/fin/221/garland-knight-of-cornelia-chaos-the-endless?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/garland-knight-of-cornelia",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tor Wauki the Younger",
+  "Judith, Carnage Connoisseur",
+  "Magar of the Magic Strings",
+  "Valki, God of Lies",
+  "Chainer, Nightmare Adept",
+  "Kroxa, Titan of Death's Hunger"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bumbleflower's Sharepot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "5f0affd5-5dcd-4dd1-a694-37a9aedf4084"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "River Song's Diary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "96476a30-72b0-4f91-9d2d-85fc196f89c5"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Starforged Sword",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "c23d8e96-b972-4c6c-b0c4-b6627621f048"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crossroads Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.18,
+    "id": "64db46d4-f91f-49cc-971c-b8e19f0c4ea9"
+   },
+   {
+    "name": "Dragonskull Summit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "33e29673-5cf3-4b63-b526-0d9865873d64"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rakdos Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e1f01964-c610-4d0f-a2b4-f52e46dc50d2"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Thriving Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "5d5eea5f-b9e8-4a10-8e7f-c42493a728cd"
+   },
+   {
+    "name": "Vector, Imperial Capital",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "10e5648e-4884-41e3-95f8-c76f6bca01e2"
+   },
+   {
+    "name": "Agate-Blade Assassin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "39ebb84a-1c52-4b07-9bd0-b360523b3a5b"
+   },
+   {
+    "name": "Blacklance Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "fe0a63bb-dd94-429f-aa9b-21f3d1c53ae5"
+   },
+   {
+    "name": "Brambleguard Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "e200b8bf-f2f3-4157-8e04-02baf07a963e"
+   },
+   {
+    "name": "Cavalier of Night",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 7.21,
+    "id": "f03109b9-54a8-4d68-97c2-e42c7d5c2d41"
+   },
+   {
+    "name": "Coruscation Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.69,
+    "id": "dc2c1de0-6233-469a-be72-a050b97d2c8f"
+   },
+   {
+    "name": "Deadeye Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "e9a50b7a-8741-4520-8d45-8e6b128c2628"
+   },
+   {
+    "name": "Diamond Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "eeab4819-dd26-4f5c-8538-50f2caca292d"
+   },
+   {
+    "name": "Embereth Shieldbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "e2f789b3-3274-4a93-b44b-fabc44c1833c"
+   },
+   {
+    "name": "Eye Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "374b02bb-8dc7-45ec-8c6b-4b9dfb52795f"
+   },
+   {
+    "name": "Festering Newt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "c9d7d31e-eaa7-4edf-8e98-5a191ec3b91d"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Foulmire Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4676c019-886c-4b0d-9849-c044c0e03da3"
+   },
+   {
+    "name": "Glidedive Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "4831e7ae-54e3-4bd9-b5af-52dc29f81715"
+   },
+   {
+    "name": "Knight of the Ebon Legion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.76,
+    "id": "29425426-7bf2-4872-aa35-c12c22801edd"
+   },
+   {
+    "name": "Melancholic Poet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "d8309815-7035-47a5-acf2-2b2ac1e65037"
+   },
+   {
+    "name": "Murderous Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "80fffad3-2486-4350-8dff-54a215ebfc28"
+   },
+   {
+    "name": "Necropolis Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "42291a2c-9127-4cf1-8474-6c0353f4ccbd"
+   },
+   {
+    "name": "Order of Midnight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "84c63c27-6095-4fbc-9064-0ef602e1ced8"
+   },
+   {
+    "name": "Raccoon Rallier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "b5b5180f-5a1c-4df8-9019-195e65a50ce3"
+   },
+   {
+    "name": "Ravine Raider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "874510be-7ecd-4eff-abad-b9594eb4821a"
+   },
+   {
+    "name": "Scurrilous Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "29e2805f-59fa-4a6d-97bc-266191b2aa8d"
+   },
+   {
+    "name": "Servant of the Stinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "b5c98650-b195-4071-8e02-4df35fddddc7"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Thermo-Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "78b194b3-108a-4152-bd37-52c302e25ad6"
+   },
+   {
+    "name": "Thornplate Intimidator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "42f66c4a-feaa-4ba6-aa56-955b43329a9e"
+   },
+   {
+    "name": "Voracious Fell Beast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "d9b7d7f8-503d-4660-9a18-6a8e2fcaa25f"
+   },
+   {
+    "name": "Wick's Patrol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3269408d-bca4-4623-9387-54d14df9dc9d"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Court of Ire",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "73ca0dcc-7a87-49da-8011-8c11a8835df2"
+   },
+   {
+    "name": "Demonic Rising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "a2136a82-b535-47f6-9eee-5b7585ac5cf1"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Barge In",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.08,
+    "id": "9bfe337c-4b8c-42ce-8c43-4c95051d09ac"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Desperate Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 5.62,
+    "id": "3825b85d-07df-43b9-a8d8-930863262d83"
+   },
+   {
+    "name": "Feign Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.29,
+    "id": "32af7061-fca6-4a06-be3c-01881e6b96f7"
+   },
+   {
+    "name": "Fight On!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "e1b0739a-dcc4-4034-96d7-69e551b2f36b"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Improvised Club",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.14,
+    "id": "7937d8c7-76c6-4343-9f5e-994cb9e6f42a"
+   },
+   {
+    "name": "Magma Jet",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "2975ce11-589a-4da8-a016-854bbaeb869c"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Smash",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "40c39852-efd3-4a25-b33b-3c13dad96e7d"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Volcanic Upheaval",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.04,
+    "id": "8d90bd68-0521-4db3-b590-a4e007da9f2e"
+   },
+   {
+    "name": "Angrath, Minotaur Pirate",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 6,
+    "usd": 7.34,
+    "id": "f17103dd-f31b-4f6e-b2ea-4ea91815bdd6"
+   },
+   {
+    "name": "Certain Death",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.07,
+    "id": "a6f7a23a-0966-4060-8034-734df6f0f29f"
+   },
+   {
+    "name": "Choking Sands",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": null,
+    "id": "d63b5e4c-e6be-4df5-bb22-d0610067adf6"
+   },
+   {
+    "name": "Crash Through",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "9eb16918-6363-4849-8d74-e26822a0ddf7"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "d650dd8c-edd8-44e4-ae95-aaaf84557a72"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Fiery Confluence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "85d431c2-e4fa-426d-83cb-ecb782e7e87d"
+   },
+   {
+    "name": "Morbid Plunder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": null,
+    "id": "ab414eb3-c53b-4805-85f1-2bbea321f261"
+   },
+   {
+    "name": "Patriarch's Bidding",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 3.34,
+    "id": "317686d8-b762-4598-b74a-8b1fa6b899ba"
+   },
+   {
+    "name": "Rift Bolt",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "4ccd0ada-92b2-48f3-b5ae-96346fc138b6"
+   },
+   {
+    "name": "Strangle",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "4b91d727-c0ee-4bf0-8c7d-8475ecb88083"
+   },
+   {
+    "name": "Vandalblast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 2.13,
+    "id": "71067239-d46f-4201-a91c-6aa4c41fa8b1"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   5,
+   12,
+   21,
+   9,
+   7,
+   6,
+   4,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 35,
+   "Criaturas": 28,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 14,
+   "Planeswalkers": 1,
+   "Feitiços": 13
+  },
+  "usd": 62,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Dragon's Rage Channeler",
+   "id": "48b69303-1d4d-4dca-9a63-21b55c2055e4",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.56,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.38,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Stitch Together",
+   "id": "8423c98d-4cb6-4a70-8bf2-3ac24c025c4e",
+   "usd": 1.43,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Raucous Theater",
+   "id": "2c6df3f8-5f99-46c3-831d-0254da62b040",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.26,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Entomb",
+   "id": "3caa9c55-5e3b-436b-84a9-b7ccebf63799",
+   "usd": 18.63,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.29,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Demand Answers",
+   "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.24,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Cabal Ritual",
+   "id": "a5d85875-22da-4054-ae42-e85b472a6d5d",
+   "usd": null,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.26,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+   "large": "https://cards.scryfall.io/large/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+   "png": "https://cards.scryfall.io/png/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.png?1783906471",
+   "art": "https://cards.scryfall.io/art_crop/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+   "border": "https://cards.scryfall.io/border_crop/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471"
+  },
+  "set": "Final Fantasy",
+  "artist": "Billy Christian"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Billy Christian",
+   "illustration": "1c7e0131-1833-4aa2-af1e-d1b40a1ff12d",
+   "usd": 1.57,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/486/garland-knight-of-cornelia-chaos-the-endless?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+     "large": "https://cards.scryfall.io/large/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+     "png": "https://cards.scryfall.io/png/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.png?1783906471",
+     "art": "https://cards.scryfall.io/art_crop/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+     "border": "https://cards.scryfall.io/border_crop/front/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+     "large": "https://cards.scryfall.io/large/back/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+     "png": "https://cards.scryfall.io/png/back/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.png?1783906471",
+     "art": "https://cards.scryfall.io/art_crop/back/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471",
+     "border": "https://cards.scryfall.io/border_crop/back/8/e/8e6e21d2-e282-4f56-8e6b-929176b264b3.jpg?1783906471"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Billy Christian",
+   "illustration": "1c7e0131-1833-4aa2-af1e-d1b40a1ff12d",
+   "usd": 0.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/221/garland-knight-of-cornelia-chaos-the-endless?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+     "large": "https://cards.scryfall.io/large/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+     "png": "https://cards.scryfall.io/png/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.png?1783906577",
+     "art": "https://cards.scryfall.io/art_crop/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+     "border": "https://cards.scryfall.io/border_crop/front/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+     "large": "https://cards.scryfall.io/large/back/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+     "png": "https://cards.scryfall.io/png/back/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.png?1783906577",
+     "art": "https://cards.scryfall.io/art_crop/back/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577",
+     "border": "https://cards.scryfall.io/border_crop/back/d/d/dd463dbe-5f2c-4d4f-86f8-ad8ff407af62.jpg?1783906577"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Garland lidera um deck preto e vermelho (Rakdos) de Cavaleiros que traz criaturas poderosas de volta do cemitério, acumulando artefatos e encantamentos. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Garland custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Faithless Looting, Dread Return, Victimize."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Faithless Looting",
+   "Dread Return",
+   "Victimize",
+   "Thrill of Possibility"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 6 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 10
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "17 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 17,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 2,
+   "graveyard": 10,
+   "selfmill": 4,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Mágicas fazem você vigiar 1. Pagando 7, volta do cemitério transformado em demônio voador.",
+   "use": "Encha o cemitério e transforme."
+  }
+ }
+}

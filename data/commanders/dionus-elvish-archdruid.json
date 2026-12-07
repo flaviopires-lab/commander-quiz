@@ -1,0 +1,804 @@
+{
+ "name": "Dionus, Elvish Archdruid",
+ "slug": "dionus-elvish-archdruid",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 4592,
+ "type": "Legendary Creature — Elf Druid",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855",
+  "art": "https://cards.scryfall.io/art_crop/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855",
+  "small": "https://cards.scryfall.io/small/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 66,
+ "strategies": {
+  "tokens": 0.07,
+  "stompy": 0.21,
+  "combo": 0.07
+ },
+ "motors": {
+  "counters": 0.71,
+  "permanents": 0.33
+ },
+ "table": {
+  "aggro": 0.1,
+  "engine": 0.21
+ },
+ "tribes": {
+  "elves": 1
+ },
+ "topTags": [
+  "Elves",
+  "+1/+1 Counters",
+  "Vehicles",
+  "Ramp",
+  "Tap / Untap",
+  "Aggro"
+ ],
+ "oracle": "Elves you control have \"Whenever this creature becomes tapped during your turn, untap it and put a +1/+1 counter on it. This ability triggers only once each turn.\"",
+ "manaCost": "{3}{G}",
+ "scryfall": "https://scryfall.com/card/j25/52/dionus-elvish-archdruid?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/dionus-elvish-archdruid",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Marwyn, the Nurturer",
+  "Gwenna, Eyes of Gaea",
+  "Ezuri, Renegade Leader",
+  "Rishkar, Peema Renegade",
+  "Freyalise, Llanowar's Fury",
+  "Dwynen, Gilt-Leaf Daen"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adventurer's Airship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "0a1d6dcd-bd41-4f57-a35b-6613811fe4d4"
+   },
+   {
+    "name": "Earthrumbler",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "ee386cd0-934a-4b33-9db3-0a9033ab577e"
+   },
+   {
+    "name": "Extinguisher Battleship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 8,
+    "usd": 1.46,
+    "id": "5541cdd2-84a6-4667-83eb-fffbe5b3cd3d"
+   },
+   {
+    "name": "Mighty Servant of Leuk-o",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "257f12c2-db58-413f-9896-6e556bd9c0d9"
+   },
+   {
+    "name": "Pinnacle Kill-Ship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "bf784de8-5ae2-4c07-92bb-a5b7f593b773"
+   },
+   {
+    "name": "Smuggler's Copter",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.7,
+    "id": "2680ed41-da35-475a-9d80-ae2f4686feed"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Thunderous Velocipede",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "ad009526-0c4a-4ad2-9822-ccad4c14d59d"
+   },
+   {
+    "name": "Weatherlight",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.33,
+    "id": "c86cf087-c50a-487a-bc1a-eee5410f14d9"
+   },
+   {
+    "name": "Bonders' Enclave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.77,
+    "id": "d174f42c-dcf2-4da9-812b-7e1d0991d466"
+   },
+   {
+    "name": "Forest",
+    "qty": 33,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Arbor Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "4b81165e-f091-4211-8b47-5ea6868b0d4c"
+   },
+   {
+    "name": "Armorcraft Judge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "73ce0c46-689c-41e5-b95c-39e9bcd51100"
+   },
+   {
+    "name": "Beast-Kin Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "0102e0be-5783-4825-9489-713b1b1df0b2"
+   },
+   {
+    "name": "Deepwood Denizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "c7160307-309e-406b-8a86-259322475d1c"
+   },
+   {
+    "name": "Devoted Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.76,
+    "id": "22589a81-3ea8-4e78-98c9-c015e7539cf9"
+   },
+   {
+    "name": "Druid of the Cowl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "db2d0ee9-865c-4fc9-8cb6-540c597e1bf4"
+   },
+   {
+    "name": "Dwynen's Elite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "89d94c28-ea2e-4a3d-935f-6b2d9f2efc7a"
+   },
+   {
+    "name": "Dwynen, Gilt-Leaf Daen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "01c00d7b-7fac-4f8c-a1ea-de2cf4d06627"
+   },
+   {
+    "name": "Elvish Archdruid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 9.49,
+    "id": "006ff5a3-355b-4a7d-b402-bb3c8d32a585"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Elvish Regrower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "2694e3cd-26ed-4a10-ae55-fb84d7800253"
+   },
+   {
+    "name": "Elvish Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "6d2f4a37-453f-4a2c-bfba-2d1227394c90"
+   },
+   {
+    "name": "Evolution Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4d89283e-9783-4006-9294-4ae0473d2ce6"
+   },
+   {
+    "name": "Fyndhorn Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.68,
+    "id": "450744cf-7eba-491b-97b0-ca80c6368bbb"
+   },
+   {
+    "name": "Gyre Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.84,
+    "id": "be573ae7-967a-4b98-9058-ec3ff82ff63f"
+   },
+   {
+    "name": "Imperious Perfect",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "83b4a09f-ea53-42b4-a41a-4299192a6fd3"
+   },
+   {
+    "name": "Incubation Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.35,
+    "id": "b3d8c95e-09b9-46d6-80e9-95adb2c2ea9d"
+   },
+   {
+    "name": "Leaf Gilder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "58b3bd44-3b01-4507-b9be-ab94601ea736"
+   },
+   {
+    "name": "Leaf-Crowned Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 5.58,
+    "id": "236bd163-baee-4971-8678-49db750ed294"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Llanowar Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "c2635b0c-c990-4cce-9ac4-97602a757cf0"
+   },
+   {
+    "name": "Lys Alana Huntmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.93,
+    "id": "0849f67b-da5d-49f7-840f-f87f48518156"
+   },
+   {
+    "name": "Marwyn, the Nurturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 6.43,
+    "id": "4c92e444-2a33-4e67-a8be-8cf5d564e589"
+   },
+   {
+    "name": "Oviya, Automech Artisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "ee5f504c-33fc-4a91-b69b-8ef555987c79"
+   },
+   {
+    "name": "Paradise Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "87cb35f0-1703-48cb-9384-f530a9a94ba4"
+   },
+   {
+    "name": "Priest of Titania",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.86,
+    "id": "eb11921b-1b28-483f-a707-4de21a6daa31"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Seeker of Skybreak",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.38,
+    "id": "d1f20175-8bfa-417a-912b-d6d472f091ab"
+   },
+   {
+    "name": "Thornweald Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "189f6199-f2fe-49a5-89ca-3c4cb39fbf2b"
+   },
+   {
+    "name": "Timberwatch Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.76,
+    "id": "38807f17-1cf2-4736-ad10-df6c8b1a9f55"
+   },
+   {
+    "name": "Wellwisher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.82,
+    "id": "19dbbecb-b4d0-49d2-b36e-58279e051c5c"
+   },
+   {
+    "name": "Elvish Guidance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.67,
+    "id": "8698c46b-2628-4482-88f9-e37a01ade274"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Hardened Scales",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.61,
+    "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55"
+   },
+   {
+    "name": "Presence of Gond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "bba661af-c4a8-4230-830e-a9ee22b25d6b"
+   },
+   {
+    "name": "Stocking the Pantry",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "79292989-f10b-4a89-baa0-7095e642aaa4"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Cache Grab",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "dfd977dc-a7c3-4d0a-aca7-b25bd154e963"
+   },
+   {
+    "name": "Defend the Rider",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.69,
+    "id": "59ed23a2-6153-47b2-ab73-062195cafb74"
+   },
+   {
+    "name": "Gaea's Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "5503186a-46fe-4956-8ae3-5ab3343f8a93"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Midnight Tilling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "c5112bbf-752c-41e7-9c61-4c81e6a77463"
+   },
+   {
+    "name": "Origin of Metalbending",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "25749f9a-260d-4bdc-bd28-429c12faa4a5"
+   },
+   {
+    "name": "Ranger's Guile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "02392840-f0c4-462e-84ce-9a7cdd9f5efb"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Bounty of Skemfar",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "8317a072-e0b6-44c7-b86a-282136e50e7b"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Genesis Wave",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "d46f7ddb-f986-4f1f-b096-ae1a02d0bdc8"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Overcome",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "396b07b4-ccd7-4c6c-8b33-4db127fd3334"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   }
+  ],
+  "curve": [
+   7,
+   6,
+   22,
+   17,
+   7,
+   3,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 35,
+   "Criaturas": 32,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 7
+  },
+  "usd": 66,
+  "priced": 60
+ },
+ "upgrades": [
+  {
+   "name": "Beast Whisperer",
+   "id": "daf4bcd2-3ae4-4803-9ea1-3bcc3de5ca59",
+   "usd": 9.35,
+   "cmc": 4,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.35,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Galadhrim Ambush",
+   "id": "e69e06f0-6142-4f80-9208-362b3e74d51d",
+   "usd": 4.09,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.42,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Ezuri, Renegade Leader",
+   "id": "8a448dbf-08a1-4145-a4b2-0265cc9f2e53",
+   "usd": 20.97,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Warrior",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Circle of Dreams Druid",
+   "id": "cd0c2af9-d11c-4d9d-aad4-d23cedcd657c",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.38,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Elvish Warmaster",
+   "id": "58da074a-a776-4e3f-be04-9e7f18320ae1",
+   "usd": 3.34,
+   "cmc": 2,
+   "type": "Creature — Elf Warrior",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Llanowar Tribe",
+   "id": "407c1b95-dc0c-4154-a441-fe25537df45c",
+   "usd": 1.09,
+   "cmc": 3,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.35,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Eladamri, Korvecdal",
+   "id": "dfdabdda-bd46-4ea2-8b37-5d7f6cec6aff",
+   "usd": 7.86,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Warrior",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Canopy Tactician",
+   "id": "3eaf48c9-09bc-4d81-a3a5-432219a71754",
+   "usd": 2.25,
+   "cmc": 4,
+   "type": "Creature — Elf Warrior",
+   "synergy": 0.37,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Dionus, Elvish Archdruid",
+    "Temur Sabertooth"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite storm count",
+    "Infinite mana Elves you control can produce"
+   ],
+   "id": "215-6111"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Foundations Jumpstart",
+   "setCode": "j25",
+   "released": "2024-11-15",
+   "artist": "BODAX",
+   "illustration": "3b1d5813-f129-4956-bf26-847fe30e6628",
+   "usd": 13.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/j25/52/dionus-elvish-archdruid?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855",
+     "large": "https://cards.scryfall.io/large/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855",
+     "png": "https://cards.scryfall.io/png/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.png?1783908855",
+     "art": "https://cards.scryfall.io/art_crop/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855",
+     "border": "https://cards.scryfall.io/border_crop/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Dionus lidera um deck mono-verde de Elfos que coloca em campo monstros que ninguém segura, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Dionus custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Priest of Titania, Elvish Archdruid, Marwyn, the Nurturer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Priest of Titania",
+   "Elvish Archdruid",
+   "Marwyn, the Nurturer",
+   "Incubation Druid"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "16 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 16,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Uma vez por turno, quando um elfo seu vira no seu turno, ele desvira e ganha um marcador +1/+1.",
+   "use": "Jogue elfos que geram mana ou atacam. Eles viram duas vezes e crescem."
+  }
+ }
+}

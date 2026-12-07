@@ -1,0 +1,947 @@
+{
+ "name": "Cecil, Dark Knight // Cecil, Redeemed Paladin",
+ "slug": "cecil-dark-knight",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 0,
+ "type": "Legendary Creature — Human Knight // Legendary Creature — Human Knight",
+ "cmc": 1,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+  "art": "https://cards.scryfall.io/art_crop/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+  "small": "https://cards.scryfall.io/small/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "tokens": 0.09,
+  "voltron": 0.23,
+  "aristocrats": 0.21,
+  "burn": 0.9,
+  "combo": 0.13,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "counters": 0.09,
+  "permanents": 0.23,
+  "lifegain": 1
+ },
+ "table": {
+  "aggro": 0.23,
+  "engine": 0.08
+ },
+ "tribes": {
+  "knights": 0.6
+ },
+ "topTags": [
+  "Lifegain",
+  "Self-Damage",
+  "Aggro",
+  "Equipment",
+  "Lifedrain",
+  "Voltron"
+ ],
+ "oracle": "Cecil, Dark Knight: Deathtouch\nDarkness — Whenever Cecil deals damage, you lose that much life. Then if your life total is less than or equal to half your starting life total, untap Cecil and transform it.\n\nCecil, Redeemed Paladin: Lifelink\nProtect — Whenever Cecil attacks, other attacking creatures gain indestructible until end of turn.",
+ "manaCost": "{B}",
+ "scryfall": "https://scryfall.com/card/fin/91/cecil-dark-knight-cecil-redeemed-paladin?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/cecil-dark-knight",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jerren, Corrupted Bishop",
+  "Greven, Predator Captain",
+  "Liesa, Shroud of Dusk",
+  "Selenia, Dark Angel",
+  "Vona, Butcher of Magan",
+  "Verrak, Warped Sengir"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Crystal Fragments",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "5f51c853-949d-44e9-a3a2-02e1ce69a147"
+   },
+   {
+    "name": "Dark Knight's Greatsword",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "b50dcc7c-260f-4d8c-9a9e-9244ec23a91e"
+   },
+   {
+    "name": "Elixir",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "a4b05d37-df62-475c-8371-735ed2fa1b05"
+   },
+   {
+    "name": "Excalibur II",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.65,
+    "id": "d42e5fed-67ac-46d7-a5d4-78f661f3e8b4"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Phoenix Down",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "62e299b0-9ef6-49d3-aa79-384325fed89e"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "White Mage's Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "30db372e-0b4c-4e16-9667-bf3fda666f72"
+   },
+   {
+    "name": "Adventurer's Inn",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "f0da2ee1-986e-4cbf-92eb-d96fdb572ca5"
+   },
+   {
+    "name": "Cardassia Prime",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "d634424f-9148-46a5-95e3-4965a9226bb4"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Fetid Heath",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "ae07ff9f-d5a8-4220-b08f-fe8fad5adcb7"
+   },
+   {
+    "name": "Insomnia, Crown City",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "07fca511-a65c-4779-82c0-9215b0dcd068"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Orzhov Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "a917be03-0c17-4454-b044-c4375e5c8085"
+   },
+   {
+    "name": "Plains",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Aerith Gainsborough",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.82,
+    "id": "e86328b6-ded2-41df-8b6e-4a770e7b171e"
+   },
+   {
+    "name": "Basri's Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "d38f37d7-4aa7-43bf-ad15-9a8a31d42594"
+   },
+   {
+    "name": "Bastion Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1582488a-ad15-487e-9271-6d9330b46fb4"
+   },
+   {
+    "name": "Blood Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "805de325-6f14-4a52-bb85-f9a9545d82a4"
+   },
+   {
+    "name": "Children of Korlis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "1a6cbece-f9d8-4c40-b72b-dfdb86430ff2"
+   },
+   {
+    "name": "Concealing Curtains",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "612b2e6e-fe8d-49ad-b845-6fa7fa59ffd1"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Darkstar Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.5,
+    "id": "1c603751-1e2b-4c8e-a8d2-5c0876e7254f"
+   },
+   {
+    "name": "Dion, Bahamut's Dominant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "44b650a3-49ad-43a9-9da9-e34bbe384a0e"
+   },
+   {
+    "name": "General's Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "f6a45d0e-582a-4ec1-b83b-71b6a0ff6249"
+   },
+   {
+    "name": "Judge Magister Gabranth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "f9e64cb6-48f7-41d3-99e7-4b0bc3b33fd7"
+   },
+   {
+    "name": "Kain, Traitorous Dragoon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "f8c86be0-e1b3-4a78-9254-238dd936914b"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f70dafc-c638-4ec0-ab5b-62998f752720"
+   },
+   {
+    "name": "Minwu, White Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "6822144f-f0eb-4e10-a217-52cad36d2973"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Odric, Lunarch Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78"
+   },
+   {
+    "name": "Rosa, Resolute White Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.7,
+    "id": "c44e0ad6-9f44-4e4c-8c3b-3ee99409a740"
+   },
+   {
+    "name": "Smitten Swordmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "1cd477f5-53e9-446a-b717-5796d87672ba"
+   },
+   {
+    "name": "Squall, SeeD Mercenary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.07,
+    "id": "cc4e5234-fb41-48f7-91f4-039710542bc3"
+   },
+   {
+    "name": "Summon: Anima",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "aa4f6703-21f8-4c29-ad5a-5afb54188ade"
+   },
+   {
+    "name": "Summon: Primal Garuda",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "e44497a8-067e-454e-a9c0-684f03df55ff"
+   },
+   {
+    "name": "Summon: Primal Odin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.39,
+    "id": "8b1b5f06-e34d-44a3-976e-5157c4b7a0f4"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Vincent Valentine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.48,
+    "id": "028ef608-acfe-4e9d-90db-eca4411ba78a"
+   },
+   {
+    "name": "Vizkopa Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "dfdce9d1-a163-40e1-a70a-1f09cf400a6c"
+   },
+   {
+    "name": "Demonic Vigor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "09950456-09d6-4675-9995-0dc540ddb6e4"
+   },
+   {
+    "name": "Era of Enlightenment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "74f43827-2b9b-4fc9-a6e2-c682dfbf14f7"
+   },
+   {
+    "name": "Glasswing Grace",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "744cd820-87c0-4fda-b633-f65ec07a24eb"
+   },
+   {
+    "name": "Greed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "851f8d1f-163c-4c4f-beee-431b64ec8a99"
+   },
+   {
+    "name": "Paladin Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "5bf81fb1-7992-4ae9-b1a8-80c31579a2bf"
+   },
+   {
+    "name": "Vampiric Link",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.76,
+    "id": "a9be1058-0668-4938-8801-e9a98464651c"
+   },
+   {
+    "name": "Warlock Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "b7faf899-96b7-454e-b634-6684c2d72f26"
+   },
+   {
+    "name": "Battle Menu",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "240e1466-bd02-423d-b829-234dcd2bfab2"
+   },
+   {
+    "name": "Crumb and Get It",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "3c7b3b25-d4b3-4451-9f5c-6eb369541175"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Overkill",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ae075e71-d33d-4d6c-b4a5-0b47dd6fd196"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Restoration Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 2.53,
+    "id": "494e68e9-ecba-4482-82bc-207ad59144c1"
+   },
+   {
+    "name": "Sephiroth's Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "cf7df82f-937a-443f-813f-2bcc6944c5c0"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Generous Revival",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "f82f181b-a43b-4cec-b8f6-f6c1dd4c64fd"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Requisition Raid",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "154e9ba9-0d0e-4b0e-acf2-f66a993cf3a2"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Stargaze",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "777fc599-8de7-44d2-8fdd-9bddf5948a0c"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   }
+  ],
+  "curve": [
+   6,
+   19,
+   16,
+   10,
+   8,
+   1,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 13,
+   "Terrenos": 36,
+   "Criaturas": 25,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 7
+  },
+  "usd": 45,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Dark Confidant",
+   "id": "2520ab23-a068-4462-b261-2754409b4108",
+   "usd": 3.93,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.54,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Pact Weapon",
+   "id": "20b0cf66-c6ec-4ff6-96a5-334e2c9c7818",
+   "usd": 2.6,
+   "cmc": 4,
+   "type": "Artifact — Equipment",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "K'rrik, Son of Yawgmoth",
+   "id": "4f087b1c-97e0-4379-a94d-beac53685314",
+   "usd": 1.22,
+   "cmc": 7,
+   "type": "Legendary Creature — Phyrexian Horror Minion",
+   "synergy": 0.47,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Phyrexian Arena",
+   "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48",
+   "usd": 3.15,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Wind Crystal",
+   "id": "19bd0885-baaa-40f2-9c59-b1ea53807540",
+   "usd": 8.33,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Black Market Connections",
+   "id": "9d9ca869-e68a-4f53-9f52-85c714dac6f3",
+   "usd": 14.16,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Toxic Deluge",
+   "id": "1df2c2a6-94a9-4365-9bd5-dd5f2854c562",
+   "usd": 4.27,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.3,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Unspeakable Symbol",
+   "id": "2cc4601b-5f34-4733-8c32-9779de4c502c",
+   "usd": 3.25,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+   "large": "https://cards.scryfall.io/large/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+   "png": "https://cards.scryfall.io/png/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.png?1783906454",
+   "art": "https://cards.scryfall.io/art_crop/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+   "border": "https://cards.scryfall.io/border_crop/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454"
+  },
+  "set": "Final Fantasy",
+  "artist": "Misei Ito"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Misei Ito",
+   "illustration": "43cc83fd-f443-49ce-8fe3-a15e05e88921",
+   "usd": 27.12,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/525/cecil-dark-knight-cecil-redeemed-paladin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+     "large": "https://cards.scryfall.io/large/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+     "png": "https://cards.scryfall.io/png/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.png?1783906454",
+     "art": "https://cards.scryfall.io/art_crop/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+     "border": "https://cards.scryfall.io/border_crop/front/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+     "large": "https://cards.scryfall.io/large/back/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+     "png": "https://cards.scryfall.io/png/back/7/d/7d95f911-91c3-41ee-a709-c579c723eede.png?1783906454",
+     "art": "https://cards.scryfall.io/art_crop/back/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454",
+     "border": "https://cards.scryfall.io/border_crop/back/7/d/7d95f911-91c3-41ee-a709-c579c723eede.jpg?1783906454"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Josu Hernaiz",
+   "illustration": "4e5b86c2-359b-42b6-9908-fba8f1cea3a7",
+   "usd": 2.4,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/445/cecil-dark-knight-cecil-redeemed-paladin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487",
+     "large": "https://cards.scryfall.io/large/front/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487",
+     "png": "https://cards.scryfall.io/png/front/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.png?1783906487",
+     "art": "https://cards.scryfall.io/art_crop/front/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487",
+     "border": "https://cards.scryfall.io/border_crop/front/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487",
+     "large": "https://cards.scryfall.io/large/back/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487",
+     "png": "https://cards.scryfall.io/png/back/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.png?1783906487",
+     "art": "https://cards.scryfall.io/art_crop/back/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487",
+     "border": "https://cards.scryfall.io/border_crop/back/c/9/c976f89d-768a-4cee-b0ac-90f854bfe94f.jpg?1783906487"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Josu Hernaiz",
+   "illustration": "4e5b86c2-359b-42b6-9908-fba8f1cea3a7",
+   "usd": 0.5,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/91/cecil-dark-knight-cecil-redeemed-paladin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+     "large": "https://cards.scryfall.io/large/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+     "png": "https://cards.scryfall.io/png/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.png?1783906631",
+     "art": "https://cards.scryfall.io/art_crop/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+     "border": "https://cards.scryfall.io/border_crop/front/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+     "large": "https://cards.scryfall.io/large/back/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+     "png": "https://cards.scryfall.io/png/back/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.png?1783906631",
+     "art": "https://cards.scryfall.io/art_crop/back/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631",
+     "border": "https://cards.scryfall.io/border_crop/back/0/2/026e7167-d665-43d0-a51e-8df2d68cdb5e.jpg?1783906631"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Cecil lidera um deck branco e preto (Orzhov) de Cavaleiros que causa dano a todos os oponentes ao mesmo tempo, ganhando vida a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Cecil custa 1 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Kain, Traitorous Dragoon, Rosa, Resolute White Mage, Feed the Swarm."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Kain, Traitorous Dragoon",
+   "Rosa, Resolute White Mage",
+   "Feed the Swarm",
+   "Dion, Bahamut's Dominant"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 14 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 18
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 10,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 18
+  },
+  "ability": {
+   "does": "Toque mortífero. Perde vida igual ao dano causado; com metade da vida, transforma em paladino que protege atacantes.",
+   "use": "Ataque até transformar Cecil em paladino."
+  }
+ }
+}

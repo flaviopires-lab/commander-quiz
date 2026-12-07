@@ -1,0 +1,937 @@
+{
+ "name": "Kykar, Zephyr Awakener",
+ "slug": "kykar-zephyr-awakener",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3941,
+ "type": "Legendary Creature — Bird Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.jpg?1783909092",
+  "art": "https://cards.scryfall.io/art_crop/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.jpg?1783909092",
+  "small": "https://cards.scryfall.io/small/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.jpg?1783909092"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 25,
+ "strategies": {
+  "tokens": 0.39,
+  "control": 0.45,
+  "combo": 0.1,
+  "spells": 0.25
+ },
+ "motors": {
+  "draw": 0.17,
+  "blink": 1
+ },
+ "table": {
+  "reactive": 0.45
+ },
+ "tribes": {
+  "spirits": 0.6
+ },
+ "topTags": [
+  "Blink",
+  "Control",
+  "Tokens",
+  "Spellslinger",
+  "Flying",
+  "Cantrips"
+ ],
+ "oracle": "Flying\nWhenever you cast a noncreature spell, choose one —\n• Exile another target creature you control. Return that card to the battlefield under its owner's control at the beginning of the next end step.\n• Create a 1/1 white Spirit creature token with flying.",
+ "manaCost": "{2}{W}{U}",
+ "scryfall": "https://scryfall.com/card/fdn/122/kykar-zephyr-awakener?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kykar-zephyr-awakener",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kykar, Wind's Fury",
+  "Ranar the Ever-Watchful",
+  "Brago, King Eternal",
+  "Yorion, Sky Nomad",
+  "Taigam, Ojutai Master",
+  "Noyan Dar, Roil Shaper"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Azorius Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f98a7264-0a83-42c8-a94d-05ad4c234242"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Aether Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d5859a42-5a82-47db-9f1d-ffe3f2b61a02"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Charming Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "aa7b47e1-7e32-4f2f-aecf-bac7ca197081"
+   },
+   {
+    "name": "Circuit Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "defaeb68-3f8a-4740-b13f-8c71c7e9c8b4"
+   },
+   {
+    "name": "Cloud of Faeries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "03aff125-8962-4a0a-a2b4-e5d693b75400"
+   },
+   {
+    "name": "Cloudblazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a9c966ab-0d92-4fa7-8a91-1f77089d8fc7"
+   },
+   {
+    "name": "Cryotheory Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "9ba1f7ce-3404-4932-9795-22967707f762"
+   },
+   {
+    "name": "Dazzling Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a0bdf4d1-576f-41b6-a077-8725be608331"
+   },
+   {
+    "name": "Empyrean Eagle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "577e99a7-4a55-4314-8f08-2ae0c33b85c7"
+   },
+   {
+    "name": "Flickering Hound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1744ae3c-29b9-4488-9f71-7930034627c6"
+   },
+   {
+    "name": "Genku, Future Shaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "0cbcc962-65c4-496d-8034-75c8d204dba3"
+   },
+   {
+    "name": "H.E.R.B.I.E. Scout Unit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "3496d0d4-3fab-4ea4-8986-afe5a7155ec6"
+   },
+   {
+    "name": "Helpful Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1b9a0e91-80b5-428f-8f08-931d0631be14"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Mocking Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d52d16be-c74b-4e40-94f9-2ffa497b6337"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Reflector Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "9473fe01-83f6-4432-ab01-f7953d2ca904"
+   },
+   {
+    "name": "Restoration Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "f17f85d3-58e5-4128-90c5-98b524256af8"
+   },
+   {
+    "name": "Shipwreck Dowser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "1f20fe3d-792a-4030-a25c-e81b48b2bcb4"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Traxos, Academy Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "a349800f-b634-4e74-a9d9-185df37ad909"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Yorion, Sky Nomad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "275426c4-c14e-47d0-a9d4-24da7f6f6911"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "Favorable Winds",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "1de89026-13a6-4ae3-9059-460bdd657285"
+   },
+   {
+    "name": "Imprisoned in the Moon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "0d150547-09f5-45ce-a825-89944b066bd4"
+   },
+   {
+    "name": "Intangible Virtue",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77"
+   },
+   {
+    "name": "Witness Protection",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "f231e981-0069-43ce-ac1c-c85ced613e93"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Dazzling Denial",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "8739f1ac-2e57-4b52-a7ff-cc8df5936aad"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Essence Scatter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "32840097-0531-4c43-b6a8-e76c17420b04"
+   },
+   {
+    "name": "Faebloom Trick",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "0c3bee8f-f5be-4404-a696-c902637799c3"
+   },
+   {
+    "name": "Impulse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "3ec50625-5e14-4fd0-9a96-86f195342695"
+   },
+   {
+    "name": "Make Your Move",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "05fa34df-99b0-4121-b2f1-d41afe97b200"
+   },
+   {
+    "name": "Momentary Blink",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "619c620d-1920-40d1-98d4-df5607f84d26"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Perfected Theory",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "d0ecae06-bc5a-4886-84df-c2900816f226"
+   },
+   {
+    "name": "Personify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "1172582d-fb2d-4022-95b1-e48b03df3a95"
+   },
+   {
+    "name": "Refute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": null,
+    "id": "b3ef9271-f16e-4912-9e92-75c3777b4102"
+   },
+   {
+    "name": "Run Away Together",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dfcda36-c7f8-4fda-80c8-9feed0f5da03"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Think Twice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "85835de4-66ea-4ba1-87ca-6bcec2a8660a"
+   },
+   {
+    "name": "Unsummon",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a9e66ec7-5a10-4792-bdfe-340191827ec2"
+   },
+   {
+    "name": "Another Round",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "4f8dc511-e307-4412-bb79-375a6077312d"
+   },
+   {
+    "name": "Chart a Course",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7599d459-fe71-48f4-8c65-0f519bb63a68"
+   },
+   {
+    "name": "Kindred Judgment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.77,
+    "id": "6f9f814b-8249-4e48-a05e-4c84060fe6fb"
+   },
+   {
+    "name": "Protege's Awakening",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "a08c7ec2-4c6a-4db2-85a7-41afe8731523"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   },
+   {
+    "name": "Winged Words",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "4b1ec48d-46d6-4921-9937-ae7ac7154adf"
+   }
+  ],
+  "curve": [
+   5,
+   4,
+   21,
+   16,
+   8,
+   6,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 28,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 17,
+   "Feitiços": 6
+  },
+  "usd": 25,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Dour Port-Mage",
+   "id": "6402133e-eed1-4a46-9667-8b7a310362c1",
+   "usd": 2.87,
+   "cmc": 2,
+   "type": "Creature — Frog Wizard",
+   "synergy": 0.43,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ephemerate",
+   "id": "dfde3f35-7993-45cd-9e08-4246cae3885a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.37,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cloudshift",
+   "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d",
+   "usd": 1.44,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.32,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Soulherder",
+   "id": "50bc0f5b-7421-45b9-af85-86dd9821b7d8",
+   "usd": 1.89,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.31,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Brainstorm",
+   "id": "135275a1-0ce7-417f-813f-5034cff5f119",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.27,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Ghostly Flicker",
+   "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082",
+   "usd": 1.35,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.29,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Consider",
+   "id": "4f28e706-c488-4525-ad8a-977a5fa77f80",
+   "usd": 0.36,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.28,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.26,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Kykar, Zephyr Awakener",
+    "Archaeomancer",
+    "Time Warp"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "2493-4872-7370"
+  },
+  {
+   "cards": [
+    "Kykar, Zephyr Awakener",
+    "Temporal Manipulation",
+    "Archaeomancer"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "2104-2493-7370"
+  },
+  {
+   "cards": [
+    "Kykar, Zephyr Awakener",
+    "Capture of Jingzhou",
+    "Archaeomancer"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "2103-2493-7370"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996",
+   "large": "https://cards.scryfall.io/large/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996",
+   "png": "https://cards.scryfall.io/png/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.png?1783908996",
+   "art": "https://cards.scryfall.io/art_crop/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996",
+   "border": "https://cards.scryfall.io/border_crop/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996"
+  },
+  "set": "Foundations",
+  "artist": "Zezhou Chen"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Foundations",
+   "setCode": "fdn",
+   "released": "2024-11-15",
+   "artist": "Zezhou Chen",
+   "illustration": "df240b94-9a5d-4239-9624-f09d95892369",
+   "usd": 19.57,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fdn/409/kykar-zephyr-awakener?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996",
+     "large": "https://cards.scryfall.io/large/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996",
+     "png": "https://cards.scryfall.io/png/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.png?1783908996",
+     "art": "https://cards.scryfall.io/art_crop/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996",
+     "border": "https://cards.scryfall.io/border_crop/front/1/f/1f8ec6f1-4889-46e2-b681-59bf7b581195.jpg?1783908996"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Foundations",
+   "setCode": "fdn",
+   "released": "2024-11-15",
+   "artist": "Dmitry Burmak",
+   "illustration": "3aed5a31-8795-47e6-84ed-28990f0403f5",
+   "usd": 0.46,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fdn/481/kykar-zephyr-awakener?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/a/fa23ced5-0baa-4a8d-9263-ec2d94233a84.jpg?1783908971",
+     "large": "https://cards.scryfall.io/large/front/f/a/fa23ced5-0baa-4a8d-9263-ec2d94233a84.jpg?1783908971",
+     "png": "https://cards.scryfall.io/png/front/f/a/fa23ced5-0baa-4a8d-9263-ec2d94233a84.png?1783908971",
+     "art": "https://cards.scryfall.io/art_crop/front/f/a/fa23ced5-0baa-4a8d-9263-ec2d94233a84.jpg?1783908971",
+     "border": "https://cards.scryfall.io/border_crop/front/f/a/fa23ced5-0baa-4a8d-9263-ec2d94233a84.jpg?1783908971"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Foundations",
+   "setCode": "fdn",
+   "released": "2024-11-15",
+   "artist": "Dmitry Burmak",
+   "illustration": "3aed5a31-8795-47e6-84ed-28990f0403f5",
+   "usd": 0.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fdn/122/kykar-zephyr-awakener?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.jpg?1783909092",
+     "large": "https://cards.scryfall.io/large/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.jpg?1783909092",
+     "png": "https://cards.scryfall.io/png/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.png?1783909092",
+     "art": "https://cards.scryfall.io/art_crop/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.jpg?1783909092",
+     "border": "https://cards.scryfall.io/border_crop/front/6/c/6c980998-7124-4ec6-a0b6-e8d9a2364925.jpg?1783909092"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kykar lidera um deck branco e azul (Azorius) de Espíritos que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kykar custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Aether Channeler, Archaeomancer, Opt."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Aether Channeler",
+   "Archaeomancer",
+   "Opt",
+   "Helpful Hunter"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 12
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "18 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 18,
+   "removal": 12,
+   "wipe": 2,
+   "counter": 4,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Toda mágica que não é criatura escolhe: exilar outra criatura sua para voltar no fim do turno, ou criar um espírito 1/1 voador.",
+   "use": "Use criaturas com efeitos ao entrar e mágicas baratas. Cada mágica repete um efeito ou cria um voador."
+  }
+ }
+}

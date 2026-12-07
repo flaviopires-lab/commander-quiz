@@ -1,0 +1,930 @@
+{
+ "name": "Winter, Misanthropic Guide",
+ "slug": "winter-misanthropic-guide",
+ "colors": [
+  "B",
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 7837,
+ "type": "Legendary Creature — Human Warlock",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.jpg?1783909435",
+  "art": "https://cards.scryfall.io/art_crop/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.jpg?1783909435",
+  "small": "https://cards.scryfall.io/small/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.jpg?1783909435"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 37,
+ "strategies": {
+  "burn": 0.69,
+  "mill": 0.3,
+  "control": 0.15,
+  "combo": 0.09,
+  "reanimator": 0.31
+ },
+ "motors": {
+  "draw": 1
+ },
+ "table": {
+  "engine": 0.13,
+  "reactive": 0.15,
+  "politics": 0.34
+ },
+ "tribes": {},
+ "topTags": [
+  "Wheels",
+  "Discard",
+  "Group Slug",
+  "Group Hug",
+  "Graveyard",
+  "Mill"
+ ],
+ "oracle": "Ward {2}\nAt the beginning of your upkeep, each player draws two cards.\nDelirium — As long as there are four or more card types among cards in your graveyard, each opponent's maximum hand size is equal to seven minus the number of those card types.",
+ "manaCost": "{1}{B}{R}{G}",
+ "scryfall": "https://scryfall.com/card/dsk/240/winter-misanthropic-guide?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/winter-misanthropic-guide",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Nekusar, the Mindrazer",
+  "Seizan, Perverter of Truth",
+  "Jolrael, Mwonvuli Recluse",
+  "Kambal, Consul of Allocation",
+  "Ruric Thar, the Unbowed",
+  "Sheoldred, the Apocalypse"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "eff598b0-0b32-41d0-b980-584576e58626"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Savage Lands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "428df1ff-e13e-48a3-bcc9-301bdc9470fb"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Twisted Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2"
+   },
+   {
+    "name": "Invasion of Zendikar",
+    "qty": 1,
+    "cat": "Batalhas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "8fed056f-a8f5-41ec-a7d2-a80a238872d1"
+   },
+   {
+    "name": "Appendage Amalgam",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "d16b3cf3-7b85-4153-b25a-e6b5fce725cf"
+   },
+   {
+    "name": "Broodspinner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "dcdd2622-ab7a-4990-b026-3667cac42894"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Demolisher Spawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.66,
+    "id": "16b97600-e4cf-4b9e-8f2d-2eb74298eb54"
+   },
+   {
+    "name": "Fate Unraveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.42,
+    "id": "30250c4d-2c16-4d03-874e-aec39d8e72a9"
+   },
+   {
+    "name": "Fear of Burning Alive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "b282f8e3-8b79-47e9-8c18-62284211442b"
+   },
+   {
+    "name": "Fell Specter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.44,
+    "id": "90c4b3bb-90b1-4241-a9ca-fdd7a0e0f0ac"
+   },
+   {
+    "name": "Grim Flayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b29e5af4-feb6-485a-a631-bfc42fa1b13a"
+   },
+   {
+    "name": "Haywire Mite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.52,
+    "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7"
+   },
+   {
+    "name": "Magus of the Wheel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.17,
+    "id": "0e952dd9-ef09-40f0-993f-eb3a1516616a"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Omnivorous Flytrap",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "4370a197-68cc-46dd-bf0a-e9dab4ff6638"
+   },
+   {
+    "name": "Osseous Sticktwister",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "4f43473e-1302-4543-b331-1a86cfbc3ced"
+   },
+   {
+    "name": "Patchwork Beastie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "895de583-36d2-43fd-927f-8876d4302c73"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Sangromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.84,
+    "id": "63472b56-cbf0-4474-b8c2-c3a3d9ec242a"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spineseeker Centipede",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "b50d697c-8358-429b-8f79-7ad9d01a5edd"
+   },
+   {
+    "name": "Stormfist Crusader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.79,
+    "id": "0b420ce8-3dd1-430b-a090-4b4e8dcb6aa9"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Twitching Doll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.08,
+    "id": "416c025b-e40e-4d95-a774-ba3961f43808"
+   },
+   {
+    "name": "Wickerfolk Thresher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "b3a74892-20cd-47f7-b514-a4c7f14cca8b"
+   },
+   {
+    "name": "Wildfire Wickerfolk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "7c7fbc6e-09c6-4f0e-92e2-766aae950b3d"
+   },
+   {
+    "name": "Winter, Cynical Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "94dc35e4-a492-4019-afcd-cbef6f59a512"
+   },
+   {
+    "name": "Winter, Tormented Loner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "9670f754-f41f-45ac-8e8b-025ad2c0f66b"
+   },
+   {
+    "name": "Zurzoth, Chaos Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "c62990d7-a337-4fc3-859c-63bc1dade1b9"
+   },
+   {
+    "name": "Megrim",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.79,
+    "id": "3b04fca4-b4de-4343-ba58-d8aea39edc19"
+   },
+   {
+    "name": "Moldering Gym // Weight Room",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 9,
+    "usd": 0.15,
+    "id": "245d5a61-c40c-4039-aea8-3ad61415b8f0"
+   },
+   {
+    "name": "Raiders' Wake",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "fd81dd41-a982-46d2-a572-432580be73c5"
+   },
+   {
+    "name": "Spiteful Visions",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.62,
+    "id": "3be610eb-790f-4f47-a92a-34fe704cc8e0"
+   },
+   {
+    "name": "The Rollercrusher Ride",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "70019956-fca1-4090-b3b6-6a963528e05b"
+   },
+   {
+    "name": "Ticket Booth // Tunnel of Hate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 9,
+    "usd": 0.16,
+    "id": "058ffe36-ed2d-4b67-83cd-162db8383a32"
+   },
+   {
+    "name": "Underworld Dreams",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.23,
+    "id": "03919c86-1c4a-43b0-a2db-54ca6ae1ac57"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Drag to the Roots",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "46f46095-6479-46b0-9e59-194d83f86a46"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Peer Past the Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "874eadb6-602e-47dc-8094-82e37ac89c94"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Grist, the Hunger Tide",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.56,
+    "id": "1925dc45-4dee-4772-aa16-3b4ca54be6c7"
+   },
+   {
+    "name": "Ob Nixilis, the Hate-Twisted",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "14916e2d-73af-4747-a927-d2d4cb3e32db"
+   },
+   {
+    "name": "Beastie Beatdown",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "5f889c95-46af-4fd9-aff2-573d5384fd58"
+   },
+   {
+    "name": "Commune with Evil",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "9ab94ebe-b51b-4c6f-af43-0ed80e2808a3"
+   },
+   {
+    "name": "Convert to Slime",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "a4dfb147-10f6-49f1-b777-12125e87189b"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Deluge of Doom",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "948927b2-087a-4f57-844e-68fc8ab01bc0"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Grab the Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "50895202-f1a1-4840-a11a-55b78b8b5929"
+   },
+   {
+    "name": "Let's Play a Game",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "645911b4-7728-4380-9097-e4139b986423"
+   },
+   {
+    "name": "Manifest Dread",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "a649265b-6c32-49e7-b6cb-6086c40d26e8"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   6,
+   4,
+   16,
+   18,
+   12,
+   3,
+   1,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 36,
+   "Batalhas": 1,
+   "Criaturas": 27,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 2,
+   "Feitiços": 11
+  },
+  "usd": 37,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Waste Not",
+   "id": "c77cddce-4e99-4e90-94be-287c8a0ec5f3",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.61,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Razorkin Needlehead",
+   "id": "77cca794-a7ca-490b-a342-4d28605441dd",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.6,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Scrawling Crawler",
+   "id": "35a75e5c-d0d3-48ca-87c4-364aec800dc0",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.57,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Liliana's Caress",
+   "id": "0d995382-57a6-40a4-9050-31f57cb8dae3",
+   "usd": 7.87,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Kederekt Parasite",
+   "id": "bc5da9e8-c070-4cf4-a21b-24ff2178d751",
+   "usd": 8.27,
+   "cmc": 1,
+   "type": "Creature — Horror",
+   "synergy": 0.45,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dark Deal",
+   "id": "d6f0fcd5-232f-4e99-8cfc-ea0fe9c915a6",
+   "usd": 2.49,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Howling Mine",
+   "id": "d7ae7be5-9c44-4707-9450-5074412a4c9f",
+   "usd": 1.8,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.37,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "id": "1fded86f-6516-4cdc-9324-6d2e915ecba7",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.37,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396",
+   "large": "https://cards.scryfall.io/large/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396",
+   "png": "https://cards.scryfall.io/png/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.png?1783909396",
+   "art": "https://cards.scryfall.io/art_crop/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396",
+   "border": "https://cards.scryfall.io/border_crop/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396"
+  },
+  "set": "Duskmourn: House of Horror",
+  "artist": "Sam Wolfe Connelly"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Duskmourn: House of Horror",
+   "setCode": "dsk",
+   "released": "2024-09-27",
+   "artist": "Sam Wolfe Connelly",
+   "illustration": "40b0715d-10dc-46aa-8b2c-6f9a29c2d730",
+   "usd": 0.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsk/365/winter-misanthropic-guide?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396",
+     "large": "https://cards.scryfall.io/large/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396",
+     "png": "https://cards.scryfall.io/png/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.png?1783909396",
+     "art": "https://cards.scryfall.io/art_crop/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396",
+     "border": "https://cards.scryfall.io/border_crop/front/7/c/7cf9f742-a662-46b3-84e1-1609177d0c8a.jpg?1783909396"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Duskmourn: House of Horror",
+   "setCode": "dsk",
+   "released": "2024-09-27",
+   "artist": "Jodie Muir",
+   "illustration": "36b2b180-4b17-4ece-a1e2-f99947c78042",
+   "usd": 0.22,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dsk/240/winter-misanthropic-guide?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.jpg?1783909435",
+     "large": "https://cards.scryfall.io/large/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.jpg?1783909435",
+     "png": "https://cards.scryfall.io/png/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.png?1783909435",
+     "art": "https://cards.scryfall.io/art_crop/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.jpg?1783909435",
+     "border": "https://cards.scryfall.io/border_crop/front/e/9/e9b81421-44cb-440f-a6ac-3ddf620f1989.jpg?1783909435"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Winter lidera um deck preto, vermelho e verde (Jund) que causa dano a todos os oponentes ao mesmo tempo, comprando muitas cartas. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Winter custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Fate Unraveler, Underworld Dreams, Megrim."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Fate Unraveler",
+   "Underworld Dreams",
+   "Megrim",
+   "Drag to the Roots"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. A mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 15,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 13,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 7,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "No início do seu turno, cada jogador compra duas cartas. Com quatro tipos de carta no seu cemitério, os oponentes ficam com limite de mão menor.",
+   "use": "Use cartas que punem quem compra muito e que enchem seu cemitério. Os oponentes compram muito e precisam descartar o excesso."
+  }
+ }
+}

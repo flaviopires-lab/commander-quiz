@@ -1,0 +1,985 @@
+{
+ "name": "Baylen, the Haymaker",
+ "slug": "baylen-the-haymaker",
+ "colors": [
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 29788,
+ "type": "Legendary Creature — Rabbit Warrior",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.jpg?1783910800",
+  "art": "https://cards.scryfall.io/art_crop/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.jpg?1783910800",
+  "small": "https://cards.scryfall.io/small/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.jpg?1783910800"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 63,
+ "strategies": {
+  "tokens": 1,
+  "burn": 0.06,
+  "combo": 0.1
+ },
+ "motors": {
+  "counters": 0.15
+ },
+ "table": {
+  "aggro": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "+1/+1 Counters",
+  "Rabbits",
+  "Combo",
+  "Aggro",
+  "Populate"
+ ],
+ "oracle": "Tap two untapped tokens you control: Add one mana of any color.\nTap three untapped tokens you control: Draw a card.\nTap four untapped tokens you control: Put three +1/+1 counters on Baylen. It gains trample until end of turn.",
+ "manaCost": "{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/blb/205/baylen-the-haymaker?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/baylen-the-haymaker",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jetmir, Nexus of Revels",
+  "Jinnie Fay, Jetmir's Second",
+  "Ghired, Conclave Exile",
+  "Kitt Kanto, Mayhem Diva",
+  "Marath, Will of the Wild",
+  "Emmara, Soul of the Accord"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Carrot Cake",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "eb03bb4f-8b4b-417e-bfc6-294cd2186b2e"
+   },
+   {
+    "name": "Horn of Valhalla",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "b2419408-e907-4d62-b158-c97afc388c04"
+   },
+   {
+    "name": "Idol of Oblivion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.6,
+    "id": "cbc25725-1485-4d98-abe1-906520f868d8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Cabaretti Courtyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "c54ddd4e-f668-4ec8-b123-59afa977eba4"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sheltering Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "0fe070f4-8877-4280-b8fd-869f3ac34ab6"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Burrowguard Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "87138ace-3594-499e-bad5-ec76148613ea"
+   },
+   {
+    "name": "Cadira, Caller of the Small",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "75994e0b-b0c7-4b0d-8f48-4be303429bd6"
+   },
+   {
+    "name": "Druid of the Spade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "6b485cf7-bad0-4824-9ba7-cb112ce4769f"
+   },
+   {
+    "name": "Farmer Cotton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.47,
+    "id": "25b49eaa-13e7-4f4e-b0dc-56ebd28a4a22"
+   },
+   {
+    "name": "Finneas, Ace Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0dee197d-c313-4364-b52c-f83d5f579bc3"
+   },
+   {
+    "name": "Gala Greeters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.62,
+    "id": "3c1baaa2-bd0b-4627-b93a-0753e0acd0f2"
+   },
+   {
+    "name": "Gilded Goose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "5ea59511-24b1-4925-9948-9d4c0d27d1c5"
+   },
+   {
+    "name": "Hazardroot Herbalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "e2882982-b3a3-4762-a550-6b82db1038e8"
+   },
+   {
+    "name": "Head of the Homestead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "2fc20157-edd3-484d-8864-925c071c0551"
+   },
+   {
+    "name": "Intrepid Rabbit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "4d70b99d-c8bf-4a56-8957-cf587fe60b81"
+   },
+   {
+    "name": "Jiang Yanggu, Never Alone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "f5a0bb3e-8119-4739-8684-e61d1d607dcb"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Loyal Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d4d469ea-824b-4eff-82e8-2a0b9b4c0e2d"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Pawpatch Recruit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "7d4d88ba-0ee4-4f66-995b-2e50614f50ee"
+   },
+   {
+    "name": "Peregrin Took",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15"
+   },
+   {
+    "name": "Pollen-Shield Hare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "139f31f5-28f0-4e90-abdf-3f6ed0992dea"
+   },
+   {
+    "name": "Queen Allenal of Ruadach",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "b44b4e8b-7675-4c6a-a16a-92f8b6a0259f"
+   },
+   {
+    "name": "Quina, Qu Gourmet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d9ed7c22-12bc-488f-ba93-74b548228613"
+   },
+   {
+    "name": "Rosie Cotton of South Lane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "75338f49-1f02-4333-87e4-5779ef14e688"
+   },
+   {
+    "name": "Tender Wildguide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.78,
+    "id": "6b8bfa91-adb0-4596-8c16-d8bb64fdb26d"
+   },
+   {
+    "name": "Three Tree Rootweaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "d1ab6e14-26e0-4174-b5c6-bc0f5c26b177"
+   },
+   {
+    "name": "Tireless Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "b0da1ea2-6a42-4551-a6ae-5a7ddb70b56b"
+   },
+   {
+    "name": "Treeguard Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "89c8456e-c971-42b7-abf3-ff5ae1320abe"
+   },
+   {
+    "name": "Wildfire Awakener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.63,
+    "id": "824331ff-3055-4628-8486-7d0dd088eec8"
+   },
+   {
+    "name": "Assemble the Legion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "10ce686a-eecd-4b32-a882-9a6ca3274ae6"
+   },
+   {
+    "name": "Battle for Bretagard",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "c83e860a-6dd5-4522-8b2b-b730934f59f7"
+   },
+   {
+    "name": "Caretaker's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 12.47,
+    "id": "ad5ea98a-e36e-4ab9-b4da-cc572f3777db"
+   },
+   {
+    "name": "Felidar Retreat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.96,
+    "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Intangible Virtue",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77"
+   },
+   {
+    "name": "Strength of the Harvest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "a7143aa7-b16d-4e63-910c-6ceec55483f3"
+   },
+   {
+    "name": "Artifact Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.93,
+    "id": "fed09083-a259-4ab5-bb85-aeab9d0b1f7c"
+   },
+   {
+    "name": "Aura Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.2,
+    "id": "7240e52a-e435-46f1-ad68-96d6e12e123c"
+   },
+   {
+    "name": "Cabaretti Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "08f33c8a-8e93-4296-964b-da132a854b3b"
+   },
+   {
+    "name": "March of the Multitudes",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.8,
+    "id": "65c7067d-61ec-4558-b0d4-0048d2d86743"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Pawpatch Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "b82c20ad-0f69-4822-ae76-770832cccdf7"
+   },
+   {
+    "name": "Raise the Alarm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "81d3e5c5-6531-48e7-9dd6-2db519dd61b1"
+   },
+   {
+    "name": "Rootborn Defenses",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "50f1b7ba-7888-4f0d-a515-23dcf96bf87e"
+   },
+   {
+    "name": "Secure the Wastes",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.17,
+    "id": "83a01121-e5cd-45ba-97c2-7bd7d50158e6"
+   },
+   {
+    "name": "Sundering Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "96feebe2-0a6b-4df8-8e7d-ee0bb82ac0c1"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Elspeth, Sun's Champion",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "23dd121c-0e00-47a1-a722-a5257e2a6abb"
+   },
+   {
+    "name": "Audience with Trostani",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "a8e23d15-33af-4fd8-964b-8ca4efdebc37"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dragon Fodder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f9abe517-f601-4784-8d62-2350bd755146"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "For the Common Good",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 2.99,
+    "id": "3ec72a27-b622-47d7-bdf3-970ccaef0d2a"
+   },
+   {
+    "name": "Hop to It",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "ee7207f8-5daa-42af-aeea-7a489047110b"
+   },
+   {
+    "name": "Hour of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "14d60131-8715-477d-8a67-5f1f99a906a8"
+   },
+   {
+    "name": "Increasing Devotion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0c786c28-1085-4b3e-9164-5fa3adfa5010"
+   },
+   {
+    "name": "Many Partings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "29267b6b-e0d9-4514-8932-16bf8e6db3bb"
+   },
+   {
+    "name": "Martial Coup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "41fa0230-e04f-4c10-8afa-a49dcb973e21"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Wear Down",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "fded2b83-3b7d-4c8c-83c4-0624a1069628"
+   }
+  ],
+  "curve": [
+   5,
+   8,
+   23,
+   19,
+   4,
+   3,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 36,
+   "Criaturas": 26,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 11,
+   "Planeswalkers": 1,
+   "Feitiços": 12
+  },
+  "usd": 63,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Second Harvest",
+   "id": "aaecd005-b849-4e75-a8e0-24231bf2a0c9",
+   "usd": 4.27,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.42,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Jacked Rabbit",
+   "id": "2c695df6-6bf2-4e6b-8500-e3116137ca27",
+   "usd": 3.96,
+   "cmc": 2,
+   "type": "Creature — Rabbit Warrior",
+   "synergy": 0.4,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Doubling Season",
+   "id": "05e65c68-68ad-4369-b4dd-7f1a26ac89ce",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Halo Fountain",
+   "id": "0ee79399-715c-4c46-9fa1-e76b1087f009",
+   "usd": 7.32,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Parallel Lives",
+   "id": "01033dae-fec1-41f2-b7f2-cc6a43331790",
+   "usd": 34.4,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mondrak, Glory Dominus",
+   "id": "8296a455-21d5-498e-9029-2bdf0da855a8",
+   "usd": 46.22,
+   "cmc": 4,
+   "type": "Legendary Creature — Phyrexian Horror",
+   "synergy": 0.3,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Warleader's Call",
+   "id": "605ab969-c770-4228-a133-81dcd689c8f2",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Hare Apparent",
+   "id": "9fc6f0e9-eb5f-4bc0-b3d7-756644b66d12",
+   "usd": 2.89,
+   "cmc": 2,
+   "type": "Creature — Rabbit Noble",
+   "synergy": 0.31,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Baylen, the Haymaker",
+    "Aggravated Assault"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite combat phases",
+    "Infinite card draw"
+   ],
+   "id": "3750-5794"
+  },
+  {
+   "cards": [
+    "The Unbeatable Squirrel Girl",
+    "Baylen, the Haymaker"
+   ],
+   "results": [
+    "Infinite draw triggers",
+    "Infinite +1/+1 counters on a creature",
+    "Infinite creature ETB"
+   ],
+   "id": "5794-7686"
+  },
+  {
+   "cards": [
+    "Baylen, the Haymaker",
+    "Ant Queen",
+    "Peregrin Took",
+    "Academy Manufactor"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "2457-4231-4321-5794"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214",
+   "large": "https://cards.scryfall.io/large/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214",
+   "png": "https://cards.scryfall.io/png/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.png?1783904214",
+   "art": "https://cards.scryfall.io/art_crop/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214",
+   "border": "https://cards.scryfall.io/border_crop/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Stan Sakai"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-03-02",
+   "artist": "Stan Sakai",
+   "illustration": "1bc53ab4-2878-485c-ba42-283fe32b0f8b",
+   "usd": 18.12,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2377/baylen-the-haymaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214",
+     "large": "https://cards.scryfall.io/large/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214",
+     "png": "https://cards.scryfall.io/png/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.png?1783904214",
+     "art": "https://cards.scryfall.io/art_crop/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214",
+     "border": "https://cards.scryfall.io/border_crop/front/0/8/08580488-686a-48cd-9a15-757fa0e4ff83.jpg?1783904214"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Kemonomichi",
+   "illustration": "5f91038e-07a3-4bf6-afd8-ce8f4380e97c",
+   "usd": 407.46,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/345/baylen-the-haymaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/b/0b511524-e628-41d4-b0dc-d98961d4e9e1.jpg?1783910758",
+     "large": "https://cards.scryfall.io/large/front/0/b/0b511524-e628-41d4-b0dc-d98961d4e9e1.jpg?1783910758",
+     "png": "https://cards.scryfall.io/png/front/0/b/0b511524-e628-41d4-b0dc-d98961d4e9e1.png?1783910758",
+     "art": "https://cards.scryfall.io/art_crop/front/0/b/0b511524-e628-41d4-b0dc-d98961d4e9e1.jpg?1783910758",
+     "border": "https://cards.scryfall.io/border_crop/front/0/b/0b511524-e628-41d4-b0dc-d98961d4e9e1.jpg?1783910758"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Ryan Pancoast",
+   "illustration": "1482323a-6b79-4402-8f85-bddeb51fafbd",
+   "usd": 1.05,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/205/baylen-the-haymaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.jpg?1783910800",
+     "large": "https://cards.scryfall.io/large/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.jpg?1783910800",
+     "png": "https://cards.scryfall.io/png/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.png?1783910800",
+     "art": "https://cards.scryfall.io/art_crop/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.jpg?1783910800",
+     "border": "https://cards.scryfall.io/border_crop/front/0/0/00e93be2-e06b-4774-8ba5-ccf82a6da1d8.jpg?1783910800"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Baylen lidera um deck branco, vermelho e verde (Naya) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Baylen custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Impact Tremors, Finneas, Ace Archer, Farmer Cotton."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Impact Tremors",
+   "Finneas, Ace Archer",
+   "Farmer Cotton",
+   "Caretaker's Talent"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "31 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 31
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 13,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 31,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Virando suas fichas, Baylen gera mana (2 fichas), compra uma carta (3 fichas) ou ganha três marcadores +1/+1 e atropelar (4 fichas).",
+   "use": "Encha o deck de cartas que criam fichas de qualquer tipo, até tesouros e comidas. Cada ficha vira mana, cartas ou força pro Baylen."
+  }
+ }
+}

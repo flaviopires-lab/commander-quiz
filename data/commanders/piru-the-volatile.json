@@ -1,0 +1,934 @@
+{
+ "name": "Piru, the Volatile",
+ "slug": "piru-the-volatile",
+ "colors": [
+  "B",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2251,
+ "type": "Legendary Creature — Elder Dragon",
+ "cmc": 8,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.jpg?1783926812",
+  "art": "https://cards.scryfall.io/art_crop/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.jpg?1783926812",
+  "small": "https://cards.scryfall.io/small/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.jpg?1783926812"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.25,
+  "voltron": 0.05,
+  "aristocrats": 0.22,
+  "burn": 0.86,
+  "control": 0.2,
+  "theft": 0.07,
+  "combo": 0.26,
+  "reanimator": 0.35
+ },
+ "motors": {
+  "permanents": 0.13,
+  "lifegain": 1
+ },
+ "table": {
+  "aggro": 0.07,
+  "engine": 0.08,
+  "reactive": 0.2,
+  "politics": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "Burn",
+  "Legends",
+  "Reanimator",
+  "Combo",
+  "Tokens"
+ ],
+ "oracle": "Flying, lifelink\nAt the beginning of your upkeep, sacrifice Piru unless you pay {R}{W}{B}.\nWhen Piru dies, it deals 7 damage to each nonlegendary creature.",
+ "manaCost": "{2}{R}{R}{W}{W}{B}{B}",
+ "scryfall": "https://scryfall.com/card/mh2/207/piru-the-volatile?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/piru-the-volatile",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Oros, the Avenger",
+  "Licia, Sanguine Tribune",
+  "Zurgo Helmsmasher",
+  "Kaalia of the Vast",
+  "Tariel, Reckoner of Souls",
+  "Kroxa and Kunoros"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Crude Bent Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "fa8fd3c4-bd00-485d-80b1-2b67f5786fce"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Ragged Short Spear",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "7bf81a8b-52ad-49f5-a3d4-22613cad3a3d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Solitary Cell",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "5142bbb6-194c-4b12-b11a-1a21c9fe81a6"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Fields of Strife",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.15,
+    "id": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
+   },
+   {
+    "name": "Iron Hills",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "78045c43-5cbe-48ff-837d-e7c6baac2937"
+   },
+   {
+    "name": "Mountain",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Nomad Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "69cb108d-0ab0-46a4-b4f2-a86988b820d3"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Shattered Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "21144c3b-b2da-4b18-9bf5-4d30b137bd49"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "The Lonely Mountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.45,
+    "id": "b39ebc4d-a01a-4401-ab3a-bf6142c93b47"
+   },
+   {
+    "name": "Balin, Loremaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "42d7ca7b-c983-40fd-ad57-59f6972bb375"
+   },
+   {
+    "name": "Barbed Servitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "1c34e4ae-9bf3-4098-88f1-267e7d6cfa35"
+   },
+   {
+    "name": "Bifur, Melodic Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "ee88cc80-8fbf-451c-b2b8-09158426c26a"
+   },
+   {
+    "name": "Boros Reckoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "55a2f767-5928-44c5-91b7-2300bade458f"
+   },
+   {
+    "name": "Brash Taunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.54,
+    "id": "275f8721-a6e5-489b-851f-1676aad5ec39"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Chainer, Nightmare Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "d8089e7f-7619-43fe-8e0b-31ce5d988a1b"
+   },
+   {
+    "name": "Disciple of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "01ea8333-38a8-4b7b-9f03-c5534df28353"
+   },
+   {
+    "name": "Dori, Bearer of Friends",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d2f60ad0-c887-4585-85f8-afcf72fb80d0"
+   },
+   {
+    "name": "Dáin, Lord of the Iron Hills",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "99d27749-d16c-45e9-accc-6a01351c17f9"
+   },
+   {
+    "name": "Feldon of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.38,
+    "id": "0360f1ff-15c9-48e3-89eb-fbc4bf140c55"
+   },
+   {
+    "name": "Kardur, Doomscourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9"
+   },
+   {
+    "name": "Karn, Argent Defender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1ebbbddb-2dc3-4194-b72b-13bcebe2ab89"
+   },
+   {
+    "name": "Koya, Death from Above",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "7a4f1ccc-2225-4cd0-abef-0eb7a8eae9cf"
+   },
+   {
+    "name": "Lorcan, Warlock Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "5f6f90ae-340c-4eb7-b091-58db550be742"
+   },
+   {
+    "name": "Mahadi, Emporium Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.03,
+    "id": "c3da2b1a-76c5-4d36-bdf8-025b86f61eb5"
+   },
+   {
+    "name": "Moira, Urborg Haunt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0a5c9d99-8fbc-4a74-99a5-32ba71eb2b62"
+   },
+   {
+    "name": "Oros, the Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.8,
+    "id": "fc4d7aa2-ee1b-435c-8876-44111fafc97a"
+   },
+   {
+    "name": "Priest of Fell Rites",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "d116329d-6de7-402c-821d-e9aeba9ad2b1"
+   },
+   {
+    "name": "Ratadrabik of Urborg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.16,
+    "id": "9315812d-03e8-4eb4-a693-e7adf281f7fb"
+   },
+   {
+    "name": "Repurposed Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "35000e93-85d3-44f8-976a-5918ee4c71e0"
+   },
+   {
+    "name": "Rivaz of the Claw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6a574974-ce14-4d5a-b414-e055ea895fc0"
+   },
+   {
+    "name": "Smaug, the Great Calamity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.13,
+    "id": "419ca9e5-8413-4378-a4ef-eda5a1024218"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Thalia, the Survivor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "80226231-9e70-430e-aabc-f262f70b9226"
+   },
+   {
+    "name": "Thorin Oakenshield",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "c7e18609-d1ed-4829-be11-f2ce2cfcbc49"
+   },
+   {
+    "name": "Vizkopa Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "dfdce9d1-a163-40e1-a70a-1f09cf400a6c"
+   },
+   {
+    "name": "Yahenni, Undying Partisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "518b155a-cb84-48d3-9aba-07577f60f091"
+   },
+   {
+    "name": "Fall of Cair Andros",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "354b4623-50a0-41f1-ad1e-7dd6ac3852df"
+   },
+   {
+    "name": "Greed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "851f8d1f-163c-4c4f-beee-431b64ec8a99"
+   },
+   {
+    "name": "Pain for All",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.99,
+    "id": "d2948913-817b-4715-92d5-ed3cde347be7"
+   },
+   {
+    "name": "Rakdos Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "c7154dca-7e10-4c34-aa56-9f200c6277d1"
+   },
+   {
+    "name": "Rising of the Day",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "d4fbcac6-8ac9-44a8-9d1a-03d0799ac253"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Germinate Recruits",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "1b5d7d19-b32a-4786-ae9a-00da5e6658ad"
+   },
+   {
+    "name": "Multiply by Zero",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "90d684a4-9639-4792-8760-2011a7a85370"
+   },
+   {
+    "name": "Nasty End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "c34f88d7-15a1-434f-88d7-3d4fcf406d54"
+   },
+   {
+    "name": "Not Dead After All",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.19,
+    "id": "d01a2b68-efe6-4027-846d-db7b19d9eef6"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Thorin's Last Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "127367b6-9cfe-4516-9bfd-5b951468a25c"
+   },
+   {
+    "name": "Vindictive Triumph",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "a803dbe7-153a-4e92-ad4d-c2babebe003d"
+   },
+   {
+    "name": "Borrowed Knowledge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "a3226e14-554d-47c9-b8b6-dfeb53cc41ba"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Fix What's Broken",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "c0cd1d71-8e4a-4e00-80cd-83aec231fa57"
+   },
+   {
+    "name": "Molten Note",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "506f69aa-7dc4-4dd7-990a-7371fc1762c0"
+   },
+   {
+    "name": "Moment of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "577d9dc8-7720-4dc9-b650-64b4729b309b"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   5,
+   4,
+   14,
+   17,
+   12,
+   3,
+   2,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 39,
+   "Criaturas": 28,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 9
+  },
+  "usd": 32,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Stuffy Doll",
+   "id": "978c2c7d-6898-4be2-aed7-e673210ce654",
+   "usd": 5.68,
+   "cmc": 5,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blasphemous Act",
+   "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
+   "usd": 1.03,
+   "cmc": 9,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Phyrexian Vindicator",
+   "id": "e18780ce-add4-4346-8028-4bc3b4099d71",
+   "usd": 6.12,
+   "cmc": 4,
+   "type": "Creature — Phyrexian Horror",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Toralf, God of Fury",
+   "id": "22a6a5f1-1405-4efb-af3e-e1f58d664e99",
+   "usd": 4.42,
+   "cmc": 4,
+   "type": "Legendary Creature — God // Legendary Artifact — Equipment",
+   "synergy": 0.4,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spitemare",
+   "id": "8c9b3151-bc77-499c-85a1-4ce021a4351a",
+   "usd": 0.75,
+   "cmc": 4,
+   "type": "Creature — Elemental",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mogg Maniac",
+   "id": "df726d89-5246-4ece-89ff-f059e06e4460",
+   "usd": null,
+   "cmc": 2,
+   "type": "Creature — Goblin",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Vito, Thorn of the Dusk Rose",
+   "id": "5deb74ff-15df-4894-b074-9a98731bd2c0",
+   "usd": 11.19,
+   "cmc": 3,
+   "type": "Legendary Creature — Vampire Cleric",
+   "synergy": 0.35,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Repercussion",
+   "id": "d0f3c78e-16c0-4fbc-8ef4-fbf610f9d464",
+   "usd": 16.26,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707",
+   "large": "https://cards.scryfall.io/large/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707",
+   "png": "https://cards.scryfall.io/png/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.png?1783926707",
+   "art": "https://cards.scryfall.io/art_crop/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707",
+   "border": "https://cards.scryfall.io/border_crop/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707"
+  },
+  "set": "Modern Horizons 2",
+  "artist": "Greg Staples"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Modern Horizons 2",
+   "setCode": "mh2",
+   "released": "2021-06-18",
+   "artist": "Greg Staples",
+   "illustration": "269240cd-5ecf-4808-bd6c-ad85d780b671",
+   "usd": 0.41,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mh2/466/piru-the-volatile?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707",
+     "large": "https://cards.scryfall.io/large/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707",
+     "png": "https://cards.scryfall.io/png/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.png?1783926707",
+     "art": "https://cards.scryfall.io/art_crop/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707",
+     "border": "https://cards.scryfall.io/border_crop/front/0/6/064c2f03-5290-4e87-9d2f-cfbd247c9646.jpg?1783926707"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Modern Horizons 2",
+   "setCode": "mh2",
+   "released": "2021-06-18",
+   "artist": "Greg Staples",
+   "illustration": "269240cd-5ecf-4808-bd6c-ad85d780b671",
+   "usd": 0.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mh2/422/piru-the-volatile?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/3/53945b5e-75da-48e5-ac87-5c02f318fdf0.jpg?1783926725",
+     "large": "https://cards.scryfall.io/large/front/5/3/53945b5e-75da-48e5-ac87-5c02f318fdf0.jpg?1783926725",
+     "png": "https://cards.scryfall.io/png/front/5/3/53945b5e-75da-48e5-ac87-5c02f318fdf0.png?1783926725",
+     "art": "https://cards.scryfall.io/art_crop/front/5/3/53945b5e-75da-48e5-ac87-5c02f318fdf0.jpg?1783926725",
+     "border": "https://cards.scryfall.io/border_crop/front/5/3/53945b5e-75da-48e5-ac87-5c02f318fdf0.jpg?1783926725"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Modern Horizons 2",
+   "setCode": "mh2",
+   "released": "2021-06-18",
+   "artist": "Greg Staples",
+   "illustration": "269240cd-5ecf-4808-bd6c-ad85d780b671",
+   "usd": 0.37,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mh2/207/piru-the-volatile?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.jpg?1783926812",
+     "large": "https://cards.scryfall.io/large/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.jpg?1783926812",
+     "png": "https://cards.scryfall.io/png/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.png?1783926812",
+     "art": "https://cards.scryfall.io/art_crop/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.jpg?1783926812",
+     "border": "https://cards.scryfall.io/border_crop/front/6/e/6e82d946-1efb-4253-84ab-93c88d2d1d84.jpg?1783926812"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Piru lidera um deck branco, preto e vermelho (Mardu) que causa dano a todos os oponentes ao mesmo tempo, ganhando vida a cada turno. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Piru custa 8 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Brash Taunter, Barbed Servitor, Boros Reckoner."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Brash Taunter",
+   "Barbed Servitor",
+   "Boros Reckoner",
+   "Pain for All"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "7 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 7
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 11,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 7,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 9
+  },
+  "ability": {
+   "does": "Dragão voador com vínculo, que exige pagamento de três cores por turno. Quando morre, causa 7 de dano a toda criatura não lendária.",
+   "use": "Use Piru como ameaça e destruição em massa."
+  }
+ }
+}

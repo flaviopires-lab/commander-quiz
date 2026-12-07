@@ -1,0 +1,817 @@
+{
+ "name": "King Macar, the Gold-Cursed",
+ "slug": "king-macar-the-gold-cursed",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 1384,
+ "type": "Legendary Creature — Human Noble",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.jpg?1783939434",
+  "art": "https://cards.scryfall.io/art_crop/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.jpg?1783939434",
+  "small": "https://cards.scryfall.io/small/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.jpg?1783939434"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 43,
+ "strategies": {
+  "tokens": 0.12,
+  "aristocrats": 0.09,
+  "control": 0.39,
+  "combo": 0.2
+ },
+ "motors": {
+  "permanents": 1,
+  "lifegain": 0.07
+ },
+ "table": {
+  "engine": 0.07,
+  "reactive": 0.39
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Vehicles",
+  "Control",
+  "Tap / Untap",
+  "Combo",
+  "Exile"
+ ],
+ "oracle": "Inspired — Whenever King Macar becomes untapped, you may exile target creature. If you do, create a Gold token. (It's an artifact with \"Sacrifice this token: Add one mana of any color.\")",
+ "manaCost": "{2}{B}{B}",
+ "scryfall": "https://scryfall.com/card/jou/74/king-macar-the-gold-cursed?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/king-macar-the-gold-cursed",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Mari, the Killing Quill",
+  "Visara the Dreadful",
+  "Magda, Brazen Outlaw",
+  "Mahadi, Emporium Master",
+  "Merieke Ri Berit",
+  "Drana, Kalastria Bloodchief"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Brotherhood Vertibird",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.56,
+    "id": "c207c76d-5f10-4fd9-9826-cf0611bfa2d0"
+   },
+   {
+    "name": "Careening Mine Cart",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "5a96d8ae-200a-40be-95a8-72b53638a090"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Cranial Plating",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "e1375f17-bc25-4a65-98b7-4785bbdbe974"
+   },
+   {
+    "name": "Cultivator's Caravan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "249aa94c-85ab-4606-aa2c-c902bd83ac21"
+   },
+   {
+    "name": "Dermotaxi",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "43a37428-e969-4c0c-8e1c-55d1adf9c171"
+   },
+   {
+    "name": "Flywheel Racer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "c694485d-a753-4e55-929c-d8e4a53c7d08"
+   },
+   {
+    "name": "Jandor's Saddlebags",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "d4f8d1ec-a55c-409f-be42-ae1c0f8c66e1"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Mobile Garrison",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "da443378-f5cb-4240-9524-2c40ec17c933"
+   },
+   {
+    "name": "Mukotai Soulripper",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "166775be-c3b7-4a17-9376-aa4229b147f9"
+   },
+   {
+    "name": "Puppet Strings",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.72,
+    "id": "53e0bb82-c64a-4ae6-962a-7a0c45329159"
+   },
+   {
+    "name": "Reckoner Bankbuster",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.57,
+    "id": "279acd17-6c17-427b-a69d-fc02442ff4a3"
+   },
+   {
+    "name": "Sky Skiff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "cf4a4939-130b-40d7-8a0f-e31eb931d2d5"
+   },
+   {
+    "name": "Smuggler's Copter",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.7,
+    "id": "2680ed41-da35-475a-9d80-ae2f4686feed"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Springleaf Drum",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "e15ab0aa-4059-4923-9816-6f7a9e5b5a18"
+   },
+   {
+    "name": "Sting, the Glinting Dagger",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.65,
+    "id": "afbec7e7-f5b9-407e-bf96-2e088710e791"
+   },
+   {
+    "name": "Untethered Express",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "dba729d8-fd5e-4183-806a-0997f443a58f"
+   },
+   {
+    "name": "Weatherlight",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.33,
+    "id": "c86cf087-c50a-487a-bc1a-eee5410f14d9"
+   },
+   {
+    "name": "Barren Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.66,
+    "id": "380eb7fd-bc79-4cad-9c2b-9b2b10761a72"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Buried Ruin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "7ab1a074-9d92-4125-9200-84cd035f8f53"
+   },
+   {
+    "name": "Holdout Settlement",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "cf08c317-6f2d-47e3-ab5b-8af73fd3e404"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Survivors' Encampment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "c7b0404e-0f42-456b-91ce-f960195c4951"
+   },
+   {
+    "name": "Swamp",
+    "qty": 33,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Caustic Bronco",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "e9a268ba-c442-4fe4-90b4-2810c8474f4e"
+   },
+   {
+    "name": "Chrome Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "8ef269a0-1cb9-4901-81e6-43db3ae3756c"
+   },
+   {
+    "name": "Disciple of the Vault",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.92,
+    "id": "4c539843-4e3f-47a7-92e1-412eaaa2d9c5"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Herald of Anguish",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.61,
+    "id": "31a69ebe-4229-4067-8414-381b123fe63c"
+   },
+   {
+    "name": "Leaden Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "3a709559-fec3-44f4-a2bf-3396989b9189"
+   },
+   {
+    "name": "Marionette Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.73,
+    "id": "d16f8670-f038-400a-83e7-a53a7f8c47ac"
+   },
+   {
+    "name": "Marionette Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.5,
+    "id": "dd21a925-c76f-4c1d-b5b8-8d3352730e5f"
+   },
+   {
+    "name": "Metalwork Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 0.4,
+    "id": "d7e2d686-1fbc-449a-9af4-f00a71ff7911"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bc9926d7-91b7-4067-b590-a0430bf68d16"
+   },
+   {
+    "name": "Night Market Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "4edb03b7-e5a2-4ba1-b0ec-bfbfeaa94efd"
+   },
+   {
+    "name": "Pain Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "8ce8891f-b44c-4be4-878e-9fc45a9dc9cb"
+   },
+   {
+    "name": "Scaretiller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "23eb0fce-2e69-4280-8ee3-85736765fbbd"
+   },
+   {
+    "name": "Scrap Trawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1ceb4ed0-7f31-4c3a-b69f-95aa74007437"
+   },
+   {
+    "name": "Servant of Tymaret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "dfb16d4f-ed42-4b19-9e45-330db88eea9b"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Voltaic Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "28564ac6-8b9b-4b99-9630-8fb3158d354c"
+   },
+   {
+    "name": "Agent of the Iron Throne",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.53,
+    "id": "5a5984d3-1e76-4d97-9373-b59cfa9c38ae"
+   },
+   {
+    "name": "Okiba Reckoner Raid",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "4f0582b4-d951-4450-b158-4a34109e48cd"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48"
+   },
+   {
+    "name": "Underhanded Designs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "4392fe0a-a15e-46c6-9a3d-8e30e4dab17f"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Defile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.28,
+    "id": "5bcb4398-edd1-41a7-a496-b12bce22ceb6"
+   },
+   {
+    "name": "Mob",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.1,
+    "id": "3c216e13-3779-4734-b481-9aad7aba9925"
+   },
+   {
+    "name": "Pile On",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "570b56ff-b25a-43e4-927b-99dba542be5e"
+   },
+   {
+    "name": "Tidy Conclusion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.04,
+    "id": "dfcf6849-4fac-41b9-8e70-dc77c4562a42"
+   },
+   {
+    "name": "Beacon of Unrest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "06bd199b-1855-4208-8bf7-8930e91ab139"
+   },
+   {
+    "name": "Cast Away Doubt",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "ebd78109-74c9-40ed-b12f-ac46c98269d2"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "d650dd8c-edd8-44e4-ae95-aaaf84557a72"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Fortuitous Find",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "7706bbb1-c94a-4169-9f12-a54cfcc3a7ad"
+   },
+   {
+    "name": "Monumental Corruption",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "2da97319-de80-4d71-82fc-715109cf8e2c"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   }
+  ],
+  "curve": [
+   6,
+   5,
+   22,
+   12,
+   7,
+   5,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 21,
+   "Terrenos": 39,
+   "Criaturas": 20,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 9
+  },
+  "usd": 43,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Clock of Omens",
+   "id": "5b087992-9c30-4434-acb3-a12ee6f207b3",
+   "usd": 3.34,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.67,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Patriar's Seal",
+   "id": "37f920f0-4dfc-477b-af7e-a17dfc9ba455",
+   "usd": 4.17,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.64,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Liquimetal Torque",
+   "id": "13c6101a-da40-4785-8ccb-4e779bbbdb55",
+   "usd": 3.44,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.55,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Silverskin Armor",
+   "id": "d1dba839-bd1e-4ce8-ab90-005eb1f0102e",
+   "usd": 0.21,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.56,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Honor-Worn Shaku",
+   "id": "dd39f563-2ea9-4ddd-8d76-900fa14b480c",
+   "usd": 0.6,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Thousand-Year Elixir",
+   "id": "d8dab1c6-e82f-41b1-abd7-178dc265bf9d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.55,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sword of the Paruns",
+   "id": "3e0fd1d6-c57e-47c7-a87f-0487cf5b2786",
+   "usd": 1.98,
+   "cmc": 4,
+   "type": "Artifact — Equipment",
+   "synergy": 0.53,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Relic of Legends",
+   "id": "89691cda-e38b-4f53-bee6-4c234186e6ad",
+   "usd": 0.72,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.52,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "King Macar, the Gold-Cursed",
+    "Clock of Omens",
+    "Silverskin Armor"
+   ],
+   "results": [
+    "Exile all creatures that enter the battlefield under an opponent's control",
+    "Near-infinite colored mana"
+   ],
+   "id": "1074-1651-2392"
+  },
+  {
+   "cards": [
+    "King Macar, the Gold-Cursed",
+    "Honor-Worn Shaku",
+    "Patriar's Seal",
+    "Clock of Omens"
+   ],
+   "results": [
+    "Exile all creatures opponents control",
+    "Exile all creatures that enter the battlefield under an opponent's control"
+   ],
+   "id": "1074-1175-1651-2466"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Journey into Nyx",
+   "setCode": "jou",
+   "released": "2014-05-02",
+   "artist": "Greg Staples",
+   "illustration": "9dd16dc7-06eb-46a0-9c87-c20e2f839271",
+   "usd": 0.48,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/jou/74/king-macar-the-gold-cursed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.jpg?1783939434",
+     "large": "https://cards.scryfall.io/large/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.jpg?1783939434",
+     "png": "https://cards.scryfall.io/png/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.png?1783939434",
+     "art": "https://cards.scryfall.io/art_crop/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.jpg?1783939434",
+     "border": "https://cards.scryfall.io/border_crop/front/f/f/ff5987ab-570a-426c-ae4a-a270fac6b346.jpg?1783939434"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "King Macar lidera um deck mono-preto que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "King Macar custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Mobile Garrison, Puppet Strings, Springleaf Drum."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Mobile Garrison",
+   "Puppet Strings",
+   "Springleaf Drum",
+   "Marionette Master"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 6 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 10,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Toda vez que desvira, pode exilar uma criatura e criar ouro.",
+   "use": "Use cartas que viram e desviram Macar para remover várias."
+  }
+ }
+}

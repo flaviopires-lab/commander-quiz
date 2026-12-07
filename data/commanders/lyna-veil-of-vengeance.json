@@ -1,0 +1,905 @@
+{
+ "name": "Lyna, Veil of Vengeance",
+ "slug": "lyna-veil-of-vengeance",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1356,
+ "type": "Legendary Creature — Soltari Cleric",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705",
+  "art": "https://cards.scryfall.io/art_crop/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705",
+  "small": "https://cards.scryfall.io/small/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 87,
+ "strategies": {
+  "tokens": 0.08,
+  "voltron": 0.09,
+  "combat": 0.13,
+  "poison": 0.09,
+  "mill": 0.11,
+  "control": 0.4,
+  "theft": 0.17,
+  "combo": 0.19,
+  "reanimator": 0.17
+ },
+ "motors": {
+  "draw": 0.49,
+  "counters": 0.17,
+  "permanents": 0.09,
+  "lifegain": 0.06
+ },
+ "table": {
+  "aggro": 0.74,
+  "engine": 0.21,
+  "reactive": 0.4,
+  "politics": 0.13
+ },
+ "tribes": {},
+ "topTags": [
+  "Unblockable",
+  "Aggro",
+  "Card Draw",
+  "Pillow Fort",
+  "Control",
+  "Midrange"
+ ],
+ "oracle": "Shadow (This creature can block or be blocked by only creatures with shadow.)\nWhenever a creature you control with shadow deals combat damage to a player, draw a card.\n{3}: Put a shadow counter on another target creature. Activate only as a sorcery.",
+ "manaCost": "{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/mbc/43/lyna-veil-of-vengeance?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/lyna-veil-of-vengeance",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kamiz, Obscura Oculus",
+  "Raffine, Scheming Seer",
+  "Tymna the Weaver",
+  "Edric, Spymaster of Trest",
+  "Yuriko, the Tiger's Shadow",
+  "Grazilaxx, Illithid Scholar"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Quietus Spike",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.23,
+    "id": "7dc8e9cc-1aac-4709-9629-9f4318c86cb0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Vorpal Sword",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 2.05,
+    "id": "7adbe69f-326d-4b4f-850f-c57a1860d17c"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Drowned Catacomb",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "7f6615d6-4307-43fe-a9a1-d2ef956246d0"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Maze of Shadows",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "db3ea047-d18c-4f2a-913e-17469d3bd14c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Reliquary Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.67,
+    "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Underground River",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "e0747d8a-c878-496f-bdb0-0dddae536e7c"
+   },
+   {
+    "name": "Augur il-Vec",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "1c1fdf86-22aa-4c18-a971-8ff1fd8b3de1"
+   },
+   {
+    "name": "Dauthi Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "127b8994-fff8-4500-8ab4-244eeb3ed110"
+   },
+   {
+    "name": "Dauthi Ghoul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "0a70778e-8171-4d97-b86c-d4d92b7e7f06"
+   },
+   {
+    "name": "Dauthi Horror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "7c41afe6-7eed-4cf5-9bbb-ccc9f82cb4fa"
+   },
+   {
+    "name": "Dauthi Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": null,
+    "id": "01963759-c47e-408a-8de8-924224031c8a"
+   },
+   {
+    "name": "Dauthi Slayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "c289baab-04ee-4639-bc9b-9f032752fa69"
+   },
+   {
+    "name": "Dauthi Warlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "d7679a92-52a1-4b8f-99e6-564ac14b0cce"
+   },
+   {
+    "name": "Looter il-Kor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7083c77c-166f-4c6f-a2ca-dd1b877ff5f7"
+   },
+   {
+    "name": "Nether Traitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.97,
+    "id": "fae5d1cb-ead9-41e1-84ce-2f06dc8cf6ba"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Radioactive Man",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "8a195220-26ce-4254-9dd9-7ecf89569b51"
+   },
+   {
+    "name": "Raving Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.99,
+    "id": "5d24d153-a014-4524-a496-9fe1c41cbc2b"
+   },
+   {
+    "name": "Royal Assassin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "67ef9842-7142-4c63-8aea-fa73f02722a5"
+   },
+   {
+    "name": "Schema Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "963fa041-5388-4fe5-97f6-2cd0e61808ce"
+   },
+   {
+    "name": "Selfless Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5"
+   },
+   {
+    "name": "Soltari Foot Soldier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "bdf295dc-72df-4097-b767-d89ab807bf2e"
+   },
+   {
+    "name": "Soltari Monk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "7b65aaa5-0b1b-4298-a3c7-1808b240491f"
+   },
+   {
+    "name": "Soltari Trooper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "1bc2cfc0-bc62-4a36-a30b-77c6912be2e9"
+   },
+   {
+    "name": "Soltari Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1a3ae384-7b60-4264-9dc1-1613917168ca"
+   },
+   {
+    "name": "Squall, SeeD Mercenary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.07,
+    "id": "cc4e5234-fb41-48f7-91f4-039710542bc3"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Teysa, Envoy of Ghosts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.7,
+    "id": "abb21cf7-c5e6-4be5-8da5-9d29e95e2208"
+   },
+   {
+    "name": "Thalakos Dreamsower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "d725cdc0-3a85-4722-bb13-40c336f511b6"
+   },
+   {
+    "name": "Thalakos Mistfolk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "9e7b5b00-9d14-4090-b8c3-28b70375571e"
+   },
+   {
+    "name": "Thalakos Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": null,
+    "id": "1594d0e2-0d98-4cd5-bcd2-cddbe7bc6a78"
+   },
+   {
+    "name": "Thalakos Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "50210dd8-83c6-4e64-a488-f8e7fd85d992"
+   },
+   {
+    "name": "Thalakos Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "739a13d6-5f73-4166-b923-9db8ee3f2cf7"
+   },
+   {
+    "name": "Vashta Nerada",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.44,
+    "id": "8bb2765f-4016-4e41-9db4-5ad463faceab"
+   },
+   {
+    "name": "Virtus the Veiled",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 7.83,
+    "id": "4a45a631-f899-4414-8e0a-64d987e9ba8b"
+   },
+   {
+    "name": "Windborn Muse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.2,
+    "id": "3ce8b722-7bc0-4053-8627-7846f9d17eda"
+   },
+   {
+    "name": "Circle of Protection: Shadow",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "49f29a3b-7136-496c-bc29-8808bfff0f82"
+   },
+   {
+    "name": "Collective Restraint",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 12.74,
+    "id": "d71daa57-ac02-4dd9-8c90-d38bdd45fb51"
+   },
+   {
+    "name": "Curiosity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c353b2d-ba5c-4e5d-8936-c8bff002c713"
+   },
+   {
+    "name": "Dauthi Embrace",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.24,
+    "id": "7e84bb94-d654-4d69-89d9-0a398a940125"
+   },
+   {
+    "name": "Duelist's Heritage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "166411ca-cbfb-4636-a422-27b53c1faa76"
+   },
+   {
+    "name": "Ghostly Prison",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 7.27,
+    "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e"
+   },
+   {
+    "name": "Propaganda",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.01,
+    "id": "ac943e31-26bc-4b54-b73f-460e6e402d86"
+   },
+   {
+    "name": "Temporal Isolation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "72380757-6344-43e6-a4ed-bd753f2431d5"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Comeuppance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 6.33,
+    "id": "b63d828d-4f62-424b-969a-00dcc4651b56"
+   },
+   {
+    "name": "Illusionist's Gambit",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "a00cc6ab-e97c-4eba-bc7e-49d77690433b"
+   },
+   {
+    "name": "Inkshield",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 5.18,
+    "id": "3362ade8-d585-40be-8486-382cad6efaf8"
+   },
+   {
+    "name": "Reins of Power",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 2,
+    "id": "9b5730aa-c74a-4c74-bb1b-a133a3c353ec"
+   },
+   {
+    "name": "Settle the Wreckage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "31a7a5e2-4cb8-48fc-8351-18344b4a7560"
+   },
+   {
+    "name": "Shadow Rift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": null,
+    "id": "06f6d0bd-19b9-45d0-8768-691a6a593d81"
+   },
+   {
+    "name": "Void Rend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "2daab74d-d66b-4164-aa19-24e8d5536f7d"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Kindred Judgment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.77,
+    "id": "6f9f814b-8249-4e48-a05e-4c84060fe6fb"
+   },
+   {
+    "name": "Stolen Identity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.55,
+    "id": "2831fe77-ea98-4334-a78e-01580fb002c0"
+   },
+   {
+    "name": "Writ of Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "d826b38e-a026-472b-afe7-d3a6bd806cf6"
+   }
+  ],
+  "curve": [
+   5,
+   3,
+   22,
+   14,
+   9,
+   4,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 38,
+   "Criaturas": 30,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 4
+  },
+  "usd": 87,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Dauthi Voidwalker",
+   "id": "3573b9a2-7911-475c-8ae7-25bd0dbb7159",
+   "usd": 5.57,
+   "cmc": 2,
+   "type": "Creature — Dauthi Rogue",
+   "synergy": 0.75,
+   "inclusion": 0.8,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Soltari Champion",
+   "id": "b160fb40-daa7-4269-9d9d-93a47ebf9999",
+   "usd": null,
+   "cmc": 3,
+   "type": "Creature — Soltari Soldier",
+   "synergy": 0.57,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Thalakos Deceiver",
+   "id": "ae4cc2f5-3a50-40c8-87ea-6b92f081f55c",
+   "usd": 4.56,
+   "cmc": 4,
+   "type": "Creature — Thalakos Wizard",
+   "synergy": 0.54,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Grim Hireling",
+   "id": "38326f48-548c-4b18-9ad2-0b7c23385deb",
+   "usd": 11.66,
+   "cmc": 4,
+   "type": "Creature — Tiefling Rogue",
+   "synergy": 0.51,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Training Grounds",
+   "id": "991c27ed-f53c-48c6-8c12-282f44b8d441",
+   "usd": 7.61,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.49,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Enduring Curiosity",
+   "id": "8616629e-08f9-41ad-bfec-f86c8096f1cb",
+   "usd": 5.02,
+   "cmc": 4,
+   "type": "Enchantment Creature — Cat Glimmer",
+   "synergy": 0.46,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Unstoppable Slasher",
+   "id": "c78da035-6b5b-4136-9ab6-f622b64fdc54",
+   "usd": 6.02,
+   "cmc": 3,
+   "type": "Creature — Zombie Assassin",
+   "synergy": 0.45,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Bident of Thassa",
+   "id": "94751d5e-7693-44af-b1b5-e440677dc7a2",
+   "usd": 0.53,
+   "cmc": 4,
+   "type": "Legendary Enchantment Artifact",
+   "synergy": 0.37,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster Commander Edition",
+   "setCode": "mbc",
+   "released": "2026-10-19",
+   "artist": "Adam Rex",
+   "illustration": "a31e9902-6e1d-489a-808f-6c4406c19270",
+   "usd": 17.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mbc/43/lyna-veil-of-vengeance?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705",
+     "large": "https://cards.scryfall.io/large/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705",
+     "png": "https://cards.scryfall.io/png/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.png?1792741705",
+     "art": "https://cards.scryfall.io/art_crop/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705",
+     "border": "https://cards.scryfall.io/border_crop/front/b/2/b2b98671-737d-4d83-9287-60c51d145821.jpg?1792741705"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Lyna lidera um deck branco, azul e preto (Esper) que controla a mesa e deixa os outros sem saída, comprando muitas cartas. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Lyna custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Soltari Visionary, Dauthi Warlord, Looter il-Kor."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Soltari Visionary",
+   "Dauthi Warlord",
+   "Looter il-Kor",
+   "Nether Traitor"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "5 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 5
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 7,
+   "removal": 4,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 1,
+   "stax": 5,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Sombra: só bloqueia e é bloqueada por sombra. Criaturas com sombra que causam dano compram cartas. Pagando 3, dá sombra.",
+   "use": "Dê sombra às suas criaturas. Elas atacam livres."
+  }
+ }
+}

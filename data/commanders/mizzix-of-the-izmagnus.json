@@ -1,0 +1,921 @@
+{
+ "name": "Mizzix of the Izmagnus",
+ "slug": "mizzix-of-the-izmagnus",
+ "colors": [
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 5953,
+ "type": "Legendary Creature — Goblin Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.jpg?1783915612",
+  "art": "https://cards.scryfall.io/art_crop/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.jpg?1783915612",
+  "small": "https://cards.scryfall.io/small/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.jpg?1783915612"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 48,
+ "strategies": {
+  "stompy": 0.32,
+  "burn": 0.17,
+  "control": 0.13,
+  "combo": 0.26,
+  "spells": 1
+ },
+ "motors": {
+  "counters": 0.11
+ },
+ "table": {
+  "reactive": 0.13
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "X Spells",
+  "Storm",
+  "Combo",
+  "Burn",
+  "Control"
+ ],
+ "oracle": "Whenever you cast an instant or sorcery spell with mana value greater than the number of experience counters you have, you get an experience counter.\nInstant and sorcery spells you cast cost {1} less to cast for each experience counter you have.",
+ "manaCost": "{2}{U}{R}",
+ "scryfall": "https://scryfall.com/card/cmm/348/mizzix-of-the-izmagnus?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/mizzix-of-the-izmagnus",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Vadrik, Astral Archmage",
+  "Veyran, Voice of Duality",
+  "Melek, Izzet Paragon",
+  "Niv-Mizzet, Parun",
+  "Zaffai, Thunder Conductor",
+  "Stella Lee, Wild Card"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Eroded Canyon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "5c9d080f-28d7-41d6-a4e0-5b3e3a5ed770"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Frostboil Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "a8293bc2-4858-43bc-bb6d-f6bec8304341"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Izzet Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "db9e6fc9-813d-4a71-8a68-8e0f83fa945d"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Sulfur Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "9ea843a3-3bed-4d34-ab23-967d8ff5b584"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Temple of Epiphany",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "cc63cd97-de9e-4d31-babb-aaad1277169e"
+   },
+   {
+    "name": "Archmage Emeritus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.77,
+    "id": "dd547601-d650-4a02-a3a4-890bcef03a7c"
+   },
+   {
+    "name": "Charmbreaker Devils",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "179eb5aa-3882-4dea-9ddf-beb09f4b7d97"
+   },
+   {
+    "name": "Flux Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.17,
+    "id": "3c520263-6bad-4521-ba9e-192ca8223b07"
+   },
+   {
+    "name": "Goblin Electromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "bd9eca71-2430-4112-a23a-fba76ca2efb4"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Hypersonic Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "c64cad22-7532-419d-86de-f77fb2ffb09d"
+   },
+   {
+    "name": "Melek, Izzet Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.25,
+    "id": "66011fe8-8c5d-4990-a324-5839515dcacb"
+   },
+   {
+    "name": "Sanar, Unfinished Genius",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "173157aa-712d-44f2-89ba-dd2511a07f26"
+   },
+   {
+    "name": "Spectacular Skywhale",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "c90366d5-b4ba-4772-a3c5-f138bbe7f305"
+   },
+   {
+    "name": "Storm-Kiln Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.84,
+    "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5"
+   },
+   {
+    "name": "Stormcatch Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f1bbb5ad-a293-48f3-a3d0-7ac85a7b8467"
+   },
+   {
+    "name": "Talrand, Sky Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.65,
+    "id": "1be3ed47-072e-481a-b3d9-dc232ac4b24f"
+   },
+   {
+    "name": "Thunderdrum Soloist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "590d1d95-ed13-4121-899f-f5a2d8a6617a"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Double Vision",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.71,
+    "id": "1b597992-8e11-41a0-ac87-33fffd82b993"
+   },
+   {
+    "name": "Inexorable Tide",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.39,
+    "id": "40441345-23ca-47e4-b349-bd13d986e41e"
+   },
+   {
+    "name": "Thousand-Year Storm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.96,
+    "id": "76c48a67-1410-40f1-9b93-0172d85e4688"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Aethersnatch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 1.11,
+    "id": "0ce562a9-ca35-4f31-8618-bc26d3d40169"
+   },
+   {
+    "name": "Clash of Wills",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "665ee42f-8d76-4f8b-9dd3-7455a90f0da7"
+   },
+   {
+    "name": "Comet Storm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.43,
+    "id": "bb5f586d-6bf0-4590-ad73-2d46b2a45b1a"
+   },
+   {
+    "name": "Condescend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.51,
+    "id": "5ba16c0f-dd42-4a2a-8f08-bc8c8478952b"
+   },
+   {
+    "name": "Divergent Equation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "26295e25-f1bf-4665-ba00-dad35c49bbc2"
+   },
+   {
+    "name": "Electrodominance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.82,
+    "id": "85e29bdc-938e-4132-813e-70c5e922efaf"
+   },
+   {
+    "name": "Experimental Augury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1"
+   },
+   {
+    "name": "Firemind's Foresight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "555778df-8ed9-4eb3-859b-4246d9e05ee5"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Fuel for the Cause",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "4126e0e5-9b23-496f-8a09-7a35499f9a09"
+   },
+   {
+    "name": "Increasing Vengeance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "2a362d78-76a1-4dbc-80cc-0360e98ba280"
+   },
+   {
+    "name": "Mindswipe",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "557e8303-a021-4257-b41a-7d25f04618c8"
+   },
+   {
+    "name": "Mystic Confluence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.81,
+    "id": "62e5d409-c0b6-4123-802d-eb32f223bd1a"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Power Sink",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": null,
+    "id": "9a6f3ce5-d4a5-4d7b-a7f9-b249c1d88e8f"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Rewind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "b832abcc-9ffd-47bf-827a-01b303c610ee"
+   },
+   {
+    "name": "Spell Burst",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.51,
+    "id": "8169929c-641f-41c8-a48e-1a7d0c57726b"
+   },
+   {
+    "name": "Steam Augury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "3bb510af-2cc7-4992-aeef-556e8a63f146"
+   },
+   {
+    "name": "Stroke of Genius",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "beeb5419-828e-4a84-b4f3-87bc6f4cc594"
+   },
+   {
+    "name": "Syncopate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "83e1cd8d-5b97-427a-be75-2a1947f9c59b"
+   },
+   {
+    "name": "Traumatic Critique",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "2a812fa7-4599-4e25-97db-20ffc6bc0b26"
+   },
+   {
+    "name": "Saheeli Rai",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 1.77,
+    "id": "94b38464-39cd-4ee6-b9bf-a0bc1e128d9a"
+   },
+   {
+    "name": "Banefire",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.61,
+    "id": "5b012532-1186-4dc8-9d42-867e418b0280"
+   },
+   {
+    "name": "Blatant Thievery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 6.24,
+    "id": "0210b3b4-d253-464f-b533-b79bf67d47a4"
+   },
+   {
+    "name": "Contentious Plan",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "8e30deb6-9e1f-4545-ae30-c30ba6c7b3a0"
+   },
+   {
+    "name": "Epic Experiment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "d3ad9626-3124-4ad6-9cac-49aa9c3ce88c"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Fireball",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "df45a43e-a5b7-4fd4-873b-7b3c021be198"
+   },
+   {
+    "name": "Jaya's Immolating Inferno",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.53,
+    "id": "365336b4-92ee-429d-8f18-4624cba5469d"
+   },
+   {
+    "name": "Mind Spring",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "e7e7d174-eb7c-41ad-a241-cfbfdc71e3a7"
+   },
+   {
+    "name": "Mizzium Mortars",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "544b2931-0af1-4743-b7c1-91e1dc9294d5"
+   },
+   {
+    "name": "Mystic Retrieval",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "806e5536-103b-4d6c-83b4-8659a55b25b5"
+   },
+   {
+    "name": "Pirate's Pillage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "1097e866-9d24-43b6-bafb-b6da05b47a30"
+   },
+   {
+    "name": "Preordain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.88,
+    "id": "dd29a0e5-c1de-4e8a-8866-715e9f9cde1f"
+   },
+   {
+    "name": "Rapturous Moment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "21afe19d-881a-48cb-863e-22942bea5ebe"
+   },
+   {
+    "name": "Rite of Replication",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "5032d71d-d9f8-498c-97d1-271c2e9c1c47"
+   },
+   {
+    "name": "Tezzeret's Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "29ad5bb3-927d-41d0-a000-3826ea117e52"
+   },
+   {
+    "name": "Treasure Cruise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.36,
+    "id": "42c45880-15c7-4259-8066-c04d031d8216"
+   },
+   {
+    "name": "Vivisurgeon's Insight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "cd244359-781e-4e1d-946d-243664f40c7c"
+   }
+  ],
+  "curve": [
+   2,
+   10,
+   21,
+   5,
+   12,
+   5,
+   5,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 14,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 23,
+   "Planeswalkers": 1,
+   "Feitiços": 17
+  },
+  "usd": 48,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Past in Flames",
+   "id": "2b7472f4-37b0-439f-b4ac-80706d40d191",
+   "usd": 3.79,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.41,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Reiterate",
+   "id": "99302c41-434f-41ff-a61a-2c3681a0c135",
+   "usd": 16.21,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.43,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mizzix's Mastery",
+   "id": "4fa2d7f2-05b3-468f-9f2c-a61b46bad88e",
+   "usd": 7.12,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.37,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Finale of Revelation",
+   "id": "0a77e063-e8f6-4cb2-954e-74cf41ce73da",
+   "usd": 0.48,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Seething Song",
+   "id": "f493ce26-005c-4ddc-80f0-47bea4fd013a",
+   "usd": 10.92,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.27,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Mana Geyser",
+   "id": "dfbda387-3c7d-4c80-97c3-60c9d4757244",
+   "usd": 1.21,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.24,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Blue Sun's Zenith",
+   "id": "500a2aa4-712f-41be-920e-f2f448ff83d0",
+   "usd": 2.7,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.32,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Crackle with Power",
+   "id": "df752caa-1dc8-4036-8e76-caa41b5e60b8",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.29,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Mizzix of the Izmagnus",
+    "Frantic Search",
+    "Reiterate"
+   ],
+   "results": [
+    "Infinite draw triggers",
+    "Infinite looting",
+    "Infinite self-discard triggers"
+   ],
+   "id": "2196-3075-3368"
+  },
+  {
+   "cards": [
+    "Mizzix of the Izmagnus",
+    "Seething Song",
+    "Reiterate"
+   ],
+   "results": [
+    "Infinite magecraft triggers",
+    "Infinite red mana",
+    "Infinite storm count"
+   ],
+   "id": "3075-3368-4036"
+  },
+  {
+   "cards": [
+    "Mizzix of the Izmagnus",
+    "Pyretic Ritual",
+    "Reiterate"
+   ],
+   "results": [
+    "Infinite magecraft triggers",
+    "Infinite red mana",
+    "Infinite storm count"
+   ],
+   "id": "3075-3105-3368"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Cliff Childs",
+   "illustration": "f14d0383-bdf9-443b-880e-650fd30156d8",
+   "usd": 0.66,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/348/mizzix-of-the-izmagnus?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.jpg?1783915612",
+     "large": "https://cards.scryfall.io/large/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.jpg?1783915612",
+     "png": "https://cards.scryfall.io/png/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.png?1783915612",
+     "art": "https://cards.scryfall.io/art_crop/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.jpg?1783915612",
+     "border": "https://cards.scryfall.io/border_crop/front/8/2/82f949d0-41a0-4491-9057-bfb2bb20bdb3.jpg?1783915612"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Judge Gift Cards 2021",
+   "setCode": "pj21",
+   "released": "2021-12-01",
+   "artist": "Zoltan Boros",
+   "illustration": "5d28236d-d59e-437b-825c-80239c6b86fd",
+   "usd": 7.48,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pj21/8/mizzix-of-the-izmagnus?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/d/edd5eedf-4065-4ed0-805a-de47e5d98ac9.jpg?1783924567",
+     "large": "https://cards.scryfall.io/large/front/e/d/edd5eedf-4065-4ed0-805a-de47e5d98ac9.jpg?1783924567",
+     "png": "https://cards.scryfall.io/png/front/e/d/edd5eedf-4065-4ed0-805a-de47e5d98ac9.png?1783924567",
+     "art": "https://cards.scryfall.io/art_crop/front/e/d/edd5eedf-4065-4ed0-805a-de47e5d98ac9.jpg?1783924567",
+     "border": "https://cards.scryfall.io/border_crop/front/e/d/edd5eedf-4065-4ed0-805a-de47e5d98ac9.jpg?1783924567"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Mizzix of the Izmagnus lidera um deck azul e vermelho (Izzet) que conjura uma tempestade de mágicas, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Mizzix of the Izmagnus custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Tezzeret's Gambit, Comet Storm, Flux Channeler."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Tezzeret's Gambit",
+   "Comet Storm",
+   "Flux Channeler",
+   "Mystic Retrieval"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "10 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 10
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "15 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 15,
+   "removal": 5,
+   "wipe": 0,
+   "counter": 10,
+   "ramp": 4,
+   "tutor": 2,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 2,
+   "tokens": 7,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Toda mágica instantânea ou feitiço mais cara que sua experiência dá um marcador de experiência. Essas mágicas ficam 1 mais baratas por experiência.",
+   "use": "Conjure mágicas em ordem crescente de custo. A experiência sobe e as mágicas ficam quase de graça."
+  }
+ }
+}

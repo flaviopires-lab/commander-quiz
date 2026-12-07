@@ -1,0 +1,939 @@
+{
+ "name": "Vadrik, Astral Archmage",
+ "slug": "vadrik-astral-archmage",
+ "colors": [
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 3699,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550",
+  "art": "https://cards.scryfall.io/art_crop/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550",
+  "small": "https://cards.scryfall.io/small/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 25,
+ "strategies": {
+  "voltron": 0.09,
+  "stompy": 0.32,
+  "burn": 0.15,
+  "control": 0.1,
+  "combo": 0.37,
+  "spells": 1
+ },
+ "motors": {
+  "counters": 0.13,
+  "permanents": 0.13
+ },
+ "table": {
+  "reactive": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "Storm",
+  "Combo",
+  "X Spells",
+  "Burn",
+  "+1/+1 Counters"
+ ],
+ "oracle": "If it's neither day nor night, it becomes day as Vadrik enters.\nInstant and sorcery spells you cast cost {X} less to cast, where X is Vadrik's power.\nWhenever day becomes night or night becomes day, put a +1/+1 counter on Vadrik.",
+ "manaCost": "{1}{U}{R}",
+ "scryfall": "https://scryfall.com/card/mid/248/vadrik-astral-archmage?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vadrik-astral-archmage",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Mizzix of the Izmagnus",
+  "Kaza, Roil Chaser",
+  "Veyran, Voice of Duality",
+  "Magnus the Red",
+  "Baral, Chief of Compliance",
+  "Stella Lee, Wild Card"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Civic Saber",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "d222eb30-9ebc-4197-bbe4-678512d960d1"
+   },
+   {
+    "name": "Hero's Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6f2fa911-5735-4ee2-828f-59dea6927b20"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Tablet of Discovery",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.94,
+    "id": "13059664-a940-4a66-8100-0c90b884bab4"
+   },
+   {
+    "name": "The Celestus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.72,
+    "id": "39226a07-d44e-41a6-b9f1-685ef505d015"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Great Hall of the Biblioplex",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.49,
+    "id": "42d92674-2664-411c-b9c5-b04da7c845f4"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Mountain",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Balmor, Battlemage Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3bb2e520-1219-4fa9-8f7d-c890ea391025"
+   },
+   {
+    "name": "Enraged Flamecaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "104baa2c-75c5-44fc-a3b9-b19efcf3d7c2"
+   },
+   {
+    "name": "Firmament Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "9db186a1-3dc5-4ed2-8cd4-1e4f13094885"
+   },
+   {
+    "name": "Goblin Electromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "bd9eca71-2430-4112-a23a-fba76ca2efb4"
+   },
+   {
+    "name": "Lambholt Raconteur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "0cbee24c-9147-46cb-a5f9-8d919c021aa4"
+   },
+   {
+    "name": "Leitmotif Composer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "2511b281-f822-427c-ac5f-d376b64fa6cf"
+   },
+   {
+    "name": "Molten-Core Maestro",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "326dfe32-3674-4a11-acd8-5ba62371235a"
+   },
+   {
+    "name": "Muse Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "71cb4a6b-b500-4b28-bcdb-ec4188242f39"
+   },
+   {
+    "name": "Storm-Kiln Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.84,
+    "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5"
+   },
+   {
+    "name": "Fiery Inscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "8c321159-43e5-40fc-9f0c-4ecc4f6cfd20"
+   },
+   {
+    "name": "Thousand-Year Storm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.96,
+    "id": "76c48a67-1410-40f1-9b93-0172d85e4688"
+   },
+   {
+    "name": "Ancestors' Aid",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e90d5b7d-e27d-42d6-ba7a-d4a6b0dd8549"
+   },
+   {
+    "name": "Antagonize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8bac1d2a-99dd-40b3-8823-ce9225efcdcf"
+   },
+   {
+    "name": "Blazing Crescendo",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "8414a98c-0c79-4884-bc9b-061a6456b392"
+   },
+   {
+    "name": "Confounding Riddle",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "f2ae23db-c391-402c-9568-65447cada66e"
+   },
+   {
+    "name": "Curate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "78cd258b-431e-42f7-a938-76ebc80d528d"
+   },
+   {
+    "name": "Electric Revelation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d06023c5-8cb8-4d67-bba6-8dd5201a25dd"
+   },
+   {
+    "name": "Explosive Welcome",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 8,
+    "usd": 0.15,
+    "id": "122c01e6-38a6-456e-971e-9004df85ac1c"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Firemind's Foresight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "555778df-8ed9-4eb3-859b-4246d9e05ee5"
+   },
+   {
+    "name": "Fists of Flame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "c06d88b3-d882-4c98-8f70-fed67b772386"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Haste Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "3af9d100-70ee-4c6c-a762-11a0c4f3ef6f"
+   },
+   {
+    "name": "Impulse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "3ec50625-5e14-4fd0-9a96-86f195342695"
+   },
+   {
+    "name": "Invert // Invent",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.13,
+    "id": "054a4e4f-8baa-41cf-b24c-d068e8b9a070"
+   },
+   {
+    "name": "Invigorated Rampage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "69f53fff-7e63-4977-899e-02dfa36ccb54"
+   },
+   {
+    "name": "Lunar Frenzy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "b5fb18c4-1386-4ea0-97c1-4bdd1e7eb5a6"
+   },
+   {
+    "name": "Mana Leak",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "179236d9-6fe2-4db6-bdfb-f851e8d531a2"
+   },
+   {
+    "name": "Moment of Truth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "0e758594-a48c-4508-b400-9028aec07f63"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Octopus Form",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "ce96a826-53a0-4029-bf34-46779d133b13"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Reckless Ransacking",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "24a5b025-4cdb-416d-aad6-0fc7e8da3df2"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Searing Touch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": null,
+    "id": "34406508-da49-4b63-b123-55f0924a0675"
+   },
+   {
+    "name": "Sudden Breakthrough",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b011707a-471b-41c2-bc73-376a55d26bee"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Water Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "4ea4993c-d1ba-4b33-955b-e0874fd2132f"
+   },
+   {
+    "name": "Whirlwind Denial",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "83b68363-173e-4a2b-b5ed-7e759e2c3e33"
+   },
+   {
+    "name": "Zhalfirin Shapecraft",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "e446a380-0316-46f7-8ac9-22bce773b35f"
+   },
+   {
+    "name": "Apex of Power",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 10,
+    "usd": 1.12,
+    "id": "dc922e89-c816-476a-82c3-3c6b9fd196a9"
+   },
+   {
+    "name": "Bond of Insight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "648629af-e911-49e1-b564-c98f339b84a1"
+   },
+   {
+    "name": "Deep Analysis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c95b040-90cf-48e7-beaf-e989a9eee1ec"
+   },
+   {
+    "name": "Epic Experiment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "d3ad9626-3124-4ad6-9cac-49aa9c3ce88c"
+   },
+   {
+    "name": "Expanded Anatomy",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "c5642b9d-0daa-4e6b-ad48-f88dd37d6574"
+   },
+   {
+    "name": "Fervent Mastery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1f824caf-b32c-442a-8631-887831a57360"
+   },
+   {
+    "name": "Flame On!",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "7030f86d-d7e7-444d-9ed0-1758260926ed"
+   },
+   {
+    "name": "Grapeshot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "e3e2d90a-3557-49d5-9986-cb50fd31f396"
+   },
+   {
+    "name": "Into the Night",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b5a96286-0dda-4761-a1c5-241288c36275"
+   },
+   {
+    "name": "Introduction to Prophecy",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "7820923e-bad2-4d6a-92b3-97b9737d2ca9"
+   },
+   {
+    "name": "Mystic Retrieval",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "806e5536-103b-4d6c-83b4-8659a55b25b5"
+   },
+   {
+    "name": "Past in Flames",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 3.79,
+    "id": "2b7472f4-37b0-439f-b4ac-80706d40d191"
+   },
+   {
+    "name": "Pirate's Pillage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "1097e866-9d24-43b6-bafb-b6da05b47a30"
+   },
+   {
+    "name": "Pirate's Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "48d97373-9b55-4eb7-99b6-8912f09bd0bb"
+   },
+   {
+    "name": "Reckless Charge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "1754a8db-060e-470f-94c0-37f12d82978a"
+   },
+   {
+    "name": "Recoup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "77ac0e4e-71ae-4a4b-aa73-64079bd50308"
+   },
+   {
+    "name": "Runic Repetition",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "8cabd32b-187d-4a41-92b2-72c3b3216728"
+   },
+   {
+    "name": "Shreds of Sanity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "782e5600-ac63-4f90-acbe-49c04d2840ee"
+   },
+   {
+    "name": "Sorceress's Schemes",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8e2bfb1-5a6a-4e49-a0ad-b7fae84890d1"
+   },
+   {
+    "name": "Tezzeret's Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "29ad5bb3-927d-41d0-a000-3826ea117e52"
+   }
+  ],
+  "curve": [
+   4,
+   6,
+   24,
+   13,
+   12,
+   2,
+   1,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 33,
+   "Criaturas": 10,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 29,
+   "Feitiços": 20
+  },
+  "usd": 25,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Haze of Rage",
+   "id": "c344b885-68c6-43d2-b6c1-6c89b3c94983",
+   "usd": 0.91,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.52,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Seething Anger",
+   "id": "2294ef08-c27a-4bb4-bd59-434516717961",
+   "usd": null,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.49,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Reiterate",
+   "id": "99302c41-434f-41ff-a61a-2c3681a0c135",
+   "usd": 16.21,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.45,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Solve the Equation",
+   "id": "66c04ee2-c1e0-45fb-aaf5-1b4459df80fc",
+   "usd": 3.65,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.4,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Big Score",
+   "id": "3383a939-4ab3-4546-9995-6c65cd3f4441",
+   "usd": 0.41,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.33,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Electrodominance",
+   "id": "85e29bdc-938e-4132-813e-70c5e922efaf",
+   "usd": 0.82,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.4,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Inspired Tinkering",
+   "id": "c1e6b1d3-1ac2-4f20-997e-25c93f1f7897",
+   "usd": 0.79,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Seething Song",
+   "id": "f493ce26-005c-4ddc-80f0-47bea4fd013a",
+   "usd": 10.92,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.34,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Vadrik, Astral Archmage",
+    "Storm-Kiln Artist",
+    "Searing Touch"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite damage"
+   ],
+   "id": "2020-2100-5195"
+  },
+  {
+   "cards": [
+    "Vadrik, Astral Archmage",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Searing Touch"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite magecraft triggers",
+    "Infinite storm count"
+   ],
+   "id": "392-2020-2100"
+  },
+  {
+   "cards": [
+    "Vadrik, Astral Archmage",
+    "Urabrask // The Great Work",
+    "Haze of Rage"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinitely powerful creatures you control until end of turn",
+    "Infinite magecraft triggers"
+   ],
+   "id": "2020-2633-3940"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510",
+   "large": "https://cards.scryfall.io/large/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510",
+   "png": "https://cards.scryfall.io/png/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.png?1783925510",
+   "art": "https://cards.scryfall.io/art_crop/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510",
+   "border": "https://cards.scryfall.io/border_crop/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510"
+  },
+  "set": "Innistrad: Midnight Hunt",
+  "artist": "Evan Cagle"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "Evan Cagle",
+   "illustration": "352ce815-63be-4f2e-a714-c0db14d0a661",
+   "usd": 0.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/325/vadrik-astral-archmage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510",
+     "large": "https://cards.scryfall.io/large/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510",
+     "png": "https://cards.scryfall.io/png/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.png?1783925510",
+     "art": "https://cards.scryfall.io/art_crop/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510",
+     "border": "https://cards.scryfall.io/border_crop/front/f/7/f7e4a483-727d-45f4-bf20-47d94d37e0d0.jpg?1783925510"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Double Feature",
+   "setCode": "dbl",
+   "released": "2022-01-28",
+   "artist": "Kieran Yanner",
+   "illustration": "da9a8774-9286-438d-9401-6ef4f9c1c9af",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dbl/248/vadrik-astral-archmage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/e/2e2fbba8-1627-48d1-9b09-d314fddc5466.jpg?1783924329",
+     "large": "https://cards.scryfall.io/large/front/2/e/2e2fbba8-1627-48d1-9b09-d314fddc5466.jpg?1783924329",
+     "png": "https://cards.scryfall.io/png/front/2/e/2e2fbba8-1627-48d1-9b09-d314fddc5466.png?1783924329",
+     "art": "https://cards.scryfall.io/art_crop/front/2/e/2e2fbba8-1627-48d1-9b09-d314fddc5466.jpg?1783924329",
+     "border": "https://cards.scryfall.io/border_crop/front/2/e/2e2fbba8-1627-48d1-9b09-d314fddc5466.jpg?1783924329"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Innistrad: Midnight Hunt",
+   "setCode": "mid",
+   "released": "2021-09-24",
+   "artist": "Kieran Yanner",
+   "illustration": "03e26da9-0aad-4c3b-9cd5-c5b0972feec3",
+   "usd": 0.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mid/248/vadrik-astral-archmage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550",
+     "large": "https://cards.scryfall.io/large/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550",
+     "png": "https://cards.scryfall.io/png/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.png?1783925550",
+     "art": "https://cards.scryfall.io/art_crop/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550",
+     "border": "https://cards.scryfall.io/border_crop/front/4/5/454666bb-f81d-4845-84aa-d6f8f80ce86a.jpg?1783925550"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vadrik lidera um deck azul e vermelho (Izzet) que conjura uma tempestade de mágicas, fazendo as criaturas crescerem a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vadrik custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Tezzeret's Gambit, Past in Flames, Mystic Retrieval."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Tezzeret's Gambit",
+   "Past in Flames",
+   "Mystic Retrieval",
+   "Apex of Power"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "8 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 8
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "18 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 18,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 4,
+   "ramp": 5,
+   "tutor": 2,
+   "graveyard": 8,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Mágicas instantâneas e feitiços custam menos de acordo com o poder de Vadrik. Toda troca entre dia e noite dá um marcador +1/+1 a ele.",
+   "use": "Conjure duas mágicas num turno para virar noite e cresça Vadrik. As mágicas saem quase de graça."
+  }
+ }
+}

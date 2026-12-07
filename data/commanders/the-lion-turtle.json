@@ -1,0 +1,846 @@
+{
+ "name": "The Lion-Turtle",
+ "slug": "the-lion-turtle",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "avatar",
+ "popularity": 142,
+ "type": "Legendary Creature — Elder Cat Turtle",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.jpg?1783904923",
+  "art": "https://cards.scryfall.io/art_crop/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.jpg?1783904923",
+  "small": "https://cards.scryfall.io/small/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.jpg?1783904923"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 18,
+ "strategies": {
+  "stompy": 0.25,
+  "control": 0.25,
+  "spells": 0.75
+ },
+ "motors": {
+  "landfall": 0.5,
+  "counters": 0.75
+ },
+ "table": {
+  "engine": 0.25,
+  "reactive": 0.25
+ },
+ "tribes": {
+  "spirits": 0.25
+ },
+ "topTags": [
+  "Lessons",
+  "+1/+1 Counters",
+  "Spellslinger",
+  "Lands Matter",
+  "Bounce",
+  "Control"
+ ],
+ "oracle": "Reach, vigilance\nWhen The Lion-Turtle enters, you gain 3 life.\nThe Lion-Turtle can't attack or block unless there are three or more Lesson cards in your graveyard.\n{T}: Add one mana of any color.",
+ "manaCost": "{1}{G}{U}",
+ "scryfall": "https://scryfall.com/card/tla/232/the-lion-turtle?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-lion-turtle",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Arixmethes, Slumbering Isle",
+  "Uro, Titan of Nature's Wrath",
+  "Archelos, Lagoon Mystic",
+  "Kruphix, God of Horizons",
+  "Kinnan, Bonder Prodigy",
+  "Tatyova, Benthic Druid"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Bender's Waterskin",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "6d4a1712-d19e-4475-9614-a0b1af4da610"
+   },
+   {
+    "name": "Futurist Forge",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "a50feebf-c660-43f1-9fae-75294703b346"
+   },
+   {
+    "name": "Gathering Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "81dfbfe1-143a-4637-b683-a34cfc51993d"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Waterbending Scroll",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "50d0be73-a2c8-44a0-9178-9949f342f6f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 17,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Meditation Pools",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "cc078fc6-4470-473f-9e24-d2c470e09141"
+   },
+   {
+    "name": "Mutant Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "c6eac43d-08b6-45a4-803b-10a321a241d7"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Thriving Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "eef65ebc-12d6-4438-a908-2a0c28329124"
+   },
+   {
+    "name": "Thriving Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "58a3b5a5-eba0-4b4e-869a-5387ec7dd2b8"
+   },
+   {
+    "name": "Aegis Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "c7f2014a-fbc9-447c-a440-e06d01066bb9"
+   },
+   {
+    "name": "Ambitious Augmenter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "85629088-2007-4db5-9397-bac12a3d7498"
+   },
+   {
+    "name": "Ambling Stormshell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "c74d4a57-0f66-4965-9ed7-f88a08aa1d15"
+   },
+   {
+    "name": "Badgermole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "27fb30f0-c5df-4cea-a586-1b6222eee418"
+   },
+   {
+    "name": "Benevolent River Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7ffb79cd-d170-4047-89c8-6e85188f30da"
+   },
+   {
+    "name": "Bumi, King of Three Trials",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "012766da-2057-4f81-a749-c601fd20eb67"
+   },
+   {
+    "name": "First-Time Flyer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "ea22d29d-3a62-4ae2-91d5-21a678be9b48"
+   },
+   {
+    "name": "Flopsie, Bumi's Buddy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "082f4abc-c09f-42cf-977f-060875dfd411"
+   },
+   {
+    "name": "Gran-Gran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "fa434b41-e5f7-4989-865a-95db67b05cb1"
+   },
+   {
+    "name": "Guru Pathik",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "224a2241-0dce-4008-8d9c-86db40ec5f8b"
+   },
+   {
+    "name": "Hermitic Herbalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "5d0ee441-a057-41b5-abb8-dc86864ac248"
+   },
+   {
+    "name": "Marwyn, the Preserver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "90f33f99-7bc5-42e1-815e-bfb4c2b74107"
+   },
+   {
+    "name": "Master Pakku",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "91e30df5-63f7-4281-8d64-8d522d663652"
+   },
+   {
+    "name": "Mirkwood Nurturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "704b45e4-566e-40f6-a33a-9151018b44e5"
+   },
+   {
+    "name": "Mirkwood Pathmaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "50fbedc0-bc66-4ffb-87f6-a2df69995091"
+   },
+   {
+    "name": "Mistford River Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "0c78c386-c64b-4fab-a718-f18b46360e20"
+   },
+   {
+    "name": "Noxious Newt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "3a028306-c5d7-4f8f-b6f4-0d103fd47000"
+   },
+   {
+    "name": "Ordinary Bear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "0feb9817-56e1-465a-851c-b2fe202aa8ae"
+   },
+   {
+    "name": "Paradox Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "d7cb1af2-0302-46ff-8303-ae9d07541a01"
+   },
+   {
+    "name": "Platypus-Bear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7ebf742a-3995-4b22-9dc7-b05f57889683"
+   },
+   {
+    "name": "Raucous Audience",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "ccd03ec3-0fae-48b2-9f04-9c57d2f94267"
+   },
+   {
+    "name": "Riptide Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "cc4ba296-950c-4e39-ab5e-06be07e4a190"
+   },
+   {
+    "name": "Serpent of the Pass",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.19,
+    "id": "87595843-15bc-48bb-8a81-3e6ad924ed44"
+   },
+   {
+    "name": "The Earth King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.64,
+    "id": "a8d5dca6-381a-4361-b265-27de8d04335c"
+   },
+   {
+    "name": "Vinelasher Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.1,
+    "id": "e5ed142b-2b61-4ef5-8b23-2db2a0a0319d"
+   },
+   {
+    "name": "Walltop Sentries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "e55f1c63-58f6-4e2b-aaeb-f2d5faca47a2"
+   },
+   {
+    "name": "Aquitect's Defenses",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "9af9a907-fd2e-4ae0-ac7b-529074b79a14"
+   },
+   {
+    "name": "Chakra Meditation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "98392aac-2c1c-4cff-ad14-0e2f51439012"
+   },
+   {
+    "name": "Claim the Kingdom",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "cf13bfb1-5b44-4363-8de9-ece234233870"
+   },
+   {
+    "name": "Watery Grasp",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "26bcff57-428e-4f30-a153-a778fbfc437d"
+   },
+   {
+    "name": "Accumulate Wisdom",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a6335319-6c92-40d4-ab2d-c06c79049c30"
+   },
+   {
+    "name": "Cycle of Renewal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "233f4a05-057b-48f4-8f56-8d4a060a40e4"
+   },
+   {
+    "name": "Elemental Teachings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "cac8ac35-6860-4839-ab85-93d409206c08"
+   },
+   {
+    "name": "It'll Quench Ya!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "47c25e41-f43c-4447-81b5-b9631448bd29"
+   },
+   {
+    "name": "Lost Days",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "db8e88e3-0931-403f-90e7-3c22c0b61dac"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Octopus Form",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "ce96a826-53a0-4029-bf34-46779d133b13"
+   },
+   {
+    "name": "Origin of Metalbending",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "25749f9a-260d-4bdc-bd28-429c12faa4a5"
+   },
+   {
+    "name": "Run Away Together",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dfcda36-c7f8-4fda-80c8-9feed0f5da03"
+   },
+   {
+    "name": "Sokka's Haiku",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "004be4bc-ac3c-4026-8d36-f4687ab18c70"
+   },
+   {
+    "name": "Thranduil's Decree",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "e4ded4c1-0e3e-47c5-8fdc-e7c187f68b12"
+   },
+   {
+    "name": "Whirlwind Technique",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "d05c852c-09d2-40ad-afed-4c781fde4e72"
+   },
+   {
+    "name": "Zuko's Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "9090b055-3406-4fed-a8c6-3f6353a9600e"
+   },
+   {
+    "name": "Basic Conjuration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "8be52d88-f430-4437-a0d3-590c2947c838"
+   },
+   {
+    "name": "Boomerang Basics",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.86,
+    "id": "17ab958a-abc6-472e-ad6a-97c731d89c74"
+   },
+   {
+    "name": "Containment Breach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "0dcca120-b72e-4007-98e1-cb22e7b9a705"
+   },
+   {
+    "name": "Earthbending Lesson",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "eccd63b3-3a3a-4661-9d6e-fb8152429bdb"
+   },
+   {
+    "name": "Flow State",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.19,
+    "id": "47d6093b-b1b6-4956-8bfd-02cce899f832"
+   },
+   {
+    "name": "Rockalanche",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "52b213d3-6f68-43e6-91e9-435d8fe1f34c"
+   },
+   {
+    "name": "Seismic Sense",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "a7b93c2a-c478-4734-8aca-03f3e9c11b20"
+   },
+   {
+    "name": "Shared Roots",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "e7847ba5-e85e-417f-96c0-aef2e6f83994"
+   },
+   {
+    "name": "True Ancestry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "8c55b333-dc8b-4332-895b-eec5eb45543f"
+   },
+   {
+    "name": "Waterbending Lesson",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "4f81e3b5-a0a9-4764-8c2d-b499ce1740b4"
+   }
+  ],
+  "curve": [
+   3,
+   7,
+   21,
+   10,
+   7,
+   5,
+   4,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 41,
+   "Criaturas": 26,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 10
+  },
+  "usd": 18,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Aang's Journey",
+   "id": "5e51f727-5a9b-4bc7-83a9-dbcf1c933e15",
+   "usd": 0.23,
+   "cmc": 2,
+   "type": "Sorcery — Lesson",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "The Art of Tea",
+   "id": "1897db0c-db6d-4018-bf2a-9221bb0d6e61",
+   "usd": 0.2,
+   "cmc": 2,
+   "type": "Instant — Lesson",
+   "synergy": 0.45,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Ba Sing Se",
+   "id": "bdf3b2be-d0cd-4a3c-a10e-82d32c12d3bd",
+   "usd": 6,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.42,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Cracked Earth Technique",
+   "id": "cfcd77b0-0081-4146-880f-71c51e78bfad",
+   "usd": 0.42,
+   "cmc": 5,
+   "type": "Sorcery — Lesson",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Match the Odds",
+   "id": "28494ff6-efb7-4d3b-a7b3-21425df80490",
+   "usd": 0.19,
+   "cmc": 3,
+   "type": "Sorcery — Lesson",
+   "synergy": 0.39,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Turtle-Duck",
+   "id": "aefcd734-3916-4c77-9d98-3ea2c2795658",
+   "usd": 0.21,
+   "cmc": 1,
+   "type": "Creature — Turtle Bird",
+   "synergy": 0.37,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Waterbender's Restoration",
+   "id": "fe68e08e-8d84-4f87-b2e9-b552788d78e7",
+   "usd": 3.67,
+   "cmc": 2,
+   "type": "Instant — Lesson",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Water Whip",
+   "id": "f8783863-699b-4362-a211-7db7ab8f36ad",
+   "usd": 0.43,
+   "cmc": 2,
+   "type": "Sorcery — Lesson",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887",
+   "large": "https://cards.scryfall.io/large/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887",
+   "png": "https://cards.scryfall.io/png/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.png?1783904887",
+   "art": "https://cards.scryfall.io/art_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887",
+   "border": "https://cards.scryfall.io/border_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887"
+  },
+  "set": "Avatar: The Last Airbender",
+  "artist": "Filip Burburan"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Filip Burburan",
+   "illustration": "6201214c-b065-4376-8353-fa9d49f6f947",
+   "usd": 0.36,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/328/the-lion-turtle?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887",
+     "large": "https://cards.scryfall.io/large/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887",
+     "png": "https://cards.scryfall.io/png/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.png?1783904887",
+     "art": "https://cards.scryfall.io/art_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887",
+     "border": "https://cards.scryfall.io/border_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg?1783904887"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Yuumei",
+   "illustration": "e1189e63-2361-4053-9e84-5ca1511868b5",
+   "usd": 0.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/232/the-lion-turtle?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.jpg?1783904923",
+     "large": "https://cards.scryfall.io/large/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.jpg?1783904923",
+     "png": "https://cards.scryfall.io/png/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.png?1783904923",
+     "art": "https://cards.scryfall.io/art_crop/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.jpg?1783904923",
+     "border": "https://cards.scryfall.io/border_crop/front/8/4/8491585c-81d0-48be-8ed0-832e42fad9c6.jpg?1783904923"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Lion-Turtle lidera um deck azul e verde (Simic) que conjura uma tempestade de mágicas, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Lion-Turtle custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Accumulate Wisdom, Origin of Metalbending, True Ancestry."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Accumulate Wisdom",
+   "Origin of Metalbending",
+   "True Ancestry",
+   "Cycle of Renewal"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "O próprio comandante faz isso. Os outros ficam limitados no que podem fazer.",
+    "n": 4
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 7 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 4,
+   "ramp": 11,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 4,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Alcance e vigilância. Ao entrar, ganha 3 de vida. Gera mana de qualquer cor. Só ataca com três lições no cemitério.",
+   "use": "Use como mana e jogue lições para liberar o ataque."
+  }
+ }
+}

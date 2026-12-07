@@ -1,0 +1,912 @@
+{
+ "name": "Setzer, Wandering Gambler",
+ "slug": "setzer-wandering-gambler",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 2174,
+ "type": "Legendary Creature — Human Rogue Pilot",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.jpg?1783906343",
+  "art": "https://cards.scryfall.io/art_crop/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.jpg?1783906343",
+  "small": "https://cards.scryfall.io/small/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.jpg?1783906343"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.18,
+  "burn": 0.07,
+  "chaos": 0.76
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Vehicles",
+  "Coin Flip",
+  "Treasure",
+  "Artifacts",
+  "Tokens",
+  "Chaos"
+ ],
+ "oracle": "When Setzer enters, create The Blackjack, a legendary 3/3 colorless Vehicle artifact token with flying and crew 2.\nWhenever a Vehicle you control deals combat damage to a player, flip a coin.\nWhenever you win a coin flip, create two tapped Treasure tokens.",
+ "manaCost": "{1}{B}{R}",
+ "scryfall": "https://scryfall.com/card/fic/93/setzer-wandering-gambler?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/setzer-wandering-gambler",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Prosper, Tome-Bound",
+  "Kalain, Reclusive Painter",
+  "Mahadi, Emporium Master",
+  "Juri, Master of the Revue",
+  "Captain Lannery Storm",
+  "Magda, Brazen Outlaw"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adventurer's Airship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "0a1d6dcd-bd41-4f57-a35b-6613811fe4d4"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Brotherhood Vertibird",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.56,
+    "id": "c207c76d-5f10-4fd9-9826-cf0611bfa2d0"
+   },
+   {
+    "name": "Burner Rocket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cc8411ca-aaed-4e19-8c9e-e067100aff06"
+   },
+   {
+    "name": "Careening Mine Cart",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "5a96d8ae-200a-40be-95a8-72b53638a090"
+   },
+   {
+    "name": "Carrion Cruiser",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "dc00fdee-3d24-4360-a4d2-ffd3c08a462d"
+   },
+   {
+    "name": "Demonic Junker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "554cd1fd-144d-4b32-a6e9-42e66fd6224d"
+   },
+   {
+    "name": "Dreadmobile",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "831506ea-017a-40ff-91c1-ff2d70dc0013"
+   },
+   {
+    "name": "Gastal Thrillroller",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "d8b1762b-ff03-4312-afcc-cb6b5f280ade"
+   },
+   {
+    "name": "Guidelight Matrix",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "cccf7fb5-c043-4a1f-ad2f-edb280cb5037"
+   },
+   {
+    "name": "Mukotai Soulripper",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "166775be-c3b7-4a17-9376-aa4229b147f9"
+   },
+   {
+    "name": "Phantom Train",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "7a50d2ac-101d-41e1-b400-18fa7d2d7125"
+   },
+   {
+    "name": "Reckoner Bankbuster",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.57,
+    "id": "279acd17-6c17-427b-a69d-fc02442ff4a3"
+   },
+   {
+    "name": "Sky Cycle",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "544383c3-935b-4050-87e1-30f60ba29acd"
+   },
+   {
+    "name": "Smuggler's Copter",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.7,
+    "id": "2680ed41-da35-475a-9d80-ae2f4686feed"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Spire Mechcycle",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "f483debe-9c54-4323-aec5-226587ece2c9"
+   },
+   {
+    "name": "Surgehacker Mech",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "3c4bf679-01cc-4786-a3bd-89c8ae70fdfa"
+   },
+   {
+    "name": "Talisman of Indulgence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "7e8c867f-172f-4c17-9ca6-6b4aa853f525"
+   },
+   {
+    "name": "The Falcon, Airship Restored",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "080fc2be-d463-4e8e-ba42-8f3cb0c95ed3"
+   },
+   {
+    "name": "The Fire Nation Drill",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "54d762f6-e131-480f-b294-10f5a63d9c98"
+   },
+   {
+    "name": "The Regalia",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.58,
+    "id": "dc420e79-c483-474f-97cd-e9c6a636c306"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dragonskull Summit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "33e29673-5cf3-4b63-b526-0d9865873d64"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Foul Roads",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "a37c026a-c89f-41f3-8812-424124dd3760"
+   },
+   {
+    "name": "Mech Hangar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "c093984d-38cd-4b49-b179-1e289ab442d1"
+   },
+   {
+    "name": "Mountain",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rocky Roads",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "6f0d4e8a-aab5-458e-bc0e-2b6b0054646a"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Sulfurous Springs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "be340a1c-f1e7-446e-ae91-86ecb884479c"
+   },
+   {
+    "name": "Swamp",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "The Gold Saucer",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "5363c881-443d-43df-afd8-f81e1a1741a2"
+   },
+   {
+    "name": "Deathless Pilot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "e704fb95-17b7-432a-831c-18abe7d9cc73"
+   },
+   {
+    "name": "Dynamite Diver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "5a4f96f6-dd91-4357-ae19-1c35db2c2bcb"
+   },
+   {
+    "name": "Fire Nation Engineer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "5daba108-277d-46c8-ac35-7610f4786813"
+   },
+   {
+    "name": "Flamewar, Brash Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "876d9732-9201-4327-8748-7c87ec55453f"
+   },
+   {
+    "name": "Goblin Archaeologist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "a326a7d0-8e24-4ae4-9014-ca6eb6983644"
+   },
+   {
+    "name": "Goblin Kaboomist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "80e1d85a-18e5-4c6a-85fd-a009bd8fda38"
+   },
+   {
+    "name": "Goblin Traprunner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "36f0fd37-eb34-418d-b136-03d816c93034"
+   },
+   {
+    "name": "Imskir Iron-Eater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.28,
+    "id": "541209fa-38b6-4d61-a72d-26bfb6ad5ead"
+   },
+   {
+    "name": "King Macar, the Gold-Cursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "ff5987ab-570a-426c-ae4a-a270fac6b346"
+   },
+   {
+    "name": "Krark, the Thumbless",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.06,
+    "id": "06a981cd-1951-438e-95c9-68294795638e"
+   },
+   {
+    "name": "Machinesmith Automaton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "802e663e-9529-46da-8af4-eb9ca07971b1"
+   },
+   {
+    "name": "Mayhem Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "674f3a8a-4552-4289-b92a-06ce158f115c"
+   },
+   {
+    "name": "Okaun, Eye of Chaos",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.63,
+    "id": "d53ee8c0-b27c-4556-b610-ff64edb7a18f"
+   },
+   {
+    "name": "Pactdoll Terror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "70226354-47b7-4f9d-a5a8-559d17f07720"
+   },
+   {
+    "name": "Reckless Fireweaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "63ffac51-62c4-4170-85b3-a43d7cfae7d7"
+   },
+   {
+    "name": "Reckless Velocitaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "8edd18be-3861-4510-ba6d-38ccba60bb5b"
+   },
+   {
+    "name": "Speedway Fanatic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "436ce901-6ac6-4f8c-8ff0-18103f2642b8"
+   },
+   {
+    "name": "Swarm Culler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "2a8f583c-88b6-4797-b93e-3086845fc326"
+   },
+   {
+    "name": "Tavern Scoundrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "55082c8a-d792-4cd8-94b1-d80c65804463"
+   },
+   {
+    "name": "Tavern Swindler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "b17114ed-f98f-4b82-ba03-ef7ec5f572ba"
+   },
+   {
+    "name": "Weftstalker Ardent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ab09664c-7171-418c-83cc-84fd03ac25ac"
+   },
+   {
+    "name": "Chance Encounter",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "49a4b0c9-a35b-4b55-ab27-7246bbca0d16"
+   },
+   {
+    "name": "Mirror March",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 2.05,
+    "id": "50a27943-f08c-4cbd-affb-8e59411b3d4f"
+   },
+   {
+    "name": "Okiba Reckoner Raid",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "4f0582b4-d951-4450-b158-4a34109e48cd"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Eviscerator's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "b00573bd-5bbb-4531-a0bb-a40f62b92b88"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Road Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "fca022de-0c7b-48ea-b3b5-af28987a5070"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Back on Track",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "884c0032-9c62-4028-a55f-6a3da2545654"
+   },
+   {
+    "name": "Fiery Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 3.42,
+    "id": "a91376ed-5868-4887-8389-5ef5b9471786"
+   },
+   {
+    "name": "Molten Birth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "fd7ea3f3-900e-4dc5-ad83-1d5c5320d031"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Push the Limit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.32,
+    "id": "21de84a2-2654-4e1a-a569-bf385bb43685"
+   },
+   {
+    "name": "Reckless Crew",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "bdd68d9d-b0b9-4915-8a12-658eb0e3dd4a"
+   },
+   {
+    "name": "Start Your Engines",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "bbae1eb8-697d-43e1-b03e-f4246a9f225e"
+   }
+  ],
+  "curve": [
+   5,
+   3,
+   19,
+   14,
+   13,
+   4,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 22,
+   "Terrenos": 38,
+   "Criaturas": 21,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 7
+  },
+  "usd": 34,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Krark's Thumb",
+   "id": "78a5d49a-747e-4ec8-a20a-ca917c315774",
+   "usd": 15.72,
+   "cmc": 2,
+   "type": "Legendary Artifact",
+   "synergy": 0.77,
+   "inclusion": 0.78,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Phoenix Fleet Airship",
+   "id": "73d722e3-ab21-4429-a435-6249ba334013",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.67,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Chandra, Spark Hunter",
+   "id": "779083f8-e9b6-44ab-8e8c-755a81e7aff9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.67,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hoard Hauler",
+   "id": "19f190e9-52f3-4e34-8fb6-88174c189ee7",
+   "usd": 0.37,
+   "cmc": 4,
+   "type": "Artifact — Vehicle",
+   "synergy": 0.62,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Weatherlight",
+   "id": "c86cf087-c50a-487a-bc1a-eee5410f14d9",
+   "usd": 1.33,
+   "cmc": 4,
+   "type": "Legendary Artifact — Vehicle",
+   "synergy": 0.57,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "RMS Titanic",
+   "id": "3f5bcf60-f956-4e0d-beb7-a7f5c1c83692",
+   "usd": 4.71,
+   "cmc": 4,
+   "type": "Legendary Artifact — Vehicle",
+   "synergy": 0.56,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Xorn",
+   "id": "f042d203-ae34-4f05-9397-913017138884",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "id": "17d48e42-dbc7-4253-8279-0f7b85e0a688",
+   "usd": 2.35,
+   "cmc": 3,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.43,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311",
+   "large": "https://cards.scryfall.io/large/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311",
+   "png": "https://cards.scryfall.io/png/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.png?1783906311",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311",
+   "border": "https://cards.scryfall.io/border_crop/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311"
+  },
+  "set": "Final Fantasy Commander",
+  "artist": "Norikatsu Miyoshi"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Norikatsu Miyoshi",
+   "illustration": "dcc07e6c-7a04-4131-bf68-44650ca46f5f",
+   "usd": 0.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/183/setzer-wandering-gambler?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311",
+     "large": "https://cards.scryfall.io/large/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311",
+     "png": "https://cards.scryfall.io/png/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.png?1783906311",
+     "art": "https://cards.scryfall.io/art_crop/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311",
+     "border": "https://cards.scryfall.io/border_crop/front/0/e/0e5b6968-fff2-4227-9442-d2b5225b29e5.jpg?1783906311"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Norikatsu Miyoshi",
+   "illustration": "dcc07e6c-7a04-4131-bf68-44650ca46f5f",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/93/setzer-wandering-gambler?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.jpg?1783906343",
+     "large": "https://cards.scryfall.io/large/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.jpg?1783906343",
+     "png": "https://cards.scryfall.io/png/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.png?1783906343",
+     "art": "https://cards.scryfall.io/art_crop/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.jpg?1783906343",
+     "border": "https://cards.scryfall.io/border_crop/front/5/e/5e3e5b0f-c702-4671-ad95-ab0cda1ab83d.jpg?1783906343"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Setzer lidera um deck preto e vermelho (Rakdos) que deixa o caos e a sorte decidirem a partida, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Setzer custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Espalhe efeitos aleatórios e embaralhe os planos de todo mundo. Cartas que brilham aqui: Tavern Scoundrel, Smuggler's Copter, The Falcon, Airship Restored."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Aproveite a confusão quando a sorte virar a seu favor."
+   }
+  ],
+  "keyCards": [
+   "Tavern Scoundrel",
+   "Smuggler's Copter",
+   "The Falcon, Airship Restored",
+   "Chance Encounter"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "7 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 7
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. O campo enche rápido.",
+    "n": 16
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 1
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 10,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 1,
+   "tutor": 0,
+   "graveyard": 7,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 16,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Ao entrar, cria um veículo voador 3/3. Veículos que causam dano a jogadores fazem você jogar moeda; cada vitória dá dois tesouros.",
+   "use": "Use veículos e cartas que manipulam moedas."
+  }
+ }
+}

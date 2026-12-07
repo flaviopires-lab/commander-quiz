@@ -1,0 +1,954 @@
+{
+ "name": "Nalia de'Arnise",
+ "slug": "nalia-dearnise",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2813,
+ "type": "Legendary Creature — Human Rogue",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.jpg?1783922518",
+  "art": "https://cards.scryfall.io/art_crop/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.jpg?1783922518",
+  "small": "https://cards.scryfall.io/small/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.jpg?1783922518"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 42,
+ "strategies": {
+  "tokens": 0.06,
+  "aristocrats": 0.1,
+  "control": 0.06,
+  "combo": 0.05,
+  "reanimator": 0.07
+ },
+ "motors": {
+  "draw": 0.06,
+  "counters": 0.81,
+  "lifegain": 0.16
+ },
+ "table": {
+  "aggro": 0.4,
+  "engine": 0.12,
+  "reactive": 0.06
+ },
+ "tribes": {
+  "warriors": 0.6,
+  "wizards": 0.6,
+  "clerics": 0.6
+ },
+ "topTags": [
+  "Party",
+  "+1/+1 Counters",
+  "Aggro",
+  "Lifegain",
+  "Clerics",
+  "Warriors"
+ ],
+ "oracle": "You may look at the top card of your library any time.\nYou may cast Cleric, Rogue, Warrior, and Wizard spells from the top of your library.\nAt the beginning of combat on your turn, if you have a full party, put a +1/+1 counter on each creature you control and those creatures gain deathtouch until end of turn.",
+ "manaCost": "{1}{W}{B}",
+ "scryfall": "https://scryfall.com/card/clb/649/nalia-dearnise?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/nalia-dearnise",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Burakos, Party Leader",
+  "Tazri, Beacon of Unity",
+  "Orah, Skyclave Hierophant",
+  "Tymna the Weaver",
+  "Breena, the Demagogue",
+  "Anowon, the Ruin Thief"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Maskwood Nexus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.6,
+    "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b"
+   },
+   {
+    "name": "Multiclass Baldric",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.82,
+    "id": "dbb7927d-c3c4-4464-8ada-bcd8466b2012"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Base Camp",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "dc85412e-333d-4e7d-8c85-40618cf1b6c2"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Snowfield Sinkhole",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "3c6e17f2-b1e4-4189-a02f-92fa4b13a1ed"
+   },
+   {
+    "name": "Starlit Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "f5774836-0140-420a-9a0f-8ba291cc5ca8"
+   },
+   {
+    "name": "Swamp",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Vault of the Archangel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.73,
+    "id": "8f203f04-bd73-4d88-bb5e-aab63507dbd1"
+   },
+   {
+    "name": "Windbrisk Heights",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "df441bae-3b9c-46a9-8287-870c00d58a64"
+   },
+   {
+    "name": "Archpriest of Iona",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "0b0b1acd-68e5-4922-8b51-06fa7eda984c"
+   },
+   {
+    "name": "Aven Mindcensor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.07,
+    "id": "d4cf468f-4e9d-4551-a0ed-10bd6a2316ad"
+   },
+   {
+    "name": "Bloodsoaked Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "275d6137-5eff-4e82-8232-64e8679bc11c"
+   },
+   {
+    "name": "Bloodtracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "d654462f-5346-454f-9905-41218cf6b29e"
+   },
+   {
+    "name": "Burakos, Party Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.26,
+    "id": "899e278d-5d4e-461a-9878-2b85de16b38d"
+   },
+   {
+    "name": "Bygone Bishop",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "cf879fc7-9f84-40a7-a7be-9cc98a720af5"
+   },
+   {
+    "name": "Changeling Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.37,
+    "id": "ab499df5-ed76-43ad-81b3-70afd0487ccd"
+   },
+   {
+    "name": "Corpse Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "14fc0dfb-663a-4713-902e-96dbecc404b7"
+   },
+   {
+    "name": "Dire Fleet Ravager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0d114e88-c5bd-416d-b9f1-25be1432c98c"
+   },
+   {
+    "name": "Envoy of the Ancestors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "fc1dfbfc-90e0-48fa-98f1-39929f823619"
+   },
+   {
+    "name": "Felisa, Fang of Silverquill",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.56,
+    "id": "18b8abf0-e8c3-4c19-bdf1-18aabe75a3de"
+   },
+   {
+    "name": "Frontline Medic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "3e9ad9ce-f862-4663-9a36-caf0844eb416"
+   },
+   {
+    "name": "Galepowder Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "222b4c5a-2cd0-4851-9f2f-8685a658ebb4"
+   },
+   {
+    "name": "Glorious Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "3e63385a-e32f-4abc-aff6-bb022b2f56f7"
+   },
+   {
+    "name": "Gonti, Lord of Luxury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fbbb3aef-af1f-4b77-b7d6-64cfd706a9d9"
+   },
+   {
+    "name": "Grim Haruspex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.86,
+    "id": "f5c19b87-e114-46d4-9f6c-c02e838a08dd"
+   },
+   {
+    "name": "Harper Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6bb131fd-d96f-43e0-a40d-fa6394a4b75c"
+   },
+   {
+    "name": "High Priest of Penance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "fc264fad-c541-4cc6-8b56-44abf3f1e8a0"
+   },
+   {
+    "name": "Irregular Cohort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "61775227-34ad-469a-a4d4-ee8ce69dd10f"
+   },
+   {
+    "name": "Jazal Goldmane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "616d54a1-33f7-47c9-852f-4f3a07309f27"
+   },
+   {
+    "name": "Lae'zel, Vlaakith's Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.81,
+    "id": "1a93f587-ab72-42da-88c4-31af1c9cdf1b"
+   },
+   {
+    "name": "Mage's Attendant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "e7039d47-276b-4c7c-acc3-94a9baae97e5"
+   },
+   {
+    "name": "Malakir Blood-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3f8a013a-fc88-4c13-9971-0888ac177c7a"
+   },
+   {
+    "name": "Mardu Strike Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "626ed059-9bd1-4a18-ac85-7b00b8057426"
+   },
+   {
+    "name": "Metastatic Evangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "774e115a-c0dc-4901-9a1f-87754304e378"
+   },
+   {
+    "name": "Mikaeus, the Lunarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "4d2e132e-9698-4bf4-927e-994015ec0410"
+   },
+   {
+    "name": "Mindblade Render",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "27e43b25-9a9e-4bfc-9589-77d1f53a3c4b"
+   },
+   {
+    "name": "Mirror Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nighthawk Scavenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3246089d-9540-433b-b845-5bc7c3798f65"
+   },
+   {
+    "name": "Oona's Blackguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "4677d5d1-de04-4631-8fcf-5ff754d701b1"
+   },
+   {
+    "name": "Order of Whiteclay",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "0caaa62f-4959-4321-a2d5-dc255f1e5eaf"
+   },
+   {
+    "name": "Puppeteer Clique",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "ffb08d08-9936-4525-bd72-3c2b77783d7d"
+   },
+   {
+    "name": "Rumor Gatherer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5402543-0f0b-4301-8784-473b54aae4b3"
+   },
+   {
+    "name": "Selfless Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5"
+   },
+   {
+    "name": "Solemn Doomguide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "b467929d-5fc3-4104-8a29-a8157835f274"
+   },
+   {
+    "name": "Solemn Recruit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "4b93ee66-bc1d-42ad-8839-d77ab5992f14"
+   },
+   {
+    "name": "Squad Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "5390bbf3-9906-46a9-81d3-60e23eb89ca1"
+   },
+   {
+    "name": "Stonework Packbeast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "a29e17ba-d584-4296-9f43-17467edaa25f"
+   },
+   {
+    "name": "Universal Automaton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "53c682e2-c90f-4f4b-9010-00b099e85518"
+   },
+   {
+    "name": "Valiant Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "014fbb81-5d54-4f8f-8c91-071521b9cd33"
+   },
+   {
+    "name": "Firja's Retribution",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "e7d1bbe5-c63e-4a8d-b79a-0dcca221a726"
+   },
+   {
+    "name": "Folk Hero",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.13,
+    "id": "85bf7c95-4534-435b-bb25-f39340ecf9be"
+   },
+   {
+    "name": "Journey to Oblivion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.1,
+    "id": "47120e3c-73aa-468d-96b7-47aead342e31"
+   },
+   {
+    "name": "Crib Swap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "8f2fb3c6-af75-47a3-9f97-521872c32890"
+   },
+   {
+    "name": "Deadly Alliance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "007a5c8c-ed0b-4844-9393-a3d25d4ffa1d"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Your Temple Is Under Attack",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "7ad8aa76-b643-4bd2-aaeb-036c1d50db54"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Coveted Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "5afbc5d3-318f-4545-88d6-fc81e5466238"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Sevinne's Reclamation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0"
+   },
+   {
+    "name": "Stick Together",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "8d77a57a-e30b-46d7-acb8-1d164c7dff78"
+   },
+   {
+    "name": "Thwart the Grave",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "cc339d3b-9c89-4679-bc83-8399d9a864c7"
+   }
+  ],
+  "curve": [
+   7,
+   7,
+   10,
+   18,
+   12,
+   7,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 35,
+   "Criaturas": 41,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 6
+  },
+  "usd": 42,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Seasoned Dungeoneer",
+   "id": "7fee3f76-20a8-4621-84fb-ddf79c955532",
+   "usd": 5.48,
+   "cmc": 4,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.68,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Deep Gnome Terramancer",
+   "id": "cc75f9f1-5873-450f-a0b2-871b55036954",
+   "usd": 8.72,
+   "cmc": 2,
+   "type": "Creature — Gnome Wizard",
+   "synergy": 0.66,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mutavault",
+   "id": "064a2fe8-0867-420f-b35c-71c3231a73ed",
+   "usd": 0.45,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.66,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Mother of Runes",
+   "id": "a5e19147-e459-43a6-8ef0-e37968a462e3",
+   "usd": 11.76,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.59,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Grim Hireling",
+   "id": "38326f48-548c-4b18-9ad2-0b7c23385deb",
+   "usd": 11.66,
+   "cmc": 4,
+   "type": "Creature — Tiefling Rogue",
+   "synergy": 0.56,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Black Market Connections",
+   "id": "9d9ca869-e68a-4f53-9f52-85c714dac6f3",
+   "usd": 14.16,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.45,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Eight-and-a-Half-Tails",
+   "id": "ef722374-0305-4c30-ab45-cb772b252faf",
+   "usd": 0.42,
+   "cmc": 2,
+   "type": "Legendary Creature — Fox Cleric",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Oketra's Monument",
+   "id": "a7f1d5a6-bdf2-4b12-b11e-70f58b59dd80",
+   "usd": 3.5,
+   "cmc": 3,
+   "type": "Legendary Artifact",
+   "synergy": 0.27,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Nalia de'Arnise",
+    "Mortuary",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "3974-4050-5220"
+  },
+  {
+   "cards": [
+    "Nalia de'Arnise",
+    "Mortuary",
+    "Universal Automaton",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "930-2034-3974-5220"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523",
+   "large": "https://cards.scryfall.io/large/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523",
+   "png": "https://cards.scryfall.io/png/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.png?1783922523",
+   "art": "https://cards.scryfall.io/art_crop/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523",
+   "border": "https://cards.scryfall.io/border_crop/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523"
+  },
+  "set": "Commander Legends: Battle for Baldur's Gate",
+  "artist": "John Stanko"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "John Stanko",
+   "illustration": "90a8bfe4-bc62-42a2-bf44-7f04220a02a4",
+   "usd": 2.37,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/643/nalia-dearnise?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523",
+     "large": "https://cards.scryfall.io/large/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523",
+     "png": "https://cards.scryfall.io/png/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.png?1783922523",
+     "art": "https://cards.scryfall.io/art_crop/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523",
+     "border": "https://cards.scryfall.io/border_crop/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "John Stanko",
+   "illustration": "90a8bfe4-bc62-42a2-bf44-7f04220a02a4",
+   "usd": 0.85,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/649/nalia-dearnise?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.jpg?1783922518",
+     "large": "https://cards.scryfall.io/large/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.jpg?1783922518",
+     "png": "https://cards.scryfall.io/png/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.png?1783922518",
+     "art": "https://cards.scryfall.io/art_crop/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.jpg?1783922518",
+     "border": "https://cards.scryfall.io/border_crop/front/7/a/7a1294fd-9885-4dfd-8192-0ca074fc83f7.jpg?1783922518"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Nalia de'Arnise lidera um deck branco e preto (Orzhov) de Guerreiros que sacrifica as próprias criaturas pra drenar a vida dos outros, fazendo as criaturas crescerem a cada turno. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Nalia de'Arnise custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Burakos, Party Leader, Squad Commander, Harper Recruiter."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Burakos, Party Leader",
+   "Squad Commander",
+   "Harper Recruiter",
+   "Stick Together"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "5 cartas deixam seu time difícil de destruir.",
+    "n": 5
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 3,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 5,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Você pode olhar o topo e conjurar clérigos, ladinos, guerreiros e magos de lá. Com o grupo completo, suas criaturas ganham marcador e toque mortífero no combate.",
+   "use": "Monte o grupo com esses quatro tipos. O topo vira mão extra e o time cresce todo turno."
+  }
+ }
+}

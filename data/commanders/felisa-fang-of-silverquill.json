@@ -1,0 +1,925 @@
+{
+ "name": "Felisa, Fang of Silverquill",
+ "slug": "felisa-fang-of-silverquill",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2553,
+ "type": "Legendary Creature — Vampire Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1783922398",
+  "art": "https://cards.scryfall.io/art_crop/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1783922398",
+  "small": "https://cards.scryfall.io/small/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1783922398"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "tokens": 0.62,
+  "aristocrats": 0.46
+ },
+ "motors": {
+  "counters": 1,
+  "permanents": 0.08,
+  "lifegain": 0.08
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Tokens",
+  "Aristocrats",
+  "Sacrifice",
+  "Modular",
+  "Artifacts"
+ ],
+ "oracle": "Flying\nMentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)\nWhenever a nontoken creature you control dies, if it had counters on it, create X tapped 2/1 white and black Inkling creature tokens with flying, where X is the number of counters it had on it.",
+ "manaCost": "{2}{W}{B}",
+ "scryfall": "https://scryfall.com/card/clb/845/felisa-fang-of-silverquill?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/felisa-fang-of-silverquill",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Elenda, the Dusk Rose",
+  "Teysa Karlov",
+  "Reyhan, Last of the Abzan",
+  "Ghave, Guru of Spores",
+  "Shadrix Silverquill",
+  "Breena, the Demagogue"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Room of Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.11,
+    "id": "9a467560-6676-4fc2-9400-768a79650aa4"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Anafenza, Kin-Tree Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "1717da7b-9e87-4694-873b-abd4e3bcd5e2"
+   },
+   {
+    "name": "Aron, Benalia's Ruin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "721cd840-5f2e-40b7-8b33-ea2d6343d390"
+   },
+   {
+    "name": "Bartolomé del Presidio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "690ccdc7-6c43-4902-9d11-2f07b7a36b11"
+   },
+   {
+    "name": "Basri's Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "d38f37d7-4aa7-43bf-ad15-9a8a31d42594"
+   },
+   {
+    "name": "Bloodflow Connoisseur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6f198b57-8bfe-4d13-9a16-10990707b455"
+   },
+   {
+    "name": "Bloodtracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "d654462f-5346-454f-9905-41218cf6b29e"
+   },
+   {
+    "name": "Carrion Feeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.08,
+    "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53"
+   },
+   {
+    "name": "Drana, Liberator of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.98,
+    "id": "0850b41d-3589-40cd-ae22-cc5b4ddee1c4"
+   },
+   {
+    "name": "Dusk Legion Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.16,
+    "id": "7305a8d3-5403-4483-92af-863dc91c6084"
+   },
+   {
+    "name": "Edgar, Ancient Bloodlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "7c619fed-2394-4efc-8cdc-6df5f51c1f57"
+   },
+   {
+    "name": "Envoy of the Ancestors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "fc1dfbfc-90e0-48fa-98f1-39929f823619"
+   },
+   {
+    "name": "Fain, the Broker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.11,
+    "id": "7f1ff9e5-3d69-43a9-965c-2d87951cfd2b"
+   },
+   {
+    "name": "Gallia, Tragic Host",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "498fa810-8522-4020-b773-52ad404c9f65"
+   },
+   {
+    "name": "Graft Surgeon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "32a7a905-11bf-4b66-a28e-1066a0e372b8"
+   },
+   {
+    "name": "Hagra Constrictor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "f971b71a-af69-43a7-b06c-e80eaaaf4a5f"
+   },
+   {
+    "name": "Iron Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "13d6d9fc-509b-42db-8ac1-85066eb6e9c4"
+   },
+   {
+    "name": "Luminarch Aspirant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "dcd27fa3-f6b6-4137-9b6c-4cba7187664c"
+   },
+   {
+    "name": "Massacre Girl, Most Wanted",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "9028d31f-9c41-47e3-885b-6a869bca8178"
+   },
+   {
+    "name": "Metastatic Evangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "774e115a-c0dc-4901-9a1f-87754304e378"
+   },
+   {
+    "name": "Mikaeus, the Lunarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "4d2e132e-9698-4bf4-927e-994015ec0410"
+   },
+   {
+    "name": "Necropolis Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "42291a2c-9127-4cf1-8474-6c0353f4ccbd"
+   },
+   {
+    "name": "Orzhov Advokist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "a30947a1-b25a-4570-b36c-75c4e9689abd"
+   },
+   {
+    "name": "Reluctant Role Model",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "4dde86d6-34a0-4b3b-a46a-d9941501d08c"
+   },
+   {
+    "name": "Selfless Squire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "8b8f4489-3d07-4e57-9b94-afa52fa984f8"
+   },
+   {
+    "name": "Shadewing Laureate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "64795a8b-8cf2-436e-8f95-9e8bb40c0d7d"
+   },
+   {
+    "name": "Shaile, Dean of Radiance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "938cee8f-ac2c-49a5-9ff7-1367d0edfabe"
+   },
+   {
+    "name": "Skyclave Shadowcat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "b27fcfc5-a1a9-4b21-8240-2ed6346c64e1"
+   },
+   {
+    "name": "Star Pupil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1860a5c2-4b50-458d-b6fa-c6a3c7c27d50"
+   },
+   {
+    "name": "Sunscorch Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "da6b530c-5a56-4dc1-8d36-6ed8d2c158a9"
+   },
+   {
+    "name": "Teysa Karlov",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7935ab49-5fdd-4e81-aae3-b25da6d007b9"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Yahenni, Undying Partisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "518b155a-cb84-48d3-9aba-07577f60f091"
+   },
+   {
+    "name": "Yoshimaru, Beloved Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "384f3b7d-8d7f-41bf-bebd-64e8babe7fca"
+   },
+   {
+    "name": "Citadel Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "9c13bc7c-a536-44d0-8c89-49ff33bee326"
+   },
+   {
+    "name": "Feast of the Victorious Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8a90d613-a327-4dc7-b0c1-0003fe0171ef"
+   },
+   {
+    "name": "Felidar Retreat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.96,
+    "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74"
+   },
+   {
+    "name": "Sigarda's Summons",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "e4b8cb3e-f09d-4c79-b117-c6d22116b1cf"
+   },
+   {
+    "name": "Together Forever",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "82981213-987a-407a-9084-00c69735fab8"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Duty Beyond Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "2e92640d-768b-4357-905f-bea017d351cc"
+   },
+   {
+    "name": "Fracture",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "cba33bf7-0919-408c-8eb0-0bb9fe920c81"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Plumb the Forbidden",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "79c27df1-0c05-4208-a80c-73185ab35424"
+   },
+   {
+    "name": "Silverquill Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "3eb73579-f1c6-4762-81d2-9568ab501fac"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Blot Out the Sky",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "0141312f-4b68-4c56-b1dc-5b7e6afbb96c"
+   },
+   {
+    "name": "Collective Effort",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "d9138f86-34dc-46d2-99f4-18eb3b26c253"
+   },
+   {
+    "name": "Promise of Loyalty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "ab7e2cfa-9c5f-4594-bdcd-2dcd2fb3340b"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Requisition Raid",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "154e9ba9-0d0e-4b0e-acf2-f66a993cf3a2"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Twisted Fates",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.1,
+    "id": "c7c0765d-38fd-4d7b-bfb4-49b10ff5939b"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   7,
+   8,
+   20,
+   16,
+   6,
+   4,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 8
+  },
+  "usd": 36,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Breena, the Demagogue",
+   "id": "599f87c8-643e-4224-93a5-853c0bd4e497",
+   "usd": 0.75,
+   "cmc": 3,
+   "type": "Legendary Creature — Bird Warlock",
+   "synergy": 0.49,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nine-Lives Familiar",
+   "id": "c1a9b03e-7cbe-456e-b848-714d4aab23f3",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Resourceful Defense",
+   "id": "78743ab3-0289-4799-b139-a37964532b92",
+   "usd": 0.42,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.47,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Inkshield",
+   "id": "3362ade8-d585-40be-8486-382cad6efaf8",
+   "usd": 5.18,
+   "cmc": 5,
+   "type": "Instant",
+   "synergy": 0.36,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cathars' Crusade",
+   "id": "5296e353-2efc-4d72-a877-7957eff630b9",
+   "usd": 8.51,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Shadrix Silverquill",
+   "id": "13da3956-c0f3-4131-be76-5f7683eeb814",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.4,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "The Ozolith",
+   "id": "9341ed06-53db-4604-b60a-3ea9129afbc2",
+   "usd": 56.84,
+   "cmc": 1,
+   "type": "Legendary Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.3,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Elenda, the Dusk Rose",
+    "Felisa, Fang of Silverquill",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite colored mana",
+    "Infinite commander casts"
+   ],
+   "id": "2876-3757-4050"
+  },
+  {
+   "cards": [
+    "Felisa, Fang of Silverquill",
+    "Nether Traitor",
+    "Phyrexian Altar",
+    "Luminous Broodmoth"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "2018-3240-3757-4050"
+  },
+  {
+   "cards": [
+    "Felisa, Fang of Silverquill",
+    "Nether Traitor",
+    "Phyrexian Altar",
+    "Mikaeus, the Unhallowed"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "628-3240-3757-4050"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479",
+   "large": "https://cards.scryfall.io/large/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479",
+   "png": "https://cards.scryfall.io/png/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.png?1783927479",
+   "art": "https://cards.scryfall.io/art_crop/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479",
+   "border": "https://cards.scryfall.io/border_crop/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479"
+  },
+  "set": "Commander 2021",
+  "artist": "Sara Winters"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Sara Winters",
+   "illustration": "8f399bf9-8753-4f55-9352-db918be2f8db",
+   "usd": 7.26,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/329/felisa-fang-of-silverquill?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479",
+     "large": "https://cards.scryfall.io/large/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479",
+     "png": "https://cards.scryfall.io/png/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.png?1783927479",
+     "art": "https://cards.scryfall.io/art_crop/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479",
+     "border": "https://cards.scryfall.io/border_crop/front/2/2/229dec6e-7997-4954-bff7-c79dd4339211.jpg?1783927479"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Sara Winters",
+   "illustration": "8f399bf9-8753-4f55-9352-db918be2f8db",
+   "usd": 1.56,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/845/felisa-fang-of-silverquill?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1783922398",
+     "large": "https://cards.scryfall.io/large/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1783922398",
+     "png": "https://cards.scryfall.io/png/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.png?1783922398",
+     "art": "https://cards.scryfall.io/art_crop/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1783922398",
+     "border": "https://cards.scryfall.io/border_crop/front/1/8/18b8abf0-e8c3-4c19-bdf1-18aabe75a3de.jpg?1783922398"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Felisa lidera um deck branco e preto (Orzhov) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Felisa custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Teysa Karlov, Mikaeus, the Lunarch, Together Forever."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Teysa Karlov",
+   "Mikaeus, the Lunarch",
+   "Together Forever",
+   "Bartolomé del Presidio"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 7,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Quando ataca, dá marcador a um atacante menor. Quando uma criatura sua com marcadores morre, cria tintinhos 2/1 voadores, um por marcador.",
+   "use": "Use criaturas com marcadores. Cada morte vira voadores."
+  }
+ }
+}

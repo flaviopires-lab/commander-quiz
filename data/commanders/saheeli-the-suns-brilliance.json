@@ -1,0 +1,948 @@
+{
+ "name": "Saheeli, the Sun's Brilliance",
+ "slug": "saheeli-the-suns-brilliance",
+ "colors": [
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1897,
+ "type": "Legendary Creature — Human Artificer",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.jpg?1783913730",
+  "art": "https://cards.scryfall.io/art_crop/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.jpg?1783913730",
+  "small": "https://cards.scryfall.io/small/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.jpg?1783913730"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.29,
+  "control": 0.09,
+  "theft": 0.47,
+  "combo": 0.24
+ },
+ "motors": {
+  "blink": 0.09,
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.05,
+  "reactive": 0.09
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Clones",
+  "Tokens",
+  "Combo",
+  "ETB",
+  "Control"
+ ],
+ "oracle": "{U}{R}, {T}: Create a token that's a copy of another target creature or artifact you control, except it's an artifact in addition to its other types. It gains haste. Sacrifice it at the beginning of the next end step.",
+ "manaCost": "{U}{R}",
+ "scryfall": "https://scryfall.com/card/lci/239/saheeli-the-suns-brilliance?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/saheeli-the-suns-brilliance",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kiki-Jiki, Mirror Breaker",
+  "Feldon of the Third Path",
+  "Jaxis, the Troublemaker",
+  "Orthion, Hero of Lavabrink",
+  "Mishra, Eminent One",
+  "Rionya, Fire Dancer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Coveted Jewel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "06a7ad3b-87d4-47f0-9450-facac00dfe97"
+   },
+   {
+    "name": "Cryogen Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75"
+   },
+   {
+    "name": "Cursed Mirror",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "1e82aa17-1eac-49e8-8a63-50357e564997"
+   },
+   {
+    "name": "Eriette's Tempting Apple",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "5b61711f-8982-4ff0-86ba-01e0125cd705"
+   },
+   {
+    "name": "Esoteric Duplicator",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.45,
+    "id": "3dbb2755-97d9-492e-8697-5548160678c8"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Ichor Wellspring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.67,
+    "id": "1ccdb407-ac8f-4736-89d3-ab0d086096ea"
+   },
+   {
+    "name": "Idol of Oblivion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.6,
+    "id": "cbc25725-1485-4d98-abe1-906520f868d8"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Magmatic Galleon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "4471a833-11b9-4146-a9c0-84a6896c94d8"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Mycosynth Wellspring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "c11c16ff-1786-4426-86b0-d7beb7a71798"
+   },
+   {
+    "name": "Prized Statue",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "58a49829-c354-4823-8cc1-a159fc46c0d7"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Soul-Guide Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1402754e-f314-4909-a7bd-bfb7555c6c5a"
+   },
+   {
+    "name": "Buried Ruin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "7ab1a074-9d92-4125-9200-84cd035f8f53"
+   },
+   {
+    "name": "Coastal Peak",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e8ef0a11-baa9-4e3b-bdc2-8aff249828cd"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Frostboil Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "a8293bc2-4858-43bc-bb6d-f6bec8304341"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mountain",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Scorched Geyser",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "89427d42-2288-4c27-a995-6ca333e2030c"
+   },
+   {
+    "name": "Shivan Reef",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "9fb3938c-9ecf-46cc-865a-0091455419f9"
+   },
+   {
+    "name": "Silverbluff Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa699be-da30-4852-8b16-a23c7443d556"
+   },
+   {
+    "name": "Sulfur Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "9ea843a3-3bed-4d34-ab23-967d8ff5b584"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Temple of Epiphany",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "cc63cd97-de9e-4d31-babb-aaad1277169e"
+   },
+   {
+    "name": "Atsushi, the Blazing Sky",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "046eaee9-97ff-46de-b258-cba9fad358f9"
+   },
+   {
+    "name": "Breya's Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "c32b5b2e-dabf-4672-b476-4873781f636e"
+   },
+   {
+    "name": "Brudiclad, Telchor Engineer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "d24bf1df-5087-4ad6-a1aa-4eda2340cd8b"
+   },
+   {
+    "name": "Circuit Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "defaeb68-3f8a-4740-b13f-8c71c7e9c8b4"
+   },
+   {
+    "name": "Combustible Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "c80e620e-bece-4c48-9dd6-7bcdacabf521"
+   },
+   {
+    "name": "Emry, Lurker of the Loch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.94,
+    "id": "c977d89a-bfd1-4e98-9d95-3e41c53dd188"
+   },
+   {
+    "name": "Enthusiastic Mechanaut",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "fbfcbfed-74c7-4b1e-897c-44f25e45a4a5"
+   },
+   {
+    "name": "Etherium Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b"
+   },
+   {
+    "name": "Filigree Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "875df3ef-fab4-455f-bfdb-8f6361b27bf6"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Gleaming Geardrake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "cabb5875-42ff-4e3a-a32e-aab392fccff8"
+   },
+   {
+    "name": "Iron Lad, Young Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bce11b29-c674-4d50-b01d-b80bf7e3a73e"
+   },
+   {
+    "name": "Iron Man, Master of Machines",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "8f84ab0a-bf6e-4f28-9da8-998512a224ed"
+   },
+   {
+    "name": "Kappa Cannoneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.54,
+    "id": "99cd996f-be74-4dbb-9460-6d650cedfca6"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Myr Battlesphere",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d"
+   },
+   {
+    "name": "Myr Retriever",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.5,
+    "id": "7f0149d4-0731-474a-a1c3-28c25e486c14"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Reckless Fireweaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "63ffac51-62c4-4170-85b3-a43d7cfae7d7"
+   },
+   {
+    "name": "Sai, Master Thopterist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08"
+   },
+   {
+    "name": "Sanar, Unfinished Genius",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "173157aa-712d-44f2-89ba-dd2511a07f26"
+   },
+   {
+    "name": "Scrap Trawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1ceb4ed0-7f31-4c3a-b69f-95aa74007437"
+   },
+   {
+    "name": "Scrap Welder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "14057067-2325-4229-8580-d9a6397ae343"
+   },
+   {
+    "name": "Shuri, Wakandan Inventor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "65005522-555e-4479-939c-be16e0262f6f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Thought Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "18a6ea89-417c-4ee0-a410-8a0067b92967"
+   },
+   {
+    "name": "Triplicate Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 1.16,
+    "id": "568dd5a6-86f4-4039-87d7-812120c8ab94"
+   },
+   {
+    "name": "Determined Iteration",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "d95490fe-44f2-4f83-b587-b0df402d38ed"
+   },
+   {
+    "name": "Poetic Ingenuity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "c035250e-6f6e-4d0f-b4fd-2a53d6069aa7"
+   },
+   {
+    "name": "Thopter Spy Network",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "babc5799-31f3-452e-a61d-5c11f9f81bf9"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Scour for Scrap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "517d1b00-7ec4-489a-ac52-657da24a6379"
+   },
+   {
+    "name": "Thirst for Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "34577b57-06d6-4182-b29f-12c00bf22de1"
+   },
+   {
+    "name": "Saheeli, Sublime Artificer",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ce35a39a-6dcd-4bbc-b43b-bd1a5425cb05"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Saheeli's Artistry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "4cdfb468-e475-47e6-80f5-190c9b206e70"
+   },
+   {
+    "name": "Thoughtcast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "cdc3f611-5aaf-4e12-8751-adb815aa23f8"
+   },
+   {
+    "name": "Trash for Treasure",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.63,
+    "id": "75993427-fb8d-41cc-9016-323e804a5eb7"
+   },
+   {
+    "name": "Vision Quest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "c01afea6-645d-4d4f-bdaa-90794a628bcd"
+   }
+  ],
+  "curve": [
+   9,
+   1,
+   20,
+   14,
+   7,
+   3,
+   5,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 18,
+   "Terrenos": 35,
+   "Criaturas": 28,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 34,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Seat of the Synod",
+   "id": "57a194b3-2899-4dee-977a-c77df0b94dfe",
+   "usd": 1.43,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.42,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Wurmcoil Engine",
+   "id": "5d275f04-cc60-4e3f-95cc-3d02bc916b82",
+   "usd": 11.08,
+   "cmc": 6,
+   "type": "Artifact Creature — Phyrexian Wurm",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Phyrexian Metamorph",
+   "id": "a564c2e8-f49f-4ed7-850f-7c8bc92e4926",
+   "usd": 2.53,
+   "cmc": 4,
+   "type": "Artifact Creature — Phyrexian Shapeshifter",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Worldwalker Helm",
+   "id": "b74ad496-05bc-4c5a-9027-b14df9c387ab",
+   "usd": 4.3,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.33,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Goblin Engineer",
+   "id": "a55c4d47-5252-40af-961d-c08bc688028a",
+   "usd": 8.69,
+   "cmc": 2,
+   "type": "Creature — Goblin Artificer",
+   "synergy": 0.31,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Intruder Alarm",
+   "id": "8d62468e-ed9d-4932-bbbd-103b33b98b25",
+   "usd": 6.32,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Goblin Welder",
+   "id": "17cd920a-de09-454a-a9da-c84512e3aff1",
+   "usd": 19.33,
+   "cmc": 1,
+   "type": "Creature — Goblin Artificer",
+   "synergy": 0.29,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Illusionist's Bracers",
+   "id": "9dd8d940-a973-4469-bf78-90318d98f3ab",
+   "usd": 6.37,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.29,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Saheeli, the Sun's Brilliance",
+    "Combat Celebrant"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite combat phases"
+   ],
+   "id": "2105-4183"
+  },
+  {
+   "cards": [
+    "Saheeli, the Sun's Brilliance",
+    "Intruder Alarm"
+   ],
+   "results": [
+    "Infinite copies of most creatures you control with haste",
+    "Infinite creature tokens with haste",
+    "Infinite creature ETB"
+   ],
+   "id": "1636-4183"
+  },
+  {
+   "cards": [
+    "Saheeli, the Sun's Brilliance",
+    "Timestream Navigator"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "1061-4183"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703",
+   "large": "https://cards.scryfall.io/large/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703",
+   "png": "https://cards.scryfall.io/png/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.png?1783913703",
+   "art": "https://cards.scryfall.io/art_crop/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703",
+   "border": "https://cards.scryfall.io/border_crop/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703"
+  },
+  "set": "The Lost Caverns of Ixalan",
+  "artist": "Richard Luong"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "The Lost Caverns of Ixalan",
+   "setCode": "lci",
+   "released": "2023-11-17",
+   "artist": "Richard Luong",
+   "illustration": "e0ca12fc-20c1-469b-8d80-6b0d236fd74d",
+   "usd": 0.95,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lci/308/saheeli-the-suns-brilliance?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703",
+     "large": "https://cards.scryfall.io/large/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703",
+     "png": "https://cards.scryfall.io/png/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.png?1783913703",
+     "art": "https://cards.scryfall.io/art_crop/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703",
+     "border": "https://cards.scryfall.io/border_crop/front/7/a/7a16ca40-2210-4f94-bfb1-960b34a7d98e.jpg?1783913703"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The Lost Caverns of Ixalan",
+   "setCode": "lci",
+   "released": "2023-11-17",
+   "artist": "Cynthia Sheppard",
+   "illustration": "ece9ebac-e460-4003-b2cd-10e3804a81f7",
+   "usd": 0.91,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/lci/239/saheeli-the-suns-brilliance?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.jpg?1783913730",
+     "large": "https://cards.scryfall.io/large/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.jpg?1783913730",
+     "png": "https://cards.scryfall.io/png/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.png?1783913730",
+     "art": "https://cards.scryfall.io/art_crop/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.jpg?1783913730",
+     "border": "https://cards.scryfall.io/border_crop/front/0/b/0ba99b60-c7d0-4041-a065-f2c510745223.jpg?1783913730"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Saheeli lidera um deck azul e vermelho (Izzet) que usa as cartas dos próprios oponentes contra eles, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Saheeli custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Solemn Simulacrum, Ichor Wellspring, Thought Monitor."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Solemn Simulacrum",
+   "Ichor Wellspring",
+   "Thought Monitor",
+   "Cryogen Relic"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 15 cartas da lista também. O campo enche rápido.",
+    "n": 19
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "20 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 20,
+   "removal": 3,
+   "wipe": 2,
+   "counter": 1,
+   "ramp": 9,
+   "tutor": 2,
+   "graveyard": 5,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 19,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Pagando 2 e virando, copia uma criatura ou artefato seu com ímpeto por um turno.",
+   "use": "Copie criaturas com efeitos ao entrar ou ao atacar."
+  }
+ }
+}

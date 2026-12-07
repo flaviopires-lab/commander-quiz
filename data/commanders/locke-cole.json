@@ -1,0 +1,960 @@
+{
+ "name": "Locke Cole",
+ "slug": "locke-cole",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 205,
+ "type": "Legendary Creature — Human Rogue",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.jpg?1783906565",
+  "art": "https://cards.scryfall.io/art_crop/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.jpg?1783906565",
+  "small": "https://cards.scryfall.io/small/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.jpg?1783906565"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 39,
+ "strategies": {
+  "voltron": 0.17,
+  "mill": 0.67,
+  "control": 0.17,
+  "combo": 0.33,
+  "spells": 0.17,
+  "reanimator": 1
+ },
+ "motors": {
+  "draw": 0.33,
+  "permanents": 0.17
+ },
+ "table": {
+  "aggro": 0.67,
+  "engine": 0.33,
+  "reactive": 0.17
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Mill",
+  "Tempo",
+  "Discard",
+  "Looting",
+  "Card Draw"
+ ],
+ "oracle": "Deathtouch, lifelink\nWhenever Locke Cole deals combat damage to a player, draw a card, then discard a card.",
+ "manaCost": "{1}{U}{B}",
+ "scryfall": "https://scryfall.com/card/fin/234/locke-cole?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/locke-cole",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Anowon, the Ruin Thief",
+  "Krydle of Baldur's Gate",
+  "Yuriko, the Tiger's Shadow",
+  "Sygg, River Cutthroat",
+  "Satoru Umezawa",
+  "Zareth San, the Trickster"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Dagger of the Worthy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "abe9d9d7-bc4e-4367-b27c-e8d6e430467e"
+   },
+   {
+    "name": "Dimir Locket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "08e3dd7a-8378-4368-a5e4-a1ca7899a67b"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Dredging Claw",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "c8e133a2-631f-43f6-9fdd-e542d4d15e10"
+   },
+   {
+    "name": "Fleetfeather Sandals",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "2222f499-09f9-45a6-8255-9de79df76f1c"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Worn Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "ace686ad-9e3f-41b3-b8eb-d1b6d45eb4e1"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Escape Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "5df90940-15ea-418c-8547-6c75d69ec6d3"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mistvault Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "0f8f73a1-a888-48fc-b4ba-0d87c9af389e"
+   },
+   {
+    "name": "Murky Sewer",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "6098d8be-4e3f-455d-8799-91435bf45a1c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Soured Springs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "67daa31c-d9c4-4c22-b29c-1b8a17d577e5"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of the False God",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "cd5e9799-00e1-41a9-b5b9-5d5164c71561"
+   },
+   {
+    "name": "Tendo Ice Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.74,
+    "id": "d246f521-b9a0-4b4f-b38c-0e4eb4066212"
+   },
+   {
+    "name": "Thriving Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "58a3b5a5-eba0-4b4e-869a-5387ec7dd2b8"
+   },
+   {
+    "name": "Thriving Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "5d5eea5f-b9e8-4a10-8e7f-c42493a728cd"
+   },
+   {
+    "name": "Treno, Dark City",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "f6285535-bc44-4274-a886-b14d7c7aaba8"
+   },
+   {
+    "name": "Uncharted Haven",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "68b90f54-d629-4126-82cc-13b51d6c1c3e"
+   },
+   {
+    "name": "Aarakocra Sneak",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "2a83882c-3e03-4e85-aaac-97fa1d08a772"
+   },
+   {
+    "name": "Ancient Stone Idol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 0.87,
+    "id": "333f6334-f027-4bec-95d7-7af80508c4ca"
+   },
+   {
+    "name": "Bloodcrazed Socialite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "8b12c378-1103-4a50-88fa-cf5a2deef463"
+   },
+   {
+    "name": "Codecracker Hound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "6723b891-6013-4ec6-b439-2233d270dc48"
+   },
+   {
+    "name": "Dee Kay, Finder of the Lost",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "6607b2ac-e196-4586-b7a5-7c68621084c4"
+   },
+   {
+    "name": "Dirgur Island Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "b1d21a9a-6b0c-4fbc-a427-81be885d326b"
+   },
+   {
+    "name": "Eye of Duskmantle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "905fa4ed-e496-43d8-9c4a-38e85d9b7651"
+   },
+   {
+    "name": "Faerie Vandal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "65c46caf-398f-4051-b589-b67a310d7046"
+   },
+   {
+    "name": "Farfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "53f63f40-46f1-4b9e-b447-ff9274f2b926"
+   },
+   {
+    "name": "Final-Word Phantom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "7a51d392-58dc-483e-81f7-2d51e64e54ff"
+   },
+   {
+    "name": "Hired Hexblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "c23cbf01-90d0-4962-92d5-5e1566e8ef4b"
+   },
+   {
+    "name": "Hotshot Investigators",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.12,
+    "id": "8dc3b23b-04d6-4ac0-b698-596ea90b7781"
+   },
+   {
+    "name": "Inga Rune-Eyes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "c190eceb-f6d8-408f-bbc4-df0fefb778ad"
+   },
+   {
+    "name": "Kill-Zone Acrobat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "48f97974-bb65-46b0-a710-12fa4b9343ac"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Nightdrinker Moroii",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "ce043cba-aea4-4156-b1d0-545eda06c400"
+   },
+   {
+    "name": "Order of Midnight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "84c63c27-6095-4fbc-9064-0ef602e1ced8"
+   },
+   {
+    "name": "Orzhov Euthanist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "cbed250a-3065-40ee-beaf-be1895cc4fa8"
+   },
+   {
+    "name": "Persuasive Interrogators",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "f0713025-581f-451b-97a3-97d891285dcc"
+   },
+   {
+    "name": "Piranha Fly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "cd891675-12d4-40df-996a-97d694155227"
+   },
+   {
+    "name": "Rilsa Rael, Kingpin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "54484439-6f8a-47f1-8d62-4689af7f00c2"
+   },
+   {
+    "name": "Scurrilous Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "29e2805f-59fa-4a6d-97bc-266191b2aa8d"
+   },
+   {
+    "name": "Sinister Starfish",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5f75b7f4-249c-4b10-a06d-6b7654cccc46"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Updraft Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "9621c700-569d-4d07-847e-68b97113415f"
+   },
+   {
+    "name": "Watcher of Hours",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "d827fc3c-bc86-4ee9-9db9-461cb0276f6b"
+   },
+   {
+    "name": "Coerced to Kill",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "2dc9f352-5076-4b5f-9815-cf47abb63d5b"
+   },
+   {
+    "name": "Fae Flight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d9caa4eb-ed8c-4d05-8029-2a42163938a7"
+   },
+   {
+    "name": "Feast on the Fallen",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d96a9227-14ce-4d35-b5e6-0d0c657207c0"
+   },
+   {
+    "name": "Psychic Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "ef419666-2bb5-40bc-90bf-c1c4d7793141"
+   },
+   {
+    "name": "Blood Curdle",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "4184c851-1419-476c-ba9c-9f0cb1137114"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Essence Capture",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "f39bf1fa-b530-4353-a683-843466227109"
+   },
+   {
+    "name": "Griptide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "77480b11-2470-401a-be19-710ea32b719d"
+   },
+   {
+    "name": "Long Goodbye",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "c3896705-bbd2-4ffb-a590-ee78e0eabdc5"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Price of Fame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "e9054114-6740-4e2d-ae40-ccfb5e497d67"
+   },
+   {
+    "name": "Slice from the Shadows",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "317800b3-6b2d-4de6-8e44-7e54dd623055"
+   },
+   {
+    "name": "Tyrant's Scorn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "b7e2708c-2824-4925-b529-d625deb77924"
+   },
+   {
+    "name": "Cloudkill",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "7c71b2b8-f5ef-4885-9f8d-284fe335d184"
+   },
+   {
+    "name": "Divination",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "cb3b35b8-f321-46d8-a441-6b9a6efa9021"
+   },
+   {
+    "name": "Fell",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c96ac326-de44-470b-a592-a4c2a052c091"
+   },
+   {
+    "name": "Inscription of Ruin",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "93612079-0b8d-489d-9ae1-3593414a8cee"
+   },
+   {
+    "name": "Notion Rain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "66ed78c5-be23-4fcb-9143-e6574cd6ec68"
+   },
+   {
+    "name": "Powerstone Fracture",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9b18c8f9-832f-47f0-bb12-81161cf7af83"
+   },
+   {
+    "name": "Specter's Shriek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "edae2c29-1418-477c-9efe-e53fa6c7fe93"
+   }
+  ],
+  "curve": [
+   3,
+   3,
+   20,
+   14,
+   9,
+   4,
+   5,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 39,
+   "Criaturas": 27,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 7
+  },
+  "usd": 39,
+  "priced": 77
+ },
+ "upgrades": [
+  {
+   "name": "Fight On!",
+   "id": "e1b0739a-dcc4-4034-96d7-69e551b2f36b",
+   "usd": 0.15,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Baleful Strix",
+   "id": "be8439e6-f779-49f0-806a-b04995697a6a",
+   "usd": 6.23,
+   "cmc": 2,
+   "type": "Artifact Creature — Bird",
+   "synergy": 0.18,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Monument to Endurance",
+   "id": "d21433ba-0a14-42bc-ad0b-a4ef823a3295",
+   "usd": 14.22,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.27,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Frantic Search",
+   "id": "4547db5f-f031-4dc1-8a61-532c9be4533a",
+   "usd": 0.47,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.19,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Curiosity",
+   "id": "5c353b2d-ba5c-4e5d-8936-c8bff002c713",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.25,
+   "inclusion": 0.27,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Shoreline Looter",
+   "id": "d5bf8cf0-419a-4dc9-9342-aad55c1af05a",
+   "usd": 0.33,
+   "cmc": 2,
+   "type": "Creature — Rat Rogue",
+   "synergy": 0.25,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Teferi's Ageless Insight",
+   "id": "b4077e58-a497-4c8f-8e58-919c3204ad52",
+   "usd": 5.75,
+   "cmc": 4,
+   "type": "Legendary Enchantment",
+   "synergy": 0.23,
+   "inclusion": 0.25,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Coastal Piracy",
+   "id": "3c3d9916-76c4-425a-a215-6226d0921f0b",
+   "usd": 0.33,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.21,
+   "inclusion": 0.25,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461",
+   "large": "https://cards.scryfall.io/large/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461",
+   "png": "https://cards.scryfall.io/png/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.png?1783906461",
+   "art": "https://cards.scryfall.io/art_crop/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461",
+   "border": "https://cards.scryfall.io/border_crop/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461"
+  },
+  "set": "Final Fantasy",
+  "artist": "AKAGI"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "AKAGI",
+   "illustration": "908c2979-2df1-4637-8878-4356a7784ec9",
+   "usd": 1.57,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/499/locke-cole?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461",
+     "large": "https://cards.scryfall.io/large/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461",
+     "png": "https://cards.scryfall.io/png/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.png?1783906461",
+     "art": "https://cards.scryfall.io/art_crop/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461",
+     "border": "https://cards.scryfall.io/border_crop/front/8/1/81d0f2e4-8b22-4c9b-ad01-fd0818fe7372.jpg?1783906461"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "AKAGI",
+   "illustration": "908c2979-2df1-4637-8878-4356a7784ec9",
+   "usd": 0.12,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/234/locke-cole?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.jpg?1783906565",
+     "large": "https://cards.scryfall.io/large/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.jpg?1783906565",
+     "png": "https://cards.scryfall.io/png/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.png?1783906565",
+     "art": "https://cards.scryfall.io/art_crop/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.jpg?1783906565",
+     "border": "https://cards.scryfall.io/border_crop/front/5/7/572feb8c-6976-40a8-8a34-b4db836cca56.jpg?1783906565"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Locke Cole lidera um deck azul e preto (Dimir) que traz criaturas poderosas de volta do cemitério, comprando muitas cartas. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Locke Cole custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Syr Konrad, the Grim, Murder, Solemn Simulacrum."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Syr Konrad, the Grim",
+   "Murder",
+   "Solemn Simulacrum",
+   "Negate"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. A mão raramente fica vazia.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 16,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 3,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 4,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Toque mortífero e vínculo. Quando causa dano, compra e descarta.",
+   "use": "Ataque todo turno para filtrar a mão e ganhar vida."
+  }
+ }
+}

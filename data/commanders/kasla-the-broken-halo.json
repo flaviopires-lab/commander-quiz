@@ -1,0 +1,936 @@
+{
+ "name": "Kasla, the Broken Halo",
+ "slug": "kasla-the-broken-halo",
+ "colors": [
+  "R",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4140,
+ "type": "Legendary Creature — Angel Ally",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg?1783917296",
+  "art": "https://cards.scryfall.io/art_crop/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg?1783917296",
+  "small": "https://cards.scryfall.io/small/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg?1783917296"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 56,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.06,
+  "burn": 0.07,
+  "combo": 0.07,
+  "spells": 0.09
+ },
+ "motors": {
+  "draw": 0.05
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Convoke",
+  "Tokens",
+  "Spellslinger",
+  "Aggro",
+  "Combo",
+  "Burn"
+ ],
+ "oracle": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nFlying, vigilance, haste\nWhenever you cast another spell that has convoke, scry 2, then draw a card.",
+ "manaCost": "{3}{U}{R}{W}",
+ "scryfall": "https://scryfall.com/card/moc/4/kasla-the-broken-halo?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kasla-the-broken-halo",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Saint Traft and Rem Karolus",
+  "Kykar, Wind's Fury",
+  "Magnus the Red",
+  "Elsha of the Infinite",
+  "Bennie Bracks, Zoologist",
+  "Emmara, Soul of the Accord"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cultivator's Caravan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "249aa94c-85ab-4606-aa2c-c902bd83ac21"
+   },
+   {
+    "name": "Deluxe Dragster",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 2.09,
+    "id": "4b90313d-9f61-4788-a55e-1f8189bf1ef5"
+   },
+   {
+    "name": "Fractured Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "aeaa7115-bebe-4650-9575-f7855c0055cd"
+   },
+   {
+    "name": "Skullclamp",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 4.35,
+    "id": "e1da8b79-249b-439a-a0ad-c8784bd716df"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wand of the Worldsoul",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.93,
+    "id": "3ef9fb7d-1fd5-4dce-afda-6743dec3bbc1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Frostboil Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "a8293bc2-4858-43bc-bb6d-f6bec8304341"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Island",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Kher Keep",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "15ca0b68-33a1-4d25-b622-d3f5ba05b0a5"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Mystic Monastery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "df73f8dd-5b01-4602-83f2-d336f75871d4"
+   },
+   {
+    "name": "Plains",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Temple of Epiphany",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "cc63cd97-de9e-4d31-babb-aaad1277169e"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Angel of Finality",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "baaabd52-3aa9-4e2f-9369-d4db8b405ba8"
+   },
+   {
+    "name": "Angel of Salvation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.22,
+    "id": "9e71046b-1284-4d7f-93dd-a632c74d9cca"
+   },
+   {
+    "name": "Banisher Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "df4615ca-f536-461c-b5a9-156f929d64ca"
+   },
+   {
+    "name": "Chasm Skulker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "794e01e7-430c-43cf-ba2b-1028cd088148"
+   },
+   {
+    "name": "Cloud of Faeries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "03aff125-8962-4a0a-a2b4-e5d693b75400"
+   },
+   {
+    "name": "Duergar Hedge-Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "a55e7048-4532-443b-9480-a139069ecf0a"
+   },
+   {
+    "name": "Emeria Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "2406ab7c-c6be-421a-a92c-048441a01acd"
+   },
+   {
+    "name": "Fallowsage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "075b8e5e-464b-4ea6-b380-f73aa9c8e5ab"
+   },
+   {
+    "name": "Flight of Equenauts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.25,
+    "id": "d8b8aaf0-909e-49b7-9360-a99b68a0f414"
+   },
+   {
+    "name": "Flockchaser Phantom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "748f63da-67b8-4d63-8012-63a69046a639"
+   },
+   {
+    "name": "Goblin Instigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "b36a1bc7-a080-4fb6-b975-c59bb33a090a"
+   },
+   {
+    "name": "Goblin Medics",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "deda9adf-43db-481b-840d-518a12873782"
+   },
+   {
+    "name": "Joyful Stormsculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "aa61f2a6-c01a-4456-beb3-c49d4648dfdf"
+   },
+   {
+    "name": "Keeper of the Accord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "08788504-17b9-47b1-b928-f395d0057eed"
+   },
+   {
+    "name": "Kykar, Wind's Fury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "fdb034c8-bae0-4f66-98f1-1b3cdc072f17"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Mistmeadow Vanisher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "252e87b7-3998-4e88-802e-cf981ca114d9"
+   },
+   {
+    "name": "Nadir Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "be7b276f-2351-4f56-a104-13e3ec3f0890"
+   },
+   {
+    "name": "Saint Traft and Rem Karolus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "55a45de4-cc76-4aa0-a1dc-24df8e495215"
+   },
+   {
+    "name": "Seraph of the Masses",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.32,
+    "id": "6bc2ee43-7f99-46d5-b3da-7258d83ab2c4"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Suture Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.14,
+    "id": "430b96aa-7bb0-4d2b-b265-9c4987db28a2"
+   },
+   {
+    "name": "Tetsuko Umezawa, Fugitive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "3983d71e-3c23-4b36-b331-08e0707d8245"
+   },
+   {
+    "name": "The Locust God",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 6.61,
+    "id": "7e599847-8ab0-4fd6-b2c0-cb44a7669aa5"
+   },
+   {
+    "name": "Venerated Loxodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "e0c20579-d48d-4c9a-926c-d2ef538f9f2e"
+   },
+   {
+    "name": "Village Bell-Ringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "b72b39fd-507d-432b-b5b0-5657e5ed0a47"
+   },
+   {
+    "name": "Wildfire Awakener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.63,
+    "id": "824331ff-3055-4628-8486-7d0dd088eec8"
+   },
+   {
+    "name": "Conclave Tribunal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "d6684f9a-c97b-4f1c-887d-6e5824c40916"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Improbable Alliance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "29ab3610-342d-4a67-9be8-a7efb89a4b46"
+   },
+   {
+    "name": "Jeskai Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.2,
+    "id": "9a8399fc-4cba-44c5-888e-2cfc0f6739f6"
+   },
+   {
+    "name": "Whirlwind of Thought",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "e1de5fb8-7206-44a6-b827-5c6a21c25296"
+   },
+   {
+    "name": "Artistic Refusal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.16,
+    "id": "2bd05f97-ef8b-4cbe-a44b-6501aa5895b0"
+   },
+   {
+    "name": "Chant of Vitu-Ghazi",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 8,
+    "usd": 0.32,
+    "id": "32e166c2-4e4f-4004-a52f-7f0085c2db88"
+   },
+   {
+    "name": "Cut Short",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8a30646c-8048-43ee-b6c9-bfd512c33877"
+   },
+   {
+    "name": "Devouring Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "84c8189c-972e-4768-baf0-b767bfad723b"
+   },
+   {
+    "name": "Ephemeral Shields",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "60fcd11e-9bc3-4a27-966c-42767bac3223"
+   },
+   {
+    "name": "Meeting of Minds",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "508b8650-c283-4e54-abdc-32ec2fb1ee34"
+   },
+   {
+    "name": "Protective Response",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "113975e1-7712-4760-96ad-405f8b4e41e3"
+   },
+   {
+    "name": "Secure the Wastes",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.17,
+    "id": "83a01121-e5cd-45ba-97c2-7bd7d50158e6"
+   },
+   {
+    "name": "Shatter the Source",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "032720a1-410b-4638-9294-35fd8e27375f"
+   },
+   {
+    "name": "Stoke the Flames",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2629c656-2ab1-4634-9ac9-9ddd15a12001"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Transcendent Message",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "76005a95-c053-4157-9b1d-e51e04519adb"
+   },
+   {
+    "name": "Unexpected Assistance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "7b540a5f-7f1b-421a-864f-5af469556fc6"
+   },
+   {
+    "name": "Wear // Tear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 2.72,
+    "id": "e01cc65a-0e38-4f41-b9ed-796ef0355d0b"
+   },
+   {
+    "name": "Elspeth, Sun's Champion",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "23dd121c-0e00-47a1-a722-a5257e2a6abb"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Battle Screech",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "90301f8c-f7af-4179-8faf-9901931bba8d"
+   },
+   {
+    "name": "Calamity of Cinders",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "97c72d4b-a5d4-4f68-bbcd-b7ed0326fc1c"
+   },
+   {
+    "name": "Hour of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "14d60131-8715-477d-8a67-5f1f99a906a8"
+   },
+   {
+    "name": "Migratory Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "e8c8f35e-faa8-4537-b320-c84ebe8e71e4"
+   },
+   {
+    "name": "Path of the Ghosthunter",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "0a33b3de-a666-4ae0-9c82-c12d7887d7a1"
+   },
+   {
+    "name": "Temporal Cleansing",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "f4433222-1479-45a6-9784-9956ddaf447d"
+   }
+  ],
+  "curve": [
+   10,
+   3,
+   10,
+   16,
+   9,
+   4,
+   4,
+   6
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 27,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 14,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 56,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Invasion of Segovia",
+   "id": "9df3e743-7bb8-482a-afd1-4d51119d416c",
+   "usd": 1.34,
+   "cmc": 3,
+   "type": "Battle — Siege // Legendary Creature — Serpent",
+   "synergy": 0.66,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Battles"
+  },
+  {
+   "name": "City on Fire",
+   "id": "6f455cc1-a822-44ef-ba7c-bfcff69bd45e",
+   "usd": 9.72,
+   "cmc": 8,
+   "type": "Enchantment",
+   "synergy": 0.59,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Dazzling Theater // Prop Room",
+   "id": "8e2fae80-60af-44cf-95b4-177837435d1a",
+   "usd": 0.79,
+   "cmc": 7,
+   "type": "Enchantment — Room // Enchantment — Room",
+   "synergy": 0.55,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Bennie Bracks, Zoologist",
+   "id": "7654b687-b89a-432b-8083-341534a1fd1a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.52,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Clever Concealment",
+   "id": "41d45a8a-ea1d-4fbc-86d2-5d6340f3b639",
+   "usd": 4.79,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "The Wandering Rescuer",
+   "id": "e1ccca86-df8b-4fd9-8fdf-0a5a7b14cdee",
+   "usd": 2.06,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Samurai Noble",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nesting Dovehawk",
+   "id": "c58ff93f-7135-40af-92ce-358da48694dc",
+   "usd": 21.06,
+   "cmc": 4,
+   "type": "Creature — Bird",
+   "synergy": 0.43,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Third Path Iconoclast",
+   "id": "ca29f373-7051-4cbe-bda8-e711fda4f9bb",
+   "usd": 0.35,
+   "cmc": 2,
+   "type": "Creature — Human Monk",
+   "synergy": 0.4,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241",
+   "large": "https://cards.scryfall.io/large/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241",
+   "png": "https://cards.scryfall.io/png/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.png?1783917241",
+   "art": "https://cards.scryfall.io/art_crop/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241",
+   "border": "https://cards.scryfall.io/border_crop/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241"
+  },
+  "set": "March of the Machine Commander",
+  "artist": "Martina Fačková"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "March of the Machine Commander",
+   "setCode": "moc",
+   "released": "2023-04-21",
+   "artist": "Martina Fačková",
+   "illustration": "26f93902-74dd-43f0-9684-1db5d7a4f61a",
+   "usd": 0.71,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/moc/92/kasla-the-broken-halo?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241",
+     "large": "https://cards.scryfall.io/large/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241",
+     "png": "https://cards.scryfall.io/png/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.png?1783917241",
+     "art": "https://cards.scryfall.io/art_crop/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241",
+     "border": "https://cards.scryfall.io/border_crop/front/2/5/259de719-f633-4667-80f3-c7d13b1aca01.jpg?1783917241"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "March of the Machine Commander",
+   "setCode": "moc",
+   "released": "2023-04-21",
+   "artist": "Martina Fačková",
+   "illustration": "26f93902-74dd-43f0-9684-1db5d7a4f61a",
+   "usd": 0.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/moc/4/kasla-the-broken-halo?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg?1783917296",
+     "large": "https://cards.scryfall.io/large/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg?1783917296",
+     "png": "https://cards.scryfall.io/png/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.png?1783917296",
+     "art": "https://cards.scryfall.io/art_crop/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg?1783917296",
+     "border": "https://cards.scryfall.io/border_crop/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg?1783917296"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kasla lidera um deck branco, azul e vermelho (Jeskai) que vence com um exército de criaturas, comprando muitas cartas. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kasla custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Wildfire Awakener, Wand of the Worldsoul, Saint Traft and Rem Karolus."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Wildfire Awakener",
+   "Wand of the Worldsoul",
+   "Saint Traft and Rem Karolus",
+   "Meeting of Minds"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "14 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 14
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 13 cartas da lista também. A mão raramente fica vazia.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 17,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 14,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Pode ser conjurada virando criaturas para ajudar a pagar. Toda outra mágica com essa mesma habilidade (convocar) faz você prever 2 e comprar uma carta.",
+   "use": "Encha a mesa de criaturas pequenas e use mágicas com convocar. Cada uma sai barata e compra carta."
+  }
+ }
+}

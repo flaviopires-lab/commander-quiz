@@ -1,0 +1,888 @@
+{
+ "name": "Page, Loose Leaf",
+ "slug": "page-loose-leaf",
+ "colors": [],
+ "universe": "magic",
+ "popularity": 457,
+ "type": "Legendary Artifact Creature — Construct",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623",
+  "art": "https://cards.scryfall.io/art_crop/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623",
+  "small": "https://cards.scryfall.io/small/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 49,
+ "strategies": {
+  "voltron": 0.13,
+  "stompy": 1,
+  "combo": 0.09,
+  "spells": 0.06
+ },
+ "motors": {
+  "permanents": 0.66
+ },
+ "table": {
+  "engine": 1
+ },
+ "tribes": {
+  "eldrazi": 0.56
+ },
+ "topTags": [
+  "Ramp",
+  "Artifacts",
+  "Eldrazi",
+  "Big Mana",
+  "Annihilator",
+  "Tron"
+ ],
+ "oracle": "{T}: Add {C}.\nGrandeur — Discard another card named Page, Loose Leaf: Reveal cards from the top of your library until you reveal an instant or sorcery card. Put that card into your hand and the rest on the bottom of your library in a random order.",
+ "manaCost": "{2}",
+ "scryfall": "https://scryfall.com/card/sos/250/page-loose-leaf?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/page-loose-leaf",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Karn, Legacy Reforged",
+  "Hope of Ghirapur",
+  "Kozilek, the Great Distortion",
+  "The Peregrine Dynamo",
+  "Liberator, Urza's Battlethopter",
+  "Syr Ginger, the Meal Ender"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcum's Astrolabe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "c2462fdf-a594-47d0-8e10-b55901e350d9"
+   },
+   {
+    "name": "Bag of Holding",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4dca2c3d-69da-4dbd-bf0e-52d631e9eea4"
+   },
+   {
+    "name": "Bear Trap",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "e27c27d6-dc3a-4420-bb35-d97dc216e002"
+   },
+   {
+    "name": "Bonder's Ornament",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "89486719-4aba-4465-986b-fecbe4d409a1"
+   },
+   {
+    "name": "Conjurer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "2d32960e-d182-455f-8e74-eb11b10050da"
+   },
+   {
+    "name": "Delif's Cube",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "14749600-9eca-4122-b04f-30ddda091b74"
+   },
+   {
+    "name": "Demolition Stomper",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.13,
+    "id": "e9af13a0-a9c1-454c-992d-ce79ff161187"
+   },
+   {
+    "name": "Dreamstone Hedron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "d0a27816-7ee9-4fa1-aa01-78796ad62337"
+   },
+   {
+    "name": "Elixir of Immortality",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.93,
+    "id": "6741ab27-9e1f-4aa5-96b9-b450eda7c5c2"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "God-Pharaoh's Statue",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.77,
+    "id": "7dce06ba-c1e1-45ec-82a7-fc10b0fa8870"
+   },
+   {
+    "name": "Heirloom Epic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "7839ce48-0175-494a-ab89-9bdfb7a50cb1"
+   },
+   {
+    "name": "Inscribed Tablet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "699d8655-d250-4ab6-92c5-376979bbabc7"
+   },
+   {
+    "name": "Jalum Tome",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "3d2db45f-4cdb-4b7f-a270-44b2b1482f69"
+   },
+   {
+    "name": "Liar's Pendulum",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.92,
+    "id": "66372597-c182-4850-a630-231737b1482b"
+   },
+   {
+    "name": "Mana Cylix",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "68e25c75-5e20-4990-9b7e-9d04c94fee9f"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Pristine Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6b6307f3-bc63-463c-8ffc-a8b8b829e5d7"
+   },
+   {
+    "name": "Raiders' Karve",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "a24dfde7-0b29-4adb-914a-90eb2dd09ece"
+   },
+   {
+    "name": "Relic of Progenitus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 6.91,
+    "id": "436cd66c-0622-43cd-8748-af4d21a2db3f"
+   },
+   {
+    "name": "Scrabbling Claws",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "67b06cb5-5e74-456f-81b1-fced1346cc47"
+   },
+   {
+    "name": "Sentinel Totem",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "0d8097eb-518a-4b8e-8d6a-a139d4ddcc8f"
+   },
+   {
+    "name": "Serrated Arrows",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "1519b17c-9003-43e0-958f-1fcd20ab2d70"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Soul-Guide Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1402754e-f314-4909-a7bd-bfb7555c6c5a"
+   },
+   {
+    "name": "The Underworld Cookbook",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "039d62b0-3309-4424-a2ea-5a0d88d4bd72"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Thran Turbine",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.68,
+    "id": "791c310f-b50d-4993-9add-9f585f6172af"
+   },
+   {
+    "name": "Traveler's Amulet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "26a7e5f0-0d60-4118-ad10-b27c7382511a"
+   },
+   {
+    "name": "Vexing Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.24,
+    "id": "29f11089-658f-42e6-aeb0-09b512ad2479"
+   },
+   {
+    "name": "Voltaic Key",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 2.34,
+    "id": "6dd61957-f3a2-4976-8f15-88258f71406a"
+   },
+   {
+    "name": "Wooden Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "5310b3a7-0a85-4469-be88-5c7ab1de4f4a"
+   },
+   {
+    "name": "Basilisk Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "4a306025-d429-4006-b7ed-bdb287e83f57"
+   },
+   {
+    "name": "Conduit Pylons",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "5ffa48cc-b991-4d47-b7ec-cf678915c758"
+   },
+   {
+    "name": "Cradle of the Accursed",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "41713e82-c3d3-4c2f-b075-f684cbd68ce8"
+   },
+   {
+    "name": "Darksteel Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.2,
+    "id": "2ba7597d-6d76-45b8-b172-342999e401bd"
+   },
+   {
+    "name": "Gateway Plaza",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.18,
+    "id": "81d69cf2-8643-4926-857e-febbd54d870f"
+   },
+   {
+    "name": "Grasping Dunes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "a8fcc939-6a31-4fb3-abe7-7663b85868dd"
+   },
+   {
+    "name": "Heap Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "68489d65-1978-48b1-a903-2ef38c583239"
+   },
+   {
+    "name": "Radiant Fountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.97,
+    "id": "7ee5e77f-ca43-480d-ac37-48336d3bf044"
+   },
+   {
+    "name": "Scavenger Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4412554b-73a3-4ca6-b8db-6d8466b60db5"
+   },
+   {
+    "name": "Snow-Covered Wastes",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.55,
+    "id": "87870792-e429-4eba-8193-cdce5c7b6c55"
+   },
+   {
+    "name": "Urza's Mine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.45,
+    "id": "396bbb7d-ae61-4d8d-b931-9ed2f712832e"
+   },
+   {
+    "name": "Urza's Power Plant",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.15,
+    "id": "b0449a19-37f7-4169-9e32-928db5ec76fe"
+   },
+   {
+    "name": "Urza's Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.35,
+    "id": "1e9f09b3-dd2d-4ba9-a57e-4f3c1793f752"
+   },
+   {
+    "name": "Wastes",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "baf8f4f2-9f25-4cd2-8d78-1041e134aeac"
+   },
+   {
+    "name": "Arcbound Worker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "fdfc2453-5a2b-4104-bf82-84f935de7b99"
+   },
+   {
+    "name": "Bane of Bala Ged",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.47,
+    "id": "c3cb0fff-da50-40b9-9839-68cdf25a0193"
+   },
+   {
+    "name": "Brass Man",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "82b0ff45-b98c-4e45-9a05-bbbdaaa62d3e"
+   },
+   {
+    "name": "Bronze Walrus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "b2cfd2c0-2110-47f1-809e-487b9b0a1043"
+   },
+   {
+    "name": "Clockwork Gnomes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": null,
+    "id": "f74a8952-fad0-40c3-88eb-3cc05acaf590"
+   },
+   {
+    "name": "Ebony Rhino",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": null,
+    "id": "0cc3d3c7-f76c-4d54-83b8-ccc04c8f2241"
+   },
+   {
+    "name": "Eldrazi Ravager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "0ce97bb8-b0ee-4473-8c26-a3ec91abec97"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Gate Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.16,
+    "id": "bc49d9cb-8c7a-4a8f-96ea-bbe6ade8ae00"
+   },
+   {
+    "name": "Hand of Emrakul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "84d602f4-5876-416a-95e5-821a285358bf"
+   },
+   {
+    "name": "Icehide Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "b2671c36-96fa-49e3-90dc-52820b2c8a62"
+   },
+   {
+    "name": "Iron Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.18,
+    "id": "e48cf6d5-4d32-4b66-80be-3495ecd3e906"
+   },
+   {
+    "name": "Kozilek's Pathfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.08,
+    "id": "b75585bd-fdd8-44d1-8c7c-b96df5fc473e"
+   },
+   {
+    "name": "Maelstrom Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.54,
+    "id": "d7e724d7-05e7-4717-b4d9-dc7a5cf00e3b"
+   },
+   {
+    "name": "Myr Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.58,
+    "id": "78a6ec6a-b59d-4c39-a0fa-7e1d2a8a0df3"
+   },
+   {
+    "name": "Myr Moonvessel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "af0515cc-bf2d-4674-b339-4f4eefbc943d"
+   },
+   {
+    "name": "Myr Sire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "11ba43d1-e879-40e0-b49c-e009deb7e3aa"
+   },
+   {
+    "name": "Pathrazer of Ulamog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 2.52,
+    "id": "c9b1d4d8-7df9-41e0-b2d9-dbca9c9f6994"
+   },
+   {
+    "name": "Pilgrim of the Fires",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.07,
+    "id": "45a60623-d523-4b43-89b0-8e89568546c7"
+   },
+   {
+    "name": "Roterothopter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "87504dd5-3f2f-411a-b966-c523b0ea1f9c"
+   },
+   {
+    "name": "Roving Keep",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.13,
+    "id": "9e64bc76-c6df-4b3c-b37f-f9386d30cab9"
+   },
+   {
+    "name": "Ruin Processor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.14,
+    "id": "d997088b-f8f9-4e4c-ba64-aa7f43cc7505"
+   },
+   {
+    "name": "Runed Servitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "efedf97b-8901-4558-8bd0-3f488097f686"
+   },
+   {
+    "name": "Shardless Outlander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "fccb51a4-cb78-4437-b9ab-cc77736af561"
+   },
+   {
+    "name": "Signal Pest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "be065962-f2ed-4ab9-be6b-bfc66d63ff4e"
+   },
+   {
+    "name": "Sojourner's Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "61f3c38a-2424-448a-8e80-9a35362ebb81"
+   },
+   {
+    "name": "Steel Wall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "43dc4ff6-c26c-4dba-ac7f-6dee7c9e5345"
+   },
+   {
+    "name": "Su-Chi Cave Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.2,
+    "id": "bb04dad2-4561-4cef-9cee-80d6f1a44bee"
+   },
+   {
+    "name": "Ulamog's Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "699c0f6f-b26b-4741-8140-8a6030cad127"
+   },
+   {
+    "name": "Scour from Existence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "6e47edb2-e43d-479f-a911-e72b67a06c3b"
+   },
+   {
+    "name": "Environmental Sciences",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "46b394fc-a99c-44e7-9226-da0699167541"
+   },
+   {
+    "name": "Introduction to Annihilation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "b0bc4682-bcaf-4f51-be0b-9f2851a16e3b"
+   }
+  ],
+  "curve": [
+   6,
+   25,
+   5,
+   5,
+   2,
+   1,
+   5,
+   15
+  ],
+  "typeCounts": {
+   "Artefatos": 32,
+   "Terrenos": 35,
+   "Criaturas": 29,
+   "Mágicas instantâneas": 1,
+   "Feitiços": 2
+  },
+  "usd": 49,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Ring of the Lucii",
+   "id": "75761f1e-9449-4c58-8265-8abac71dafc1",
+   "usd": 0.3,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.51,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Sisay's Ring",
+   "id": "20c0e608-0208-408a-b473-1e54caa96cea",
+   "usd": 0.26,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.49,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Stonespeaker Crystal",
+   "id": "2b8879fb-0881-4430-ab43-281eb4e658f2",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Ur-Golem's Eye",
+   "id": "7a2ea921-8ef9-4a31-b484-73375e828d34",
+   "usd": 1.66,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.46,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Ichor Elixir",
+   "id": "5ff34beb-9a69-4e15-91d3-be2100b73797",
+   "usd": 0.19,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Hedron Archive",
+   "id": "713ceecc-a3b0-4734-87a8-c235923a8d92",
+   "usd": 0.33,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.16,
+   "inclusion": 0.79,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Brass Infiniscope",
+   "id": "7dbab676-0bc4-47a8-9fd2-1f58c6bd71bd",
+   "usd": 0.3,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Firemind Vessel",
+   "id": "165eee28-202d-4543-87b4-b9d39e8c8472",
+   "usd": 0.27,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.32,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secrets of Strixhaven",
+   "setCode": "sos",
+   "released": "2026-04-24",
+   "artist": "Michal Ivan",
+   "illustration": "34448a4f-f824-4f60-926b-80ede9ed2d16",
+   "usd": 0.19,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sos/250/page-loose-leaf?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623",
+     "large": "https://cards.scryfall.io/large/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623",
+     "png": "https://cards.scryfall.io/png/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.png?1783903623",
+     "art": "https://cards.scryfall.io/art_crop/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623",
+     "border": "https://cards.scryfall.io/border_crop/front/8/c/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed.jpg?1783903623"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Page lidera um deck incolor de Eldrazi que coloca em campo monstros que ninguém segura, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Page custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Maelstrom Colossus, The Underworld Cookbook, Ulamog's Crusher."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Maelstrom Colossus",
+   "The Underworld Cookbook",
+   "Ulamog's Crusher",
+   "Introduction to Annihilation"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 13 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 17
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 17,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 2,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Gera mana incolor. Descartando outra cópia, busca uma mágica.",
+   "use": "Use Page como mana extra e descarte cópias para buscar mágicas."
+  }
+ }
+}

@@ -1,0 +1,884 @@
+{
+ "name": "Cadric, Soul Kindler",
+ "slug": "cadric-soul-kindler",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1422,
+ "type": "Legendary Creature — Dwarf Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.jpg?1783921474",
+  "art": "https://cards.scryfall.io/art_crop/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.jpg?1783921474",
+  "small": "https://cards.scryfall.io/small/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.jpg?1783921474"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "tokens": 0.61,
+  "voltron": 0.08,
+  "combat": 0.09,
+  "theft": 0.34
+ },
+ "motors": {
+  "blink": 0.07,
+  "permanents": 0.35
+ },
+ "table": {
+  "aggro": 0.22,
+  "engine": 0.05
+ },
+ "tribes": {},
+ "topTags": [
+  "Legends",
+  "Tokens",
+  "Historic",
+  "Clones",
+  "Aggro",
+  "Planeswalkers"
+ ],
+ "oracle": "The \"legend rule\" doesn't apply to tokens you control.\nWhenever another nontoken legendary permanent you control enters, you may pay {1}. If you do, create a token that's a copy of it. That token gains haste. Sacrifice it at the beginning of the next end step.",
+ "manaCost": "{2}{R}{W}",
+ "scryfall": "https://scryfall.com/card/dmc/10/cadric-soul-kindler?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/cadric-soul-kindler",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Hofri Ghostforge",
+  "Duke Ulder Ravengard",
+  "Ratadrabik of Urborg",
+  "Delina, Wild Mage",
+  "Rionya, Fire Dancer",
+  "Orthion, Hero of Lavabrink"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Cursed Mirror",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "1e82aa17-1eac-49e8-8a63-50357e564997"
+   },
+   {
+    "name": "Heroes' Podium",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.57,
+    "id": "1b2bee5c-7ea0-4713-a60b-dccaf89c5d48"
+   },
+   {
+    "name": "Honor-Worn Shaku",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "dd39f563-2ea9-4ddd-8d76-900fa14b480c"
+   },
+   {
+    "name": "Mirror of Galadriel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "bc95036f-98f2-4ea7-93bb-542ad7064540"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "The Irencrag",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "af8fea89-6baf-4989-abb7-d6ed9fd78838"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Great Hall of the Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "219c7b57-b62b-42d1-85d9-4b57624a3f54"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "The Grey Havens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "dd698f10-b0fc-42fc-84ec-f5a0d96bfa1d"
+   },
+   {
+    "name": "Adriana, Captain of the Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "01c2337d-1c3c-4c5e-8b06-dc8a8c56164e"
+   },
+   {
+    "name": "Anim Pakal, Thousandth Moon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.46,
+    "id": "868856b7-8875-43c1-8249-0f8fb2c8319b"
+   },
+   {
+    "name": "Arabella, Abandoned Doll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "f683d5a1-b8bf-446f-9fe3-88a4398bf3cf"
+   },
+   {
+    "name": "Arbaaz Mir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c7187506-4af3-47e9-bad0-4ce8c78ccc10"
+   },
+   {
+    "name": "Aurelia, the Law Above",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "59ef188b-0ff7-43bf-8f6b-b7d7c9fd461b"
+   },
+   {
+    "name": "Black Widow, Intel Expert",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "62d3d1f8-9b85-4f2a-8080-1313379ca85b"
+   },
+   {
+    "name": "Captain Lannery Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "60a457e2-6cc7-47f0-9a24-df5459395358"
+   },
+   {
+    "name": "Commander Liara Portyr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "9ac8b247-455e-4a3f-9f88-b20918c36cc3"
+   },
+   {
+    "name": "Djeru and Hazoret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "915069ed-7923-41ec-95c8-220c3e2d1faf"
+   },
+   {
+    "name": "Dori, Bearer of Friends",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "d2f60ad0-c887-4585-85f8-afcf72fb80d0"
+   },
+   {
+    "name": "Duke Ulder Ravengard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "082a8ffc-a052-498f-b457-8d70ea18a943"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Gerrard, Weatherlight Hero",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.17,
+    "id": "c835a37a-776a-44ef-a252-4af1f31bf0b3"
+   },
+   {
+    "name": "Glóin, Dwarf Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.41,
+    "id": "868a2aa7-bcaf-409b-8802-d00ee1f2ae77"
+   },
+   {
+    "name": "Jaxis, the Troublemaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.8,
+    "id": "78127c0c-672f-4e4b-9c23-6a5f237228fd"
+   },
+   {
+    "name": "Laelia, the Blade Reforged",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.63,
+    "id": "2cb16354-1211-4230-90e2-4858ba68f348"
+   },
+   {
+    "name": "Mabel, Valley Hero",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "47abea4b-9848-48aa-bc1b-f04f4799e920"
+   },
+   {
+    "name": "Magda, Brazen Outlaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 6.34,
+    "id": "079e6263-e54c-4899-a336-5315909b9322"
+   },
+   {
+    "name": "Mangara of Corondor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "db5686b7-4b7b-4127-9330-9282f36bd70b"
+   },
+   {
+    "name": "Merry, Esquire of Rohan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "b7c5fe73-1684-4edc-9f9b-976b2246d5ea"
+   },
+   {
+    "name": "Neheb, Dreadhorde Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "a8cbc3ba-f552-43fd-a59b-f3d8e3edd12f"
+   },
+   {
+    "name": "Odric, Lunarch Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78"
+   },
+   {
+    "name": "Rem Karolus, Stalwart Slayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "b31e307a-9689-4e11-8c5f-96b7a4b50bed"
+   },
+   {
+    "name": "Tajic, Blade of the Legion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "eea2cdad-529a-499f-8be7-53f939153b7e"
+   },
+   {
+    "name": "Teshar, Ancestor's Apostle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "6e80198c-cfae-46f9-84cb-584d091014c5"
+   },
+   {
+    "name": "The Jolly Balloon Man",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b16115c3-d2bb-458a-b768-0a61cd512ad2"
+   },
+   {
+    "name": "Tori D'Avenant, Fury Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "9c873c5b-61f6-49b9-8993-2d5e9823de62"
+   },
+   {
+    "name": "Wojek Investigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "296574c6-3933-4ab3-b591-72514b244da9"
+   },
+   {
+    "name": "Zeriam, Golden Wind",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "e7efbb9a-e0b3-412c-9ee7-a90123033999"
+   },
+   {
+    "name": "Éomer, Marshal of Rohan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "0bd31ce9-9551-4efe-8bd2-b97d8efbf75e"
+   },
+   {
+    "name": "Éowyn, Fearless Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.57,
+    "id": "adffb389-c9a3-41c4-b078-292a2bcf870d"
+   },
+   {
+    "name": "Curse of Opulence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 4.15,
+    "id": "494a6f50-9cd3-4bfc-9382-dce4f7047a81"
+   },
+   {
+    "name": "Day of Destiny",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "56b27e0c-bf8e-43d6-b99d-3e25d4954d34"
+   },
+   {
+    "name": "Legion's Initiative",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.13,
+    "id": "e41f950f-b818-4150-af71-b53a502ca0d5"
+   },
+   {
+    "name": "Nahiri's Resolve",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.56,
+    "id": "df9acf30-b4f4-4e99-9763-a3055e91fefb"
+   },
+   {
+    "name": "Rising of the Day",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "d4fbcac6-8ac9-44a8-9d1a-03d0799ac253"
+   },
+   {
+    "name": "We Ride at Dawn",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "fd95daa3-c1f6-4f4c-8dde-ad5a50bfea00"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Cloudshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.44,
+    "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Interjection",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c6761418-4fdd-4953-8f0a-4f14d12c79f7"
+   },
+   {
+    "name": "Lightning Helix",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "4101e3fe-b0e7-4f0f-b9ac-9b61a4d628b3"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Electroduplicate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.87,
+    "id": "abb06b1c-5d4e-49b9-9c4a-e60ab656a257"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Ondu Inversion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.92,
+    "id": "b6e6be8c-41c3-4348-a8dd-b40ceb24e9b4"
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065"
+   },
+   {
+    "name": "Urza's Ruinous Blast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.89,
+    "id": "76b10977-64eb-4a50-a481-d67cc2950f56"
+   }
+  ],
+  "curve": [
+   11,
+   5,
+   12,
+   16,
+   10,
+   5,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 37,
+   "Criaturas": 31,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 5
+  },
+  "usd": 45,
+  "priced": 59
+ },
+ "upgrades": [
+  {
+   "name": "Atsushi, the Blazing Sky",
+   "id": "046eaee9-97ff-46de-b258-cba9fad358f9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.58,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Relic of Legends",
+   "id": "89691cda-e38b-4f53-bee6-4c234186e6ad",
+   "usd": 0.72,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.58,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Sundial of the Infinite",
+   "id": "36d3da9c-cb7a-4cea-b6e6-6722bd16c73c",
+   "usd": 12.76,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.49,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Determined Iteration",
+   "id": "d95490fe-44f2-4f83-b587-b0df402d38ed",
+   "usd": 0.35,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.53,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mondrak, Glory Dominus",
+   "id": "8296a455-21d5-498e-9029-2bdf0da855a8",
+   "usd": 46.22,
+   "cmc": 4,
+   "type": "Legendary Creature — Phyrexian Horror",
+   "synergy": 0.48,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ao, the Dawn Sky",
+   "id": "c8db8d7b-c61d-4a6f-9497-198b6d330e40",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Gandalf the White",
+   "id": "fea88ee7-5d5a-4e56-ac1c-05578379b22d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.48,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442",
+   "large": "https://cards.scryfall.io/large/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442",
+   "png": "https://cards.scryfall.io/png/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.png?1783921442",
+   "art": "https://cards.scryfall.io/art_crop/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442",
+   "border": "https://cards.scryfall.io/border_crop/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442"
+  },
+  "set": "Dominaria United Commander",
+  "artist": "Joseph Weston"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Dominaria United Commander",
+   "setCode": "dmc",
+   "released": "2022-09-09",
+   "artist": "Joseph Weston",
+   "illustration": "721c7c1d-a9ad-46d8-a242-8e2ee06c04de",
+   "usd": 14.48,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmc/86/cadric-soul-kindler?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442",
+     "large": "https://cards.scryfall.io/large/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442",
+     "png": "https://cards.scryfall.io/png/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.png?1783921442",
+     "art": "https://cards.scryfall.io/art_crop/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442",
+     "border": "https://cards.scryfall.io/border_crop/front/0/0/00541f77-f1ca-4de5-b080-de2dcdfe17e7.jpg?1783921442"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria United Commander",
+   "setCode": "dmc",
+   "released": "2022-09-09",
+   "artist": "Joseph Weston",
+   "illustration": "721c7c1d-a9ad-46d8-a242-8e2ee06c04de",
+   "usd": 10.38,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmc/10/cadric-soul-kindler?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.jpg?1783921474",
+     "large": "https://cards.scryfall.io/large/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.jpg?1783921474",
+     "png": "https://cards.scryfall.io/png/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.png?1783921474",
+     "art": "https://cards.scryfall.io/art_crop/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.jpg?1783921474",
+     "border": "https://cards.scryfall.io/border_crop/front/f/8/f82f8cab-5039-4e3a-a2ba-cbf829db80ed.jpg?1783921474"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Cadric lidera um deck branco e vermelho (Boros) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Cadric custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Urza's Ruinous Blast, Etali, Primal Storm, Djeru and Hazoret."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Urza's Ruinous Blast",
+   "Etali, Primal Storm",
+   "Djeru and Hazoret",
+   "Éowyn, Fearless Knight"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. O campo enche rápido.",
+    "n": 14
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 7,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 14,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "A regra das lendárias não vale para suas fichas. Lendárias que entram podem ser copiadas por 1.",
+   "use": "Encha o deck de lendárias. Cada uma vale por duas."
+  }
+ }
+}

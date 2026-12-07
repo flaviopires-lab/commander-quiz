@@ -1,0 +1,995 @@
+{
+ "name": "Trostani, Three Whispers",
+ "slug": "trostani-three-whispers",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1800,
+ "type": "Legendary Creature — Dryad",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835",
+  "art": "https://cards.scryfall.io/art_crop/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835",
+  "small": "https://cards.scryfall.io/small/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "tokens": 0.4,
+  "voltron": 0.31,
+  "stompy": 0.29,
+  "combat": 0.21,
+  "poison": 0.21,
+  "burn": 0.13,
+  "control": 0.88,
+  "combo": 0.08,
+  "spells": 0.08
+ },
+ "motors": {
+  "draw": 0.06,
+  "landfall": 0.19,
+  "blink": 0.06,
+  "counters": 0.73,
+  "permanents": 0.13,
+  "lifegain": 0.06
+ },
+ "table": {
+  "aggro": 0.31,
+  "engine": 0.4,
+  "reactive": 0.88,
+  "politics": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Politics",
+  "Control",
+  "Group Hug",
+  "+1/+1 Counters",
+  "Aikido",
+  "Pillow Fort"
+ ],
+ "oracle": "{1}{G}: Target creature gains deathtouch until end of turn.\n{G/W}: Target creature gains vigilance until end of turn.\n{2}{W}: Target creature gains double strike until end of turn.",
+ "manaCost": "{G}{G/W}{W}",
+ "scryfall": "https://scryfall.com/card/mkm/238/trostani-three-whispers?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/trostani-three-whispers",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Odric, Lunarch Marshal",
+  "Shalai, Voice of Plenty",
+  "Kathril, Aspect Warper",
+  "Akroma, Vision of Ixidor",
+  "Mirri, Weatherlight Duelist",
+  "Trostani Discordant"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Bender's Waterskin",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "6d4a1712-d19e-4475-9614-a0b1af4da610"
+   },
+   {
+    "name": "Bloodthirsty Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "bcdf583e-25f8-4227-96e9-e70ec8a36b09"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Desert of the Indomitable",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "5728f3ec-62bc-4c56-9242-bc2a5fa175ee"
+   },
+   {
+    "name": "Desert of the True",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8d8c5284-7f56-46e5-8226-1e5cedf2aeb9"
+   },
+   {
+    "name": "Forest",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Razorverge Thicket",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "df1233de-4449-4c32-944b-e19bed666324"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Scattered Groves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "51fda0ad-4495-4d1c-8de6-ade0b62f4d8a"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Slippery Karst",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "c41073e8-01cc-4d19-acb5-caaf2861bc6a"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Tranquil Thicket",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "7aed7d9d-d796-493e-98fd-c5b1a26621ed"
+   },
+   {
+    "name": "Agonasaur Rex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.96,
+    "id": "5b11ec26-9e07-45e1-bcaa-5d44d1231586"
+   },
+   {
+    "name": "Alabaster Host Intercessor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "165357cc-ec74-490f-aec3-7048bb43c8f9"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Arbor Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "4b81165e-f091-4211-8b47-5ea6868b0d4c"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Dauntless Escort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "970ccd70-4b94-4287-977e-6262731c58d1"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Freestrider Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "32370f05-52a2-405f-b2bb-1b8a9b0b69f8"
+   },
+   {
+    "name": "Hardbristle Bandit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "78d18a88-c224-473a-8f42-115aee150761"
+   },
+   {
+    "name": "Haywire Mite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.52,
+    "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7"
+   },
+   {
+    "name": "Heliod's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "cafce2f5-f4f4-465b-96dc-bcdd29d4e4bb"
+   },
+   {
+    "name": "Innocuous Researcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "84039704-d7c9-46fd-987e-4b93f812e803"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Moon-Blessed Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "0555e095-8c6f-4436-80fe-99b641fad2df"
+   },
+   {
+    "name": "Nyxborn Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "902a969e-9f22-4e92-93eb-9d4536ca82e5"
+   },
+   {
+    "name": "Pia, Aether Ascetic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.82,
+    "id": "ff0bc30f-9d20-458e-808f-bdc2825905a5"
+   },
+   {
+    "name": "Professor Hojo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "107ffe2e-47eb-43de-bc9e-c68013b62912"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Redemption Choir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "981dcacb-24a3-43bb-bb64-2b227f31dc3e"
+   },
+   {
+    "name": "Selfless Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5"
+   },
+   {
+    "name": "Selfless Squire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "8b8f4489-3d07-4e57-9b94-afa52fa984f8"
+   },
+   {
+    "name": "Shigeki, Jukai Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "ed8ea0da-c9d4-4158-aaa7-ebe2fe2b1e15"
+   },
+   {
+    "name": "Spore Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6d42fd52-34ea-4d1b-80dc-58fb0593bb5b"
+   },
+   {
+    "name": "Starfield Shepherd",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "1226e575-aa78-4c68-be1d-6e5c2dc6315b"
+   },
+   {
+    "name": "Timeless Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "8b63ec86-670b-4acd-b14c-3d90acbde087"
+   },
+   {
+    "name": "Titanoth Rex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.31,
+    "id": "9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88"
+   },
+   {
+    "name": "Topplegeist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "ec9e8653-13ae-446c-b341-85c9b3fa6ca8"
+   },
+   {
+    "name": "Whiskervale Forerunner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "60a78d59-af31-4af9-95aa-2573fe553925"
+   },
+   {
+    "name": "Woodland Acolyte",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "b9f10623-4783-4773-b9c8-a5a2bcfdb5d9"
+   },
+   {
+    "name": "Astral Drift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "07a2c7fa-7aea-4da4-b7d5-9c24f5024c74"
+   },
+   {
+    "name": "Overgrowth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "e2e1694b-4d69-4961-b189-a7ba25a11836"
+   },
+   {
+    "name": "Predatory Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.13,
+    "id": "5835dfda-7e61-4aa8-acc3-d9b812c1c656"
+   },
+   {
+    "name": "Rancor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.85,
+    "id": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b"
+   },
+   {
+    "name": "Redemption Arc",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.58,
+    "id": "49326de1-d3b0-4f2b-95bc-5f2878e14a89"
+   },
+   {
+    "name": "Sigil of the Nayan Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "a856dec4-fe4f-477c-9300-e9de86d3cc95"
+   },
+   {
+    "name": "Strength of the Harvest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "a7143aa7-b16d-4e63-910c-6ceec55483f3"
+   },
+   {
+    "name": "Touch the Spirit Realm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.57,
+    "id": "e16ab44e-4257-4c0c-b705-8ac1e9c1d835"
+   },
+   {
+    "name": "Utopia Sprawl",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "5ea568df-04a1-4012-98ec-ba75e189e0ca"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Wilderness Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 3.64,
+    "id": "5e6c0cb4-f17d-48ae-9bbf-9498505a23b0"
+   },
+   {
+    "name": "Angelsong",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "dfdf70c7-49e2-4f6a-99e2-075aa826de60"
+   },
+   {
+    "name": "Gallant Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "9bdb58b7-e1ef-496b-b8dd-d1fabf3d2e7a"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Immortal Obligation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "bdadc60f-942f-47e2-b8fc-51deb3d0b86d"
+   },
+   {
+    "name": "Kabira Takedown",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "366e9845-019d-47cc-adb8-8fbbaad35b6d"
+   },
+   {
+    "name": "Lull",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "3d24540d-28e6-4e49-acd4-216b1ef27e7f"
+   },
+   {
+    "name": "Radiant's Judgment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "5abbdd37-dc24-4bf7-808e-6354af7d7ec6"
+   },
+   {
+    "name": "Sylvan Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "f51c70bf-cae2-49e1-988e-c9fb3ea5f370"
+   },
+   {
+    "name": "Thraben Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "dd28a646-f38f-4cdf-948c-969cd979e5e6"
+   },
+   {
+    "name": "Trash the Town",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "eda59f99-1d6d-4051-ac89-b7cbfa19262e"
+   },
+   {
+    "name": "Wilt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "55987bab-c24f-4261-b97e-f0ad4474b0a0"
+   },
+   {
+    "name": "Your Temple Is Under Attack",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "7ad8aa76-b643-4bd2-aaeb-036c1d50db54"
+   },
+   {
+    "name": "Analyze the Pollen",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "5563967f-09fd-4ccf-8892-4dd0c2544c98"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Malevolent Rumble",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "a178cfe8-f9fa-4255-88d0-54a0bed079f5"
+   },
+   {
+    "name": "Promise of Loyalty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "ab7e2cfa-9c5f-4594-bdcd-2dcd2fb3340b"
+   },
+   {
+    "name": "Traverse the Ulvenwald",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "77b459cb-994c-430d-b0a6-59a8dd20adbd"
+   }
+  ],
+  "curve": [
+   4,
+   14,
+   13,
+   16,
+   7,
+   5,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 2,
+   "Terrenos": 37,
+   "Criaturas": 30,
+   "Encantamentos": 11,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 7
+  },
+  "usd": 34,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Duelist's Heritage",
+   "id": "166411ca-cbfb-4636-a422-27b53c1faa76",
+   "usd": 0.48,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.38,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Odric, Lunarch Marshal",
+   "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Toski, Bearer of Secrets",
+   "id": "e82e61d1-488d-4627-a54c-d8496a967814",
+   "usd": 6.58,
+   "cmc": 4,
+   "type": "Legendary Creature — Squirrel",
+   "synergy": 0.31,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ohran Frostfang",
+   "id": "55fb93e6-d057-4b70-ad12-e98291fd4a2c",
+   "usd": 6.93,
+   "cmc": 5,
+   "type": "Snow Creature — Snake",
+   "synergy": 0.28,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.27,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Gluntch, the Bestower",
+   "id": "abb6a502-e9ed-4725-ba76-c978364da8de",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sunpetal Grove",
+   "id": "10133c76-755c-413d-a515-f1c31c053eae",
+   "usd": 0.35,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.05,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Mirri, Weatherlight Duelist",
+   "id": "e354785d-e385-49a3-be12-d78407dec517",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.25,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779",
+   "large": "https://cards.scryfall.io/large/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779",
+   "png": "https://cards.scryfall.io/png/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.png?1783912779",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779",
+   "border": "https://cards.scryfall.io/border_crop/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779"
+  },
+  "set": "Murders at Karlov Manor",
+  "artist": "Ionomycin"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Ionomycin",
+   "illustration": "a6a27540-4d98-4b18-aaaa-384a8a7f666d",
+   "usd": 3.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/388/trostani-three-whispers?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779",
+     "large": "https://cards.scryfall.io/large/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779",
+     "png": "https://cards.scryfall.io/png/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.png?1783912779",
+     "art": "https://cards.scryfall.io/art_crop/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779",
+     "border": "https://cards.scryfall.io/border_crop/front/0/e/0efe1969-e30c-4f07-90b0-3d9699a09f1b.jpg?1783912779"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Julie Dillon",
+   "illustration": "abef5861-c5f4-438f-a197-32b74ee7b1cd",
+   "usd": 2.67,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/322/trostani-three-whispers?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/1/a158690c-0a9a-4057-a6ee-f651bfb6664a.jpg?1783912800",
+     "large": "https://cards.scryfall.io/large/front/a/1/a158690c-0a9a-4057-a6ee-f651bfb6664a.jpg?1783912800",
+     "png": "https://cards.scryfall.io/png/front/a/1/a158690c-0a9a-4057-a6ee-f651bfb6664a.png?1783912800",
+     "art": "https://cards.scryfall.io/art_crop/front/a/1/a158690c-0a9a-4057-a6ee-f651bfb6664a.jpg?1783912800",
+     "border": "https://cards.scryfall.io/border_crop/front/a/1/a158690c-0a9a-4057-a6ee-f651bfb6664a.jpg?1783912800"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Jodie Muir",
+   "illustration": "0390217b-0aa1-4d3f-ace0-975118f7fb72",
+   "usd": 0.45,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/238/trostani-three-whispers?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835",
+     "large": "https://cards.scryfall.io/large/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835",
+     "png": "https://cards.scryfall.io/png/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.png?1783912835",
+     "art": "https://cards.scryfall.io/art_crop/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835",
+     "border": "https://cards.scryfall.io/border_crop/front/3/2/329f3aca-6db7-41d3-95b2-c479d14b7fa3.jpg?1783912835"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Julie Dillon",
+   "illustration": "abef5861-c5f4-438f-a197-32b74ee7b1cd",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/322z/trostani-three-whispers?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/c/8c420297-04c7-4659-b7cc-141a5c0ad1e1.jpg?1783912803",
+     "large": "https://cards.scryfall.io/large/front/8/c/8c420297-04c7-4659-b7cc-141a5c0ad1e1.jpg?1783912803",
+     "png": "https://cards.scryfall.io/png/front/8/c/8c420297-04c7-4659-b7cc-141a5c0ad1e1.png?1783912803",
+     "art": "https://cards.scryfall.io/art_crop/front/8/c/8c420297-04c7-4659-b7cc-141a5c0ad1e1.jpg?1783912803",
+     "border": "https://cards.scryfall.io/border_crop/front/8/c/8c420297-04c7-4659-b7cc-141a5c0ad1e1.jpg?1783912803"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Trostani lidera um deck branco e verde (Selesnya) que controla a mesa e deixa os outros sem saída, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Trostani custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Freestrider Lookout, Wilderness Reclamation, Professor Hojo."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Freestrider Lookout",
+   "Wilderness Reclamation",
+   "Professor Hojo",
+   "Hardbristle Bandit"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "3 cartas procuram no deck exatamente o que você precisa.",
+    "n": 3
+   },
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "3 cartas deixam seu time difícil de destruir.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "11 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 11
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 11,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 3,
+   "graveyard": 5,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 3,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Dá a uma criatura toque mortífero (2), vigilância (1) ou golpe duplo (3).",
+   "use": "Use mana sobrando para fortalecer criaturas na hora certa."
+  }
+ }
+}

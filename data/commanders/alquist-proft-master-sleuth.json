@@ -1,0 +1,856 @@
+{
+ "name": "Alquist Proft, Master Sleuth",
+ "slug": "alquist-proft-master-sleuth",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 781,
+ "type": "Legendary Creature — Human Detective",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.jpg?1783912857",
+  "art": "https://cards.scryfall.io/art_crop/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.jpg?1783912857",
+  "small": "https://cards.scryfall.io/small/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.jpg?1783912857"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 27,
+ "strategies": {
+  "tokens": 0.43,
+  "control": 0.23
+ },
+ "motors": {
+  "draw": 0.2,
+  "blink": 0.13,
+  "permanents": 0.38
+ },
+ "table": {
+  "engine": 0.08,
+  "reactive": 0.23
+ },
+ "tribes": {},
+ "topTags": [
+  "Clues",
+  "Tokens",
+  "Artifacts",
+  "Detectives",
+  "Control",
+  "Card Draw"
+ ],
+ "oracle": "Vigilance\nWhen Alquist Proft enters, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\n{X}{W}{U}{U}, {T}, Sacrifice a Clue: You draw X cards and gain X life.",
+ "manaCost": "{1}{W}{U}",
+ "scryfall": "https://scryfall.com/card/mkm/185/alquist-proft-master-sleuth?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/alquist-proft-master-sleuth",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ezrim, Agency Chief",
+  "Morska, Undersea Sleuth",
+  "Lonis, Cryptozoologist",
+  "Sophia, Dogged Detective",
+  "Tivit, Seller of Secrets",
+  "Eloise, Nephalia Sleuth"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Azorius Cluestone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "09eeb301-bc28-4515-ad69-0b1b5164a5bc"
+   },
+   {
+    "name": "Five Hundred Year Diary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "89c1ebc5-6775-47f3-be43-e59b281eba55"
+   },
+   {
+    "name": "Investigator's Journal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "cd2e3c71-16ee-4521-ba3f-7b8cbba2ace2"
+   },
+   {
+    "name": "Magnifying Glass",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "c606a71f-8fb0-486b-955f-727ebf436946"
+   },
+   {
+    "name": "Tamiyo's Journal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 2.45,
+    "id": "9602f893-38ad-4a24-be2a-c11c9b6aaf7f"
+   },
+   {
+    "name": "Thinking Cap",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "6d2565e1-dd7b-462b-8270-a17913277793"
+   },
+   {
+    "name": "Wrench",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.07,
+    "id": "c36cc39b-8f3b-4297-b118-86fa624308b4"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Azorius Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f98a7264-0a83-42c8-a94d-05ad4c234242"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Island",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mystic Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.37,
+    "id": "4cd86997-d7b9-4b5b-9488-11f5c679e4d3"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scene of the Crime",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "de039992-631b-4feb-a522-acdb0a6d1f26"
+   },
+   {
+    "name": "Study",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c694bc39-3eae-4b40-8f85-34785f9e75f1"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Agency Outfitter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.13,
+    "id": "8112f133-535e-4264-8357-9cbf97957710"
+   },
+   {
+    "name": "Cold Case Cracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "f082111b-9b1c-4a25-8c5d-d6ef77533a9b"
+   },
+   {
+    "name": "Conspiracy Unraveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "88e791fc-bf9f-49b6-b5f2-a24d4b3e360e"
+   },
+   {
+    "name": "Crimestopper Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.04,
+    "id": "dc4ac597-38f0-48b5-ac2d-dfb0b169f834"
+   },
+   {
+    "name": "Dennick, Pious Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "35cf2d72-931f-47b1-a1b4-916f0383551a"
+   },
+   {
+    "name": "Detective of the Month",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "e63e381d-142c-4622-ad78-8cacd5778355"
+   },
+   {
+    "name": "Exit Specialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "268f142d-9fb1-4673-b804-add1f08dacb9"
+   },
+   {
+    "name": "Ezrim, Agency Chief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "9554d5f2-7a33-4734-8cf3-dfae2ccc3596"
+   },
+   {
+    "name": "Flitwing, Lyev Detective",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.55,
+    "id": "82f58bb5-5838-4862-a3a3-69c6f05a0cd8"
+   },
+   {
+    "name": "Forensic Gadgeteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.85,
+    "id": "97d08a15-e61c-4421-a541-c68a4f87cb74"
+   },
+   {
+    "name": "Forensic Researcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "1384df5d-d705-49cb-a982-1588cbf303d8"
+   },
+   {
+    "name": "Granite Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "daee9d98-f8c6-4980-8f23-c6c636b69430"
+   },
+   {
+    "name": "Hotshot Investigators",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.12,
+    "id": "8dc3b23b-04d6-4ac0-b698-596ea90b7781"
+   },
+   {
+    "name": "Inside Source",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.05,
+    "id": "1548d181-3f83-457a-b2d3-eb88cfb2afda"
+   },
+   {
+    "name": "Jaded Analyst",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "2807dcfb-d99c-483b-835f-2606eae4bd30"
+   },
+   {
+    "name": "Lavinia, Foil to Conspiracy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.56,
+    "id": "d5435866-d48b-496a-ba07-438163b71ae8"
+   },
+   {
+    "name": "Martha Jones",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "2a9f97c9-825b-43dc-96a5-807d1a15fdce"
+   },
+   {
+    "name": "Merchant of Truth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.56,
+    "id": "0f47e29e-54c5-4b1a-b9b9-d5e267a0203a"
+   },
+   {
+    "name": "Mistway Spy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "e8578839-046f-4afd-a0e7-4737ded9e6eb"
+   },
+   {
+    "name": "Nick Valentine, Private Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "0a7c9553-d4a8-4d51-8e8a-8a0ffbdf1715"
+   },
+   {
+    "name": "Novice Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "0ad38866-fc5f-4f62-89c1-afc0f50765aa"
+   },
+   {
+    "name": "Otherworldly Escort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "b50bfde2-6c2d-403e-ab47-c932bcb2116d"
+   },
+   {
+    "name": "Perimeter Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "1f88d077-5082-4a67-91e4-97aafb9a5e91"
+   },
+   {
+    "name": "Piper Wright, Publick Reporter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "916bf331-455a-4694-93d3-15dcf6971072"
+   },
+   {
+    "name": "Private Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "b6a50807-058e-45dc-847c-8ffd13b1bd48"
+   },
+   {
+    "name": "Projektor Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "ad378843-e2b0-48d6-90dc-b584e857473d"
+   },
+   {
+    "name": "Sally Sparrow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "b33354a5-d99a-46dd-8715-34dbc5f0ec3b"
+   },
+   {
+    "name": "Seasoned Consultant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "c0ebfe5d-8819-495d-bf72-b9c28c6fd23e"
+   },
+   {
+    "name": "Steamcore Scholar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "6bbf7394-9b17-45f8-a25b-d865e8452b2c"
+   },
+   {
+    "name": "Wojek Investigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "296574c6-3933-4ab3-b591-72514b244da9"
+   },
+   {
+    "name": "Armed with Proof",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "6e75470f-fe57-4b6e-a76b-5daf9d9caf0b"
+   },
+   {
+    "name": "Burden of Proof",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4ea29c34-4b55-4170-9120-0a8dda61f2eb"
+   },
+   {
+    "name": "Case of the Filched Falcon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.09,
+    "id": "266be5bd-71ba-4511-8b71-d0b03885a28d"
+   },
+   {
+    "name": "Case of the Gateway Express",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "0862bf07-8a76-4e80-bba2-20d22f8eee30"
+   },
+   {
+    "name": "Case of the Pilfered Proof",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "32927bf2-63c1-4402-99dc-3a0f2f8e0f9c"
+   },
+   {
+    "name": "Case of the Ransacked Lab",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.78,
+    "id": "16a9a596-61de-4fcf-aae0-41836c3deca5"
+   },
+   {
+    "name": "Curious Inquiry",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "5a3603c6-92df-45c7-b402-1f0a552ea398"
+   },
+   {
+    "name": "Search the Premises",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "c7529863-4a2c-4ce5-a6ae-40fb692a74ce"
+   },
+   {
+    "name": "Thorough Investigation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.12,
+    "id": "a40e6034-aa05-4542-ac12-78e6a76d86e9"
+   },
+   {
+    "name": "Auspicious Arrival",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0d1fabcc-e8a2-4b57-9951-f66426b77527"
+   },
+   {
+    "name": "Confirm Suspicions",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "1d1463af-8f22-4771-af19-3799ffe706b8"
+   },
+   {
+    "name": "Deduce",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "7cbb17af-e17e-438a-ad72-0c942e6706b6"
+   },
+   {
+    "name": "Disorder in the Court",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "07277df0-d306-4c3a-baa7-d7a49332c7dd"
+   },
+   {
+    "name": "Eliminate the Impossible",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "486f1cc2-c162-448e-91a9-577d7d796584"
+   },
+   {
+    "name": "Make Your Move",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "05fa34df-99b0-4121-b2f1-d41afe97b200"
+   },
+   {
+    "name": "Not on My Watch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "700294fc-7c16-4f7d-bce0-7452d8e9c401"
+   },
+   {
+    "name": "Officious Interrogation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "a433ca4c-82d0-4e49-bc8e-98e18dd174e9"
+   },
+   {
+    "name": "On the Job",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.06,
+    "id": "48b92629-4196-4943-91fd-8c8d5f3fcaef"
+   },
+   {
+    "name": "Out Cold",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "aabfada0-3c1b-4237-b06c-573071ccd68d"
+   },
+   {
+    "name": "Reasonable Doubt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "270570a3-8637-4e4e-92d9-e985474cd5d2"
+   },
+   {
+    "name": "Reenact the Crime",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "d942e4ce-f582-4264-89aa-9b4a743e6b29"
+   },
+   {
+    "name": "Secrets of the Key",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "9b022ba8-07b6-4993-99c8-89c6dcb19e60"
+   },
+   {
+    "name": "Call a Surprise Witness",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f5148def-cf1a-460e-8dfd-856103940892"
+   },
+   {
+    "name": "Hard Evidence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "501599d6-1072-4124-b05d-01f96de153f3"
+   },
+   {
+    "name": "No Witnesses",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "f98db67a-c39c-45a8-ae21-85133be46ed5"
+   }
+  ],
+  "curve": [
+   2,
+   8,
+   17,
+   19,
+   10,
+   3,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 30,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 3
+  },
+  "usd": 27,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Erdwal Illuminator",
+   "id": "5c39fa19-ca75-49f4-8e1e-8b59bc9b664a",
+   "usd": 0.36,
+   "cmc": 2,
+   "type": "Creature — Spirit",
+   "synergy": 0.66,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Academy Manufactor",
+   "id": "76480f4d-ad6d-4ed6-82c6-fa12abc22557",
+   "usd": 8.21,
+   "cmc": 3,
+   "type": "Artifact Creature — Assembly-Worker",
+   "synergy": 0.63,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tangletrove Kelp",
+   "id": "7582d7c0-6cb6-47d1-8026-3d661b5a809f",
+   "usd": 0.35,
+   "cmc": 7,
+   "type": "Artifact Creature — Clue Plant",
+   "synergy": 0.62,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ethereal Investigator",
+   "id": "c675428b-2dc4-408d-9632-81c1a700090f",
+   "usd": 0.49,
+   "cmc": 4,
+   "type": "Creature — Spirit",
+   "synergy": 0.59,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Proft's Eidetic Memory",
+   "id": "af5b29b3-974c-4200-8df8-b072c11e1600",
+   "usd": 2.97,
+   "cmc": 2,
+   "type": "Legendary Enchantment",
+   "synergy": 0.53,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Inspiring Statuary",
+   "id": "4f7e4c0a-683b-4b22-9ea5-ed6470b8b1d7",
+   "usd": 0.43,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Thraben Inspector",
+   "id": "e37a6777-6c93-4ea7-80e8-136326cb5e32",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.45,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mechanized Production",
+   "id": "eaf86997-68e8-4c37-99f1-db10ac08f54c",
+   "usd": 3.55,
+   "cmc": 4,
+   "type": "Enchantment — Aura",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780",
+   "large": "https://cards.scryfall.io/large/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780",
+   "png": "https://cards.scryfall.io/png/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.png?1783912780",
+   "art": "https://cards.scryfall.io/art_crop/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780",
+   "border": "https://cards.scryfall.io/border_crop/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780"
+  },
+  "set": "Murders at Karlov Manor",
+  "artist": "Peter Diamond"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Peter Diamond",
+   "illustration": "653feaca-123d-4766-8730-03d9a9ed3842",
+   "usd": 1.8,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/384/alquist-proft-master-sleuth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780",
+     "large": "https://cards.scryfall.io/large/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780",
+     "png": "https://cards.scryfall.io/png/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.png?1783912780",
+     "art": "https://cards.scryfall.io/art_crop/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780",
+     "border": "https://cards.scryfall.io/border_crop/front/3/3/33c4f8d2-1e9c-41e1-9991-8125cd7151a5.jpg?1783912780"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Andreas Zafiratos",
+   "illustration": "85c19727-48ee-4dbf-8dd1-b5a04fff67e7",
+   "usd": 0.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/185/alquist-proft-master-sleuth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.jpg?1783912857",
+     "large": "https://cards.scryfall.io/large/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.jpg?1783912857",
+     "png": "https://cards.scryfall.io/png/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.png?1783912857",
+     "art": "https://cards.scryfall.io/art_crop/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.jpg?1783912857",
+     "border": "https://cards.scryfall.io/border_crop/front/4/1/41129b44-4fa7-473b-b2b7-48c6a58be03c.jpg?1783912857"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Alquist Proft lidera um deck branco e azul (Azorius) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Alquist Proft custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Officious Interrogation, Tamiyo's Journal, Deduce."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Officious Interrogation",
+   "Tamiyo's Journal",
+   "Deduce",
+   "Ezrim, Agency Chief"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 36 cartas da lista também. A mão raramente fica vazia.",
+    "n": 40
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 40,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 4,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Vigilância. Ao entrar, investiga. Sacrificando pista, compra X cartas e ganha X de vida.",
+   "use": "Gere pistas e use a habilidade com muita mana para comprar várias cartas e ganhar vida de uma vez."
+  }
+ }
+}

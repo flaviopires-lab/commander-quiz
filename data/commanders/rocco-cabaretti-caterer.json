@@ -1,0 +1,939 @@
+{
+ "name": "Rocco, Cabaretti Caterer",
+ "slug": "rocco-cabaretti-caterer",
+ "colors": [
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 10336,
+ "type": "Legendary Creature — Elf Druid",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072",
+  "art": "https://cards.scryfall.io/art_crop/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072",
+  "small": "https://cards.scryfall.io/small/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 40,
+ "strategies": {
+  "tokens": 0.45,
+  "voltron": 0.06,
+  "stompy": 0.21,
+  "burn": 0.53,
+  "control": 0.14,
+  "combo": 1,
+  "spells": 0.06,
+  "chaos": 0.06
+ },
+ "motors": {
+  "landfall": 0.09,
+  "blink": 0.66,
+  "counters": 0.19,
+  "permanents": 0.1,
+  "lifegain": 0.23
+ },
+ "table": {
+  "aggro": 0.12,
+  "engine": 0.63,
+  "reactive": 0.14
+ },
+ "tribes": {},
+ "topTags": [
+  "Combo",
+  "Blink",
+  "Birthing Pod",
+  "Toolbox",
+  "Burn",
+  "Tokens"
+ ],
+ "oracle": "When Rocco enters, if you cast it, you may search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.",
+ "manaCost": "{X}{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/snc/218/rocco-cabaretti-caterer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/rocco-cabaretti-caterer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Minsc, Beloved Ranger",
+  "Marath, Will of the Wild",
+  "Mayael the Anima",
+  "Atla Palani, Nest Tender",
+  "Yisan, the Wanderer Bard",
+  "Sisay, Weatherlight Captain"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Cabaretti Courtyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "c54ddd4e-f668-4ec8-b123-59afa977eba4"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sheltering Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "0fe070f4-8877-4280-b8fd-869f3ac34ab6"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Angelic Sell-Sword",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.9,
+    "id": "7581a319-8d15-4b67-a3d5-b90f1e99079b"
+   },
+   {
+    "name": "Arbor Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "4b81165e-f091-4211-8b47-5ea6868b0d4c"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Curse-Marred Demon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.56,
+    "id": "8f827e50-0a08-4bc8-98b1-b26c9af15ef2"
+   },
+   {
+    "name": "Devoted Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.76,
+    "id": "22589a81-3ea8-4e78-98c9-c015e7539cf9"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Fyndhorn Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.68,
+    "id": "450744cf-7eba-491b-97b0-ca80c6368bbb"
+   },
+   {
+    "name": "Gala Greeters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.62,
+    "id": "3c1baaa2-bd0b-4627-b93a-0753e0acd0f2"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Ivy Lane Denizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.56,
+    "id": "4e35b71f-d6a0-45e1-9d0b-a62fb043cd6a"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Koloth, Tribble Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "33bfbd68-fc0f-41ce-b033-975fe9ba960a"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Leafkin Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "9dc9111f-1ca6-4953-9f1e-cca55fa8c569"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Molten Gatekeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "9f5ba065-2806-4e99-a330-168cfe76250f"
+   },
+   {
+    "name": "Moon-Blessed Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "0555e095-8c6f-4436-80fe-99b641fad2df"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Paradise Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "87cb35f0-1703-48cb-9384-f530a9a94ba4"
+   },
+   {
+    "name": "Pia, Aether Ascetic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.82,
+    "id": "ff0bc30f-9d20-458e-808f-bdc2825905a5"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Rumor Gatherer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5402543-0f0b-4301-8784-473b54aae4b3"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Skyclave Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e671de25-c47c-48a1-919b-6aa30dab142f"
+   },
+   {
+    "name": "Skyshroud Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": null,
+    "id": "cd47a927-3ab3-4d2e-b962-ce94eeaba4f9"
+   },
+   {
+    "name": "Temur Sabertooth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.83,
+    "id": "c3a5a175-e963-42cc-a0ba-d8914bb93c00"
+   },
+   {
+    "name": "Timeless Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "8b63ec86-670b-4acd-b14c-3d90acbde087"
+   },
+   {
+    "name": "Village Bell-Ringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "b72b39fd-507d-432b-b5b0-5657e5ed0a47"
+   },
+   {
+    "name": "Vizier of Remedies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "36ab760e-93e0-4dbc-aaa1-02316f62ed3f"
+   },
+   {
+    "name": "Whitemane Lion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "a358def9-65a0-4741-896c-b2a8c8947768"
+   },
+   {
+    "name": "Wirewood Symbiote",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "d237f5cc-2b9b-4929-9697-72078bac4c77"
+   },
+   {
+    "name": "Witty Roastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "71d13f19-482b-4a2e-9692-b7d7caf2f9f5"
+   },
+   {
+    "name": "Exploratory Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "61bb2ec5-5f04-4c34-ba72-7fa226922c5c"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Season of Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "65b9a718-01b9-46b2-85eb-55f6206ee5e4"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Alley Evasion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "bc10173d-25ff-4734-b8f2-84f94fe52b17"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Light the Way",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "0851f97c-ac95-4a6d-bf09-8637eb8a7060"
+   },
+   {
+    "name": "Naya Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "ce1d6f9b-2ca8-48b8-b4a6-46a61c7c3905"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "You're Ambushed on the Road",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "726da84a-fdd4-46df-8ba4-f94d582bcce4"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   }
+  ],
+  "curve": [
+   9,
+   12,
+   17,
+   13,
+   7,
+   2,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 34,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 8
+  },
+  "usd": 40,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Birds of Paradise",
+   "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
+   "usd": 9.2,
+   "cmc": 1,
+   "type": "Creature — Bird",
+   "synergy": 0.27,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Norin the Wary",
+   "id": "f61ea59a-1db0-4e6b-bcde-19787c76a49b",
+   "usd": 17.12,
+   "cmc": 1,
+   "type": "Legendary Creature — Human Warrior",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Welcoming Vampire",
+   "id": "35a69bb5-b8e6-4558-9563-10c7a3662f93",
+   "usd": 3.74,
+   "cmc": 3,
+   "type": "Creature — Vampire",
+   "synergy": 0.34,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Stomping Ground",
+   "id": "1ee8255a-44f6-4faa-9843-15432bf751ea",
+   "usd": 6.11,
+   "cmc": 0,
+   "type": "Land — Mountain Forest",
+   "synergy": 0.16,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Tocasia's Welcome",
+   "id": "a267b031-467b-49bb-b371-31a0a00aeb94",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.31,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Enduring Innocence",
+   "id": "08f79439-b8f8-418f-9772-26d81844749e",
+   "usd": 2.87,
+   "cmc": 3,
+   "type": "Enchantment Creature — Sheep Glimmer",
+   "synergy": 0.31,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Windswept Heath",
+   "id": "8f6b8f36-900d-42fe-8cce-79ea682093ae",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.19,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.29,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020",
+   "large": "https://cards.scryfall.io/large/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020",
+   "png": "https://cards.scryfall.io/png/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.png?1783923020",
+   "art": "https://cards.scryfall.io/art_crop/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020",
+   "border": "https://cards.scryfall.io/border_crop/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020"
+  },
+  "set": "Streets of New Capenna",
+  "artist": "Alix Branwyn"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Alix Branwyn",
+   "illustration": "c5e95fcc-093f-4101-bfc2-f8fa841f4153",
+   "usd": 0.17,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/332/rocco-cabaretti-caterer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020",
+     "large": "https://cards.scryfall.io/large/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020",
+     "png": "https://cards.scryfall.io/png/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.png?1783923020",
+     "art": "https://cards.scryfall.io/art_crop/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020",
+     "border": "https://cards.scryfall.io/border_crop/front/0/c/0cbc93cb-8df4-446f-b99f-21238355ad64.jpg?1783923020"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Streets of New Capenna",
+   "setCode": "snc",
+   "released": "2022-04-29",
+   "artist": "Chris Seaman",
+   "illustration": "9f39ce64-261c-42c4-b4ff-5911abb33581",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/snc/218/rocco-cabaretti-caterer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072",
+     "large": "https://cards.scryfall.io/large/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072",
+     "png": "https://cards.scryfall.io/png/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.png?1783923072",
+     "art": "https://cards.scryfall.io/art_crop/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072",
+     "border": "https://cards.scryfall.io/border_crop/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Rocco lidera um deck branco, vermelho e verde (Naya) que monta uma combinação de cartas que vence de uma vez, fazendo criaturas saírem e voltarem do campo. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Rocco custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Wirewood Symbiote, Eternal Witness, Avacyn's Pilgrim."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Wirewood Symbiote",
+   "Eternal Witness",
+   "Avacyn's Pilgrim",
+   "Gala Greeters"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "O próprio comandante faz isso, e mais 3 cartas da lista também. Você acha a carta certa na hora certa.",
+    "n": 7
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "17 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 17,
+   "tutor": 7,
+   "graveyard": 6,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Quando você conjura Rocco, escolhe quanto pagar a mais (X) e busca no deck uma criatura de custo até X para colocar em campo.",
+   "use": "Inclua criaturas poderosas de vários custos. Rocco busca exatamente a que você precisa, então acelere a mana para pagar mais."
+  }
+ }
+}

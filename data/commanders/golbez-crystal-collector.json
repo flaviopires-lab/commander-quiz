@@ -1,0 +1,973 @@
+{
+ "name": "Golbez, Crystal Collector",
+ "slug": "golbez-crystal-collector",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 14100,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.jpg?1783906570",
+  "art": "https://cards.scryfall.io/art_crop/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.jpg?1783906570",
+  "small": "https://cards.scryfall.io/small/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.jpg?1783906570"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 44,
+ "strategies": {
+  "tokens": 0.13,
+  "burn": 0.14,
+  "mill": 0.11,
+  "control": 0.06,
+  "combo": 0.21,
+  "reanimator": 0.29
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "reactive": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Reanimator",
+  "Combo",
+  "Graveyard",
+  "Surveil",
+  "Burn"
+ ],
+ "oracle": "Whenever an artifact you control enters, surveil 1.\nAt the beginning of your end step, if you control four or more artifacts, return target creature card from your graveyard to your hand. Then if you control eight or more artifacts, each opponent loses life equal to that card's power.",
+ "manaCost": "{U}{B}",
+ "scryfall": "https://scryfall.com/card/fin/225/golbez-crystal-collector?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/golbez-crystal-collector",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Silas Renn, Seeker Adept",
+  "Trazyn the Infinite",
+  "Eloise, Nephalia Sleuth",
+  "Armix, Filigree Thrasher",
+  "Rona, Herald of Invasion",
+  "Keskit, the Flesh Sculptor"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Blitzball",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "92f4ad73-42bf-45c0-8bb6-0b44043c81ef"
+   },
+   {
+    "name": "Collector's Vault",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "967a4f27-8cd6-437d-8c05-8aedbc7ddc4b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cranial Plating",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "e1375f17-bc25-4a65-98b7-4785bbdbe974"
+   },
+   {
+    "name": "Cryogen Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75"
+   },
+   {
+    "name": "Demonic Junker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "554cd1fd-144d-4b32-a6e9-42e66fd6224d"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Encroaching Mycosynth",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "65a2fcc9-2317-48a1-a5eb-234fb3300364"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Thrór's Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ad0dba36-d056-4bc1-987a-391da26ad267"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Darksteel Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.2,
+    "id": "2ba7597d-6d76-45b8-b172-342999e401bd"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mistvault Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "0f8f73a1-a888-48fc-b4ba-0d87c9af389e"
+   },
+   {
+    "name": "Seat of the Synod",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.43,
+    "id": "57a194b3-2899-4dee-977a-c77df0b94dfe"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Ancient Stone Idol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 0.87,
+    "id": "333f6334-f027-4bec-95d7-7af80508c4ca"
+   },
+   {
+    "name": "Apocalypse Demon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "39dfbf99-55e8-468b-bcd9-9179cad7cab6"
+   },
+   {
+    "name": "Armix, Filigree Thrasher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d5f69e24-6b5c-4a9a-af5b-1ce88efdc0aa"
+   },
+   {
+    "name": "Baleful Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 6.23,
+    "id": "be8439e6-f779-49f0-806a-b04995697a6a"
+   },
+   {
+    "name": "Death's Shadow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.17,
+    "id": "5526ff6e-c079-4ad4-ac8d-5e26ecacf50d"
+   },
+   {
+    "name": "Emry, Lurker of the Loch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.94,
+    "id": "c977d89a-bfd1-4e98-9d95-3e41c53dd188"
+   },
+   {
+    "name": "Etherium Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b"
+   },
+   {
+    "name": "Filigree Attendant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "599baa0b-57bd-4d26-8404-355b1ec187e7"
+   },
+   {
+    "name": "Forensic Gadgeteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.85,
+    "id": "97d08a15-e61c-4421-a541-c68a4f87cb74"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Iron Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.18,
+    "id": "e48cf6d5-4d32-4b66-80be-3495ecd3e906"
+   },
+   {
+    "name": "Kappa Cannoneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.54,
+    "id": "99cd996f-be74-4dbb-9460-6d650cedfca6"
+   },
+   {
+    "name": "Master of Etherium",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.58,
+    "id": "3efa70d4-d58c-4a43-bc4e-ffa9a91b0e5e"
+   },
+   {
+    "name": "Matoya, Archon Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.91,
+    "id": "1dd61cf6-2fb5-4cff-ab00-7677ac85774c"
+   },
+   {
+    "name": "Metalwork Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 0.4,
+    "id": "d7e2d686-1fbc-449a-9af4-f00a71ff7911"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Ornithopter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "305078a5-ac18-4721-bba2-3434eba5b1cf"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Pactdoll Terror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "70226354-47b7-4f9d-a5a8-559d17f07720"
+   },
+   {
+    "name": "Riddlesmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "640ff8a9-9dff-4fc7-bafa-6afaa3d9c153"
+   },
+   {
+    "name": "Rook Turret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "4572884d-0c0e-41e7-b219-f76b95fdbd01"
+   },
+   {
+    "name": "Sai, Master Thopterist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08"
+   },
+   {
+    "name": "Shambling Suit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "1100b898-31a8-4fdf-a54f-a1470ec032f3"
+   },
+   {
+    "name": "Shuri, Wakandan Inventor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "65005522-555e-4479-939c-be16e0262f6f"
+   },
+   {
+    "name": "Silver Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "3ebcc053-21c6-4708-b9fc-532e3749962f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Thought Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "18a6ea89-417c-4ee0-a410-8a0067b92967"
+   },
+   {
+    "name": "Unshakable Tail",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "053183e7-b505-49d2-b614-b704e984cb1a"
+   },
+   {
+    "name": "Valkyrie Aerial Unit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.18,
+    "id": "b40a055f-ea66-44d4-b058-a328a3d10994"
+   },
+   {
+    "name": "Efficient Construction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "af4d2f70-816c-4410-b3a3-9b9a4b69df52"
+   },
+   {
+    "name": "Enhanced Surveillance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "42e6f705-2af7-47c2-961a-cf4c02b29f21"
+   },
+   {
+    "name": "Thopter Spy Network",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "babc5799-31f3-452e-a61d-5c11f9f81bf9"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Overkill",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ae075e71-d33d-4d6c-b4a5-0b47dd6fd196"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Scour for Scrap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "517d1b00-7ec4-489a-ac52-657da24a6379"
+   },
+   {
+    "name": "Swallowed by Leviathan",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "2270642d-fe2a-4265-aff0-a24a43ebe0a1"
+   },
+   {
+    "name": "Thirst for Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "34577b57-06d6-4182-b29f-12c00bf22de1"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Haunt the Network",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "478d236c-9778-435a-ac21-bd0017a17d5b"
+   },
+   {
+    "name": "Resentful Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "945006ea-c6a1-4ee5-abb2-387c2b6d3123"
+   },
+   {
+    "name": "Singularity Rupture",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.72,
+    "id": "a34012e3-ec7a-4713-a2c2-f8efff49e364"
+   },
+   {
+    "name": "Thoughtcast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "cdc3f611-5aaf-4e12-8751-adb815aa23f8"
+   }
+  ],
+  "curve": [
+   8,
+   1,
+   23,
+   12,
+   9,
+   2,
+   3,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 17,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 5
+  },
+  "usd": 44,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Vault of Whispers",
+   "id": "62d35729-de2c-44d8-b274-3eb2394563f3",
+   "usd": 5.7,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.77,
+   "inclusion": 0.83,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Mirrodin Besieged",
+   "id": "d8423d8d-744a-4bbe-a853-8ad756451bdb",
+   "usd": 4.61,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Mystic Forge",
+   "id": "bc0de77a-c503-4000-9eb5-aa28a5e91082",
+   "usd": 3.67,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Imotekh the Stormlord",
+   "id": "286ff901-1faf-4a02-a37a-fa165989112f",
+   "usd": 30.18,
+   "cmc": 4,
+   "type": "Legendary Artifact Creature — Necron",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Broodstar",
+   "id": "28309edb-f255-4b29-b7b6-e36e23ba0690",
+   "usd": 1.07,
+   "cmc": 10,
+   "type": "Creature — Beast",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Cloud Key",
+   "id": "b851ab76-e40e-4232-b120-0bc1905ef0b4",
+   "usd": 2.19,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Urza, Lord High Artificer",
+   "id": "7b7a348a-51f7-4dc5-8fe7-1c70fea5e050",
+   "usd": 18.43,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Darksteel Juggernaut",
+   "id": "22c4148a-477d-419e-8d6b-5d558048e0db",
+   "usd": 1.41,
+   "cmc": 5,
+   "type": "Artifact Creature — Juggernaut",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Golbez, Crystal Collector",
+    "Repository Skaab",
+    "Time Warp"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "2974-4872-6689"
+  },
+  {
+   "cards": [
+    "Golbez, Crystal Collector",
+    "Thran Vigil",
+    "Arcbound Reclaimer",
+    "Unshakable Tail"
+   ],
+   "results": [
+    "Infinite artifact tokens",
+    "Infinite Clue tokens"
+   ],
+   "id": "2131-4574-6687-6689"
+  },
+  {
+   "cards": [
+    "Golbez, Crystal Collector",
+    "Repository Skaab",
+    "Temporal Manipulation"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "2104-2974-6689"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503",
+   "large": "https://cards.scryfall.io/large/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503",
+   "png": "https://cards.scryfall.io/png/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.png?1783906503",
+   "art": "https://cards.scryfall.io/art_crop/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503",
+   "border": "https://cards.scryfall.io/border_crop/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503"
+  },
+  "set": "Final Fantasy",
+  "artist": "Tetsu Kurosawa"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Tetsu Kurosawa",
+   "illustration": "013ce82b-5127-4923-b190-681976f70de5",
+   "usd": 3.54,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/395/golbez-crystal-collector?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503",
+     "large": "https://cards.scryfall.io/large/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503",
+     "png": "https://cards.scryfall.io/png/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.png?1783906503",
+     "art": "https://cards.scryfall.io/art_crop/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503",
+     "border": "https://cards.scryfall.io/border_crop/front/9/5/95822b03-a49b-4a77-a257-fe0527088177.jpg?1783906503"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Bachzim",
+   "illustration": "db9b24c7-d3f1-42fb-bb96-1208fb26fcd6",
+   "usd": 1.94,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/490/golbez-crystal-collector?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/b/db013d39-3681-4ed0-8671-d1d2452df9de.jpg?1783906463",
+     "large": "https://cards.scryfall.io/large/front/d/b/db013d39-3681-4ed0-8671-d1d2452df9de.jpg?1783906463",
+     "png": "https://cards.scryfall.io/png/front/d/b/db013d39-3681-4ed0-8671-d1d2452df9de.png?1783906463",
+     "art": "https://cards.scryfall.io/art_crop/front/d/b/db013d39-3681-4ed0-8671-d1d2452df9de.jpg?1783906463",
+     "border": "https://cards.scryfall.io/border_crop/front/d/b/db013d39-3681-4ed0-8671-d1d2452df9de.jpg?1783906463"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Bachzim",
+   "illustration": "db9b24c7-d3f1-42fb-bb96-1208fb26fcd6",
+   "usd": 0.38,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/225/golbez-crystal-collector?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.jpg?1783906570",
+     "large": "https://cards.scryfall.io/large/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.jpg?1783906570",
+     "png": "https://cards.scryfall.io/png/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.png?1783906570",
+     "art": "https://cards.scryfall.io/art_crop/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.jpg?1783906570",
+     "border": "https://cards.scryfall.io/border_crop/front/8/4/849f5716-7211-4e93-a220-f88d49f937f4.jpg?1783906570"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Golbez lidera um deck azul e preto (Dimir) que traz criaturas poderosas de volta do cemitério, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Golbez custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Etherium Sculptor, Matoya, Archon Elder, Sai, Master Thopterist."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Etherium Sculptor",
+   "Matoya, Archon Elder",
+   "Sai, Master Thopterist",
+   "Emry, Lurker of the Loch"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 5 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 9
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "20 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 20
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 20,
+   "removal": 2,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 13,
+   "tutor": 1,
+   "graveyard": 9,
+   "selfmill": 12,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Cada artefato que entra deixa você olhar a carta do topo e decidir se vai para o cemitério. Com quatro artefatos, você devolve uma criatura do cemitério para a mão no fim do turno; com oito, cada oponente ainda perde vida igual ao poder dela.",
+   "use": "Encha o deck de artefatos baratos e criaturas fortes. A cada turno uma criatura volta do cemitério, e com muitos artefatos ela ainda causa dano em todos."
+  }
+ }
+}

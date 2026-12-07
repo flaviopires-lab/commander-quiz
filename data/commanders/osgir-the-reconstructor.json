@@ -1,0 +1,981 @@
+{
+ "name": "Osgir, the Reconstructor",
+ "slug": "osgir-the-reconstructor",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4969,
+ "type": "Legendary Creature — Giant Artificer",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg?1783927612",
+  "art": "https://cards.scryfall.io/art_crop/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg?1783927612",
+  "small": "https://cards.scryfall.io/small/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg?1783927612"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 54,
+ "strategies": {
+  "tokens": 0.23,
+  "theft": 0.06,
+  "combo": 0.13,
+  "reanimator": 0.28
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Reanimator",
+  "Tokens",
+  "Combo",
+  "Graveyard",
+  "Clones"
+ ],
+ "oracle": "Vigilance\n{1}, Sacrifice an artifact: Target creature you control gets +2/+0 until end of turn.\n{X}, {T}, Exile an artifact card with mana value X from your graveyard: Create two tokens that are copies of the exiled card. Activate only as a sorcery.",
+ "manaCost": "{2}{R}{W}",
+ "scryfall": "https://scryfall.com/card/c21/8/osgir-the-reconstructor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/osgir-the-reconstructor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Alibou, Ancient Witness",
+  "Daretti, Scrap Savant",
+  "Feldon of the Third Path",
+  "Akiri, Line-Slinger",
+  "Zabaz, the Glimmerwasp",
+  "Jor Kadeen, the Prevailer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Archaeomancer's Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.46,
+    "id": "3679b9c8-ebae-474a-b862-6397edbcc4ea"
+   },
+   {
+    "name": "Ark of Hunger",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "79d01c19-162b-4a12-9e27-18366d95eaa0"
+   },
+   {
+    "name": "Battlemage's Bracers",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.14,
+    "id": "1a14aad2-47f0-4d21-9fcf-5ca171faffaf"
+   },
+   {
+    "name": "Boros Locket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "c61204b7-02c2-41be-8841-0b261798de7a"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cursed Mirror",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "1e82aa17-1eac-49e8-8a63-50357e564997"
+   },
+   {
+    "name": "Dispeller's Capsule",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "ebecd3d1-15ed-4501-89af-4718a212332d"
+   },
+   {
+    "name": "Getaway Barrel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "e4819aa6-5d28-4a37-942d-89523e30c4e1"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Ichor Wellspring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.67,
+    "id": "1ccdb407-ac8f-4736-89d3-ab0d086096ea"
+   },
+   {
+    "name": "Key to the City",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.78,
+    "id": "f2103bba-f367-45ed-9b2c-bf31bb2926a5"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Mycosynth Wellspring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "c11c16ff-1786-4426-86b0-d7beb7a71798"
+   },
+   {
+    "name": "Sculpting Steel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.96,
+    "id": "d1958f01-77e9-4976-b7f8-f9b62aa78edc"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Thousand-Year Elixir",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d8dab1c6-e82f-41b1-abd7-178dc265bf9d"
+   },
+   {
+    "name": "Type-03 Borg Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.63,
+    "id": "c91ec9e3-abd5-4c23-b342-0c6a12cc970a"
+   },
+   {
+    "name": "Unstable Obelisk",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "94eba26e-7c9e-46f3-ad13-aa684f3365cb"
+   },
+   {
+    "name": "Ancient Den",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.81,
+    "id": "d9a7b0f6-97f9-4937-865c-e25c142c3ed7"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Darksteel Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.2,
+    "id": "2ba7597d-6d76-45b8-b172-342999e401bd"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "def316dd-0fed-4595-9c8d-23a0123d8d20"
+   },
+   {
+    "name": "Great Furnace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.1,
+    "id": "74c5bb44-d72c-4c1a-a38f-86b4a8f49ae1"
+   },
+   {
+    "name": "Lorehold Campus",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "b6ad08da-c9e8-4061-a4a6-032d6957a403"
+   },
+   {
+    "name": "Mountain",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Phyrexia's Core",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "8d8df09f-d22f-4f29-b920-358433f81b76"
+   },
+   {
+    "name": "Plains",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Slayers' Stronghold",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "3b2c82ea-6793-407c-ac9f-5fc14d4d09ea"
+   },
+   {
+    "name": "Sunhome, Fortress of the Legion",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "4ebb97da-e4d5-41ba-9a70-2a1de91f513c"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Alibou, Ancient Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "10ff4bac-1f93-4dd3-987a-523a6f733a1e"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Audacious Reshapers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "ec593c8a-b5ef-45a1-ac19-45937a876038"
+   },
+   {
+    "name": "Bosh, Iron Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.32,
+    "id": "09fb3b1f-c3a0-4da4-9b29-eff81fc1d562"
+   },
+   {
+    "name": "Bronze Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.18,
+    "id": "8cd5cc66-2ade-4142-9269-7d9905b029e5"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Combustible Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "c80e620e-bece-4c48-9dd6-7bcdacabf521"
+   },
+   {
+    "name": "Digsite Engineer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.03,
+    "id": "d79b8974-796c-4f88-a0cb-5afbaf26fd24"
+   },
+   {
+    "name": "Duplicant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "9ecb184f-c282-42f3-9576-09781a116352"
+   },
+   {
+    "name": "Feldon of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.38,
+    "id": "0360f1ff-15c9-48e3-89eb-fbc4bf140c55"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Hellkite Igniter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "dc03ad3e-8113-432c-bff6-3ced73af8728"
+   },
+   {
+    "name": "Hellkite Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 4.97,
+    "id": "a7cb4100-1696-4393-8f1f-634018e0b78f"
+   },
+   {
+    "name": "Jor Kadeen, the Prevailer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "576d86b5-2541-4ebc-8992-73248af7c805"
+   },
+   {
+    "name": "Losheel, Clockwork Scholar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.27,
+    "id": "ee6b54de-8e79-4f60-b642-3d259bf74ea0"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Myr Battlesphere",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d"
+   },
+   {
+    "name": "Pilgrim's Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48bfc25b-f73c-431c-b173-adcd65c5d491"
+   },
+   {
+    "name": "Quicksmith Genius",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "7fed8df9-600c-4502-83a3-883724f2f7c6"
+   },
+   {
+    "name": "Ruin Grinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "56dd8c18-052b-4684-8ffa-f7d49af25759"
+   },
+   {
+    "name": "Sanctum Gargoyle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "7678e008-f054-485d-ae21-6b97f83dd824"
+   },
+   {
+    "name": "Scrap Trawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1ceb4ed0-7f31-4c3a-b69f-95aa74007437"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Steel Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "548cbc66-d915-4b94-86da-4c909a1ce645"
+   },
+   {
+    "name": "Steel Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "7601fbf2-916f-44b2-837a-201fd8304613"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Thopter Engineer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "03ba03d0-c2fd-44fa-809e-3873e1c3e968"
+   },
+   {
+    "name": "Triplicate Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 1.16,
+    "id": "568dd5a6-86f4-4039-87d7-812120c8ab94"
+   },
+   {
+    "name": "Darksteel Mutation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "94ab0a75-96ab-4254-a8ec-99d543648431"
+   },
+   {
+    "name": "Monologue Tax",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.53,
+    "id": "ee68d390-11cb-4617-a9ee-6e8cf7ff0e55"
+   },
+   {
+    "name": "Boros Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 4.75,
+    "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc"
+   },
+   {
+    "name": "Dispatch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77"
+   },
+   {
+    "name": "Return to Dust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "624ee214-6dd2-4857-bd1e-3ad971b74ae6"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Daretti, Scrap Savant",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.18,
+    "id": "7cb9d4a0-66bd-454d-b676-80192a96c723"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Cleansing Nova",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "670e4457-927e-42ed-a36f-28b60c2f7566"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Reconstruct History",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "3e565e38-43d5-482e-a911-ce525dfee74f"
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065"
+   },
+   {
+    "name": "Rout",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "15ce585a-67fc-4e7a-92ff-a27292179dfa"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   },
+   {
+    "name": "Wake the Past",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "1a58dad4-0189-4e28-a9e1-0b15aa5d84eb"
+   }
+  ],
+  "curve": [
+   9,
+   3,
+   8,
+   16,
+   9,
+   5,
+   6,
+   7
+  ],
+  "typeCounts": {
+   "Artefatos": 20,
+   "Terrenos": 36,
+   "Criaturas": 28,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 4,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 54,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Goblin Engineer",
+   "id": "a55c4d47-5252-40af-961d-c08bc688028a",
+   "usd": 8.69,
+   "cmc": 2,
+   "type": "Creature — Goblin Artificer",
+   "synergy": 0.56,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rustvale Bridge",
+   "id": "da54e458-1d4f-45f0-a225-99eb9c4049fb",
+   "usd": 0.33,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.49,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Oswald Fiddlebender",
+   "id": "bba1650f-eddf-49a9-820e-489cb8d5b6fa",
+   "usd": 2.53,
+   "cmc": 2,
+   "type": "Legendary Creature — Gnome Artificer",
+   "synergy": 0.5,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Wurmcoil Engine",
+   "id": "5d275f04-cc60-4e3f-95cc-3d02bc916b82",
+   "usd": 11.08,
+   "cmc": 6,
+   "type": "Artifact Creature — Phyrexian Wurm",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Goblin Welder",
+   "id": "17cd920a-de09-454a-a9da-c84512e3aff1",
+   "usd": 19.33,
+   "cmc": 1,
+   "type": "Creature — Goblin Artificer",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mishra's Bauble",
+   "id": "45bbbf9b-8fee-4c32-a513-02dac6ac8a39",
+   "usd": 2.43,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.42,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Rings of Brighthearth",
+   "id": "838ffc87-517a-4d94-8ce0-bc9ed01ecc52",
+   "usd": 5.51,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Thran Dynamo",
+   "id": "7ce5f12e-fc02-42f8-a5ca-b523050d4650",
+   "usd": 4.44,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.33,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Osgir, the Reconstructor",
+    "Ugin's Nexus",
+    "Pull from Eternity",
+    "Isochron Scepter"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "1750-2793-3743-5261"
+  },
+  {
+   "cards": [
+    "Osgir, the Reconstructor",
+    "Ugin's Nexus",
+    "Mirror of Fate",
+    "Codex Shredder"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "1164-1721-2793-3743"
+  },
+  {
+   "cards": [
+    "Osgir, the Reconstructor",
+    "Isochron Scepter",
+    "Pull from Eternity",
+    "Gonti's Aether Heart"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "1750-3743-4636-5261"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476",
+   "large": "https://cards.scryfall.io/large/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476",
+   "png": "https://cards.scryfall.io/png/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.png?1783927476",
+   "art": "https://cards.scryfall.io/art_crop/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476",
+   "border": "https://cards.scryfall.io/border_crop/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476"
+  },
+  "set": "Commander 2021",
+  "artist": "Victor Adame Minguez"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Victor Adame Minguez",
+   "illustration": "d88cc97f-3ed2-42a7-adcd-03a331fdf5e4",
+   "usd": 5.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/335/osgir-the-reconstructor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476",
+     "large": "https://cards.scryfall.io/large/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476",
+     "png": "https://cards.scryfall.io/png/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.png?1783927476",
+     "art": "https://cards.scryfall.io/art_crop/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476",
+     "border": "https://cards.scryfall.io/border_crop/front/b/4/b4181b80-414e-4bcd-9d92-391cd504afe1.jpg?1783927476"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Victor Adame Minguez",
+   "illustration": "d88cc97f-3ed2-42a7-adcd-03a331fdf5e4",
+   "usd": 0.93,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/8/osgir-the-reconstructor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg?1783927612",
+     "large": "https://cards.scryfall.io/large/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg?1783927612",
+     "png": "https://cards.scryfall.io/png/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.png?1783927612",
+     "art": "https://cards.scryfall.io/art_crop/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg?1783927612",
+     "border": "https://cards.scryfall.io/border_crop/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg?1783927612"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Osgir lidera um deck branco e vermelho (Boros) que traz criaturas poderosas de volta do cemitério, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Osgir custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Ichor Wellspring, Sculpting Steel, Bronze Guardian."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Ichor Wellspring",
+   "Sculpting Steel",
+   "Bronze Guardian",
+   "Daretti, Scrap Savant"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 7,
+   "wipe": 4,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 11,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Sacrificando um artefato, uma criatura ganha +2/+0. Pagando X, virando e exilando um artefato de custo X do cemitério, cria duas cópias dele.",
+   "use": "Use artefatos fortes. Sacrifique e depois volte com duas cópias de cada."
+  }
+ }
+}

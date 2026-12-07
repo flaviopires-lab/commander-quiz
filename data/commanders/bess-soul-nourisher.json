@@ -1,0 +1,937 @@
+{
+ "name": "Bess, Soul Nourisher",
+ "slug": "bess-soul-nourisher",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2209,
+ "type": "Legendary Creature — Human Citizen",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.jpg?1783923351",
+  "art": "https://cards.scryfall.io/art_crop/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.jpg?1783923351",
+  "small": "https://cards.scryfall.io/small/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.jpg?1783923351"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 38,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.05
+ },
+ "motors": {
+  "counters": 0.88,
+  "lifegain": 0.07
+ },
+ "table": {
+  "aggro": 0.37
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "+1/+1 Counters",
+  "Aggro",
+  "Weenies",
+  "Populate",
+  "Lifegain"
+ ],
+ "oracle": "Whenever one or more other creatures you control with base power and toughness 1/1 enter, put a +1/+1 counter on Bess.\nWhenever Bess attacks, each other creature you control with base power and toughness 1/1 gets +X/+X until end of turn, where X is the number of +1/+1 counters on Bess.",
+ "manaCost": "{1}{G}{W}",
+ "scryfall": "https://scryfall.com/card/ncc/67/bess-soul-nourisher?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/bess-soul-nourisher",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kyler, Sigardian Emissary",
+  "Torens, Fist of the Angels",
+  "King Darien XLVIII",
+  "Cadira, Caller of the Small",
+  "Maja, Bretagard Protector",
+  "Emmara, Soul of the Accord"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Symmetry Matrix",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "786bce65-1c04-45fc-b81b-e7590afbd117"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Federation Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.11,
+    "id": "02e368bd-ece8-4201-8d1a-4c5287d5cfee"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Vitu-Ghazi, the City-Tree",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33145080-077e-4231-96ca-e8b1852b6380"
+   },
+   {
+    "name": "Alseid of Life's Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "36c8c075-9597-412e-9fc4-9d73b4405d12"
+   },
+   {
+    "name": "Arbor Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "4b81165e-f091-4211-8b47-5ea6868b0d4c"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Brigid, Clachan's Heart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f06bb01b-658e-4ca1-96fc-bea1d0fb19cb"
+   },
+   {
+    "name": "Cadira, Caller of the Small",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "75994e0b-b0c7-4b0d-8f48-4be303429bd6"
+   },
+   {
+    "name": "Caustic Caterpillar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "f03d4e0d-bddd-4835-91b8-11c2f15e54c3"
+   },
+   {
+    "name": "Champion of Lambholt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.42,
+    "id": "46eff31d-f460-48f2-aab7-8b9b89cd87fe"
+   },
+   {
+    "name": "Cultivator of Blades",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "c2e6e8a1-2e69-43de-964d-72f722439d4a"
+   },
+   {
+    "name": "Doomed Traveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.09,
+    "id": "8a03d414-bff9-4aba-8b0a-0ed57982251e"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Elvish Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "6d2f4a37-453f-4a2c-bfba-2d1227394c90"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Gala Greeters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.62,
+    "id": "3c1baaa2-bd0b-4627-b93a-0753e0acd0f2"
+   },
+   {
+    "name": "Grateful Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "5e1cf888-dd41-4cc2-a16e-3414ef7a78ed"
+   },
+   {
+    "name": "Haazda Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "5c561d89-b02d-4f1a-b49a-cdf2def3404d"
+   },
+   {
+    "name": "Hanged Executioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "7676deeb-b80d-49c9-b810-5ed0a68fa618"
+   },
+   {
+    "name": "Helpful Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1b9a0e91-80b5-428f-8f08-931d0631be14"
+   },
+   {
+    "name": "Keleth, Sunmane Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "fc95324a-9a7f-4ed9-a3da-36a3eca91936"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Luminarch Aspirant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "dcd27fa3-f6b6-4137-9b6c-4cba7187664c"
+   },
+   {
+    "name": "Maja, Bretagard Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "aa4fafb2-761c-4c41-9ed2-32a1b338b798"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Ollenbock Escort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "f7a659bf-9d85-4011-980e-c3a8dc4513e9"
+   },
+   {
+    "name": "Queen Allenal of Ruadach",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "b44b4e8b-7675-4c6a-a16a-92f8b6a0259f"
+   },
+   {
+    "name": "Resolute Reinforcements",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "940f3989-77cc-49a9-92e0-095a75d80f0f"
+   },
+   {
+    "name": "Rosie Cotton of South Lane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "75338f49-1f02-4333-87e4-5779ef14e688"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Selfless Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6911759c-7177-402c-a95a-f9f46efaf521"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Torens, Fist of the Angels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f8566528-ba96-4425-8831-b5d6197da9ae"
+   },
+   {
+    "name": "Virulent Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "0702efed-915e-466a-96bb-ac09af06b21e"
+   },
+   {
+    "name": "Wild Beastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "bc52bf91-a8fc-43de-9e28-3b40cd08445a"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Wyrm's Crossing Patrol",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "f00a57fc-b4a6-48fa-a20c-864c10099e4b"
+   },
+   {
+    "name": "Assemble the Players",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f5bcb21a-8559-4791-8cd0-482e7b8dcfd2"
+   },
+   {
+    "name": "Battle for Bretagard",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "c83e860a-6dd5-4522-8b2b-b730934f59f7"
+   },
+   {
+    "name": "Felidar Retreat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.96,
+    "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74"
+   },
+   {
+    "name": "Intangible Virtue",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77"
+   },
+   {
+    "name": "Kinbinding",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "b6e35fd5-de7e-40a8-a23c-00d07fd1ac56"
+   },
+   {
+    "name": "Rabble Rousing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.1,
+    "id": "206c8529-56df-4ed9-97bc-6c9b5e2a04c4"
+   },
+   {
+    "name": "The First Iroan Games",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "4b05ada5-8e5f-4158-bd28-e6c24e4a2299"
+   },
+   {
+    "name": "Aura Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.2,
+    "id": "7240e52a-e435-46f1-ad68-96d6e12e123c"
+   },
+   {
+    "name": "March of the Multitudes",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.8,
+    "id": "65c7067d-61ec-4558-b0d4-0048d2d86743"
+   },
+   {
+    "name": "Rite of Harmony",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.69,
+    "id": "eb1a16f9-13d4-4188-8e1e-0f2394349c7a"
+   },
+   {
+    "name": "Rootborn Defenses",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "50f1b7ba-7888-4f0d-a515-23dcf96bf87e"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Something Worth Saving",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "04b6f241-1118-45cf-ae73-1f6e9758daa2"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Vigorbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2b198e10-b507-4314-a29c-a219f06e48b7"
+   },
+   {
+    "name": "Elspeth, Sun's Champion",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "23dd121c-0e00-47a1-a722-a5257e2a6abb"
+   },
+   {
+    "name": "Camaraderie",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.51,
+    "id": "ca18b625-6767-45b9-bc2c-765f1ba7bd44"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Increasing Devotion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0c786c28-1085-4b3e-9164-5fa3adfa5010"
+   },
+   {
+    "name": "Martial Coup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "41fa0230-e04f-4c10-8afa-a49dcb973e21"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   }
+  ],
+  "curve": [
+   9,
+   11,
+   16,
+   16,
+   3,
+   6,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 36,
+   "Criaturas": 34,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 38,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Scute Swarm",
+   "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277",
+   "usd": 3.51,
+   "cmc": 3,
+   "type": "Creature — Insect",
+   "synergy": 0.47,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Toski, Bearer of Secrets",
+   "id": "e82e61d1-488d-4627-a54c-d8496a967814",
+   "usd": 6.58,
+   "cmc": 4,
+   "type": "Legendary Creature — Squirrel",
+   "synergy": 0.45,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kami of Whispered Hopes",
+   "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+   "usd": 4.82,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.42,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Grand Crescendo",
+   "id": "a149748e-f192-4ec6-bae3-5a18ffcec140",
+   "usd": 0.44,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.39,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Hardened Scales",
+   "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55",
+   "usd": 2.61,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Fyndhorn Elves",
+   "id": "450744cf-7eba-491b-97b0-ca80c6368bbb",
+   "usd": 1.68,
+   "cmc": 1,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.34,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Castle Ardenvale",
+   "id": "65e4de2e-47d2-4967-be31-9df0057a9c74",
+   "usd": 0.27,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.32,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Oketra's Monument",
+   "id": "a7f1d5a6-bdf2-4b12-b11e-70f58b59dd80",
+   "usd": 3.5,
+   "cmc": 3,
+   "type": "Legendary Artifact",
+   "synergy": 0.33,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Bess, Soul Nourisher",
+    "Animation Module",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite colorless mana",
+    "Infinite creature tokens"
+   ],
+   "id": "2034-3490-4339"
+  },
+  {
+   "cards": [
+    "Bess, Soul Nourisher",
+    "Animation Module",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "3490-4050-4339"
+  },
+  {
+   "cards": [
+    "Bess, Soul Nourisher",
+    "Animation Module",
+    "Krark-Clan Ironworks"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite colorless mana",
+    "Infinite creature tokens"
+   ],
+   "id": "3490-4339-4659"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306",
+   "large": "https://cards.scryfall.io/large/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306",
+   "png": "https://cards.scryfall.io/png/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.png?1783923306",
+   "art": "https://cards.scryfall.io/art_crop/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306",
+   "border": "https://cards.scryfall.io/border_crop/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306"
+  },
+  "set": "New Capenna Commander",
+  "artist": "Leonardo Santanna"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "New Capenna Commander",
+   "setCode": "ncc",
+   "released": "2022-04-29",
+   "artist": "Leonardo Santanna",
+   "illustration": "61c39827-a45e-4b01-855e-c96107b40f3b",
+   "usd": 2.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ncc/167/bess-soul-nourisher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306",
+     "large": "https://cards.scryfall.io/large/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306",
+     "png": "https://cards.scryfall.io/png/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.png?1783923306",
+     "art": "https://cards.scryfall.io/art_crop/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306",
+     "border": "https://cards.scryfall.io/border_crop/front/4/a/4ac65212-f276-4be1-837b-27872fcd246b.jpg?1783923306"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "New Capenna Commander",
+   "setCode": "ncc",
+   "released": "2022-04-29",
+   "artist": "Leonardo Santanna",
+   "illustration": "61c39827-a45e-4b01-855e-c96107b40f3b",
+   "usd": 0.72,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ncc/67/bess-soul-nourisher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.jpg?1783923351",
+     "large": "https://cards.scryfall.io/large/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.jpg?1783923351",
+     "png": "https://cards.scryfall.io/png/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.png?1783923351",
+     "art": "https://cards.scryfall.io/art_crop/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.jpg?1783923351",
+     "border": "https://cards.scryfall.io/border_crop/front/d/9/d96c33f5-f891-44bc-8ae1-11bc6f6544b6.jpg?1783923351"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Bess lidera um deck branco e verde (Selesnya) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Bess custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Champion of Lambholt, Wild Beastmaster, Aura Mutation."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Champion of Lambholt",
+   "Wild Beastmaster",
+   "Aura Mutation",
+   "Wyrm's Crossing Patrol"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "4 cartas deixam seu time difícil de destruir.",
+    "n": 4
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "17 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 4,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 4,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 17,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Ganha marcador quando criaturas 1/1 entram. Quando ataca, suas outras 1/1 ganham +X/+X (X = marcadores dela).",
+   "use": "Gere muitas fichas 1/1. Bess as transforma em ameaças."
+  }
+ }
+}

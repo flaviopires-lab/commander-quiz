@@ -1,0 +1,961 @@
+{
+ "name": "Archelos, Lagoon Mystic",
+ "slug": "archelos-lagoon-mystic",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 4502,
+ "type": "Legendary Creature — Turtle Shaman",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1783921417",
+  "art": "https://cards.scryfall.io/art_crop/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1783921417",
+  "small": "https://cards.scryfall.io/small/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1783921417"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.05,
+  "stompy": 0.33,
+  "control": 0.23,
+  "combo": 0.36,
+  "spells": 0.07,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "landfall": 1,
+  "counters": 0.06,
+  "permanents": 0.11
+ },
+ "table": {
+  "engine": 0.33,
+  "reactive": 0.23,
+  "politics": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Combo",
+  "Ramp",
+  "Landfall",
+  "Tap / Untap",
+  "Control"
+ ],
+ "oracle": "As long as Archelos is tapped, other permanents enter tapped.\nAs long as Archelos is untapped, other permanents enter untapped.",
+ "manaCost": "{1}{B}{G}{U}",
+ "scryfall": "https://scryfall.com/card/dmc/140/archelos-lagoon-mystic?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/archelos-lagoon-mystic",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jorn, God of Winter",
+  "Yarok, the Desecrated",
+  "Derevi, Empyrial Tactician",
+  "Tasigur, the Golden Fang",
+  "Muldrotha, the Gravetide",
+  "Thalia, Heretic Cathar"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arc Reactor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.62,
+    "id": "339acb17-4b8e-4836-9cc5-8a0a946ebc73"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Borg Scout Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "0813b13e-06a3-403b-ac00-6d6edd74935d"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Moss Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "96fcae3a-d58c-4832-8280-3f65b5dfd853"
+   },
+   {
+    "name": "Nevinyrral's Disk",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.02,
+    "id": "36fb6ee3-bd54-4e5b-b055-c2c42515c162"
+   },
+   {
+    "name": "Silent Submersible",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "ae2f3dee-1768-4562-9333-a50b9ee7570f"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Springleaf Drum",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "e15ab0aa-4059-4923-9816-6f7a9e5b5a18"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "92d4646c-a375-4835-aa58-8bb77d1a5abf"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Holdout Settlement",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "cf08c317-6f2d-47e3-ab5b-8af73fd3e404"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Simic Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "96590855-1ee5-4d69-9070-776e23f71976"
+   },
+   {
+    "name": "Swamp",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Aegis Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "c7f2014a-fbc9-447c-a440-e06d01066bb9"
+   },
+   {
+    "name": "Ambling Stormshell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "c74d4a57-0f66-4965-9ed7-f88a08aa1d15"
+   },
+   {
+    "name": "Angler Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.22,
+    "id": "9c8d57fc-9695-45df-8b88-0048330608bd"
+   },
+   {
+    "name": "Bedrock Tortoise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.98,
+    "id": "701bd623-3100-44dc-adec-53fa3a95ab19"
+   },
+   {
+    "name": "Cold-Water Snapper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.18,
+    "id": "cf339549-4325-40c6-adde-0cd31bb738e0"
+   },
+   {
+    "name": "Colossal Skyturtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "f40bd797-4d12-4098-a1a8-d7e5b7b82ac9"
+   },
+   {
+    "name": "Cosima, God of the Voyage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.67,
+    "id": "fab2fca4-a99f-4ffe-9c02-edb6e0be2358"
+   },
+   {
+    "name": "Dragon Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "05f4027a-2665-4b64-93bc-200d17a8ab51"
+   },
+   {
+    "name": "Fecund Greenshell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.73,
+    "id": "80b3e815-0e2e-4325-b1d5-5531b7b92da6"
+   },
+   {
+    "name": "Gorex, the Tombshell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.31,
+    "id": "7231c1b0-0352-4dfd-9f29-143ae6d49b76"
+   },
+   {
+    "name": "Hexbane Tortoise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "acd5a635-bcf5-4a05-b00b-bf40322823fe"
+   },
+   {
+    "name": "Jaspera Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "1a68615d-9808-479d-aa80-50651246954e"
+   },
+   {
+    "name": "Kappa Tech-Wrecker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "d3a7bc69-4500-4e7e-94e4-67b85597bd82"
+   },
+   {
+    "name": "King Macar, the Gold-Cursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "ff5987ab-570a-426c-ae4a-a270fac6b346"
+   },
+   {
+    "name": "Kiora's Follower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "3666d3eb-fc62-4966-9149-aa3435650c29"
+   },
+   {
+    "name": "Llanowar Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "c8026d80-2e91-46f9-ae97-1f137848236c"
+   },
+   {
+    "name": "Loam Dryad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "61c9441d-18d9-4ec6-859e-e9a7893b54e3"
+   },
+   {
+    "name": "Meandering Towershell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "a945b43d-39bc-4ce4-be03-0109e1a681b1"
+   },
+   {
+    "name": "Mistford River Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "0c78c386-c64b-4fab-a718-f18b46360e20"
+   },
+   {
+    "name": "Quandrix Cultivator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5"
+   },
+   {
+    "name": "Riptide Turtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "cc4ba296-950c-4e39-ab5e-06be07e4a190"
+   },
+   {
+    "name": "Scaled Herbalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "6cb05274-5a94-44e3-889a-667cba1da033"
+   },
+   {
+    "name": "Scaretiller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "23eb0fce-2e69-4280-8ee3-85736765fbbd"
+   },
+   {
+    "name": "Scuttlegator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.12,
+    "id": "25ba94e2-2abe-47a0-af18-faecd3bd7d94"
+   },
+   {
+    "name": "Snapping Voidcraw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "9185371c-2dde-48ad-ab27-08be04b3c522"
+   },
+   {
+    "name": "Steelbane Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "c9889a59-519c-4adb-9002-dbed400a0d33"
+   },
+   {
+    "name": "The Pride of Hull Clade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 2.63,
+    "id": "edb40ab9-e552-4eb5-9c35-09094136dd4f"
+   },
+   {
+    "name": "Thunderous Snapper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "9576d4f1-47bb-45e0-803c-93fa2cdacbe5"
+   },
+   {
+    "name": "Assault Formation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "40452217-9d8c-48e7-b5b4-2740b97bea2a"
+   },
+   {
+    "name": "Lost in the Maze",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "6308dc62-d945-4761-aa4c-ef8e9271e901"
+   },
+   {
+    "name": "Retreat to Coralhelm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "cf8246c1-1db2-409f-9440-222d6dc78297"
+   },
+   {
+    "name": "Retreat to Hagra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.85,
+    "id": "c80046c2-021f-448c-9f54-2a1a100ec0aa"
+   },
+   {
+    "name": "Zendikar's Roil",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.91,
+    "id": "60297593-2438-48d7-9414-48af114a93d2"
+   },
+   {
+    "name": "Deathsprout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "26a0ae4f-a48c-4333-a53f-70702b5b4c9e"
+   },
+   {
+    "name": "Eureka Moment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2e3c4532-62e9-4029-b0a5-1bf1a3424654"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Grim Contest",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "24c44722-c65a-41ae-92a9-9c9d7d759a8e"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Saved by the Shell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "f6314c7f-41dc-4bbd-99db-3a8a1d2977b2"
+   },
+   {
+    "name": "Shell Shield",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.09,
+    "id": "3daede39-8eef-4272-a483-312dbd2dd30f"
+   },
+   {
+    "name": "Sultai Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "72af6c1f-33a0-4e02-95b7-74ecaa6a6d87"
+   },
+   {
+    "name": "Borrowing 100,000 Arrows",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "26334142-e9a2-4bf0-983e-dca4b4d817d7"
+   },
+   {
+    "name": "Circuitous Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.51,
+    "id": "a806dec2-d4f9-4f8d-a1dd-170777941131"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Mythos of Brokkos",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "fa4fc5b1-6666-4c60-898f-f927212c7923"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Procrastinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "1edb449d-620f-4e21-9d76-2c840635eb9d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Urban Evolution",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "85df7b1b-7cd6-499d-aa9d-5599a79a3512"
+   },
+   {
+    "name": "Villainous Wealth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "a467072c-99d9-4013-8d28-607a06cf50fe"
+   }
+  ],
+  "curve": [
+   5,
+   6,
+   16,
+   12,
+   11,
+   6,
+   2,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 37,
+   "Criaturas": 28,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 10
+  },
+  "usd": 28,
+  "priced": 75
+ },
+ "upgrades": [
+  {
+   "name": "Tatyova, Benthic Druid",
+   "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4",
+   "usd": 0.26,
+   "cmc": 5,
+   "type": "Legendary Creature — Merfolk Druid",
+   "synergy": 0.37,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lotus Cobra",
+   "id": "b1e2b879-b697-4907-9207-fdee78c7d5f0",
+   "usd": 3.18,
+   "cmc": 2,
+   "type": "Creature — Snake",
+   "synergy": 0.28,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Survivors' Encampment",
+   "id": "c7b0404e-0f42-456b-91ce-f960195c4951",
+   "usd": 0.35,
+   "cmc": 0,
+   "type": "Land — Desert",
+   "synergy": 0.3,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Aesi, Tyrant of Gyre Strait",
+   "id": "673c21f8-02b6-4ac4-b2fc-df065b4ac662",
+   "usd": 13.47,
+   "cmc": 6,
+   "type": "Legendary Creature — Serpent",
+   "synergy": 0.26,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Relic of Legends",
+   "id": "89691cda-e38b-4f53-bee6-4c234186e6ad",
+   "usd": 0.72,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.28,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Azusa, Lost but Seeking",
+   "id": "3ab9ec17-efcf-489d-a2db-52ada3145d61",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.24,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sakura-Tribe Scout",
+   "id": "9cbdda50-8a27-4094-849d-b6f66def82ce",
+   "usd": 3.33,
+   "cmc": 1,
+   "type": "Creature — Snake Shaman Scout",
+   "synergy": 0.27,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "id": "5dbc2162-238d-492b-b629-94f771230d92",
+   "usd": 3.14,
+   "cmc": 3,
+   "type": "Creature — Elf Scout",
+   "synergy": 0.23,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Zimone, Quandrix Prodigy",
+    "Retreat to Coralhelm",
+    "Simic Growth Chamber",
+    "Archelos, Lagoon Mystic"
+   ],
+   "results": [
+    "Infinite blue mana",
+    "Infinite green mana",
+    "Infinite landfall triggers"
+   ],
+   "id": "224-1671-1772-4826"
+  },
+  {
+   "cards": [
+    "Zimone, Quandrix Prodigy",
+    "Retreat to Coralhelm",
+    "Golgari Rot Farm",
+    "Archelos, Lagoon Mystic"
+   ],
+   "results": [
+    "Infinite black mana",
+    "Infinite green mana",
+    "Infinite landfall triggers"
+   ],
+   "id": "224-280-1772-4826"
+  },
+  {
+   "cards": [
+    "Zimone, Quandrix Prodigy",
+    "Retreat to Coralhelm",
+    "Dimir Aqueduct",
+    "Archelos, Lagoon Mystic"
+   ],
+   "results": [
+    "Infinite black mana",
+    "Infinite blue mana",
+    "Infinite landfall triggers"
+   ],
+   "id": "224-1772-3478-4826"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria United Commander",
+   "setCode": "dmc",
+   "released": "2022-09-09",
+   "artist": "Dan Murayama Scott",
+   "illustration": "96ce0edd-a54d-4318-ad3a-3c9bb1e6ce68",
+   "usd": 0.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmc/140/archelos-lagoon-mystic?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1783921417",
+     "large": "https://cards.scryfall.io/large/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1783921417",
+     "png": "https://cards.scryfall.io/png/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.png?1783921417",
+     "art": "https://cards.scryfall.io/art_crop/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1783921417",
+     "border": "https://cards.scryfall.io/border_crop/front/d/4/d45ec78e-6190-46af-8057-834f5ca41ec8.jpg?1783921417"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Archelos lidera um deck azul, preto e verde (Sultai) que monta uma combinação de cartas que vence de uma vez, jogando terrenos que disparam efeitos. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Archelos custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Springleaf Drum, Retreat to Coralhelm, Growth Spiral."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Springleaf Drum",
+   "Retreat to Coralhelm",
+   "Growth Spiral",
+   "Fecund Greenshell"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "17 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 12,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 17,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Enquanto Archelos estiver virado, outras permanentes entram viradas. Desvirado, entram desviradas.",
+   "use": "Use terrenos e criaturas que entram virados. Com Archelos desvirado, tudo fica pronto na hora."
+  }
+ }
+}

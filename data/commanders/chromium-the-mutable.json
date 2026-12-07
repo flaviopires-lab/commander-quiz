@@ -1,0 +1,917 @@
+{
+ "name": "Chromium, the Mutable",
+ "slug": "chromium-the-mutable",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2028,
+ "type": "Legendary Creature — Elder Dragon",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg?1783934522",
+  "art": "https://cards.scryfall.io/art_crop/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg?1783934522",
+  "small": "https://cards.scryfall.io/small/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg?1783934522"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 39,
+ "strategies": {
+  "voltron": 0.48,
+  "control": 1,
+  "combo": 0.06,
+  "reanimator": 0.1
+ },
+ "motors": {
+  "permanents": 0.14
+ },
+ "table": {
+  "engine": 0.12,
+  "reactive": 1
+ },
+ "tribes": {
+  "humans": 0.6
+ },
+ "topTags": [
+  "Control",
+  "Flash",
+  "Voltron",
+  "Equipment",
+  "Discard",
+  "Midrange"
+ ],
+ "oracle": "Flash\nThis spell can't be countered.\nFlying\nDiscard a card: Until end of turn, Chromium becomes a Human with base power and toughness 1/1, loses all abilities, and gains hexproof. It can't be blocked this turn.",
+ "manaCost": "{4}{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/m19/214/chromium-the-mutable?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/chromium-the-mutable",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Yennett, Cryptic Sovereign",
+  "Zur the Enchanter",
+  "Dromar, the Banisher",
+  "Merieke Ri Berit",
+  "Sen Triplets",
+  "Oloro, Ageless Ascetic"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Azorius Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f98a7264-0a83-42c8-a94d-05ad4c234242"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Orzhov Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "a917be03-0c17-4454-b044-c4375e5c8085"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Big Game Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "2cec1014-375c-4877-95e3-093d24c02bc8"
+   },
+   {
+    "name": "Bog Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 6.22,
+    "id": "92662394-c31d-4348-9b9c-0fe619949ea3"
+   },
+   {
+    "name": "Bone Devourer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "5acb9bd4-ed86-400e-9f5d-4c26351242f2"
+   },
+   {
+    "name": "Cadaver Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f06ab823-9591-460d-a896-3073d9843df0"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Conciliator's Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "e225929b-6197-4550-969e-3c4a97206a68"
+   },
+   {
+    "name": "Cunning Nightbonder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "adb202e7-f9a4-4785-840d-18aa6aa663b4"
+   },
+   {
+    "name": "Curator of Mysteries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "98b959ad-8920-4b28-a954-f733bf36bde8"
+   },
+   {
+    "name": "Defacing Duskmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "c35a1c6f-1656-4619-9ab8-40044c857a7f"
+   },
+   {
+    "name": "Errant and Giada",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "54aa2d03-7713-44d4-8fca-45c6f77b174b"
+   },
+   {
+    "name": "Geyser Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "b270377b-33eb-4e5e-9d14-0da2876da74f"
+   },
+   {
+    "name": "Grave Scrabbler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "d6c53e52-8d63-4628-bfb9-8abe4c7c7f4a"
+   },
+   {
+    "name": "Iymrith, Desert Doom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.1,
+    "id": "c3e6025d-d273-4ae4-9929-5e588612f1b3"
+   },
+   {
+    "name": "Lazotep Chancellor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "82e68f3d-ef94-4651-a256-c72017f64b21"
+   },
+   {
+    "name": "Muck Drubb",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "cb2aaec8-43a0-4639-8190-3ce1273a2711"
+   },
+   {
+    "name": "Necrogoyf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "f200ea9a-198b-4ba2-ad2b-ea4a133b7f40"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Transcendent Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "3c9a4205-eda8-4858-9d46-2428058c94fc"
+   },
+   {
+    "name": "Wavebreak Hippocamp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "8deeb2b0-9bcb-439c-870a-8f46cf6fd995"
+   },
+   {
+    "name": "Auramancer's Guise",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.56,
+    "id": "c787368d-d208-4aac-936d-b0c189d1cd90"
+   },
+   {
+    "name": "Battle Mastery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "5266595d-5320-4dea-8e4a-dd6c1a032871"
+   },
+   {
+    "name": "Cast Out",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "4b491874-4be1-496a-bf04-abe1f5af4482"
+   },
+   {
+    "name": "Drake Haven",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "e2502a3a-2c1d-490e-b958-969dfc7f875a"
+   },
+   {
+    "name": "Dying to Serve",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f71edf94-5ad4-4d0d-aff1-71b3af39e3cc"
+   },
+   {
+    "name": "Faith of the Devoted",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f8c5e6a-a161-4630-842a-4c8d4071d6e6"
+   },
+   {
+    "name": "Feast of Sanity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "9f71309d-1b62-461d-b939-87f2932937a7"
+   },
+   {
+    "name": "Hyena Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "f6cc0f1f-191a-4141-965f-8d159bf54732"
+   },
+   {
+    "name": "Righteous Authority",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "8fd3341d-38e4-4dc0-9e95-34cb1f796e7e"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Circular Logic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "4b19fdac-da3e-4ebd-ae7b-6f31a97b2a0f"
+   },
+   {
+    "name": "Dark Withering",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.25,
+    "id": "6996d612-28a5-4515-baba-9aad65bf4b28"
+   },
+   {
+    "name": "Dispel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "bceab6b3-6b64-4964-a501-ce806a6c13ad"
+   },
+   {
+    "name": "Essence Scatter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "32840097-0531-4c43-b6a8-e76c17420b04"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Illusionist's Gambit",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "a00cc6ab-e97c-4eba-bc7e-49d77690433b"
+   },
+   {
+    "name": "Just the Wind",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "59e40878-358d-48ec-a35f-3d9867728143"
+   },
+   {
+    "name": "Mana Leak",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "179236d9-6fe2-4db6-bdfb-f851e8d531a2"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Stroke of Genius",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "beeb5419-828e-4a84-b4f3-87bc6f4cc594"
+   },
+   {
+    "name": "Void Rend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "2daab74d-d66b-4164-aa19-24e8d5536f7d"
+   },
+   {
+    "name": "Call to the Netherworld",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.66,
+    "id": "caccee1e-971d-4b92-9f9a-624865c508d9"
+   },
+   {
+    "name": "Crux of Fate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 3.9,
+    "id": "11721b88-2654-482c-b9d4-80e54efdbf63"
+   },
+   {
+    "name": "Curse of the Swine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "91eb9067-0bc7-4497-ba9c-c1ea41e5a379"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "d650dd8c-edd8-44e4-ae95-aaaf84557a72"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Murderous Compulsion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "5fca1faf-bd47-45cd-a2d9-b2efbc75cbb5"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   }
+  ],
+  "curve": [
+   4,
+   3,
+   20,
+   13,
+   12,
+   6,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 38,
+   "Criaturas": 19,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 14,
+   "Feitiços": 8
+  },
+  "usd": 39,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Slitherwisp",
+   "id": "8067f195-8b6e-4329-a34e-43e52f67c571",
+   "usd": 0.25,
+   "cmc": 3,
+   "type": "Creature — Elemental Nightmare",
+   "synergy": 0.44,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ertai Resurrected",
+   "id": "dcbab4b5-7af5-49b7-8427-6c640a65c600",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nymris, Oona's Trickster",
+   "id": "b8cfc97a-3c8a-4d44-846b-7a523dc11878",
+   "usd": 0.32,
+   "cmc": 5,
+   "type": "Legendary Creature — Faerie Knight",
+   "synergy": 0.39,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Inkshield",
+   "id": "3362ade8-d585-40be-8486-382cad6efaf8",
+   "usd": 5.18,
+   "cmc": 5,
+   "type": "Instant",
+   "synergy": 0.35,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sphinx's Revelation",
+   "id": "6350b216-4a11-4e33-89ac-ffaf6315ab7d",
+   "usd": 0.39,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Hullbreaker Horror",
+   "id": "e36fffeb-f7d1-4128-a6d8-6b20bfc29db4",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Waterlogged Teachings",
+   "id": "060f9675-4921-4cbb-bae2-54c85c679fd4",
+   "usd": 0.42,
+   "cmc": 4,
+   "type": "Instant // Land",
+   "synergy": 0.33,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Faerie Mastermind",
+   "id": "bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f",
+   "usd": 13.25,
+   "cmc": 2,
+   "type": "Creature — Faerie Rogue",
+   "synergy": 0.29,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Core Set 2019",
+   "setCode": "m19",
+   "released": "2018-07-13",
+   "artist": "Chase Stone",
+   "illustration": "3bc6b56d-0386-4987-9150-0feb7854fde5",
+   "usd": 0.66,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/m19/214/chromium-the-mutable?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg?1783934522",
+     "large": "https://cards.scryfall.io/large/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg?1783934522",
+     "png": "https://cards.scryfall.io/png/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.png?1783934522",
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg?1783934522",
+     "border": "https://cards.scryfall.io/border_crop/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg?1783934522"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Chromium lidera um deck branco, azul e preto (Esper) de Humanos que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Chromium custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Wavebreak Hippocamp, Cunning Nightbonder, Errant and Giada."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Wavebreak Hippocamp",
+   "Cunning Nightbonder",
+   "Errant and Giada",
+   "Aetherize"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "6 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 6
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 12,
+   "removal": 9,
+   "wipe": 3,
+   "counter": 6,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Dragão voador que não pode ser anulado. Descartando uma carta, vira 1/1 sem ser alvo nem bloqueado no turno.",
+   "use": "Use Chromium como ameaça difícil de remover."
+  }
+ }
+}

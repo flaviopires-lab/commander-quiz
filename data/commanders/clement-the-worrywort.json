@@ -1,0 +1,934 @@
+{
+ "name": "Clement, the Worrywort",
+ "slug": "clement-the-worrywort",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 8470,
+ "type": "Legendary Creature — Frog Druid",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.jpg?1783910799",
+  "art": "https://cards.scryfall.io/art_crop/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.jpg?1783910799",
+  "small": "https://cards.scryfall.io/small/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.jpg?1783910799"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 31,
+ "strategies": {
+  "stompy": 0.11,
+  "control": 0.07,
+  "combo": 0.24
+ },
+ "motors": {
+  "blink": 0.46,
+  "counters": 0.52
+ },
+ "table": {
+  "engine": 0.11,
+  "reactive": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Frogs",
+  "+1/+1 Counters",
+  "Bounce",
+  "Blink",
+  "Combo",
+  "ETB"
+ ],
+ "oracle": "Vigilance\nWhenever Clement or another creature you control enters, return up to one target creature you control with lesser mana value to its owner's hand.\nFrogs you control have \"{T}: Add {G} or {U}. Spend this mana only to cast a creature spell.\"",
+ "manaCost": "{1}{G}{U}",
+ "scryfall": "https://scryfall.com/card/blb/209/clement-the-worrywort?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/clement-the-worrywort",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Grolnok, the Omnivore",
+  "Chulane, Teller of Tales",
+  "Volo, Guide to Monsters",
+  "Helga, Skittish Seer",
+  "Kinnan, Bonder Prodigy",
+  "Lonis, Cryptozoologist"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Patchwork Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.29,
+    "id": "537ea7e7-e8e8-4736-bdd9-1085f1a7c259"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Lilypad Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "7e95a7cc-ed77-4ca4-80db-61c0fc68bf50"
+   },
+   {
+    "name": "Oakhollow Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.55,
+    "id": "0d49b016-b02b-459f-85e9-c04f6bdcb94e"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Bellowing Crier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "ca2215dd-6300-49cf-b9b2-3a840b786c31"
+   },
+   {
+    "name": "Berta, Wise Extrapolator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "75f89c36-c81d-4580-9a5c-218fed0c5c9a"
+   },
+   {
+    "name": "Clifftop Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "662d3bcc-65f3-4c69-8ea1-446870a1193d"
+   },
+   {
+    "name": "Coiling Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "559ff1b1-018c-4e08-9531-8af20af47d05"
+   },
+   {
+    "name": "Crocanura",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "9de9515a-8845-4eba-922f-438dea46a22a"
+   },
+   {
+    "name": "Dour Port-Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.87,
+    "id": "6402133e-eed1-4a46-9667-8b7a310362c1"
+   },
+   {
+    "name": "Dreamdew Entrancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "26bd6b0d-8606-4a37-8be3-a852f1a8e99c"
+   },
+   {
+    "name": "Frog Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "d1a72d09-9cfc-463a-a9ec-3359003d54da"
+   },
+   {
+    "name": "Froghemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "728e9567-2585-4c03-99a5-3e84fd8044d2"
+   },
+   {
+    "name": "Galloping Lizrog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "cc2b7cfe-4696-4448-93d2-33be596e32d9"
+   },
+   {
+    "name": "Grolnok, the Omnivore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "bd6df1c4-ac6a-4cd8-937b-d562b41b49b9"
+   },
+   {
+    "name": "Haze Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "72d8e000-5b4c-4340-ab85-7522107ab589"
+   },
+   {
+    "name": "Jade Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "f81500be-c959-4f38-bcf2-d63519168f67"
+   },
+   {
+    "name": "Lilysplash Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "64de7b1f-a03e-4407-91f1-e108a2f26735"
+   },
+   {
+    "name": "Long River Lurker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "7c267719-cd03-4003-b281-e732d5e42a1e"
+   },
+   {
+    "name": "Mistbreath Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "e5246540-5a84-41d8-9e30-8e7a6c0e84e1"
+   },
+   {
+    "name": "Octomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "f260197a-0297-4673-96de-dee915d79353"
+   },
+   {
+    "name": "Papercraft Decoy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "3453084c-42cc-4241-b244-c79e704f96c8"
+   },
+   {
+    "name": "Plaxcaster Frogling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "13a5413a-a082-4f9d-93f5-123e689b3b72"
+   },
+   {
+    "name": "Poison Dart Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "62c1f09a-9d17-415c-8afa-cd0b62abe48d"
+   },
+   {
+    "name": "Pond Prophet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "fb959e74-61ea-453d-bb9f-ad0183c0e1b1"
+   },
+   {
+    "name": "Rampant Frogantua",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.95,
+    "id": "8549b26f-f1fb-42d2-b20d-987e6461d191"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Skyskipper Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "d6844bad-ffbe-4c6e-b438-08562eccea52"
+   },
+   {
+    "name": "Species Gorger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "e0087a98-55cf-4c8b-a180-fb0d9c336eb2"
+   },
+   {
+    "name": "Splash Lasher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "362ee125-35a0-46cd-a201-e6797d12d33a"
+   },
+   {
+    "name": "Spore Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6d42fd52-34ea-4d1b-80dc-58fb0593bb5b"
+   },
+   {
+    "name": "Stickytongue Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "b5fa9651-b217-4f93-9c46-9bdb11feedcb"
+   },
+   {
+    "name": "Sunshower Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "7740abc5-54e1-478d-966e-0fa64e727995"
+   },
+   {
+    "name": "Textbook Tabulator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "56f54fee-b48d-4582-8982-ca4c7b8ef553"
+   },
+   {
+    "name": "Three Tree Scribe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ea2ca1b3-4c1a-4be5-b321-f57db5ff0528"
+   },
+   {
+    "name": "Treeguard Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "89c8456e-c971-42b7-abf3-ff5ae1320abe"
+   },
+   {
+    "name": "Trollbred Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "8e3e51f6-7091-4cf3-86a3-b8c5946f3796"
+   },
+   {
+    "name": "Valley Mightcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.2,
+    "id": "7256451f-0122-452a-88e8-0fb0f6bea3f3"
+   },
+   {
+    "name": "Waterspout Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "35898b39-98e2-405b-8f18-0e054bd2c29e"
+   },
+   {
+    "name": "Amphibian Downpour",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.22,
+    "id": "2d8aeca5-622a-45be-8168-07e7c00e3092"
+   },
+   {
+    "name": "Frogify",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d89be5f5-75d4-42a0-81e9-5da5bf868e73"
+   },
+   {
+    "name": "Gossip's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "b299889a-03d6-4659-b0e1-f0830842e40f"
+   },
+   {
+    "name": "Kasmina's Transmutation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "b5287705-cf89-49cb-b1f2-bff7a9119c98"
+   },
+   {
+    "name": "Leyline of Abundance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "54be19f5-a356-4869-848a-90da9fc9b1a3"
+   },
+   {
+    "name": "Evacuation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "b11037bc-e719-461e-a89e-9c026dfd9fd4"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Into the Flood Maw",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 2.43,
+    "id": "50b9575a-53d9-4df7-b86c-cda021107d3f"
+   },
+   {
+    "name": "Long River's Pull",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "1c81d0fa-81a1-4f9b-a5fd-5a648fd01dea"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Overprotect",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.27,
+    "id": "079e979f-b618-4625-989c-e0ea5b61ed8a"
+   },
+   {
+    "name": "Polliwallop",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "6bc4963c-d90b-4588-bdb7-85956e42a623"
+   },
+   {
+    "name": "Run Away Together",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dfcda36-c7f8-4fda-80c8-9feed0f5da03"
+   },
+   {
+    "name": "Shore Up",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "4dc3b49e-3674-494c-bdea-4374cefd10f4"
+   },
+   {
+    "name": "Turn to Frog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "5c2410cc-4094-48c4-a219-b4fc385b3746"
+   },
+   {
+    "name": "Unsummon",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a9e66ec7-5a10-4792-bdfe-340191827ec2"
+   },
+   {
+    "name": "Croaking Counterpart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.91,
+    "id": "9847b22f-6660-4654-91a9-e0adb8606bab"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Distant Melody",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad"
+   },
+   {
+    "name": "Portent of Calamity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "8599e2dd-9164-4da3-814f-adccef3b9497"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Splash Portal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "adbaa356-28ba-487f-930a-a957d9960ab0"
+   },
+   {
+    "name": "Wear Down",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "fded2b83-3b7d-4c8c-83c4-0624a1069628"
+   }
+  ],
+  "curve": [
+   7,
+   8,
+   20,
+   12,
+   7,
+   8,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 35,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 7
+  },
+  "usd": 31,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Twenty-Toed Toad",
+   "id": "1b3de0d8-5911-4743-8623-010f12c2055b",
+   "usd": 7.96,
+   "cmc": 4,
+   "type": "Creature — Frog Wizard",
+   "synergy": 0.65,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pollywog Prodigy",
+   "id": "94a020df-714b-4465-bfa2-ac15f27d8412",
+   "usd": 6.33,
+   "cmc": 2,
+   "type": "Creature — Frog Wizard",
+   "synergy": 0.62,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Polymorphist's Jest",
+   "id": "f5f935cb-4ec2-4131-878b-f8e557d848b9",
+   "usd": 6.8,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Reflections of Littjara",
+   "id": "578a1846-8c1a-4013-b669-1d3f4ddbbaa3",
+   "usd": 1.69,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Chomping Changeling",
+   "id": "e187dcc6-19ad-4cf6-94b4-daf07f5144e5",
+   "usd": 0.71,
+   "cmc": 3,
+   "type": "Creature — Shapeshifter",
+   "synergy": 0.37,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Beast Whisperer",
+   "id": "daf4bcd2-3ae4-4803-9ea1-3bcc3de5ca59",
+   "usd": 9.35,
+   "cmc": 4,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.33,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rapid Hybridization",
+   "id": "ccda5bda-5afd-4548-bd48-12c780bfa68b",
+   "usd": 1.15,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.24,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Clement, the Worrywort",
+    "Intruder Alarm",
+    "Stickytongue Sentinel"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite storm count"
+   ],
+   "id": "1636-5914-5915"
+  },
+  {
+   "cards": [
+    "Clement, the Worrywort",
+    "Shrieking Drake",
+    "Cloud of Faeries",
+    "Simic Growth Chamber"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite storm count"
+   ],
+   "id": "751-1671-1741-5914"
+  },
+  {
+   "cards": [
+    "Clement, the Worrywort",
+    "Intruder Alarm",
+    "Quickling"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite storm count"
+   ],
+   "id": "1636-5914-6022"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755",
+   "large": "https://cards.scryfall.io/large/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755",
+   "png": "https://cards.scryfall.io/png/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.png?1783910755",
+   "art": "https://cards.scryfall.io/art_crop/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755",
+   "border": "https://cards.scryfall.io/border_crop/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755"
+  },
+  "set": "Bloomburrow",
+  "artist": "Issei Murakami"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Issei Murakami",
+   "illustration": "c78014b8-493e-432f-bd76-daf0586bcdb3",
+   "usd": 96.96,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/347/clement-the-worrywort?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755",
+     "large": "https://cards.scryfall.io/large/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755",
+     "png": "https://cards.scryfall.io/png/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.png?1783910755",
+     "art": "https://cards.scryfall.io/art_crop/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755",
+     "border": "https://cards.scryfall.io/border_crop/front/1/6/16dfe689-83d4-4dcb-810c-d618a39c5ab9.jpg?1783910755"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Cory Godbey",
+   "illustration": "b71f0b54-4061-4d09-bd1d-3f4a24959aec",
+   "usd": 0.57,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/329/clement-the-worrywort?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/1/d1a68d51-cd4e-4ee3-abc7-01435085aa26.jpg?1783910761",
+     "large": "https://cards.scryfall.io/large/front/d/1/d1a68d51-cd4e-4ee3-abc7-01435085aa26.jpg?1783910761",
+     "png": "https://cards.scryfall.io/png/front/d/1/d1a68d51-cd4e-4ee3-abc7-01435085aa26.png?1783910761",
+     "art": "https://cards.scryfall.io/art_crop/front/d/1/d1a68d51-cd4e-4ee3-abc7-01435085aa26.jpg?1783910761",
+     "border": "https://cards.scryfall.io/border_crop/front/d/1/d1a68d51-cd4e-4ee3-abc7-01435085aa26.jpg?1783910761"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Ekaterina Burmak",
+   "illustration": "cfb001c6-ecb6-4c9c-baad-d3a9aa675c4f",
+   "usd": 0.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/209/clement-the-worrywort?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.jpg?1783910799",
+     "large": "https://cards.scryfall.io/large/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.jpg?1783910799",
+     "png": "https://cards.scryfall.io/png/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.png?1783910799",
+     "art": "https://cards.scryfall.io/art_crop/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.jpg?1783910799",
+     "border": "https://cards.scryfall.io/border_crop/front/7/0/7028130c-c91d-4bf7-b0b0-450f71107d7a.jpg?1783910799"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Clement lidera um deck azul e verde (Simic) que monta uma combinação de cartas que vence de uma vez, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Clement custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Pond Prophet, Dour Port-Mage, Clifftop Lookout."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Pond Prophet",
+   "Dour Port-Mage",
+   "Clifftop Lookout",
+   "Long River Lurker"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 3,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 12,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Toda vez que uma criatura sua entra, você pode devolver para a mão outra criatura sua mais barata. Sapos geram mana para criaturas.",
+   "use": "Use criaturas baratas com efeitos ao entrar. Devolva-as e conjure de novo para repetir o efeito."
+  }
+ }
+}

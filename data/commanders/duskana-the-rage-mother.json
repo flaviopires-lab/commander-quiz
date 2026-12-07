@@ -1,0 +1,929 @@
+{
+ "name": "Duskana, the Rage Mother",
+ "slug": "duskana-the-rage-mother",
+ "colors": [
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 7202,
+ "type": "Legendary Creature — Bear",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg?1783913054",
+  "art": "https://cards.scryfall.io/art_crop/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg?1783913054",
+  "small": "https://cards.scryfall.io/small/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg?1783913054"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 44,
+ "strategies": {
+  "tokens": 0.36,
+  "voltron": 0.08,
+  "stompy": 0.17,
+  "combat": 0.09,
+  "control": 0.43,
+  "combo": 0.07
+ },
+ "motors": {
+  "draw": 0.11,
+  "landfall": 0.08,
+  "blink": 0.4,
+  "counters": 0.4,
+  "permanents": 0.06
+ },
+ "table": {
+  "aggro": 0.83,
+  "engine": 0.17,
+  "reactive": 0.43
+ },
+ "tribes": {},
+ "topTags": [
+  "Bears",
+  "Aggro",
+  "Hatebears",
+  "Blink",
+  "+1/+1 Counters",
+  "Tokens"
+ ],
+ "oracle": "When Duskana enters, draw a card for each creature you control with base power and toughness 2/2.\nWhenever a creature you control with base power and toughness 2/2 attacks, it gets +3/+3 until end of turn.",
+ "manaCost": "{2}{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/mkc/5/duskana-the-rage-mother?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/duskana-the-rage-mother",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Sidar Kondo of Jamuraa",
+  "Ayula, Queen Among Bears",
+  "Kadena, Slinking Sorcerer",
+  "Jinnie Fay, Jetmir's Second",
+  "Jetmir, Nexus of Revels",
+  "Gahiji, Honored One"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Lifecrafter's Bestiary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "cfb90c0c-50e7-4602-a64b-eeba9ec32e17"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Kessig Wolf Run",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "32da0d6c-64dd-4aec-b63e-953e96164603"
+   },
+   {
+    "name": "Mountain",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sheltering Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "0fe070f4-8877-4280-b8fd-869f3ac34ab6"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Anafenza, Unyielding Lineage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "29957f49-9a6b-42f6-b2fb-b48f653ab725"
+   },
+   {
+    "name": "Ayula, Queen Among Bears",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d89ede87-7719-496c-b0f9-905c31520d0d"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Charming Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "aa7b47e1-7e32-4f2f-aecf-bac7ca197081"
+   },
+   {
+    "name": "Druid's Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "1d8c794a-7964-41f0-bc9c-27af7cf87aaa"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Good-Fortune Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "eabbe163-2b15-42e3-89ce-7363e6250d3a"
+   },
+   {
+    "name": "Grizzly Bears",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "409f9b88-f03e-40b6-9883-68c14c37c0de"
+   },
+   {
+    "name": "Irregular Cohort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "61775227-34ad-469a-a4d4-ee8ce69dd10f"
+   },
+   {
+    "name": "Irreverent Gremlin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "8da254f5-53f2-41d2-a4f0-a90b3dd6209c"
+   },
+   {
+    "name": "Kudo, King Among Bears",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "585e4e02-4873-4a65-a9ad-30cf0d5b6f79"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Llanowar Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "c2635b0c-c990-4cce-9ac4-97602a757cf0"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Mother Bear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "efae4d84-8134-461a-a352-a5bdff7259a7"
+   },
+   {
+    "name": "Quirion Beastcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "358e843f-42d2-4496-b3e2-2ca35c848e0b"
+   },
+   {
+    "name": "Radha, Heir to Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ecb7c19a-b4af-405d-b016-a546ed12a99d"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Runeclaw Bear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "d1995238-79cc-4381-9595-71ef11ea1e36"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Shattered Acolyte",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "dc0517ca-b271-49a1-a286-c20f4e5b9309"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spawnwrithe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "5ba6ee29-fc77-4300-9c5e-1557cabd05e5"
+   },
+   {
+    "name": "Spider Manifestation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "99223677-b8a5-48f1-8009-e8475eada7db"
+   },
+   {
+    "name": "Striped Bears",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "0bf54365-56ae-485d-b931-784a4cf9d8f2"
+   },
+   {
+    "name": "Syr Faren, the Hengehammer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "9a8b1fea-3c5d-43d2-b4d2-e8938f3f7b9c"
+   },
+   {
+    "name": "Taurean Mauler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "39938a5a-385b-47ba-a07b-8917cba14fd3"
+   },
+   {
+    "name": "Tender Wildguide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.78,
+    "id": "6b8bfa91-adb0-4596-8c16-d8bb64fdb26d"
+   },
+   {
+    "name": "Tuya Bearclaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "e146e10c-3104-442d-9383-0f670960180d"
+   },
+   {
+    "name": "Twitching Doll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.08,
+    "id": "416c025b-e40e-4d95-a774-ba3961f43808"
+   },
+   {
+    "name": "Ulvenwald Bear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "9e3837a7-854a-440d-93d7-d36f50149346"
+   },
+   {
+    "name": "Wandertale Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "8c399a55-d02e-41ed-b827-8784b738c118"
+   },
+   {
+    "name": "Welcoming Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.74,
+    "id": "35a69bb5-b8e6-4558-9563-10c7a3662f93"
+   },
+   {
+    "name": "Wilson, Refined Grizzly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "dfe0daf8-43da-484b-baa1-76f8313c5a0c"
+   },
+   {
+    "name": "Assemble the Players",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f5bcb21a-8559-4791-8cd0-482e7b8dcfd2"
+   },
+   {
+    "name": "Ayula's Influence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.12,
+    "id": "1b9296ca-39a8-4aad-be92-0a56c704e950"
+   },
+   {
+    "name": "Felidar Retreat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.96,
+    "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74"
+   },
+   {
+    "name": "Ranger Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "7ca392ca-3219-4694-9a74-aa079c76b91e"
+   },
+   {
+    "name": "Rhythm of the Wild",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 4.42,
+    "id": "c2a6453e-a373-44ec-807a-15c0c8b1af57"
+   },
+   {
+    "name": "Wild Pair",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.64,
+    "id": "f3153d2c-9168-4889-9179-23faa9c48721"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Cloudshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.44,
+    "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Naya Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "ce1d6f9b-2ca8-48b8-b4a6-46a61c7c3905"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Grizzly Fate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": null,
+    "id": "004e1457-d951-4029-8bb6-17a290793e79"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   }
+  ],
+  "curve": [
+   7,
+   3,
+   20,
+   19,
+   6,
+   4,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 38,
+   "Criaturas": 35,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 8
+  },
+  "usd": 44,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Rampaging Yao Guai",
+   "id": "63619236-a27a-4fdd-add6-7a295901f906",
+   "usd": 5.29,
+   "cmc": 3,
+   "type": "Creature — Bear Mutant",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dancing from Dark to Dawn",
+   "id": "522ab085-9c1c-4800-ae7e-51d8f7c6d0c5",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Beorn the Fierce",
+   "id": "367d5f8b-77ee-47f7-bc71-972d62c280a9",
+   "usd": 3.85,
+   "cmc": 5,
+   "type": "Legendary Creature — Bear Shapeshifter Warrior",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Caller of the Claw",
+   "id": "917c5e37-c15e-4260-b380-f1c73df2bf41",
+   "usd": 8.77,
+   "cmc": 3,
+   "type": "Creature — Elf",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Atalan Jackal",
+   "id": "3fc069f7-2445-44ff-bcff-5b0741841690",
+   "usd": 3.63,
+   "cmc": 3,
+   "type": "Creature — Human Tyranid Scout",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Manglehorn",
+   "id": "0aa3a844-97e6-4f5d-a36f-56fea4e06932",
+   "usd": 1.18,
+   "cmc": 3,
+   "type": "Creature — Beast",
+   "synergy": 0.32,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ashcoat Bear",
+   "id": "9b7a6ab5-8a8f-492c-8484-3089354ce8cf",
+   "usd": 0.72,
+   "cmc": 2,
+   "type": "Creature — Bear",
+   "synergy": 0.32,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Ephemerate",
+   "id": "dfde3f35-7993-45cd-9e08-4246cae3885a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.29,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944",
+   "large": "https://cards.scryfall.io/large/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944",
+   "png": "https://cards.scryfall.io/png/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.png?1783912944",
+   "art": "https://cards.scryfall.io/art_crop/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944",
+   "border": "https://cards.scryfall.io/border_crop/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944"
+  },
+  "set": "Murders at Karlov Manor Commander",
+  "artist": "Samuel Perin"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Murders at Karlov Manor Commander",
+   "setCode": "mkc",
+   "released": "2024-02-09",
+   "artist": "Samuel Perin",
+   "illustration": "0c4e5799-bcc7-4f2e-807e-1337c54ccfe7",
+   "usd": 3.09,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkc/312/duskana-the-rage-mother?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944",
+     "large": "https://cards.scryfall.io/large/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944",
+     "png": "https://cards.scryfall.io/png/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.png?1783912944",
+     "art": "https://cards.scryfall.io/art_crop/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944",
+     "border": "https://cards.scryfall.io/border_crop/front/d/7/d78e07c1-bf94-4aac-8c8e-ef7337f926c5.jpg?1783912944"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor Commander",
+   "setCode": "mkc",
+   "released": "2024-02-09",
+   "artist": "Samuel Perin",
+   "illustration": "0c4e5799-bcc7-4f2e-807e-1337c54ccfe7",
+   "usd": 0.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkc/5/duskana-the-rage-mother?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg?1783913054",
+     "large": "https://cards.scryfall.io/large/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg?1783913054",
+     "png": "https://cards.scryfall.io/png/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.png?1783913054",
+     "art": "https://cards.scryfall.io/art_crop/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg?1783913054",
+     "border": "https://cards.scryfall.io/border_crop/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg?1783913054"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Duskana lidera um deck branco, vermelho e verde (Naya) que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Duskana custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Kudo, King Among Bears, Wilson, Refined Grizzly, Ayula, Queen Among Bears."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Kudo, King Among Bears",
+   "Wilson, Refined Grizzly",
+   "Ayula, Queen Among Bears",
+   "Mentor of the Meek"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 12,
+   "removal": 8,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Ao entrar, compra uma carta para cada criatura sua que é 2/2 originalmente. Criaturas 2/2 que atacam ganham +3/+3.",
+   "use": "Jogue muitas criaturas 2/2 e fichas 2/2. Elas atacam como 5/5, e Duskana enche a mão."
+  }
+ }
+}

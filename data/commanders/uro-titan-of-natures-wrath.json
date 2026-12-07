@@ -1,0 +1,954 @@
+{
+ "name": "Uro, Titan of Nature's Wrath",
+ "slug": "uro-titan-of-natures-wrath",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 2461,
+ "type": "Legendary Creature — Elder Giant",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/0/a0b6a71e-56cb-4d25-8f2b-7a4f1b60900d.jpg?1796047338",
+  "art": "https://cards.scryfall.io/art_crop/front/a/0/a0b6a71e-56cb-4d25-8f2b-7a4f1b60900d.jpg?1796047338",
+  "small": "https://cards.scryfall.io/small/front/a/0/a0b6a71e-56cb-4d25-8f2b-7a4f1b60900d.jpg?1796047338"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 24,
+ "strategies": {
+  "tokens": 0.15,
+  "stompy": 0.7,
+  "mill": 0.19,
+  "control": 0.2,
+  "combo": 0.27,
+  "spells": 0.06,
+  "reanimator": 0.18
+ },
+ "motors": {
+  "draw": 0.07,
+  "landfall": 1,
+  "counters": 0.06,
+  "lifegain": 0.06
+ },
+ "table": {
+  "engine": 0.7,
+  "reactive": 0.2
+ },
+ "tribes": {},
+ "topTags": [
+  "Lands Matter",
+  "Ramp",
+  "Landfall",
+  "Combo",
+  "Control",
+  "Mill"
+ ],
+ "oracle": "When Uro enters, sacrifice it unless it escaped.\nWhenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield.\nEscape—{G}{G}{U}{U}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",
+ "manaCost": "{1}{G}{U}",
+ "scryfall": "https://scryfall.com/card/thb/229/uro-titan-of-natures-wrath?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/uro-titan-of-natures-wrath",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tatyova, Benthic Druid",
+  "Aesi, Tyrant of Gyre Strait",
+  "Kroxa, Titan of Death's Hunger",
+  "Gretchen Titchwillow",
+  "Zimone, Quandrix Prodigy",
+  "Thrasios, Triton Hero"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Crystal Shard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.29,
+    "id": "b1c1d05b-92be-40d7-859f-75293a531a84"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Overflowing Basin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "6357d665-2b28-4747-ab43-b90176d78d42"
+   },
+   {
+    "name": "Restless Vinestalk",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "e5f3161d-3f69-4b06-ab73-c31fc0c1520c"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Waterlogged Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "54967b01-e160-42ad-afe2-59d1e19d45ec"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Ainok Wayfarer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "57695a9b-8f72-4ccc-a946-5d5037b09b8f"
+   },
+   {
+    "name": "Aurora Awakener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "61f16fea-0237-45bc-aee7-bcdf5546d87b"
+   },
+   {
+    "name": "Beanstalk Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "71096773-69dd-4fb7-a088-e0fe096eaf6b"
+   },
+   {
+    "name": "Blanchwood Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "9c6988b6-ade0-4cd5-b27c-146e5e7ae91f"
+   },
+   {
+    "name": "Bonny Pall, Clearcutter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.44,
+    "id": "4383ae7c-58ea-4354-93e4-677ad185c3bb"
+   },
+   {
+    "name": "Coiling Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "559ff1b1-018c-4e08-9531-8af20af47d05"
+   },
+   {
+    "name": "Coliseum Behemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "900206f1-7dd6-4db9-a430-73e560fd196b"
+   },
+   {
+    "name": "Colossal Skyturtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "f40bd797-4d12-4098-a1a8-d7e5b7b82ac9"
+   },
+   {
+    "name": "Cyclone Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d2b022cc-42ba-45b2-904f-183253a3920c"
+   },
+   {
+    "name": "Drowner of Truth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.24,
+    "id": "7a1d3c1d-1373-4ac4-bb26-9780976efc4f"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Hydroid Krasis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "52e5d3fe-46bc-4014-9819-5aa7c7e64838"
+   },
+   {
+    "name": "Insidious Fungus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.5,
+    "id": "d60d2e62-06da-410a-81ed-6cebb2632fb6"
+   },
+   {
+    "name": "Kairi, the Swirling Sky",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.75,
+    "id": "af7979d8-21f3-40ba-8a2e-7ebad210e48b"
+   },
+   {
+    "name": "Koma, World-Eater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.71,
+    "id": "c3b92caa-3401-4b11-9515-152f3e057c05"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Multani, Yavimaya's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "c37a0136-1c40-4cd1-8787-a25c377c1741"
+   },
+   {
+    "name": "Pummeler for Hire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "42208996-7b99-474e-aba7-75190d7ee8e2"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Shigeki, Jukai Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "ed8ea0da-c9d4-4158-aaa7-ebe2fe2b1e15"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Territory Culler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "9c249aa6-c65c-4572-8e2e-c3899638ecce"
+   },
+   {
+    "name": "Timeless Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "8b63ec86-670b-4acd-b14c-3d90acbde087"
+   },
+   {
+    "name": "Trygon Predator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "cdb88a22-8086-4bf7-89e8-cce929440dd8"
+   },
+   {
+    "name": "Candlekeep Sage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6f706ac3-0ad8-44ac-a99e-21c04075951d"
+   },
+   {
+    "name": "Fresh Start",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "96f7af08-ac05-45d0-979f-282943130c61"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Glacierwood Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "0f37fad7-2385-409b-8375-fa5dfbcad833"
+   },
+   {
+    "name": "Stillness in Motion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "a6289251-17e4-4987-96b9-2fb1a8f90e2a"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Decisive Denial",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f370b0b1-0b3b-4405-9a2b-5a4fee2b757a"
+   },
+   {
+    "name": "Eureka Moment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2e3c4532-62e9-4029-b0a5-1bf1a3424654"
+   },
+   {
+    "name": "Evacuation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "b11037bc-e719-461e-a89e-9c026dfd9fd4"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Heritage Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4f8fee37-a050-4329-8b10-46d150e7a95e"
+   },
+   {
+    "name": "Nature's Claim",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.84,
+    "id": "d24b6640-ef2f-4c92-beb3-afdf78f9c2d5"
+   },
+   {
+    "name": "Planar Genesis",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7fc9a10b-c9f9-4129-a671-ced0917ce78b"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Kiora, Behemoth Beckoner",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "7a61b1a6-a75f-47b0-b215-de9708b6d773"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Doppelgang",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "a2daec58-78ed-4da5-b3b0-b04f12b0acbd"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Incubation // Incongruity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "2c1ace2e-b3eb-4e60-adfd-9f40b8cd4416"
+   },
+   {
+    "name": "Mulch",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "9f6afdab-b41f-4713-b74a-e90e8bbbaf0a"
+   },
+   {
+    "name": "Oversimplify",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "4bfc75ff-3213-495d-9e46-3ba5e8b7b5d3"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Sami's Curiosity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "703ad0f3-bd05-42b0-85fb-0cd37807dc91"
+   },
+   {
+    "name": "Search for Tomorrow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a0c73a9-38a2-4a3d-938e-b81ba166f0ff"
+   },
+   {
+    "name": "Urban Evolution",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "85df7b1b-7cd6-499d-aa9d-5599a79a3512"
+   },
+   {
+    "name": "Winding Way",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.55,
+    "id": "d3340062-3071-4d8e-98f8-fd3343a011ad"
+   }
+  ],
+  "curve": [
+   9,
+   5,
+   18,
+   9,
+   2,
+   6,
+   4,
+   6
+  ],
+  "typeCounts": {
+   "Artefatos": 2,
+   "Terrenos": 40,
+   "Criaturas": 28,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 11,
+   "Planeswalkers": 1,
+   "Feitiços": 11
+  },
+  "usd": 24,
+  "priced": 60
+ },
+ "upgrades": [
+  {
+   "name": "Greater Good",
+   "id": "9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9",
+   "usd": 1.92,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Avenger of Zendikar",
+   "id": "c6f1e60f-a195-4590-80b0-86767de6c423",
+   "usd": 0.59,
+   "cmc": 7,
+   "type": "Creature — Elemental",
+   "synergy": 0.32,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Eternal Witness",
+   "id": "39704000-65d3-4d39-849e-a3b617376bbc",
+   "usd": 2.31,
+   "cmc": 3,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.3,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lotus Cobra",
+   "id": "b1e2b879-b697-4907-9207-fdee78c7d5f0",
+   "usd": 3.18,
+   "cmc": 2,
+   "type": "Creature — Snake",
+   "synergy": 0.32,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Scute Swarm",
+   "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277",
+   "usd": 3.51,
+   "cmc": 3,
+   "type": "Creature — Insect",
+   "synergy": 0.27,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "id": "5dbc2162-238d-492b-b629-94f771230d92",
+   "usd": 3.14,
+   "cmc": 3,
+   "type": "Creature — Elf Scout",
+   "synergy": 0.28,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Life from the Loam",
+   "id": "cdb6432f-3f56-4c92-b09a-2a5b64620c04",
+   "usd": 5.4,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.32,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Breeding Pool",
+   "id": "63e4dc07-c742-41bd-8301-861637908fd1",
+   "usd": 7.4,
+   "cmc": 0,
+   "type": "Land — Forest Island",
+   "synergy": 0.13,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Lands"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Uro, Titan of Nature's Wrath",
+    "Deadeye Navigator",
+    "Simic Growth Chamber",
+    "Spelunking"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "1409-1671-2895-5478"
+  },
+  {
+   "cards": [
+    "Uro, Titan of Nature's Wrath",
+    "Deadeye Navigator",
+    "Amulet of Vigor",
+    "Simic Growth Chamber"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "654-1409-1671-2895"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985",
+   "large": "https://cards.scryfall.io/large/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985",
+   "png": "https://cards.scryfall.io/png/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.png?1783927985",
+   "art": "https://cards.scryfall.io/art_crop/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985",
+   "border": "https://cards.scryfall.io/border_crop/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Richard Luong"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2021-02-12",
+   "artist": "Richard Luong",
+   "illustration": "44d87c06-dfbc-4408-9799-4c4275abc9f2",
+   "usd": 25.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/222/uro-titan-of-natures-wrath?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985",
+     "large": "https://cards.scryfall.io/large/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985",
+     "png": "https://cards.scryfall.io/png/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.png?1783927985",
+     "art": "https://cards.scryfall.io/art_crop/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985",
+     "border": "https://cards.scryfall.io/border_crop/front/6/f/6f3b4542-bf78-4450-a4e0-bf757445c3c3.jpg?1783927985"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Theros Beyond Death",
+   "setCode": "thb",
+   "released": "2020-01-24",
+   "artist": "Vincent Proce",
+   "illustration": "319b6606-dff4-4e49-a209-550c2aa69fa6",
+   "usd": 11.09,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/thb/343/uro-titan-of-natures-wrath?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/c/bcf6e4d1-1b4f-450c-a0fc-2d02313979ca.jpg?1783931465",
+     "large": "https://cards.scryfall.io/large/front/b/c/bcf6e4d1-1b4f-450c-a0fc-2d02313979ca.jpg?1783931465",
+     "png": "https://cards.scryfall.io/png/front/b/c/bcf6e4d1-1b4f-450c-a0fc-2d02313979ca.png?1783931465",
+     "art": "https://cards.scryfall.io/art_crop/front/b/c/bcf6e4d1-1b4f-450c-a0fc-2d02313979ca.jpg?1783931465",
+     "border": "https://cards.scryfall.io/border_crop/front/b/c/bcf6e4d1-1b4f-450c-a0fc-2d02313979ca.jpg?1783931465"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster 2",
+   "setCode": "mb2",
+   "released": "2024-08-02",
+   "artist": "Vincent Proce",
+   "illustration": "319b6606-dff4-4e49-a209-550c2aa69fa6",
+   "usd": 2.05,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mb2/93/uro-titan-of-natures-wrath?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/d/ed1f9061-4df3-4b3c-a8b1-1d62d354de4a.jpg?1783910592",
+     "large": "https://cards.scryfall.io/large/front/e/d/ed1f9061-4df3-4b3c-a8b1-1d62d354de4a.jpg?1783910592",
+     "png": "https://cards.scryfall.io/png/front/e/d/ed1f9061-4df3-4b3c-a8b1-1d62d354de4a.png?1783910592",
+     "art": "https://cards.scryfall.io/art_crop/front/e/d/ed1f9061-4df3-4b3c-a8b1-1d62d354de4a.jpg?1783910592",
+     "border": "https://cards.scryfall.io/border_crop/front/e/d/ed1f9061-4df3-4b3c-a8b1-1d62d354de4a.jpg?1783910592"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Uro lidera um deck azul e verde (Simic) que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Uro custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Tatyova, Benthic Druid, Rampaging Baloths, Bonny Pall, Clearcutter."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Tatyova, Benthic Druid",
+   "Rampaging Baloths",
+   "Bonny Pall, Clearcutter",
+   "Crystal Shard"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 6 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 10
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 15 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 19
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. A mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 9,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 19,
+   "tutor": 0,
+   "graveyard": 10,
+   "selfmill": 5,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Se não for conjurado do cemitério (escapar), é sacrificado ao entrar. Quando entra ou ataca, você ganha 3 de vida, compra uma carta e pode baixar um terreno.",
+   "use": "Jogue Uro cedo para o efeito e depois traga do cemitério."
+  }
+ }
+}

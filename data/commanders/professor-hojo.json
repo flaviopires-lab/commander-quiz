@@ -1,0 +1,845 @@
+{
+ "name": "Professor Hojo",
+ "slug": "professor-hojo",
+ "colors": [
+  "G"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 532,
+ "type": "Legendary Creature — Human Scientist",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.jpg?1783906351",
+  "art": "https://cards.scryfall.io/art_crop/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.jpg?1783906351",
+  "small": "https://cards.scryfall.io/small/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.jpg?1783906351"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 49,
+ "strategies": {
+  "voltron": 1,
+  "stompy": 0.2,
+  "combo": 0.07
+ },
+ "motors": {
+  "draw": 0.07,
+  "counters": 0.73,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.2,
+  "engine": 0.27
+ },
+ "tribes": {},
+ "topTags": [
+  "Equipment",
+  "Voltron",
+  "+1/+1 Counters",
+  "Artifacts",
+  "Activated Abilities",
+  "Aggro"
+ ],
+ "oracle": "The first activated ability you activate during your turn that targets a creature you control costs {2} less to activate.\nWhenever one or more creatures you control become the target of an activated ability, draw a card. This ability triggers only once each turn.",
+ "manaCost": "{1}{G}",
+ "scryfall": "https://scryfall.com/card/fic/69/professor-hojo?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/professor-hojo",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Agatha of the Vile Cauldron",
+  "Zirda, the Dawnwaker",
+  "Gargos, Vicious Watcher",
+  "Legolas, Master Archer",
+  "Ivy, Gleeful Spellthief",
+  "Anthousa, Setessan Hero"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Batterbone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "94266c32-774f-42fa-84d7-7b646c950587"
+   },
+   {
+    "name": "Brass Knuckles",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "63f4448c-a946-45a3-9bce-0d82105e7cc1"
+   },
+   {
+    "name": "Colossal Dreadmask",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "7230047e-4861-4168-9d74-115405b25660"
+   },
+   {
+    "name": "Glowcap Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "bafde87c-743d-4307-93e0-fbd30f5d92f6"
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e"
+   },
+   {
+    "name": "Hunter's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "ca2765df-edff-4607-843c-8528d5d4fce9"
+   },
+   {
+    "name": "Inspiring Statuary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "4f7e4c0a-683b-4b22-9ea5-ed6470b8b1d7"
+   },
+   {
+    "name": "Lavaspur Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 2.04,
+    "id": "e50709de-e6ef-4dbc-af1e-290fed279f34"
+   },
+   {
+    "name": "Loxodon Warhammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.32,
+    "id": "13eeff85-9e4a-46c9-841f-f3b1c556ef18"
+   },
+   {
+    "name": "Mask of Memory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982"
+   },
+   {
+    "name": "Mirage Mirror",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "e516bc14-749c-4da6-b5d3-cb5c16316e0c"
+   },
+   {
+    "name": "Power Matrix",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 5.29,
+    "id": "a578599c-7d90-4881-b59a-9cf64b90d917"
+   },
+   {
+    "name": "Sacred Armory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b05fde97-ab24-40c9-a1db-8844c3e62fc3"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Summoning Materia",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "176401fb-f87c-4085-9dac-e6c8a843e32e"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Sword of the Chosen",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "6de493a9-d1df-4507-b7c3-e775c4c50db9"
+   },
+   {
+    "name": "Thran Power Suit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "17bfb8c5-9105-41e4-a58f-9c9eee32b18a"
+   },
+   {
+    "name": "Trailblazer's Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.61,
+    "id": "aa05985b-e2cb-412f-a2ad-b8d723d9f451"
+   },
+   {
+    "name": "Trailblazer's Torch",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "0c4f76ae-e93b-4ca1-ac62-753707f6319e"
+   },
+   {
+    "name": "Weathered Runestone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "0fc2478f-e624-46fb-85af-1254564cd4d2"
+   },
+   {
+    "name": "Blast Zone",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "621b2ac3-a5d0-454d-9559-a1157914053a"
+   },
+   {
+    "name": "Forest",
+    "qty": 30,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Gingerbread Cabin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "3b583cc8-95e6-4772-afe3-d405b65836e0"
+   },
+   {
+    "name": "Mosswort Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "fbf2148a-e8d8-453f-9901-2941bf0d15d4"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Scavenger Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4412554b-73a3-4ca6-b8db-6d8466b60db5"
+   },
+   {
+    "name": "Damage Control Crew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "ad2cab87-691d-44fe-ab2f-33760b1feb0f"
+   },
+   {
+    "name": "Drix Fatemaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "1beb7566-305e-4091-bdc4-cf4c789ac05a"
+   },
+   {
+    "name": "Elvish Archdruid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 9.49,
+    "id": "006ff5a3-355b-4a7d-b402-bb3c8d32a585"
+   },
+   {
+    "name": "Elvish Herder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "3cb2b07e-3d50-4b85-be2a-c99e9c8ebf25"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Elvish Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "6d2f4a37-453f-4a2c-bfba-2d1227394c90"
+   },
+   {
+    "name": "Evolution Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4d89283e-9783-4006-9294-4ae0473d2ce6"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Lizard, Connors's Curse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5e0b9499-ee34-492f-a026-3cd9e407d906"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Metalwork Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 0.4,
+    "id": "d7e2d686-1fbc-449a-9af4-f00a71ff7911"
+   },
+   {
+    "name": "Sarinth Steelseeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "d96761b2-eb9c-4963-a496-ba53a01f4b17"
+   },
+   {
+    "name": "Saryth, the Viper's Fang",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "efae1856-af9b-4cd8-ac8a-1f1eb469d5db"
+   },
+   {
+    "name": "Scryb Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "885c122a-d350-420f-ba7b-4523a28e48a6"
+   },
+   {
+    "name": "Seeker of Skybreak",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.38,
+    "id": "d1f20175-8bfa-417a-912b-d6d472f091ab"
+   },
+   {
+    "name": "Spike Feeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": null,
+    "id": "090a5f1f-9a1a-4e93-8c33-a0204c2917d5"
+   },
+   {
+    "name": "Tangled Florahedron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "235d1ffc-72aa-40a2-95dc-3f6a8d495061"
+   },
+   {
+    "name": "Tanuki Transplanter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.29,
+    "id": "45ea5ead-9fd8-4909-96aa-d4e970891c93"
+   },
+   {
+    "name": "Thrun, Breaker of Silence",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "6d9f51dd-0393-4b3c-bea5-8f74634ab0e5"
+   },
+   {
+    "name": "Timberwatch Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.76,
+    "id": "38807f17-1cf2-4736-ad10-df6c8b1a9f55"
+   },
+   {
+    "name": "Topiary Lecturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "4f16a1c2-0a80-45e4-b025-3aa0c0b03812"
+   },
+   {
+    "name": "Undergrowth Leopard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "67ab8f9a-b17c-452f-b4ef-a3f91909e3de"
+   },
+   {
+    "name": "Viridian Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "bed8b8aa-2c1f-4a5b-af6e-16802b3b9453"
+   },
+   {
+    "name": "Wilson, Refined Grizzly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "dfe0daf8-43da-484b-baa1-76f8313c5a0c"
+   },
+   {
+    "name": "Wirewood Symbiote",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "d237f5cc-2b9b-4929-9697-72078bac4c77"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Broken Fall",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "d43f5349-a3f8-492d-a835-24a9f948741c"
+   },
+   {
+    "name": "Strong Back",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.24,
+    "id": "3f65afa5-e4f7-49c2-97f9-47ad5dbcacfa"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Biosynthic Burst",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "6d73a4a8-5d52-4c12-a96a-45cd202bcc62"
+   },
+   {
+    "name": "Heritage Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4f8fee37-a050-4329-8b10-46d150e7a95e"
+   },
+   {
+    "name": "Origin of Metalbending",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "25749f9a-260d-4bdc-bd28-429c12faa4a5"
+   },
+   {
+    "name": "Peerless Recycling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "5f72466c-505b-4371-9366-0fde525a37e6"
+   },
+   {
+    "name": "Ranger's Guile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "02392840-f0c4-462e-84ce-9a7cdd9f5efb"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Tribal Unity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.59,
+    "id": "f1379753-0a37-4e33-ac46-8ef33cb98b06"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Ezuri's Predation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb4184ef-88a5-4f89-a9cf-5b14a768d6ba"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Skyshroud Claim",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "71081c50-6498-4d45-a60a-6ec6e192d89f"
+   }
+  ],
+  "curve": [
+   9,
+   7,
+   21,
+   18,
+   6,
+   1,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 22,
+   "Terrenos": 36,
+   "Criaturas": 26,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 4
+  },
+  "usd": 49,
+  "priced": 58
+ },
+ "upgrades": [
+  {
+   "name": "Tyrite Sanctum",
+   "id": "27906645-7d43-4c18-a20b-8d683069351e",
+   "usd": 2.65,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.59,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Sword of the Animist",
+   "id": "64401acc-d080-4763-b67a-95164c11c69e",
+   "usd": 4.05,
+   "cmc": 2,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.54,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ulvenwald Tracker",
+   "id": "4da9e7d8-5f01-4d55-a0a8-afe5e7d5f8e4",
+   "usd": 6.42,
+   "cmc": 1,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.52,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Weatherseed Elf",
+   "id": "4e74f8ae-992b-40a6-87e3-7b321dba4ffa",
+   "usd": 0.2,
+   "cmc": 1,
+   "type": "Creature — Elf",
+   "synergy": 0.53,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Greenbelt Guardian",
+   "id": "2f6b0000-5fd3-483b-bac5-f9b888d8755b",
+   "usd": 0.21,
+   "cmc": 2,
+   "type": "Creature — Elf Ranger",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pip-Boy 3000",
+   "id": "c2248694-aab0-47a8-ae8b-8d5283075e10",
+   "usd": 4.74,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.44,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Commander's Plate",
+   "id": "19992dbd-7a6a-43d3-b1db-01716b2eed27",
+   "usd": 37.79,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.41,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Shadowspear",
+   "id": "939c6e19-4b27-4023-bb9c-ae440f91e21c",
+   "usd": 34.14,
+   "cmc": 1,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318",
+   "large": "https://cards.scryfall.io/large/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318",
+   "png": "https://cards.scryfall.io/png/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.png?1783906318",
+   "art": "https://cards.scryfall.io/art_crop/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318",
+   "border": "https://cards.scryfall.io/border_crop/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318"
+  },
+  "set": "Final Fantasy Commander",
+  "artist": "Danciao"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Danciao",
+   "illustration": "3c65ce19-a18a-4b11-a0ee-d74ba0db42b4",
+   "usd": 0.49,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/161/professor-hojo?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318",
+     "large": "https://cards.scryfall.io/large/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318",
+     "png": "https://cards.scryfall.io/png/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.png?1783906318",
+     "art": "https://cards.scryfall.io/art_crop/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318",
+     "border": "https://cards.scryfall.io/border_crop/front/1/c/1c43fe9e-7869-4f11-8fc1-b11caa8c3636.jpg?1783906318"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Danciao",
+   "illustration": "3c65ce19-a18a-4b11-a0ee-d74ba0db42b4",
+   "usd": 0.22,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/69/professor-hojo?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.jpg?1783906351",
+     "large": "https://cards.scryfall.io/large/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.jpg?1783906351",
+     "png": "https://cards.scryfall.io/png/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.png?1783906351",
+     "art": "https://cards.scryfall.io/art_crop/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.jpg?1783906351",
+     "border": "https://cards.scryfall.io/border_crop/front/1/0/107ffe2e-47eb-43de-bc9e-c68013b62912.jpg?1783906351"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Professor Hojo lidera um deck mono-verde que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Professor Hojo custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Seeker of Skybreak, Elvish Herder, Saryth, the Viper's Fang."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Seeker of Skybreak",
+   "Elvish Herder",
+   "Saryth, the Viper's Fang",
+   "Spike Feeder"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 0,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "A primeira habilidade do turno que mira sua criatura custa 2 a menos. Mirar suas criaturas com habilidades compra uma carta.",
+   "use": "Use criaturas com habilidades ativadas."
+  }
+ }
+}

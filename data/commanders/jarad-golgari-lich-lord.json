@@ -1,0 +1,913 @@
+{
+ "name": "Jarad, Golgari Lich Lord",
+ "slug": "jarad-golgari-lich-lord",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 5985,
+ "type": "Legendary Creature — Zombie Elf",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.jpg?1783907026",
+  "art": "https://cards.scryfall.io/art_crop/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.jpg?1783907026",
+  "small": "https://cards.scryfall.io/small/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.jpg?1783907026"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 31,
+ "strategies": {
+  "stompy": 0.12,
+  "aristocrats": 0.27,
+  "burn": 0.09,
+  "mill": 0.54,
+  "combo": 0.17,
+  "reanimator": 1
+ },
+ "motors": {
+  "landfall": 0.09,
+  "counters": 0.14,
+  "lifegain": 0.07
+ },
+ "table": {
+  "engine": 0.12
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Graveyard",
+  "Dredge",
+  "Mill",
+  "Self-Mill",
+  "Sacrifice"
+ ],
+ "oracle": "Jarad gets +1/+1 for each creature card in your graveyard.\n{1}{B}{G}, Sacrifice another creature: Each opponent loses life equal to the sacrificed creature's power.\nSacrifice a Swamp and a Forest: Return this card from your graveyard to your hand.",
+ "manaCost": "{B}{B}{G}{G}",
+ "scryfall": "https://scryfall.com/card/tdc/293/jarad-golgari-lich-lord?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/jarad-golgari-lich-lord",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Meren of Clan Nel Toth",
+  "Mazirek, Kraul Death Priest",
+  "Izoni, Thousand-Eyed",
+  "Varolz, the Scar-Striped",
+  "Savra, Queen of the Golgari",
+  "Old Stickfingers"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bonehoard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.73,
+    "id": "57c0258f-f464-4f52-b234-ba44a76d932a"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "92d4646c-a375-4835-aa58-8bb77d1a5abf"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Svogthos, the Restless Tomb",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "ffe08b0f-bb53-40b9-8057-10b60070459b"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Boneyard Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "605038e9-2840-4c2d-bd7a-1004ae210e2a"
+   },
+   {
+    "name": "Brawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.7,
+    "id": "8c05568e-fa50-46e9-aec4-1ba5e814029e"
+   },
+   {
+    "name": "Daemogoth Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.93,
+    "id": "c2f18828-ade7-4b99-97b2-e34bc2fdb68c"
+   },
+   {
+    "name": "Disciple of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "01ea8333-38a8-4b7b-9f03-c5534df28353"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Ghoultree",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.34,
+    "id": "9c99fe73-5fe1-4fcb-8099-73c4a6fd0d35"
+   },
+   {
+    "name": "Glowspore Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "a7978a10-795a-414a-a824-b65f7ba543bc"
+   },
+   {
+    "name": "Golgari Findbroker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "eb6104f6-127f-4ab8-94bb-d98783ecb377"
+   },
+   {
+    "name": "Golgari Grave-Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.11,
+    "id": "d332acbc-6224-43bc-a509-3a7edc877423"
+   },
+   {
+    "name": "Golgari Thug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "6a8c5d3b-71b4-4e99-82e9-dfc0b98698b0"
+   },
+   {
+    "name": "Honest Rutstein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "259ddf66-76af-4857-83c3-c812327a6e23"
+   },
+   {
+    "name": "Izoni, Thousand-Eyed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "75955b0e-12d6-40ba-aab5-b7b7e2bde121"
+   },
+   {
+    "name": "Lhurgoyf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "ea5d550a-bd8b-4f9e-ac7d-c35ebbe313e6"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Lord of Extinction",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.83,
+    "id": "4aaf4d64-b5ef-44ae-b25a-7a5ea8f72170"
+   },
+   {
+    "name": "Molderhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "ba88e031-b194-4621-9e97-2f33ee46f6d0"
+   },
+   {
+    "name": "Mortivore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "beeaaef1-5cd9-402a-982e-2cb4e69cfaca"
+   },
+   {
+    "name": "Nighthowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "b76dab3d-1788-4ab7-8d2b-70f7787cf935"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Old Stickfingers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1226b247-97f3-4afa-9698-0be701ff71b8"
+   },
+   {
+    "name": "Phytotitan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.65,
+    "id": "e0e6eedf-8f5a-407e-b15b-48e19df20bed"
+   },
+   {
+    "name": "Primal Witchstalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "04e64af7-cca1-499e-8951-f386e84c8b5b"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Revenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "307a8465-9e33-4441-b512-a112e8524328"
+   },
+   {
+    "name": "Rhizome Lurcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "db9ce92b-79cc-4e26-b511-30ae8ea6a2a1"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Shriekmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "ed2d62c2-85c9-4fd4-8a7e-0017640606be"
+   },
+   {
+    "name": "Skull Prophet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126"
+   },
+   {
+    "name": "Splinterfright",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d4d5aafc-b1a6-4387-b9bf-59fca23fff94"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Stinkweed Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.63,
+    "id": "2ab08d69-210b-4b06-88a2-45281a1a4e1e"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Yargle and Multani",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.94,
+    "id": "9c15e244-14cc-46a5-abd4-66a58d1c0dd0"
+   },
+   {
+    "name": "Crawling Sensation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d60bde4-5418-483f-9a75-17cf61927749"
+   },
+   {
+    "name": "Deadbridge Chant",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "e67b8f21-c173-4d1d-8224-2eba4bcc6975"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Corpse Churn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "c151c2e9-a7d1-42ee-a68c-885df78db53e"
+   },
+   {
+    "name": "Gnaw to the Bone",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "416148c8-13d3-46d3-ac93-6eb7cbab2881"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Overwhelming Remorse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "202cbfa4-3b3d-47fd-84a6-892692c906d6"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Commune with the Gods",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "67d95f6f-3ff0-483d-b98f-ccb4fb5715f4"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Drown in Filth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "22feacda-01e0-4f0d-a3c7-a22e3d40bf4e"
+   },
+   {
+    "name": "Grim Flowering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "65222b42-8375-4c7a-b0fc-d6fb81876202"
+   },
+   {
+    "name": "Jarad's Orders",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "c59171ce-7dc6-4dd9-a124-3c2c3028d93d"
+   },
+   {
+    "name": "Mulch",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "9f6afdab-b41f-4713-b74a-e90e8bbbaf0a"
+   },
+   {
+    "name": "Rise of the Witch-king",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "3f440fa1-5387-41d6-a80f-5b19dbb21514"
+   },
+   {
+    "name": "Treasured Find",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9317b616-eabe-461a-bd60-6dd8620becb4"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   6,
+   3,
+   14,
+   14,
+   11,
+   7,
+   5,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 36,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 10
+  },
+  "usd": 31,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Wight of the Reliquary",
+   "id": "a8c6ee26-fa74-4859-9a94-89b476d218d2",
+   "usd": 0.52,
+   "cmc": 2,
+   "type": "Creature — Zombie Knight",
+   "synergy": 0.32,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Underrealm Lich",
+   "id": "30c94b1b-35be-4c98-b279-80d95b28201e",
+   "usd": 9.8,
+   "cmc": 5,
+   "type": "Creature — Zombie Elf Shaman",
+   "synergy": 0.34,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Aftermath Analyst",
+   "id": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259",
+   "usd": 2.05,
+   "cmc": 2,
+   "type": "Creature — Elf Detective",
+   "synergy": 0.33,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.25,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "World Shaper",
+   "id": "cc765da4-4bca-4250-80e4-05575d6fa98c",
+   "usd": 5.74,
+   "cmc": 4,
+   "type": "Creature — Merfolk Shaman",
+   "synergy": 0.31,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Life from the Loam",
+   "id": "cdb6432f-3f56-4c92-b09a-2a5b64620c04",
+   "usd": 5.4,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.29,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Fiend Artisan",
+   "id": "6cd9d800-6d31-42e2-87d2-772db0ff95ed",
+   "usd": 4.29,
+   "cmc": 2,
+   "type": "Creature — Nightmare",
+   "synergy": 0.3,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Buried Alive",
+   "id": "76878b19-2916-4f3f-bee5-20846bc9e2db",
+   "usd": 2.31,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.26,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Jarad, Golgari Lich Lord",
+    "Jumbo Cactuar"
+   ],
+   "results": [
+    "Near-infinite lifeloss",
+    "Each opponent loses the game"
+   ],
+   "id": "182-6323"
+  },
+  {
+   "cards": [
+    "Jarad, Golgari Lich Lord",
+    "Wall of Blood"
+   ],
+   "results": [
+    "Each opponent loses the game",
+    "Near-infinite lifeloss"
+   ],
+   "id": "182-2749"
+  },
+  {
+   "cards": [
+    "Jarad, Golgari Lich Lord",
+    "Phyrexian Devourer"
+   ],
+   "results": [
+    "Near-infinite damage"
+   ],
+   "id": "182-4899"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Svetlin Velinov",
+   "illustration": "3115f55d-f683-4062-9ddb-152bd82c7e46",
+   "usd": 2.68,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/DDJ-45/jarad-golgari-lich-lord?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/3/f3c93280-498c-4242-8dab-349c7daee355.jpg?1795429526",
+     "large": "https://cards.scryfall.io/large/front/f/3/f3c93280-498c-4242-8dab-349c7daee355.jpg?1795429526",
+     "png": "https://cards.scryfall.io/png/front/f/3/f3c93280-498c-4242-8dab-349c7daee355.png?1795429526",
+     "art": "https://cards.scryfall.io/art_crop/front/f/3/f3c93280-498c-4242-8dab-349c7daee355.jpg?1795429526",
+     "border": "https://cards.scryfall.io/border_crop/front/f/3/f3c93280-498c-4242-8dab-349c7daee355.jpg?1795429526"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Tarkir: Dragonstorm Commander",
+   "setCode": "tdc",
+   "released": "2025-04-11",
+   "artist": "Eric Deschamps",
+   "illustration": "8aa7510c-af9a-4633-8cfb-d86365ed8174",
+   "usd": 3.04,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tdc/293/jarad-golgari-lich-lord?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.jpg?1783907026",
+     "large": "https://cards.scryfall.io/large/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.jpg?1783907026",
+     "png": "https://cards.scryfall.io/png/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.png?1783907026",
+     "art": "https://cards.scryfall.io/art_crop/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.jpg?1783907026",
+     "border": "https://cards.scryfall.io/border_crop/front/6/8/6870b355-e53d-4fa2-887b-0f0445bcd9c5.jpg?1783907026"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Jarad lidera um deck preto e verde (Golgari) que traz criaturas poderosas de volta do cemitério, fazendo as criaturas crescerem a cada turno. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Jarad custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Lord of Extinction, Splinterfright, Skull Prophet."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Lord of Extinction",
+   "Splinterfright",
+   "Skull Prophet",
+   "Old Stickfingers"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 15,
+   "selfmill": 14,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Ganha +1/+1 para cada criatura no seu cemitério. Pagando 3 e sacrificando outra criatura, cada oponente perde vida igual ao poder dela.",
+   "use": "Encha o cemitério e sacrifique criaturas grandes para tirar vida de todos de uma vez."
+  }
+ }
+}

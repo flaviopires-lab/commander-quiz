@@ -1,0 +1,968 @@
+{
+ "name": "Stenn, Paranoid Partisan",
+ "slug": "stenn-paranoid-partisan",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 758,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.jpg?1783921274",
+  "art": "https://cards.scryfall.io/art_crop/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.jpg?1783921274",
+  "small": "https://cards.scryfall.io/small/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.jpg?1783921274"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 26,
+ "strategies": {
+  "voltron": 0.08,
+  "stompy": 0.08,
+  "control": 0.29,
+  "combo": 0.4,
+  "spells": 0.11
+ },
+ "motors": {
+  "draw": 0.11,
+  "blink": 0.11,
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.11,
+  "reactive": 0.29
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Enchantress",
+  "Combo",
+  "Control",
+  "Stax",
+  "Pillow Fort"
+ ],
+ "oracle": "As Stenn enters, choose a card type other than creature or land.\nSpells you cast of the chosen type cost {1} less to cast.\n{1}{W}{U}: Exile Stenn. Return it to the battlefield under its owner's control at the beginning of the next end step.",
+ "manaCost": "{W}{U}",
+ "scryfall": "https://scryfall.com/card/dmu/221/stenn-paranoid-partisan?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/stenn-paranoid-partisan",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Urza, Lord Protector",
+  "Grand Arbiter Augustin IV",
+  "Elminster",
+  "Taigam, Ojutai Master",
+  "Oji, the Exquisite Blade",
+  "Raff Capashen, Ship's Mage"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Crystal Chimes",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.86,
+    "id": "17a453d0-c195-47fd-ad6b-d31c86faef71"
+   },
+   {
+    "name": "Dreamstone Hedron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "d0a27816-7ee9-4fa1-aa01-78796ad62337"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Fractured Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "aeaa7115-bebe-4650-9575-f7855c0055cd"
+   },
+   {
+    "name": "Golden Egg",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "525142c3-f17c-4e02-a02d-fa385215aa12"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Prismatic Lens",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "74e8d3a8-5937-4108-b2fe-23e049379345"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Skycloud Egg",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "e588cc41-4b86-4e93-94e8-dd765b27ab63"
+   },
+   {
+    "name": "Sleeper Dart",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "311f827a-1585-483e-b0fd-3dc05969b485"
+   },
+   {
+    "name": "Spare Supplies",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a53baf25-1782-427b-a9dd-fc9b8dc6444f"
+   },
+   {
+    "name": "Adarkar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.48,
+    "id": "42e0aa15-639a-4e88-9bd8-ce5e7c7d7649"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Idyllic Beachfront",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "c50ec22c-decb-419f-ae52-78ea1706eb11"
+   },
+   {
+    "name": "Irrigated Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f94855f6-9aa8-4635-a1c1-8713f9d7aa13"
+   },
+   {
+    "name": "Island",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Lonely Arroyo",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "4b778b63-e5fc-4d63-a93b-4372f32cade2"
+   },
+   {
+    "name": "Plains",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Seachrome Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "9ed7441f-f624-49c8-8611-d9bba0e441ac"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Deepchannel Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "1b742172-7118-45e7-9945-62bd77d94e85"
+   },
+   {
+    "name": "Deepway Navigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "d988e28b-fa60-4b60-8229-7a15932c784b"
+   },
+   {
+    "name": "Don & Leo, Problem Solvers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "d239beaf-4f5b-494e-be5c-ffa8b6e28bde"
+   },
+   {
+    "name": "Entity Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "ae54d697-6d06-4af1-a617-8a47a6ab9c01"
+   },
+   {
+    "name": "Fear of Failed Tests",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "a87c39df-7636-454b-8485-a1cc9362fd84"
+   },
+   {
+    "name": "Fear of Impostors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "bdee441e-14ab-42d1-b447-5a6488fd713a"
+   },
+   {
+    "name": "Fear of Sleep Paralysis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.43,
+    "id": "845e9d68-11a9-4759-a031-13464d337e12"
+   },
+   {
+    "name": "Hydro-Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "099f8400-d70a-48ef-8ff6-645eae97e072"
+   },
+   {
+    "name": "Merrow Skyswimmer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "075b419a-fd44-4a9a-8c40-474562b7e11a"
+   },
+   {
+    "name": "Mesa Enchantress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.87,
+    "id": "c4f9e9fc-8b89-40ee-9b20-10e4a23e6333"
+   },
+   {
+    "name": "Spellbook Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "cc44eaa4-59a4-419e-b1d1-d92f354ff588"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Starnheim Courser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "89acced7-347b-40eb-b22b-96ce099c8ebc"
+   },
+   {
+    "name": "Textbook Tabulator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "56f54fee-b48d-4582-8982-ca4c7b8ef553"
+   },
+   {
+    "name": "Tributary Vaulter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "a1db2c83-41d1-4cc6-b9a3-fed504b01127"
+   },
+   {
+    "name": "Wanderbrine Preacher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "3fc3f5f2-5a83-4358-8f23-42f26f345140"
+   },
+   {
+    "name": "Cartouche of Knowledge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "d68158bf-07c1-43a6-b6e9-bf5f5614b95f"
+   },
+   {
+    "name": "Cast Out",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "4b491874-4be1-496a-bf04-abe1f5af4482"
+   },
+   {
+    "name": "Citadel Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "9c13bc7c-a536-44d0-8c89-49ff33bee326"
+   },
+   {
+    "name": "Control Magic",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.65,
+    "id": "84992800-9bad-4598-afd4-f1e59d2e0956"
+   },
+   {
+    "name": "Copy Enchantment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.83,
+    "id": "ce82b316-8982-41bf-a990-6b776a9e83ac"
+   },
+   {
+    "name": "Duelist's Heritage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "166411ca-cbfb-4636-a422-27b53c1faa76"
+   },
+   {
+    "name": "Estrid's Invocation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "8920e7e4-d89e-4ff9-8922-27fdc2f8ed6e"
+   },
+   {
+    "name": "Future Sight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "639cb483-ffe2-4abc-a050-5cdc8aebd5a2"
+   },
+   {
+    "name": "Grasp of Fate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "43787574-7700-47ab-b57c-98ef968cce71"
+   },
+   {
+    "name": "Hoofprints of the Stag",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "af609bbd-2ed0-4a2b-b3e3-7120e86da9ce"
+   },
+   {
+    "name": "Lofty Dreams",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "a2908ed1-517e-4f1a-94e5-b06fb033c1a6"
+   },
+   {
+    "name": "Nine Lives",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "e70b7a73-484e-48f1-944c-3d38866cdc20"
+   },
+   {
+    "name": "Omen of the Sea",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "e7175448-d126-4402-96db-5392f95138b4"
+   },
+   {
+    "name": "Out of Time",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "053d6b3b-72d4-4a55-a79e-0a601aecf108"
+   },
+   {
+    "name": "Prayer of Binding",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6c50732e-ea23-4280-93c5-1b5b21b22d84"
+   },
+   {
+    "name": "Psychic Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "ef419666-2bb5-40bc-90bf-c1c4d7793141"
+   },
+   {
+    "name": "Roiling Dragonstorm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "455f4c96-684b-4b14-bd21-6799da2e1fa7"
+   },
+   {
+    "name": "Rousing Read",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "c82be2ca-8350-4cf5-83b6-e8b60a9e21c6"
+   },
+   {
+    "name": "Spiral into Solitude",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "e7a12664-a930-4159-8311-19862488fb05"
+   },
+   {
+    "name": "Tenuous Truce",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "f511555a-09aa-41f8-b240-c21f911a57b4"
+   },
+   {
+    "name": "Trial of Knowledge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "e130c5fe-4c75-4657-aaaf-64f51b2497bc"
+   },
+   {
+    "name": "Banishing Betrayal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "1ae9d2f3-7a9f-433a-aa1f-14337ae6f9d4"
+   },
+   {
+    "name": "Brush Off",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "151eab82-d20f-433b-b3bb-1d44e2871d5c"
+   },
+   {
+    "name": "Keep Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4ab1601c-634c-4f21-8926-ba3cb92008c1"
+   },
+   {
+    "name": "Mana Sculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "200c8e3d-c53b-40c7-a29a-fccc1281bfc6"
+   },
+   {
+    "name": "Mirrorform",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 1.78,
+    "id": "55d30256-f5d8-4f61-a3f5-878970ced6d1"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Syncopate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "83e1cd8d-5b97-427a-be75-2a1947f9c59b"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Ondu Inversion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.92,
+    "id": "b6e6be8c-41c3-4348-a8dd-b40ceb24e9b4"
+   },
+   {
+    "name": "Open the Vaults",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.78,
+    "id": "e5c5a822-0f5e-4b5f-b969-b27324e4543f"
+   },
+   {
+    "name": "Procrastinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "1edb449d-620f-4e21-9d76-2c840635eb9d"
+   },
+   {
+    "name": "Suppression Ray",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "0cccd328-457a-48ab-97fb-4bc319db2e60"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   5,
+   3,
+   21,
+   16,
+   6,
+   7,
+   4,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 13,
+   "Terrenos": 36,
+   "Criaturas": 16,
+   "Encantamentos": 21,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 6
+  },
+  "usd": 26,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Cloud Key",
+   "id": "b851ab76-e40e-4232-b120-0bc1905ef0b4",
+   "usd": 2.19,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.35,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Etherium Sculptor",
+   "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b",
+   "usd": 0.8,
+   "cmc": 2,
+   "type": "Artifact Creature — Vedalken Artificer",
+   "synergy": 0.29,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Foundry Inspector",
+   "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mystic Forge",
+   "id": "bc0de77a-c503-4000-9eb5-aa28a5e91082",
+   "usd": 3.67,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.29,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Reality Chip",
+   "id": "d859de3a-0be1-4e66-b438-1c3d4ee756cd",
+   "usd": 3.76,
+   "cmc": 2,
+   "type": "Legendary Artifact Creature — Equipment Jellyfish",
+   "synergy": 0.25,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sensei's Divining Top",
+   "id": "e5142b7a-e580-4737-a4aa-2590f6610ceb",
+   "usd": 34.73,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.23,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ancient Den",
+   "id": "d9a7b0f6-97f9-4937-865c-e25c142c3ed7",
+   "usd": 2.81,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.17,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Sol Ring",
+   "id": "f01703b6-b81f-4618-83cb-96aae2dab86f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": -0.12,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Sensei's Divining Top",
+    "Mystic Forge",
+    "Stenn, Paranoid Partisan"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite storm count"
+   ],
+   "id": "985-5078-5645"
+  },
+  {
+   "cards": [
+    "Sensei's Divining Top",
+    "The Reality Chip",
+    "Stenn, Paranoid Partisan"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite storm count"
+   ],
+   "id": "5078-5243-5645"
+  },
+  {
+   "cards": [
+    "Sensei's Divining Top",
+    "Stenn, Paranoid Partisan",
+    "Crystal Skull, Isu Spyglass"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Near-infinite storm count",
+    "Infinite draw triggers"
+   ],
+   "id": "5078-5645-5741"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207",
+   "large": "https://cards.scryfall.io/large/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207",
+   "png": "https://cards.scryfall.io/png/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.png?1783921207",
+   "art": "https://cards.scryfall.io/art_crop/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207",
+   "border": "https://cards.scryfall.io/border_crop/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207"
+  },
+  "set": "Dominaria United",
+  "artist": "Tyler Crook"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Dominaria United",
+   "setCode": "dmu",
+   "released": "2022-09-09",
+   "artist": "Tyler Crook",
+   "illustration": "06fac047-e410-4cfb-808c-c35e9e320b7f",
+   "usd": 0.42,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmu/361/stenn-paranoid-partisan?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207",
+     "large": "https://cards.scryfall.io/large/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207",
+     "png": "https://cards.scryfall.io/png/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.png?1783921207",
+     "art": "https://cards.scryfall.io/art_crop/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207",
+     "border": "https://cards.scryfall.io/border_crop/front/1/c/1cb5bd07-b456-4f0e-9e39-2c4a89b32327.jpg?1783921207"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria United",
+   "setCode": "dmu",
+   "released": "2022-09-09",
+   "artist": "Mila Pesic",
+   "illustration": "7552d508-a0ce-44b9-9cc3-faee7b69f676",
+   "usd": 0.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmu/221/stenn-paranoid-partisan?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.jpg?1783921274",
+     "large": "https://cards.scryfall.io/large/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.jpg?1783921274",
+     "png": "https://cards.scryfall.io/png/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.png?1783921274",
+     "art": "https://cards.scryfall.io/art_crop/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.jpg?1783921274",
+     "border": "https://cards.scryfall.io/border_crop/front/0/7/07177a8e-5ded-4084-a22f-2d8fe933de7a.jpg?1783921274"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Stenn lidera um deck branco e azul (Azorius) que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Stenn custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Starnheim Courser, Mesa Enchantress, Sleeper Dart."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Starnheim Courser",
+   "Mesa Enchantress",
+   "Sleeper Dart",
+   "Golden Egg"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "5 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 5
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "19 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 19
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 19,
+   "removal": 5,
+   "wipe": 2,
+   "counter": 5,
+   "ramp": 12,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Escolha um tipo: mágicas desse tipo custam 1 a menos. Pagando 3, se exila e volta.",
+   "use": "Escolha o tipo de carta mais comum no deck, como artefato ou mágica instantânea. Exile Stenn para protegê-lo de remoções."
+  }
+ }
+}

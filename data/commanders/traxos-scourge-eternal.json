@@ -1,0 +1,922 @@
+{
+ "name": "Traxos, Scourge Eternal",
+ "slug": "traxos-scourge-eternal",
+ "colors": [],
+ "universe": "magic",
+ "popularity": 56,
+ "type": "Legendary Artifact Creature — Dragon Construct",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046",
+  "art": "https://cards.scryfall.io/art_crop/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046",
+  "small": "https://cards.scryfall.io/small/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 56,
+ "strategies": {
+  "voltron": 0.33
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Equipment",
+  "Vehicles",
+  "Voltron"
+ ],
+ "oracle": "Trample\nTraxos doesn't untap during your untap step.\nWhenever you cast an artifact or creature spell, untap Traxos.",
+ "manaCost": "{4}",
+ "scryfall": "https://scryfall.com/card/fra/280/traxos-scourge-eternal?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/traxos-scourge-eternal",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Syr Ginger, the Meal Ender",
+  "Liberator, Urza's Battlethopter",
+  "Hope of Ghirapur",
+  "Karn, Legacy Reforged",
+  "Karn, Silver Golem",
+  "The Peregrine Dynamo"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Assault Suit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "92b22076-b04e-4d65-9d9c-d3e4c7a3cf1c"
+   },
+   {
+    "name": "Barrow-Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "f0eb7284-78a5-4b5e-8f6d-6be540e0bef8"
+   },
+   {
+    "name": "Bloodforged Battle-Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.99,
+    "id": "14f12690-377e-46ae-bbae-f17c27b6acb4"
+   },
+   {
+    "name": "Brass Knuckles",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "63f4448c-a946-45a3-9bce-0d82105e7cc1"
+   },
+   {
+    "name": "Campfire",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.51,
+    "id": "34b64d10-c012-4370-b475-755c4025a348"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dreamstone Hedron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "d0a27816-7ee9-4fa1-aa01-78796ad62337"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Fleetfeather Sandals",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "2222f499-09f9-45a6-8255-9de79df76f1c"
+   },
+   {
+    "name": "Geometric Nexus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "3f200a52-ecf6-4890-9307-e9296080ff9a"
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Ichor Wellspring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.67,
+    "id": "1ccdb407-ac8f-4736-89d3-ab0d086096ea"
+   },
+   {
+    "name": "Inscribed Tablet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "699d8655-d250-4ab6-92c5-376979bbabc7"
+   },
+   {
+    "name": "Jalum Tome",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "3d2db45f-4cdb-4b7f-a270-44b2b1482f69"
+   },
+   {
+    "name": "Lantern of Revealing",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "2f43d21a-4400-4770-95a9-ce074ee68232"
+   },
+   {
+    "name": "Lunatic Pandora",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "d6e1e3e7-20d4-42cb-ad22-60356b9e8fdc"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Mind's Eye",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 3.92,
+    "id": "5a0e1ef4-fdb1-42bd-8e46-ba84cf850939"
+   },
+   {
+    "name": "Mobile Garrison",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "da443378-f5cb-4240-9524-2c40ec17c933"
+   },
+   {
+    "name": "Navigation Orb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "d512a77e-2435-4695-9408-df8e17dd1fbd"
+   },
+   {
+    "name": "Nettlecyst",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 4.92,
+    "id": "0a7cb0f8-2946-4b00-a192-0b31c8e1ec5c"
+   },
+   {
+    "name": "Nevinyrral's Disk",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.02,
+    "id": "36fb6ee3-bd54-4e5b-b055-c2c42515c162"
+   },
+   {
+    "name": "Oblivion Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "f0cd5548-ce7b-493a-8119-62f000839e4d"
+   },
+   {
+    "name": "Pristine Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6b6307f3-bc63-463c-8ffc-a8b8b829e5d7"
+   },
+   {
+    "name": "Rogue's Gloves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "794fe9d4-2af4-40b0-bbb2-8015b6206972"
+   },
+   {
+    "name": "Stonespeaker Crystal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2b8879fb-0881-4430-ab43-281eb4e658f2"
+   },
+   {
+    "name": "Strixhaven Stadium",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "421674ee-4b85-4942-b166-952598165826"
+   },
+   {
+    "name": "Tarrian's Soulcleaver",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.76,
+    "id": "99413817-1218-4947-b12f-9a952b095a89"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Thran Power Suit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "17bfb8c5-9105-41e4-a58f-9c9eee32b18a"
+   },
+   {
+    "name": "Trailblazer's Torch",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "0c4f76ae-e93b-4ca1-ac62-753707f6319e"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Worn Powerstone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "ace686ad-9e3f-41b3-b8eb-d1b6d45eb4e1"
+   },
+   {
+    "name": "Arch of Orazca",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "581dcadd-7de4-4b39-bab0-d3567194a252"
+   },
+   {
+    "name": "Arid Archway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.6,
+    "id": "3f8c8fa2-12ab-4f6a-9f7a-2bc69e9ba024"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Basilisk Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "4a306025-d429-4006-b7ed-bdb287e83f57"
+   },
+   {
+    "name": "Captivating Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "1d1a645e-85c7-4044-b817-6e24744d245e"
+   },
+   {
+    "name": "Conduit Pylons",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "5ffa48cc-b991-4d47-b7ec-cf678915c758"
+   },
+   {
+    "name": "Crystal Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "6f6f9d3d-600d-43f3-a915-612e5d53aaa1"
+   },
+   {
+    "name": "Demolition Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "0c7e51b6-4898-4632-b39c-3ce438caa882"
+   },
+   {
+    "name": "Gond Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.96,
+    "id": "746672d9-7c6b-415e-9f34-3cc3ac557008"
+   },
+   {
+    "name": "Heap Gate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "68489d65-1978-48b1-a903-2ef38c583239"
+   },
+   {
+    "name": "Hidden Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "4ba8f2e7-8357-4862-97dc-1942d066023a"
+   },
+   {
+    "name": "Mirrex",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.8,
+    "id": "54a702cd-ca49-4570-b47e-8b090452a3c3"
+   },
+   {
+    "name": "Mishra's Factory",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "6e9fec20-a52c-42c0-9928-c572d9e1b21f"
+   },
+   {
+    "name": "Opal Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "912553e7-1e67-4045-84fd-0a791754cf6c"
+   },
+   {
+    "name": "Pit of Offerings",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "bc7d3957-b483-4a1f-a244-293c90032f5e"
+   },
+   {
+    "name": "Promising Vein",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "e9681a54-6413-4ff4-b6b1-ee4decb25bfa"
+   },
+   {
+    "name": "Ruins of Oran-Rief",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "d1159ef6-f3ac-42a0-ae46-7d5eb9b3a6eb"
+   },
+   {
+    "name": "Snow-Covered Wastes",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.55,
+    "id": "87870792-e429-4eba-8193-cdce5c7b6c55"
+   },
+   {
+    "name": "Tyrite Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.65,
+    "id": "27906645-7d43-4c18-a20b-8d683069351e"
+   },
+   {
+    "name": "Unknown Shores",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.09,
+    "id": "492181e4-5825-45d4-b8a1-37f29c32a845"
+   },
+   {
+    "name": "Wastes",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "baf8f4f2-9f25-4cd2-8d78-1041e134aeac"
+   },
+   {
+    "name": "Aetherjacket",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "0a29c8a5-fd98-422c-9518-2db0993495e5"
+   },
+   {
+    "name": "Boulderborn Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "50c6e815-bfe7-4599-9227-d36504a3640f"
+   },
+   {
+    "name": "Breaker of Creation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.31,
+    "id": "72449552-aa2c-4ae3-846f-df523c5e6078"
+   },
+   {
+    "name": "Cartographer's Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "dbd8115e-4cb3-49b6-b74f-8fcfa28c6404"
+   },
+   {
+    "name": "Drillworks Mole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9803002e-08f8-4533-b645-7e54d18bbc54"
+   },
+   {
+    "name": "Eldrazi Devastator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.31,
+    "id": "04b13e32-01b9-4a86-a3df-ca8b784c6a6c"
+   },
+   {
+    "name": "Filigree Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "875df3ef-fab4-455f-bfdb-8f6361b27bf6"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Frogmite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "b2991802-e313-40de-b167-0ede5efff101"
+   },
+   {
+    "name": "Gatekeeper Gargoyle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "4bbdd54e-5d7e-4e4b-8d59-4e3f46877d39"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Glaring Fleshraker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.2,
+    "id": "80c2a3c7-1486-4ff9-88ec-79ec67a437f8"
+   },
+   {
+    "name": "Hovermyr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "95e4e445-8333-4cb4-b4fb-80957fae0b97"
+   },
+   {
+    "name": "Howling Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "05b54aaa-93e2-4f8b-8d06-2a848498d1fd"
+   },
+   {
+    "name": "Junk Diver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "6b5d53cb-bf80-43b0-b839-b11a64ff4c1b"
+   },
+   {
+    "name": "Marching Duodrone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "822e46fc-1ebc-4151-bfd3-333fa6b77816"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Ornithopter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "305078a5-ac18-4721-bba2-3434eba5b1cf"
+   },
+   {
+    "name": "Scaretiller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "23eb0fce-2e69-4280-8ee3-85736765fbbd"
+   },
+   {
+    "name": "Skyscanner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "cab69fbd-0179-4b02-adba-71d2a0eeea5c"
+   },
+   {
+    "name": "Steel Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "7601fbf2-916f-44b2-837a-201fd8304613"
+   },
+   {
+    "name": "The Capitoline Triad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 2.43,
+    "id": "fa1b63ce-47d3-4633-9062-3fecd810e85f"
+   },
+   {
+    "name": "Tormod's Cryptkeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "05900f1d-f065-4656-a8a2-2f719d3fdea8"
+   },
+   {
+    "name": "Voltaic Servant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "28564ac6-8b9b-4b99-9630-8fb3158d354c"
+   },
+   {
+    "name": "Watcher of the Wayside",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "2dcafdac-a293-4adc-a540-3b3f469cf6f3"
+   },
+   {
+    "name": "Workshop Assistant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e9387e8f-0e72-4212-81c8-e64050700c52"
+   },
+   {
+    "name": "Scour from Existence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "6e47edb2-e43d-479f-a911-e72b67a06c3b"
+   },
+   {
+    "name": "Warping Wail",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.04,
+    "id": "afcc9c88-836b-48b6-9d81-5a6844a6b70f"
+   },
+   {
+    "name": "Introduction to Annihilation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "b0bc4682-bcaf-4f51-be0b-9f2851a16e3b"
+   },
+   {
+    "name": "Introduction to Prophecy",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "7820923e-bad2-4d6a-92b3-97b9737d2ca9"
+   }
+  ],
+  "curve": [
+   5,
+   9,
+   12,
+   21,
+   7,
+   3,
+   2,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 34,
+   "Terrenos": 35,
+   "Criaturas": 26,
+   "Mágicas instantâneas": 2,
+   "Feitiços": 2
+  },
+  "usd": 56,
+  "priced": 82
+ },
+ "upgrades": [
+  {
+   "name": "Shimmer Myr",
+   "id": "4f61479b-05e1-4c89-bf11-b79c06ace5e2",
+   "usd": 0.39,
+   "cmc": 3,
+   "type": "Artifact Creature — Myr",
+   "synergy": 0.3,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Scrap Trawler",
+   "id": "1ceb4ed0-7f31-4c3a-b69f-95aa74007437",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.29,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Traxos, Scourge of Kroog",
+   "id": "8566e91a-5f2c-4854-aeb3-68b3c4344582",
+   "usd": 0.43,
+   "cmc": 4,
+   "type": "Legendary Artifact Creature — Dragon Construct",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Paradise Mantle",
+   "id": "19cd6bcc-ca47-47cc-9fe4-c29e9c176485",
+   "usd": 8.59,
+   "cmc": 0,
+   "type": "Artifact — Equipment",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Myr Retriever",
+   "id": "7f0149d4-0731-474a-a1c3-28c25e486c14",
+   "usd": 1.5,
+   "cmc": 2,
+   "type": "Artifact Creature — Myr",
+   "synergy": 0.25,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Clock of Omens",
+   "id": "5b087992-9c30-4434-acb3-a12ee6f207b3",
+   "usd": 3.34,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.25,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Sol Ring",
+   "id": "f01703b6-b81f-4618-83cb-96aae2dab86f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": -0.08,
+   "inclusion": 0.86,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Metalwork Colossus",
+   "id": "d7e2d686-1fbc-449a-9af4-f00a71ff7911",
+   "usd": 0.4,
+   "cmc": 11,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.18,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Reality Fracture",
+   "setCode": "fra",
+   "released": "2026-10-02",
+   "artist": "Aaron Miller",
+   "illustration": "1899f163-ede5-47ee-a7ed-58b8c8a3cd1e",
+   "usd": 0.21,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fra/280/traxos-scourge-eternal?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046",
+     "large": "https://cards.scryfall.io/large/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046",
+     "png": "https://cards.scryfall.io/png/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.png?1789557046",
+     "art": "https://cards.scryfall.io/art_crop/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046",
+     "border": "https://cards.scryfall.io/border_crop/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Traxos lidera um deck incolor que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Traxos custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Ornithopter, Junk Diver, Voltaic Servant."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Ornithopter",
+   "Junk Diver",
+   "Voltaic Servant",
+   "Foundry Inspector"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "14 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 13,
+   "removal": 6,
+   "wipe": 3,
+   "counter": 1,
+   "ramp": 14,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Atropelar. Não desvira sozinho; artefatos e criaturas conjurados desviram ele.",
+   "use": "Jogue artefatos e criaturas baratos."
+  }
+ }
+}

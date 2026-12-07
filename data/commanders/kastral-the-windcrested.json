@@ -1,0 +1,908 @@
+{
+ "name": "Kastral, the Windcrested",
+ "slug": "kastral-the-windcrested",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 10645,
+ "type": "Legendary Creature — Bird Scout",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg?1783910795",
+  "art": "https://cards.scryfall.io/art_crop/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg?1783910795",
+  "small": "https://cards.scryfall.io/small/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg?1783910795"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.07,
+  "control": 0.08
+ },
+ "motors": {
+  "draw": 0.05,
+  "counters": 0.41
+ },
+ "table": {
+  "aggro": 0.16,
+  "reactive": 0.08
+ },
+ "tribes": {
+  "birds": 1
+ },
+ "topTags": [
+  "Birds",
+  "Flying",
+  "+1/+1 Counters",
+  "Aggro",
+  "Control",
+  "Tokens"
+ ],
+ "oracle": "Flying\nWhenever one or more Birds you control deal combat damage to a player, choose one —\n• You may put a Bird creature card from your hand or graveyard onto the battlefield with a finality counter on it.\n• Put a +1/+1 counter on each Bird you control.\n• Draw a card.",
+ "manaCost": "{3}{W}{U}",
+ "scryfall": "https://scryfall.com/card/blb/221/kastral-the-windcrested?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kastral-the-windcrested",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kangee, Sky Warden",
+  "Kangee, Aerie Keeper",
+  "Gwaihir the Windlord",
+  "Inniaz, the Gale Force",
+  "Derevi, Empyrial Tactician",
+  "Isperia the Inscrutable"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Bident of Thassa",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "94751d5e-7693-44af-b1b5-e440677dc7a2"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Lupinflower Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Aven Gagglemaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "c5b57247-81cc-44ec-b5a9-0702111a98a8"
+   },
+   {
+    "name": "Battlefield Raptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "389f0045-218d-41cd-bdca-8a9a0ab1b31b"
+   },
+   {
+    "name": "Cartographer's Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "12d0b07f-9823-45b7-89bb-0a2a71833d46"
+   },
+   {
+    "name": "Clinquant Skymage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "36012810-0e83-4640-8ba7-7262229f1b84"
+   },
+   {
+    "name": "Cloudfin Raptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "54bb0672-adb4-4aad-a4c0-77a0e7373bac"
+   },
+   {
+    "name": "Emeria Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "2406ab7c-c6be-421a-a92c-048441a01acd"
+   },
+   {
+    "name": "Empyrean Eagle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "577e99a7-4a55-4314-8f08-2ae0c33b85c7"
+   },
+   {
+    "name": "Esior, Wardwing Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "86958821-76eb-43a5-974b-7c945e826a66"
+   },
+   {
+    "name": "Gwaihir the Windlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "1a42c951-1146-4f49-a690-7d385962b191"
+   },
+   {
+    "name": "Harrier Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "70ca61a9-8938-41bf-bd14-5759f4de6521"
+   },
+   {
+    "name": "Healer's Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "069cfaa5-bba4-4503-b54e-b98fa9f0a0fc"
+   },
+   {
+    "name": "Jackdaw Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "121af600-6143-450a-9f87-12ce4833f1ec"
+   },
+   {
+    "name": "Jubilant Skybonder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "7f8f2d69-fba9-40e5-8ef7-75e14ef4070a"
+   },
+   {
+    "name": "Judge's Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ed363208-cf66-4205-8512-b999b67227d3"
+   },
+   {
+    "name": "Kangee's Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "a0f431b3-6f4e-40a5-b9d1-f2c67b70544d"
+   },
+   {
+    "name": "Kangee, Sky Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "99988f41-99b4-4423-be5f-9dc4ec7d813b"
+   },
+   {
+    "name": "Knightfisher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "c7fb7f4f-2153-4527-8f11-adbf508d3533"
+   },
+   {
+    "name": "Lifecreed Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "ca543405-5e12-48a0-9a77-082ac9bcb2f2"
+   },
+   {
+    "name": "Meneldor, Swift Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "62d2ee20-abbc-4a9d-8d30-4223242123e8"
+   },
+   {
+    "name": "Miner's Guidewing",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "9048cd9d-df3f-4705-a5f4-e5b09760c631"
+   },
+   {
+    "name": "Plumecreed Escort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f71320ed-2f30-49ce-bcb0-19aebba3f0e8"
+   },
+   {
+    "name": "Scouting Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "bce2209e-7a5c-4394-876c-e0f68cfba9ca"
+   },
+   {
+    "name": "Shrike Force",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "306fec2c-d8b7-4f4b-8f58-10e3b9f3158f"
+   },
+   {
+    "name": "Skycat Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "6209dbfd-b765-44c5-b3ad-94f6e0705926"
+   },
+   {
+    "name": "Soulcatcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "3333fa0e-32d5-4c3f-a89a-637ab982d61a"
+   },
+   {
+    "name": "Steel-Plume Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "ddbcb165-0a60-493a-8cbb-ba8b36c527da"
+   },
+   {
+    "name": "Strix Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "3b0c77ab-15cd-49d8-ac5b-7b8b968d14cd"
+   },
+   {
+    "name": "The Lord of the Eagles",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.33,
+    "id": "fa0554fc-9448-4ae2-8712-4f4f7af3c7b4"
+   },
+   {
+    "name": "Thieving Magpie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "1f9a1760-d681-471d-b3a2-ca5051b8bed3"
+   },
+   {
+    "name": "Thrummingbird",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "f10db847-6598-49a5-8f10-67afd5187d32"
+   },
+   {
+    "name": "Warden of Evos Isle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "40d26ee1-5264-4f5a-ac01-8304888589aa"
+   },
+   {
+    "name": "Watcher of the Spheres",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.71,
+    "id": "354b9ea4-3d55-48cc-b426-c46b1d1bb397"
+   },
+   {
+    "name": "Wingmate Roc",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "16930385-796e-4e11-b439-d0dbda63d72d"
+   },
+   {
+    "name": "Air Nomad Legacy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "10874416-fa4c-4aa3-b885-4351d011d208"
+   },
+   {
+    "name": "Favorable Winds",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "1de89026-13a6-4ae3-9059-460bdd657285"
+   },
+   {
+    "name": "Gravitational Shift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 2.21,
+    "id": "bad32b9f-0aa4-4036-90e6-c087cffd52e7"
+   },
+   {
+    "name": "Military Intelligence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "28ba3c56-94f2-4bb3-86e2-e84d5b9fb013"
+   },
+   {
+    "name": "Murmuration",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "561c9c4e-942e-40e8-b5f2-ac709a502f18"
+   },
+   {
+    "name": "Soulcatchers' Aerie",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 5.05,
+    "id": "b30df994-bb09-4d16-8443-223c6ce342dc"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Dazzling Denial",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "8739f1ac-2e57-4b52-a7ff-cc8df5936aad"
+   },
+   {
+    "name": "Deluge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "baf37153-ec4c-4c2f-89f7-450f0a157311"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Lofty Denial",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "64832674-beb1-446e-b2f7-8a5e271139a5"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Rally of Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "a88827db-a52a-44ef-8e49-8c32bb37cbfe"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "The Eagles Are Coming!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b9cde19f-390b-417b-b950-a913a469f978"
+   },
+   {
+    "name": "Airborne Aid",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "0aaa43b0-601f-4b99-a328-541b04d5696d"
+   },
+   {
+    "name": "Battle Screech",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "90301f8c-f7af-4179-8faf-9901931bba8d"
+   },
+   {
+    "name": "Distant Melody",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad"
+   },
+   {
+    "name": "Migratory Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "e8c8f35e-faa8-4537-b320-c84ebe8e71e4"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   },
+   {
+    "name": "Winged Words",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "4b1ec48d-46d6-4921-9937-ae7ac7154adf"
+   }
+  ],
+  "curve": [
+   5,
+   7,
+   21,
+   9,
+   9,
+   9,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 6
+  },
+  "usd": 32,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Mockingbird",
+   "id": "ade32396-8841-4ba4-8852-d11146607f21",
+   "usd": 4.52,
+   "cmc": 1,
+   "type": "Creature — Bird Bard",
+   "synergy": 0.56,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Patchwork Banner",
+   "id": "537ea7e7-e8e8-4736-bdd9-1085f1a7c259",
+   "usd": 2.29,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.46,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Ishai, Ojutai Dragonspeaker",
+   "id": "2e89ce6a-6bc9-427f-a8b2-c07a9fc3218f",
+   "usd": 7.37,
+   "cmc": 4,
+   "type": "Legendary Creature — Bird Monk",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Aven Mindcensor",
+   "id": "d4cf468f-4e9d-4551-a0ed-10bd6a2316ad",
+   "usd": 1.07,
+   "cmc": 3,
+   "type": "Creature — Bird Wizard",
+   "synergy": 0.37,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Lilypad Village",
+   "id": "7e95a7cc-ed77-4ca4-80db-61c0fc68bf50",
+   "usd": 0.33,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.38,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Aven Interrupter",
+   "id": "d3ca43a4-d194-440f-8099-f1fa103a108d",
+   "usd": 2.8,
+   "cmc": 3,
+   "type": "Creature — Bird Rogue",
+   "synergy": 0.37,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kindred Discovery",
+   "id": "9b71f369-4ec8-4718-9daa-56b80731bce7",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Aerial Extortionist",
+   "id": "5353bcb9-800d-4d74-95fa-42350a0f25de",
+   "usd": 4.92,
+   "cmc": 5,
+   "type": "Creature — Bird Soldier",
+   "synergy": 0.36,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755",
+   "large": "https://cards.scryfall.io/large/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755",
+   "png": "https://cards.scryfall.io/png/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.png?1783910755",
+   "art": "https://cards.scryfall.io/art_crop/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755",
+   "border": "https://cards.scryfall.io/border_crop/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755"
+  },
+  "set": "Bloomburrow",
+  "artist": "Noki"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Noki",
+   "illustration": "f93ef5cc-e585-4137-bcc2-292753ce67ae",
+   "usd": 112.97,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/350/kastral-the-windcrested?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755",
+     "large": "https://cards.scryfall.io/large/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755",
+     "png": "https://cards.scryfall.io/png/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.png?1783910755",
+     "art": "https://cards.scryfall.io/art_crop/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755",
+     "border": "https://cards.scryfall.io/border_crop/front/2/f/2f6d51dc-ca49-417c-8b5a-fcb5cd669c6f.jpg?1783910755"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Chuck Grieb",
+   "illustration": "5dd37010-f255-4425-93e4-0edebec55150",
+   "usd": 1.07,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/335/kastral-the-windcrested?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/5/75a84790-665b-4a23-a00f-84d1009e3d28.jpg?1783910758",
+     "large": "https://cards.scryfall.io/large/front/7/5/75a84790-665b-4a23-a00f-84d1009e3d28.jpg?1783910758",
+     "png": "https://cards.scryfall.io/png/front/7/5/75a84790-665b-4a23-a00f-84d1009e3d28.png?1783910758",
+     "art": "https://cards.scryfall.io/art_crop/front/7/5/75a84790-665b-4a23-a00f-84d1009e3d28.jpg?1783910758",
+     "border": "https://cards.scryfall.io/border_crop/front/7/5/75a84790-665b-4a23-a00f-84d1009e3d28.jpg?1783910758"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Jesper Ejsing",
+   "illustration": "ca1d5da4-a663-4067-843b-c823c995d4bf",
+   "usd": 0.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/221/kastral-the-windcrested?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg?1783910795",
+     "large": "https://cards.scryfall.io/large/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg?1783910795",
+     "png": "https://cards.scryfall.io/png/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.png?1783910795",
+     "art": "https://cards.scryfall.io/art_crop/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg?1783910795",
+     "border": "https://cards.scryfall.io/border_crop/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg?1783910795"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kastral lidera um deck branco e azul (Azorius) de Pássaros que controla a mesa e deixa os outros sem saída, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kastral custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Warden of Evos Isle, Empyrean Eagle, Watcher of the Spheres."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Warden of Evos Isle",
+   "Empyrean Eagle",
+   "Watcher of the Spheres",
+   "Murmuration"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "5 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 5
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 3,
+   "wipe": 1,
+   "counter": 5,
+   "ramp": 4,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Quando seus pássaros causam dano a um jogador, você escolhe: colocar um pássaro da mão ou do cemitério em campo, dar um marcador +1/+1 a todos os pássaros ou comprar uma carta.",
+   "use": "Jogue muitos pássaros, que voam e atacam fácil. Cada golpe traz um pássaro novo ou fortalece todos."
+  }
+ }
+}

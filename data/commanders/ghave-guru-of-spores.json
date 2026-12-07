@@ -1,0 +1,951 @@
+{
+ "name": "Ghave, Guru of Spores",
+ "slug": "ghave-guru-of-spores",
+ "colors": [
+  "B",
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 8546,
+ "type": "Legendary Creature — Fungus Shaman",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/2/c2be0e99-cf43-423f-974f-02e3313b3aa9.jpg?1783921836",
+  "art": "https://cards.scryfall.io/art_crop/front/c/2/c2be0e99-cf43-423f-974f-02e3313b3aa9.jpg?1783921836",
+  "small": "https://cards.scryfall.io/small/front/c/2/c2be0e99-cf43-423f-974f-02e3313b3aa9.jpg?1783921836"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 42,
+ "strategies": {
+  "tokens": 0.84,
+  "aristocrats": 0.44,
+  "combo": 0.48
+ },
+ "motors": {
+  "counters": 1,
+  "lifegain": 0.06
+ },
+ "table": {
+  "engine": 0.05
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Tokens",
+  "Combo",
+  "Aristocrats",
+  "Saprolings",
+  "Fungi"
+ ],
+ "oracle": "Ghave enters with five +1/+1 counters on it.\n{1}, Remove a +1/+1 counter from a creature you control: Create a 1/1 green Saproling creature token.\n{1}, Sacrifice a creature: Put a +1/+1 counter on target creature.",
+ "manaCost": "{2}{W}{B}{G}",
+ "scryfall": "https://scryfall.com/card/2x2/216/ghave-guru-of-spores?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/ghave-guru-of-spores",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Marath, Will of the Wild",
+  "Tayam, Luminous Enigma",
+  "Slimefoot, the Stowaway",
+  "Mazirek, Kraul Death Priest",
+  "Elenda, the Dusk Rose",
+  "Daghatar the Adamant"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Deceptive Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ba863744-929b-43f3-a773-342ba3437b18"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sandsteppe Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "e7482def-e87e-4a7f-9c18-7859483b2a66"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Vitu-Ghazi, the City-Tree",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33145080-077e-4231-96ca-e8b1852b6380"
+   },
+   {
+    "name": "Conclave Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.82,
+    "id": "c6d36786-6e36-4a9b-97ad-ad7d9d2b8d92"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Corpsejack Menace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "29538ff4-e28f-44d9-af23-6796edd56268"
+   },
+   {
+    "name": "Deathspore Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "74c1b368-6fb0-4430-807e-d124f3077361"
+   },
+   {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.17,
+    "id": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019"
+   },
+   {
+    "name": "Ferrafor, Young Yew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a58b3a20-3201-433d-b1d9-1847344f37c8"
+   },
+   {
+    "name": "Fertilid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2d73ea23-52ab-4b92-b263-dc8b9e5a1010"
+   },
+   {
+    "name": "Good-Fortune Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "eabbe163-2b15-42e3-89ce-7363e6250d3a"
+   },
+   {
+    "name": "Guiding Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.66,
+    "id": "a53eb840-039d-4c45-b701-d58cb26b1a6c"
+   },
+   {
+    "name": "Juniper Order Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "9f299f1e-2694-44e6-aad4-1f29c2ee5553"
+   },
+   {
+    "name": "Mazirek, Kraul Death Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "940ae3c2-7ac2-412b-afd0-c8b0099bc3aa"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Mycoloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "924976cf-9b46-4cbf-ab27-07ca72a21608"
+   },
+   {
+    "name": "Nemata, Primeval Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.71,
+    "id": "adcd556d-351f-4faf-9456-0e47def69a69"
+   },
+   {
+    "name": "Pallid Mycoderm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "29a2a28e-c241-4228-9ece-2e49d4d3733a"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Rosie Cotton of South Lane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "75338f49-1f02-4333-87e4-5779ef14e688"
+   },
+   {
+    "name": "Savage Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "a87cbbdb-3bbc-48da-b5e3-fcdbddebec81"
+   },
+   {
+    "name": "Slimefoot, the Stowaway",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "cb12173d-3afb-4e8b-b612-fa7737a8c6c2"
+   },
+   {
+    "name": "Sporecrown Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "c777a938-c413-4eb5-a5fe-c1710dc18ab0"
+   },
+   {
+    "name": "Sporemound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "90594c9c-95a5-4d3c-9005-863fa710cdbd"
+   },
+   {
+    "name": "Sporesower Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "babc8043-bfed-45e3-9d04-1967534f77b2"
+   },
+   {
+    "name": "Sporoloth Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "57a96041-1b20-464e-9119-93c19675ac46"
+   },
+   {
+    "name": "Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "69d20d28-76e9-4e6e-95c3-f88c51dfabfd"
+   },
+   {
+    "name": "Thallid Germinator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "799e835b-98ad-41b2-a8a9-a7c661efd86f"
+   },
+   {
+    "name": "Thallid Shell-Dweller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "9e1fd5ff-79a2-43d9-bd69-94be175d19b4"
+   },
+   {
+    "name": "Thelonite Hermit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "4271f5b2-32ca-4349-9a09-afffbdacf636"
+   },
+   {
+    "name": "Undercellar Myconid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "fbd215e0-0de9-4382-9d8f-9b8d1ec5449d"
+   },
+   {
+    "name": "Utopia Mycon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.7,
+    "id": "5664e121-d3f1-4ff5-9576-ef515e22bde7"
+   },
+   {
+    "name": "Verdant Force",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.33,
+    "id": "1d972f97-1945-440b-8bd3-63038db22257"
+   },
+   {
+    "name": "Vitaspore Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "cad14bc9-b90e-48e0-9e72-173874dab6bc"
+   },
+   {
+    "name": "Winding Constrictor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "107c8aa8-c8f8-4cbf-821b-bd2cb33354f0"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Fungal Plots",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "cc306b05-d991-4048-8390-6f404268d249"
+   },
+   {
+    "name": "Gardenize",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.95,
+    "id": "930b89c3-4433-48de-829f-20fc3dbfced9"
+   },
+   {
+    "name": "Golgari Germination",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "8d03f6eb-a146-45e8-a8e0-a46ec0c20c1d"
+   },
+   {
+    "name": "Hardened Scales",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.61,
+    "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Necrogenesis",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "32a50be8-3937-458b-a2f9-e75569016665"
+   },
+   {
+    "name": "Verdant Embrace",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "57233676-f03f-4739-a1fb-8fed7e6c649f"
+   },
+   {
+    "name": "Abzan Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "bd5b386e-e71e-492d-8456-6cd178ef5b3d"
+   },
+   {
+    "name": "Aura Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.2,
+    "id": "7240e52a-e435-46f1-ad68-96d6e12e123c"
+   },
+   {
+    "name": "Fungal Rebirth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "52abf994-78d6-40dd-9d43-19ae8176e3bd"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Sprout Swarm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.14,
+    "id": "0b915355-4e98-44df-81bd-961a3d3c86b8"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Fungal Sprouting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "97413ae3-037e-4786-85a3-e92604acd771"
+   },
+   {
+    "name": "Hour of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "14d60131-8715-477d-8a67-5f1f99a906a8"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Saproling Migration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "52589a1d-bb98-4af2-8813-8598fb20b4f2"
+   },
+   {
+    "name": "Saproling Symbiosis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 1.47,
+    "id": "64ae774a-c1de-4c9e-a2ec-86d71cb2d1db"
+   }
+  ],
+  "curve": [
+   3,
+   6,
+   18,
+   16,
+   9,
+   8,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 8
+  },
+  "usd": 42,
+  "priced": 72
+ },
+ "upgrades": [
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.57,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.51,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Doubling Season",
+   "id": "05e65c68-68ad-4369-b4dd-7f1a26ac89ce",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.47,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cathars' Crusade",
+   "id": "5296e353-2efc-4d72-a877-7957eff630b9",
+   "usd": 8.51,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.49,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blood Artist",
+   "id": "ca71a9fb-f169-4804-8275-985d941bbb97",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.37,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pitiless Plunderer",
+   "id": "1ac61e84-94d6-4ff7-a00f-29de93f09a38",
+   "usd": 3.53,
+   "cmc": 4,
+   "type": "Creature — Human Pirate",
+   "synergy": 0.38,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tendershoot Dryad",
+   "id": "def3571c-01dd-4eee-8f60-0ac4d1928d33",
+   "usd": 1.36,
+   "cmc": 5,
+   "type": "Creature — Dryad",
+   "synergy": 0.35,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Cryptic Trilobite",
+   "id": "a73c630c-c98d-4f8a-9e6a-2576d5fec4ee",
+   "usd": 1.33,
+   "cmc": 0,
+   "type": "Creature — Trilobite",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Ghave, Guru of Spores",
+    "Ashnod's Altar",
+    "Doubling Season"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on creatures you control",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "2034-4772-5189"
+  },
+  {
+   "cards": [
+    "Ghave, Guru of Spores",
+    "Cathars' Crusade",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite creature tokens",
+    "Infinite death triggers"
+   ],
+   "id": "2034-2744-5189"
+  },
+  {
+   "cards": [
+    "Ghave, Guru of Spores",
+    "Mazirek, Kraul Death Priest",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite creature tokens",
+    "Infinite death triggers"
+   ],
+   "id": "317-2034-5189"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766",
+   "large": "https://cards.scryfall.io/large/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766",
+   "png": "https://cards.scryfall.io/png/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.png?1783918766",
+   "art": "https://cards.scryfall.io/art_crop/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766",
+   "border": "https://cards.scryfall.io/border_crop/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Sean O'Neil"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-12-02",
+   "artist": "Sean O'Neil",
+   "illustration": "4dbfc59d-58c7-4f31-9bcb-cc2e8a35c9c3",
+   "usd": 32.36,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1137/ghave-guru-of-spores?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766",
+     "large": "https://cards.scryfall.io/large/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766",
+     "png": "https://cards.scryfall.io/png/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.png?1783918766",
+     "art": "https://cards.scryfall.io/art_crop/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766",
+     "border": "https://cards.scryfall.io/border_crop/front/8/1/817f782f-7e62-44b3-9bb2-3a57d34dfe67.jpg?1783918766"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2023-08-04",
+   "artist": "James Paick",
+   "illustration": "76f85ba1-dac7-4833-9e57-851cd389f5be",
+   "usd": 0.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/C16-200/ghave-guru-of-spores?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/3/03cb1519-1cab-4c59-9cf9-d5c44074bbce.jpg?1783915325",
+     "large": "https://cards.scryfall.io/large/front/0/3/03cb1519-1cab-4c59-9cf9-d5c44074bbce.jpg?1783915325",
+     "png": "https://cards.scryfall.io/png/front/0/3/03cb1519-1cab-4c59-9cf9-d5c44074bbce.png?1783915325",
+     "art": "https://cards.scryfall.io/art_crop/front/0/3/03cb1519-1cab-4c59-9cf9-d5c44074bbce.jpg?1783915325",
+     "border": "https://cards.scryfall.io/border_crop/front/0/3/03cb1519-1cab-4c59-9cf9-d5c44074bbce.jpg?1783915325"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Ghave lidera um deck branco, preto e verde (Abzan) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Ghave custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Slimefoot, the Stowaway, Corpsejack Menace, Mycoloth."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Slimefoot, the Stowaway",
+   "Corpsejack Menace",
+   "Mycoloth",
+   "Utopia Mycon"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 28 cartas da lista também. O campo enche rápido.",
+    "n": 32
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 32,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Ghave entra com cinco marcadores +1/+1. Pagando 1 e tirando um marcador, cria um saprolingue 1/1. Pagando 1 e sacrificando uma criatura, coloca um marcador numa criatura.",
+   "use": "Use cartas que colocam marcadores e que fazem algo quando criaturas morrem. Ghave troca marcadores por fichas e fichas por marcadores sem parar."
+  }
+ }
+}

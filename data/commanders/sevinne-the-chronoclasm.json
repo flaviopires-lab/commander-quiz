@@ -1,0 +1,947 @@
+{
+ "name": "Sevinne, the Chronoclasm",
+ "slug": "sevinne-the-chronoclasm",
+ "colors": [
+  "R",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1017,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.jpg?1783932797",
+  "art": "https://cards.scryfall.io/art_crop/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.jpg?1783932797",
+  "small": "https://cards.scryfall.io/small/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.jpg?1783932797"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.06,
+  "burn": 0.28,
+  "control": 0.13,
+  "combo": 0.18,
+  "spells": 1,
+  "reanimator": 0.52
+ },
+ "motors": {},
+ "table": {
+  "reactive": 0.13
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "Flashback",
+  "Burn",
+  "Graveyard",
+  "Spell Copy",
+  "Combo"
+ ],
+ "oracle": "Prevent all damage that would be dealt to Sevinne.\nWhenever you cast your first instant or sorcery spell from your graveyard each turn, copy that spell. You may choose new targets for the copy.",
+ "manaCost": "{2}{U}{R}{W}",
+ "scryfall": "https://scryfall.com/card/c19/49/sevinne-the-chronoclasm?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sevinne-the-chronoclasm",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kess, Dissident Mage",
+  "Elsha of the Infinite",
+  "Kykar, Wind's Fury",
+  "Lier, Disciple of the Drowned",
+  "Veyran, Voice of Duality",
+  "Melek, Izzet Paragon"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Altar of the Lost",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.05,
+    "id": "774e5322-1b41-488d-94b1-7742fbd983d4"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Raugrin Crystal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "c5bce0fb-53d6-47ee-8c5a-a99e50f67fc9"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Izzet Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "db9e6fc9-813d-4a71-8a68-8e0f83fa945d"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Mystic Monastery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "df73f8dd-5b01-4602-83f2-d336f75871d4"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Temple of the False God",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "cd5e9799-00e1-41a9-b5b9-5d5164c71561"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Backdraft Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "4fb3f1cb-7180-4c5f-8e04-58bb9bf45733"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Crackling Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "73957e3b-504d-4ac7-a69c-0b81cb9af402"
+   },
+   {
+    "name": "Goblin Electromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "bd9eca71-2430-4112-a23a-fba76ca2efb4"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Hardened Academic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "042ee4fa-2d0c-441a-bfb4-b03bf1405812"
+   },
+   {
+    "name": "Hydro-Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "099f8400-d70a-48ef-8ff6-645eae97e072"
+   },
+   {
+    "name": "Kykar, Wind's Fury",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "fdb034c8-bae0-4f66-98f1-1b3cdc072f17"
+   },
+   {
+    "name": "Murmuring Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "d3fbbf86-d784-4dd0-b3f1-818c2a74a940"
+   },
+   {
+    "name": "Quintorius, Field Historian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "8e3c7f00-e997-4b07-98af-45b9ea35d2d7"
+   },
+   {
+    "name": "River Kelpie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "7203136a-2556-4489-ae1e-1ff13a488f39"
+   },
+   {
+    "name": "Talrand, Sky Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.65,
+    "id": "1be3ed47-072e-481a-b3d9-dc232ac4b24f"
+   },
+   {
+    "name": "Thalia's Geistcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "4531482d-9238-40de-957e-61beb5700330"
+   },
+   {
+    "name": "Third Path Iconoclast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "ca29f373-7051-4cbe-bda8-e711fda4f9bb"
+   },
+   {
+    "name": "Vega, the Watcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "28fced7f-3078-4a54-8f76-0ef14c732e97"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Burning Vengeance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "389c7393-a10d-48c0-8b64-73faa8f7d3d4"
+   },
+   {
+    "name": "Fiery Inscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "8c321159-43e5-40fc-9f0c-4ecc4f6cfd20"
+   },
+   {
+    "name": "Jace's Sanctum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.62,
+    "id": "8148adc6-7946-4abd-8601-b1f4cd6916c2"
+   },
+   {
+    "name": "Pariah",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.27,
+    "id": "51b2136c-392c-436d-9263-b3236adc4a10"
+   },
+   {
+    "name": "Secrets of the Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "066311f5-51fc-4da9-a5fa-fa5059a88e5b"
+   },
+   {
+    "name": "Whirlwind of Thought",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "e1de5fb8-7206-44a6-b827-5c6a21c25296"
+   },
+   {
+    "name": "Chemister's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "53a7272d-c809-487e-8e1f-cc77c6875493"
+   },
+   {
+    "name": "Desperate Ravings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "b2e59ba7-e4e1-4c51-a34c-17a48850a0f5"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Electric Revelation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d06023c5-8cb8-4d67-bba6-8dd5201a25dd"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Farm // Market",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.08,
+    "id": "fe3b32dc-f7e6-455c-b9d1-c7f8d6259179"
+   },
+   {
+    "name": "Galvanic Iteration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "4e148c83-09d1-4055-b1a6-5c624c67810d"
+   },
+   {
+    "name": "Increasing Vengeance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "2a362d78-76a1-4dbc-80cc-0360e98ba280"
+   },
+   {
+    "name": "Laughing Mad",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "cd5b9daf-6325-4eb4-a069-4a8cc7807884"
+   },
+   {
+    "name": "Memory Deluge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "edcd3802-ddb3-4eb6-9b6e-a26d76557662"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Oona's Grace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "e2128105-de04-4f51-81c7-37f30cf324d4"
+   },
+   {
+    "name": "Radical Idea",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "aa32ec44-d29b-4ebe-82f5-4fe67bca07eb"
+   },
+   {
+    "name": "Ray of Distortion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "ba1af997-bf99-4330-b24d-368615107ebc"
+   },
+   {
+    "name": "Refuse // Cooperate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "ca4caa4e-6b8f-4be8-b177-de2ebe2c9201"
+   },
+   {
+    "name": "Think Twice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "85835de4-66ea-4ba1-87ca-6bcec2a8660a"
+   },
+   {
+    "name": "Beacon Bolt",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "39c9e4b5-364b-4c0b-bb47-266563a6abf2"
+   },
+   {
+    "name": "Deep Analysis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c95b040-90cf-48e7-beaf-e989a9eee1ec"
+   },
+   {
+    "name": "Devil's Play",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "d46473a7-69f5-492b-845d-c8862a1fec85"
+   },
+   {
+    "name": "Divine Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.73,
+    "id": "cbb97027-d6bc-4529-960d-6b0ab2af9c50"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Ignite the Future",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "58e82d3c-a7ec-4e0d-a17e-51ebd2f3f331"
+   },
+   {
+    "name": "Increasing Devotion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0c786c28-1085-4b3e-9164-5fa3adfa5010"
+   },
+   {
+    "name": "Mass Diminish",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.91,
+    "id": "762a0e40-af3c-4ef9-a9fc-0414a1758385"
+   },
+   {
+    "name": "Mystic Retrieval",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "806e5536-103b-4d6c-83b4-8659a55b25b5"
+   },
+   {
+    "name": "Quiet Speculation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "cd12fd06-26c5-42d8-936c-fe10b778a561"
+   },
+   {
+    "name": "Rolling Temblor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "2a1ec927-b645-4285-8765-02c0ac104ae1"
+   },
+   {
+    "name": "Runic Repetition",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "8cabd32b-187d-4a41-92b2-72c3b3216728"
+   },
+   {
+    "name": "Scour All Possibilities",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "a1344cfe-6ee6-44fc-b5fe-e7980a5143c6"
+   },
+   {
+    "name": "Sevinne's Reclamation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0"
+   },
+   {
+    "name": "Sorceress's Schemes",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8e2bfb1-5a6a-4e49-a0ad-b7fae84890d1"
+   }
+  ],
+  "curve": [
+   7,
+   2,
+   16,
+   17,
+   13,
+   4,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 16,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 16,
+   "Feitiços": 16
+  },
+  "usd": 28,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Faithful Mending",
+   "id": "78e32d82-2f4f-410c-9a15-6eb4d5736b93",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blasphemous Act",
+   "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
+   "usd": 1.03,
+   "cmc": 9,
+   "type": "Sorcery",
+   "synergy": 0.3,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Storm-Kiln Artist",
+   "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5",
+   "usd": 1.84,
+   "cmc": 4,
+   "type": "Creature — Dwarf Shaman",
+   "synergy": 0.34,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Archmage Emeritus",
+   "id": "dd547601-d650-4a02-a3a4-890bcef03a7c",
+   "usd": 0.77,
+   "cmc": 4,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.34,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Prismatic Strands",
+   "id": "efd85985-abc1-430a-9210-63109c90a82d",
+   "usd": 6.27,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.39,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Lier, Disciple of the Drowned",
+   "id": "b8b70585-e0ea-4cb4-9360-a8ab47626696",
+   "usd": 1.07,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Past in Flames",
+   "id": "2b7472f4-37b0-439f-b4ac-80706d40d191",
+   "usd": 3.79,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.3,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Twinned Vision",
+   "id": "55f85984-0137-4899-8993-bbc8c4794d33",
+   "usd": 0.24,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.3,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Sevinne, the Chronoclasm",
+    "Increasing Vengeance"
+   ],
+   "results": [
+    "Infinite magecraft triggers"
+   ],
+   "id": "1091-4285"
+  },
+  {
+   "cards": [
+    "Sevinne, the Chronoclasm",
+    "Refuse // Cooperate"
+   ],
+   "results": [
+    "Infinite magecraft triggers"
+   ],
+   "id": "46-1091"
+  },
+  {
+   "cards": [
+    "Sevinne, the Chronoclasm",
+    "Increasing Vengeance",
+    "Ral, Storm Conduit"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite magecraft triggers"
+   ],
+   "id": "1091-4285-5005"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2019",
+   "setCode": "c19",
+   "released": "2019-08-23",
+   "artist": "Zoltan Boros",
+   "illustration": "e79ddd88-2d95-4e09-bb9a-2774b0dfe80f",
+   "usd": 0.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c19/49/sevinne-the-chronoclasm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.jpg?1783932797",
+     "large": "https://cards.scryfall.io/large/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.jpg?1783932797",
+     "png": "https://cards.scryfall.io/png/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.png?1783932797",
+     "art": "https://cards.scryfall.io/art_crop/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.jpg?1783932797",
+     "border": "https://cards.scryfall.io/border_crop/front/2/c/2c209efe-b4dc-44a3-bd45-d647f5680cbe.jpg?1783932797"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sevinne lidera um deck branco, azul e vermelho (Jeskai) que conjura uma tempestade de mágicas. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sevinne custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Deep Analysis, Increasing Vengeance, Faithless Looting."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Deep Analysis",
+   "Increasing Vengeance",
+   "Faithless Looting",
+   "Sevinne's Reclamation"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "29 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 29
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "16 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 16,
+   "removal": 3,
+   "wipe": 2,
+   "counter": 1,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 29,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Não sofre dano. A primeira mágica do cemitério por turno é copiada.",
+   "use": "Use mágicas com retrospectiva e cartas que conjuram do cemitério. A primeira de cada turno vale dupla, e Sevinne não morre em combate."
+  }
+ }
+}

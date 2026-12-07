@@ -1,0 +1,968 @@
+{
+ "name": "Aminatou, the Fateshifter",
+ "slug": "aminatou-the-fateshifter",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 7080,
+ "type": "Legendary Planeswalker — Aminatou",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/c/bc010302-e715-4946-89eb-a214e0b836ba.jpg?1783921857",
+  "art": "https://cards.scryfall.io/art_crop/front/b/c/bc010302-e715-4946-89eb-a214e0b836ba.jpg?1783921857",
+  "small": "https://cards.scryfall.io/small/front/b/c/bc010302-e715-4946-89eb-a214e0b836ba.jpg?1783921857"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 49,
+ "strategies": {
+  "control": 0.41,
+  "combo": 0.35,
+  "reanimator": 0.08
+ },
+ "motors": {
+  "draw": 0.18,
+  "blink": 1
+ },
+ "table": {
+  "engine": 0.06,
+  "reactive": 0.41
+ },
+ "tribes": {},
+ "topTags": [
+  "Blink",
+  "Control",
+  "Combo",
+  "Planeswalkers",
+  "Topdeck",
+  "ETB"
+ ],
+ "oracle": "+1: Draw a card, then put a card from your hand on top of your library.\n−1: Exile another target permanent you own, then return it to the battlefield under your control.\n−6: Choose left or right. Each player gains control of all nonland permanents other than Aminatou controlled by the next player in the chosen direction.\nAminatou, the Fateshifter can be your commander.",
+ "manaCost": "{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/2x2/169/aminatou-the-fateshifter?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/aminatou-the-fateshifter",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Yennett, Cryptic Sovereign",
+  "Brago, King Eternal",
+  "Yorion, Sky Nomad",
+  "Roon of the Hidden Realm",
+  "Elminster",
+  "Tivit, Seller of Secrets"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Azorius Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f98a7264-0a83-42c8-a94d-05ad4c234242"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Forge of Heroes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "5f11f053-5150-4a76-b2ca-9df3a0629911"
+   },
+   {
+    "name": "Halimar Depths",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "63eb18e0-c723-4de4-8498-c5362c75b2b4"
+   },
+   {
+    "name": "Island",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jwar Isle Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "6d103181-25a1-4928-ac37-adf11038d5b5"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Sejiri Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06"
+   },
+   {
+    "name": "Submerged Boneyard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "8b949b06-210d-4658-97a6-43f54eb18b87"
+   },
+   {
+    "name": "Swamp",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Adarkar Valkyrie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.04,
+    "id": "fc2a4abc-85da-46a6-a616-9aa607ce7372"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Arni, Humble Scribe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "8e3a2239-9348-4639-9318-e9e35b2cf86b"
+   },
+   {
+    "name": "Baleful Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 6.23,
+    "id": "be8439e6-f779-49f0-806a-b04995697a6a"
+   },
+   {
+    "name": "Boreas Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "3cab81be-47d7-4f76-b031-072ac1a7fbc2"
+   },
+   {
+    "name": "Cloudblazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a9c966ab-0d92-4fa7-8a91-1f77089d8fc7"
+   },
+   {
+    "name": "Conundrum Sphinx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "2905cea6-77cb-4d9b-93f4-e22211af25e1"
+   },
+   {
+    "name": "Divining Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "960c7335-331d-488b-be68-2ad1c1c695dc"
+   },
+   {
+    "name": "Djinn of Wishes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "a5491962-ad47-4919-b59c-510408bed29e"
+   },
+   {
+    "name": "Duskmantle Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "4d6d4280-4a45-4e77-a33e-58955d096adc"
+   },
+   {
+    "name": "Enigma Sphinx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "40b62ed0-356c-4552-b76d-48ff54410e70"
+   },
+   {
+    "name": "High Priest of Penance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "fc264fad-c541-4cc6-8b56-44abf3f1e8a0"
+   },
+   {
+    "name": "Keeper of the Quiet Hour",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "b6331218-dbb8-44a9-8ba5-5fb1ab41c5c0"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Night Incarnate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "c665b8b7-166f-4651-9a76-9e89695343ee"
+   },
+   {
+    "name": "Phyrexian Delver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.04,
+    "id": "86f6f3e9-b594-49da-b0af-75a672590da1"
+   },
+   {
+    "name": "Pilgrim's Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48bfc25b-f73c-431c-b173-adcd65c5d491"
+   },
+   {
+    "name": "Ravenous Chupacabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "a4dfbac0-1849-41c5-853a-1fee108d0b01"
+   },
+   {
+    "name": "Restoration Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "f17f85d3-58e5-4128-90c5-98b524256af8"
+   },
+   {
+    "name": "Samut, Tyrant of Naktamun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.27,
+    "id": "6d7d8fa7-ce69-4a8c-9af0-55571393a244"
+   },
+   {
+    "name": "Silent-Blade Oni",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 4.78,
+    "id": "7ae71886-9e93-4d1c-b8f7-da7aafa83cf9"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Soulherder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.89,
+    "id": "50bc0f5b-7421-45b9-af85-86dd9821b7d8"
+   },
+   {
+    "name": "Sphinx of Jwar Isle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "a38387c9-cee0-4ec1-800a-877d6a7edc2d"
+   },
+   {
+    "name": "Sphinx of Uthuun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "5bd5cd33-20e2-4063-b422-2bde13021888"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Yennett, Cryptic Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.61,
+    "id": "28ee11c9-fa23-4863-8a18-25a008f18da5"
+   },
+   {
+    "name": "Yuriko, the Tiger's Shadow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "840073f7-da6f-4e86-88dc-a0c0fe749691"
+   },
+   {
+    "name": "Oath of Teferi",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 9.61,
+    "id": "f7474f9e-a994-4ed7-83df-22edd8219e24"
+   },
+   {
+    "name": "Omen of the Sea",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "e7175448-d126-4402-96db-5392f95138b4"
+   },
+   {
+    "name": "Primordial Mist",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "1f814aa9-f5e7-409c-82b5-45205d2b5f29"
+   },
+   {
+    "name": "Reality Acid",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "a8510381-e05c-4cc4-98aa-c9327e18ec02"
+   },
+   {
+    "name": "Way of the Cryomancer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "838b0efb-7398-4df9-8fdf-b8af43b47938"
+   },
+   {
+    "name": "Way of the Mind Sculptor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "5838af68-66c3-4fe8-ab89-0a1721b0cfeb"
+   },
+   {
+    "name": "Aethermage's Touch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.05,
+    "id": "df59b2e4-21a6-4cf1-80bd-f92f8ea99f2c"
+   },
+   {
+    "name": "Banishing Stroke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.08,
+    "id": "aad93570-b50a-405a-ad73-03f97594061f"
+   },
+   {
+    "name": "Brainstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "135275a1-0ce7-417f-813f-5034cff5f119"
+   },
+   {
+    "name": "Crib Swap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "8f2fb3c6-af75-47a3-9f97-521872c32890"
+   },
+   {
+    "name": "Esper Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "62add4fe-c19e-40bd-82f6-cb1307a331b1"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Predict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.96,
+    "id": "349ac7e6-af38-4dc3-abfe-369564c75630"
+   },
+   {
+    "name": "Return to Dust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "624ee214-6dd2-4857-bd1e-3ad971b74ae6"
+   },
+   {
+    "name": "Telling Time",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "c2616749-699b-4928-8984-aba630d3397a"
+   },
+   {
+    "name": "Utter End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "1819a0af-0775-431d-9637-13f8f10830f5"
+   },
+   {
+    "name": "Dakkon, Shadow Slayer",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "2b11c2e9-e6d0-41d6-95a2-c13ad0597ad1"
+   },
+   {
+    "name": "Aminatou's Augury",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.38,
+    "id": "503448da-d14f-4759-85b6-0db2e90e0241"
+   },
+   {
+    "name": "Devastation Tide",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "2d493bd6-af71-45be-bd4c-1d8f94bca19e"
+   },
+   {
+    "name": "Dream Cache",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "d7da182c-cde3-40d8-976e-a88427a1edb8"
+   },
+   {
+    "name": "Entreat the Angels",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "ff4411bc-ed4e-4d54-9e1b-21fc77b0e415"
+   },
+   {
+    "name": "Entreat the Dead",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.76,
+    "id": "31a147bb-37ef-4a52-82e2-160a53323516"
+   },
+   {
+    "name": "Ponder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.85,
+    "id": "0cb673af-dae0-478c-a5d3-b697338f6c0e"
+   },
+   {
+    "name": "Portent",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "5b360632-9c81-4b9c-8b9f-ac0b51c974a0"
+   },
+   {
+    "name": "Terminus",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "4c53c684-37f9-4b95-88be-a42b9600c47c"
+   }
+  ],
+  "curve": [
+   7,
+   2,
+   11,
+   14,
+   8,
+   10,
+   5,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 38,
+   "Criaturas": 28,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 49,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Felidar Guardian",
+   "id": "44bdbed8-5d21-4bf5-8a32-9623b1139c85",
+   "usd": 2.53,
+   "cmc": 4,
+   "type": "Creature — Cat Beast",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ephemerate",
+   "id": "dfde3f35-7993-45cd-9e08-4246cae3885a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.47,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Peregrine Drake",
+   "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f",
+   "usd": 0.3,
+   "cmc": 5,
+   "type": "Creature — Drake",
+   "synergy": 0.46,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spark Double",
+   "id": "c41b9ba2-0006-4d8e-b600-efe81ff5e0cc",
+   "usd": 11.03,
+   "cmc": 4,
+   "type": "Creature — Illusion",
+   "synergy": 0.39,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Displacer Kitten",
+   "id": "c7a401b8-29fb-46ef-a663-427f66724d5c",
+   "usd": 39.32,
+   "cmc": 4,
+   "type": "Creature — Cat Beast",
+   "synergy": 0.33,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ghostly Flicker",
+   "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082",
+   "usd": 1.35,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.32,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Brago, King Eternal",
+   "id": "0ac3fb08-741a-49e5-9fae-b26819677d24",
+   "usd": 3.28,
+   "cmc": 4,
+   "type": "Legendary Creature — Spirit Noble",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Aminatou, the Fateshifter",
+    "Spark Double",
+    "Oath of Teferi"
+   ],
+   "results": [
+    "Infinite blinking of permanents",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "193-2369-3908"
+  },
+  {
+   "cards": [
+    "Aminatou, the Fateshifter",
+    "Felidar Guardian"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "193-2781"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780",
+   "large": "https://cards.scryfall.io/large/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780",
+   "png": "https://cards.scryfall.io/png/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.png?1783914780",
+   "art": "https://cards.scryfall.io/art_crop/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780",
+   "border": "https://cards.scryfall.io/border_crop/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Uta Natsume"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2023-09-22",
+   "artist": "Uta Natsume",
+   "illustration": "bfdb596b-8093-4e7b-8989-5b4cee4589cc",
+   "usd": 29.16,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1421%E2%98%85/aminatou-the-fateshifter?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780",
+     "large": "https://cards.scryfall.io/large/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780",
+     "png": "https://cards.scryfall.io/png/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.png?1783914780",
+     "art": "https://cards.scryfall.io/art_crop/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780",
+     "border": "https://cards.scryfall.io/border_crop/front/3/7/3748cbe2-ae41-49fd-823a-40c52496b65b.jpg?1783914780"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2023-08-04",
+   "artist": "Seb McKinnon",
+   "illustration": "9da492c3-2e5f-4f40-a254-fc3993a8ead6",
+   "usd": 12.17,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/2X2-169/aminatou-the-fateshifter?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/7/b7599783-c240-4425-9f3d-bd6970658a82.jpg?1783915326",
+     "large": "https://cards.scryfall.io/large/front/b/7/b7599783-c240-4425-9f3d-bd6970658a82.jpg?1783915326",
+     "png": "https://cards.scryfall.io/png/front/b/7/b7599783-c240-4425-9f3d-bd6970658a82.png?1783915326",
+     "art": "https://cards.scryfall.io/art_crop/front/b/7/b7599783-c240-4425-9f3d-bd6970658a82.jpg?1783915326",
+     "border": "https://cards.scryfall.io/border_crop/front/b/7/b7599783-c240-4425-9f3d-bd6970658a82.jpg?1783915326"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Aminatou lidera um deck branco, azul e preto (Esper) que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Aminatou custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Oath of Teferi, Soulherder, Mulldrifter."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Oath of Teferi",
+   "Soulherder",
+   "Mulldrifter",
+   "Baleful Strix"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 12
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 15 cartas da lista também. A mão raramente fica vazia.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 19,
+   "removal": 12,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Planeswalker que pode ser comandante. Pode comprar uma carta devolvendo outra ao topo, exilar e trazer de volta uma permanente sua (repetindo efeitos de entrada) ou trocar as permanentes de todos.",
+   "use": "Use permanentes com efeitos fortes ao entrar. Aminatou repete esses efeitos todo turno."
+  }
+ }
+}

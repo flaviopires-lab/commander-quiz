@@ -1,0 +1,866 @@
+{
+ "name": "Faceless One",
+ "slug": "faceless-one",
+ "colors": [],
+ "universe": "magic",
+ "popularity": 13,
+ "type": "Legendary Enchantment Creature — Background",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.jpg?1783922822",
+  "art": "https://cards.scryfall.io/art_crop/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.jpg?1783922822",
+  "small": "https://cards.scryfall.io/small/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.jpg?1783922822"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 24,
+ "strategies": {
+  "stompy": 1,
+  "mill": 1
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {},
+ "tribes": {
+  "eldrazi": 1
+ },
+ "topTags": [
+  "Annihilator",
+  "Devoid",
+  "Eldrazi",
+  "Historic",
+  "Legends",
+  "Mill"
+ ],
+ "oracle": "If Faceless One is your commander, choose a color before the game begins. Faceless One is the chosen color.\nChoose a Background (You can have a Background as a second commander.)",
+ "manaCost": "{5}",
+ "scryfall": "https://scryfall.com/card/clb/1/faceless-one?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/faceless-one",
+ "decksOnEdhrec": null,
+ "similar": [
+  "The Prismatic Piper",
+  "Wilson, Refined Grizzly",
+  "Karlach, Fury of Avernus",
+  "Abdel Adrian, Gorion's Ward",
+  "Gut, True Soul Zealot",
+  "Vhal, Candlekeep Researcher"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Balm of Restoration",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "7f95de4a-7fae-42bc-9660-39ea7685ca02"
+   },
+   {
+    "name": "Despotic Scepter",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": null,
+    "id": "0eaa8798-ee02-4799-ba33-adaa765bd760"
+   },
+   {
+    "name": "Flayer Husk",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "20b394f9-644d-426e-801b-110774092018"
+   },
+   {
+    "name": "Flying Carpet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": null,
+    "id": "b778a1cf-8ef9-4818-97e7-d3bfc50de3f3"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Imi Statue",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.4,
+    "id": "91c33332-8a72-4b81-a8e9-a73aaac6013c"
+   },
+   {
+    "name": "Mana Cylix",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "68e25c75-5e20-4990-9b7e-9d04c94fee9f"
+   },
+   {
+    "name": "Obelisk of Undoing",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": null,
+    "id": "2299ef3d-a275-48e4-8a24-da88b8ab4f04"
+   },
+   {
+    "name": "Orb of Dreams",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.07,
+    "id": "5fbe52a3-f85e-4b3a-a345-413b64d69c49"
+   },
+   {
+    "name": "Potioner's Trove",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "2123b349-4649-4a15-a8b5-b54414d2b1b7"
+   },
+   {
+    "name": "Rakalite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": null,
+    "id": "90633271-f4dc-45a5-ab5f-84321145b0fe"
+   },
+   {
+    "name": "Sandstone Deadfall",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "241ebc17-b8ae-4ca4-8413-f53501d86244"
+   },
+   {
+    "name": "Seer's Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "09bcfd12-6b50-4fdf-9bda-6d52bba2f897"
+   },
+   {
+    "name": "Standing Stones",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.83,
+    "id": "6d4c853e-2231-4af2-bcb0-1781c18ec3be"
+   },
+   {
+    "name": "Strandwalker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "d0d7ff8f-7733-4323-8575-c50b3e730dbc"
+   },
+   {
+    "name": "Thrór's Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ad0dba36-d056-4bc1-987a-391da26ad267"
+   },
+   {
+    "name": "Weather Maker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.53,
+    "id": "aaba62c1-760b-491b-8047-869bb1d3f67e"
+   },
+   {
+    "name": "Wooden Stake",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "7e2825f5-8112-4108-910a-4303b2d57356"
+   },
+   {
+    "name": "Baxter Building",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "1abc652f-8e9d-4df7-bc4e-d8b515a40fec"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crossroads Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.18,
+    "id": "64db46d4-f91f-49cc-971c-b8e19f0c4ea9"
+   },
+   {
+    "name": "Crumbling Vestige",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "d491c13c-43e3-4ca3-b888-4edd34dfe14a"
+   },
+   {
+    "name": "Forest",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Foundry of the Consuls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "09d83c1d-6916-48e7-8a0d-b5abadc34b2a"
+   },
+   {
+    "name": "Great Hall of the Biblioplex",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.49,
+    "id": "42d92674-2664-411c-b9c5-b04da7c845f4"
+   },
+   {
+    "name": "Hidden Grotto",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "4ba8f2e7-8357-4862-97dc-1942d066023a"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Shimmerdrift Vale",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "f09d98db-0176-41a7-b99b-ead29876cdab"
+   },
+   {
+    "name": "Spawning Bed",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "e3a532b2-de88-40af-8961-b01eada05bd3"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Turtle Lair",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "c50c4580-979b-4863-86b9-16e258198972"
+   },
+   {
+    "name": "Warped Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "3d313741-af67-47fd-9beb-8abc7d554715"
+   },
+   {
+    "name": "Wastes",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "baf8f4f2-9f25-4cd2-8d78-1041e134aeac"
+   },
+   {
+    "name": "Arachnoid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.13,
+    "id": "836d5ce6-d5c9-4fb5-8302-53d25b5531b5"
+   },
+   {
+    "name": "Brass Man",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": null,
+    "id": "82b0ff45-b98c-4e45-9a05-bbbdaaa62d3e"
+   },
+   {
+    "name": "Campus Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "43c59814-3167-4b05-bb85-6c736f3956a4"
+   },
+   {
+    "name": "Changeling Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "6c6061aa-a4da-4115-85b6-d0aa22f2386c"
+   },
+   {
+    "name": "Chronomaton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "787b6916-3fce-41dd-ab52-f17546fd04ed"
+   },
+   {
+    "name": "Eager Construct",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "75bcd27b-e530-4001-977b-0f563dcb8ed1"
+   },
+   {
+    "name": "Fangren Pathcutter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.12,
+    "id": "59679bcf-4436-48f8-bc6a-d7e0ec6b04c9"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Feasting Troll King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.45,
+    "id": "9a6bb435-1205-416a-a5a0-ca6d37b4dcb2"
+   },
+   {
+    "name": "Feral Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "a59d92b0-5ad1-42a7-9c06-1cb31a63bd64"
+   },
+   {
+    "name": "Fierce Empath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "28a1dd7f-2e42-4062-a941-b489b98a49fc"
+   },
+   {
+    "name": "Foraging Wickermaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "f524bc08-caeb-4362-b960-eb8e0e4159d0"
+   },
+   {
+    "name": "Froghemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "728e9567-2585-4c03-99a5-3e84fd8044d2"
+   },
+   {
+    "name": "Funnel-Web Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "b486c9cf-b0a6-44a4-b4c1-b3f5eed6c294"
+   },
+   {
+    "name": "Fyndhorn Brownie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "bc2a2d39-92dd-4123-8a3f-5c756d22b6ee"
+   },
+   {
+    "name": "Fyndhorn Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "81c125cd-ea49-4511-a78c-42c1f7ce802d"
+   },
+   {
+    "name": "H.E.R.B.I.E. Scout Unit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "3496d0d4-3fab-4ea4-8986-afe5a7155ec6"
+   },
+   {
+    "name": "Lead Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "b2ba3857-9bd7-434d-b77f-d697776f33e4"
+   },
+   {
+    "name": "Long-Bodied Grey Dog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "d1a1e520-1fe2-4529-8afb-c187bb80da3c"
+   },
+   {
+    "name": "Lumbering Laundry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "080ad039-1669-4735-9864-76f4c61fc59e"
+   },
+   {
+    "name": "Myr Prototype",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "6d929b28-c184-4e77-a40b-ee43b8a37d79"
+   },
+   {
+    "name": "Needlebug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "d54fbd8a-1e2a-450e-98f2-26bbc9e9ac79"
+   },
+   {
+    "name": "Phyrexian Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 3.5,
+    "id": "29a75dc8-1c24-4063-8944-d7e71b4a5755"
+   },
+   {
+    "name": "Pilgrim's Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48bfc25b-f73c-431c-b173-adcd65c5d491"
+   },
+   {
+    "name": "Rancorous Archaic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.06,
+    "id": "2565e16a-ed31-4867-adb8-f1633d580397"
+   },
+   {
+    "name": "Reflective Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "c01770c4-8848-495d-8af4-26152d45e9d3"
+   },
+   {
+    "name": "Runed Servitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "efedf97b-8901-4558-8bd0-3f488097f686"
+   },
+   {
+    "name": "Salvaged Manaworker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "5fc22ecb-5d87-464e-8c7d-5d40a52e1e4f"
+   },
+   {
+    "name": "Scarecrow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": null,
+    "id": "4b0dcd50-7403-48e5-b928-5d35d7304f51"
+   },
+   {
+    "name": "Shire Scarecrow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "b60b4f2e-ff47-4762-a803-30e81b665c09"
+   },
+   {
+    "name": "Sterling Hound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "9e5bfcf5-6e5c-47fe-af6c-6b18938261c6"
+   },
+   {
+    "name": "Three Tree Mascot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "40b8bf3a-1cb5-4ce2-ac25-9410f17130de"
+   },
+   {
+    "name": "Ticket Tortoise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "fa178ed7-8f3a-45f0-817d-5fbc7993b04a"
+   },
+   {
+    "name": "Troop of Ponies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+   },
+   {
+    "name": "Warden of Geometries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "c7f517b9-ac10-4710-8ef1-ced1253d5ecf"
+   },
+   {
+    "name": "Wreck Remover",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "e3151960-cc0c-47b5-b476-295d7a17ae14"
+   },
+   {
+    "name": "From Beyond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.38,
+    "id": "f5559960-e306-4992-b607-9654327c4507"
+   },
+   {
+    "name": "Fungal Plots",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "cc306b05-d991-4048-8390-6f404268d249"
+   },
+   {
+    "name": "Flourishing Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "9c4b23a5-d997-4f02-b136-44ee7be51c7b"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Foxfire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "eb1638c4-effb-460b-af5d-aa17559dbd37"
+   },
+   {
+    "name": "Spatial Contortion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "3fd2f8b3-62f3-4e52-ae17-dd0a61bc0e26"
+   },
+   {
+    "name": "Environmental Sciences",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "46b394fc-a99c-44e7-9226-da0699167541"
+   },
+   {
+    "name": "Far Wanderings",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "db67c59e-a9fb-4580-a8cc-ac5ef6c07440"
+   },
+   {
+    "name": "Field Trip",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "f235060a-eb49-4a73-bb5f-01228c3c4070"
+   }
+  ],
+  "curve": [
+   1,
+   7,
+   17,
+   19,
+   7,
+   8,
+   4,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 18,
+   "Terrenos": 36,
+   "Criaturas": 36,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 4,
+   "Feitiços": 3
+  },
+  "usd": 24,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Arcane Signet",
+   "id": "d3778926-cf30-4124-aecf-9e6154f13366",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.36,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Eldrazi Mimic",
+   "id": "311a05b1-042d-47e7-9fd7-6e8abe8fc578",
+   "usd": 0.92,
+   "cmc": 2,
+   "type": "Creature — Eldrazi",
+   "synergy": 0.16,
+   "inclusion": 0.23,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Walker of the Wastes",
+   "id": "34f635ac-ad6d-4a13-a08e-64c8e2b9779c",
+   "usd": 0.28,
+   "cmc": 5,
+   "type": "Creature — Eldrazi",
+   "synergy": 0.14,
+   "inclusion": 0.18,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Wayfarer's Bauble",
+   "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6",
+   "usd": 0.36,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.11,
+   "inclusion": 0.23,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Sol Ring",
+   "id": "f01703b6-b81f-4618-83cb-96aae2dab86f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": -0.22,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Caged Sun",
+   "id": "dfe6f9ec-3b7f-4c11-acd1-440e14217e5d",
+   "usd": 4.06,
+   "cmc": 6,
+   "type": "Artifact",
+   "synergy": 0.15,
+   "inclusion": 0.15,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Sceptre of Eternal Glory",
+   "id": "bc7f3009-c852-41e7-8e62-d2ee637b3998",
+   "usd": 14.28,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.15,
+   "inclusion": 0.15,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Eldrazi Conscription",
+   "id": "33965c48-a7ce-4a04-8251-8eeb2d908c0b",
+   "usd": 1.62,
+   "cmc": 8,
+   "type": "Kindred Enchantment — Eldrazi Aura",
+   "synergy": 0.06,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Gaboleps",
+   "illustration": "354229a3-a99f-478f-b5bf-ed7a05e6c00a",
+   "usd": 0.14,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/1/faceless-one?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.jpg?1783922822",
+     "large": "https://cards.scryfall.io/large/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.jpg?1783922822",
+     "png": "https://cards.scryfall.io/png/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.png?1783922822",
+     "art": "https://cards.scryfall.io/art_crop/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.jpg?1783922822",
+     "border": "https://cards.scryfall.io/border_crop/front/2/5/25564fba-5765-457b-8dd3-f26b877221b8.jpg?1783922822"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Faceless One lidera um deck incolor de Eldrazi que coloca em campo monstros que ninguém segura, acumulando artefatos e encantamentos. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Faceless One custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Long-Bodied Grey Dog, Foraging Wickermaw, Thrór's Map."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Long-Bodied Grey Dog",
+   "Foraging Wickermaw",
+   "Thrór's Map",
+   "Changeling Wayfinder"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "23 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 23
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 8,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 23,
+   "tutor": 2,
+   "graveyard": 1,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Como comandante, escolhe uma cor. Pode ter um antecedente como segundo comandante.",
+   "use": "Combine com um antecedente que defina a estratégia."
+  }
+ }
+}

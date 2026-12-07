@@ -1,0 +1,877 @@
+{
+ "name": "Vnwxt, Verbose Host",
+ "slug": "vnwxt-verbose-host",
+ "colors": [
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 9404,
+ "type": "Legendary Creature — Homunculus",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/9/893254c7-64cc-4cb9-b79f-2c41a8935ea0.jpg?1783907900",
+  "art": "https://cards.scryfall.io/art_crop/front/8/9/893254c7-64cc-4cb9-b79f-2c41a8935ea0.jpg?1783907900",
+  "small": "https://cards.scryfall.io/small/front/8/9/893254c7-64cc-4cb9-b79f-2c41a8935ea0.jpg?1783907900"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.13,
+  "mill": 0.36,
+  "control": 0.33,
+  "combo": 0.24,
+  "spells": 0.14
+ },
+ "motors": {
+  "draw": 1,
+  "counters": 0.12
+ },
+ "table": {
+  "aggro": 0.16,
+  "engine": 0.05,
+  "reactive": 0.33
+ },
+ "tribes": {},
+ "topTags": [
+  "Card Draw",
+  "Wheels",
+  "Mill",
+  "Control",
+  "Combo",
+  "Speed"
+ ],
+ "oracle": "Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)\nYou have no maximum hand size.\nMax speed — If you would draw a card, draw two cards instead.",
+ "manaCost": "{1}{U}",
+ "scryfall": "https://scryfall.com/card/dft/73/vnwxt-verbose-host?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vnwxt-verbose-host",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kami of the Crescent Moon",
+  "Jin-Gitaxias, Core Augur",
+  "Nezahal, Primal Tide",
+  "Toothy, Imaginary Friend",
+  "Arcanis the Omnipotent",
+  "Alandra, Sky Dreamer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Aether Syphon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "d7033739-4cd8-4727-b9b5-099fb597006b"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bident of Thassa",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "94751d5e-7693-44af-b1b5-e440677dc7a2"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Racers' Scoreboard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "50bae2ba-a6a0-4a6a-96e9-0e0372e55108"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Waterbending Scroll",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "50d0be73-a2c8-44a0-9178-9949f342f6f9"
+   },
+   {
+    "name": "Amonkhet Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "4f312807-ea2a-4385-8774-4e23b4a5d4a6"
+   },
+   {
+    "name": "Avishkar Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "08a6b378-c7fa-4226-a310-4ee7e550b4d6"
+   },
+   {
+    "name": "Island",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Lonely Sandbar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "42f8591e-df30-49ec-962c-a75d32e6d9f5"
+   },
+   {
+    "name": "Muraganda Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.52,
+    "id": "5041ae16-29ff-4ad5-8a37-4736e9409294"
+   },
+   {
+    "name": "Artificer's Assistant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "deadf867-b999-49b2-88d8-91da975a3cc5"
+   },
+   {
+    "name": "Body of Knowledge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "185b2e8f-ab37-42e4-b3a1-f38b19a2e05a"
+   },
+   {
+    "name": "Chasm Skulker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "794e01e7-430c-43cf-ba2b-1028cd088148"
+   },
+   {
+    "name": "Clinquant Skymage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "36012810-0e83-4640-8ba7-7262229f1b84"
+   },
+   {
+    "name": "Emrakul's Messenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f0f818d7-320c-47b9-a083-40007f3d91ea"
+   },
+   {
+    "name": "Faerie Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.44,
+    "id": "f0b96dc7-d046-4b64-b3a8-8bf5ac7c8f9b"
+   },
+   {
+    "name": "Fblthp, Impossibly Lost",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a3a2edbb-d144-4670-acad-17316cea98d2"
+   },
+   {
+    "name": "Flitterwing Nuisance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "ad0f6536-5295-4835-8883-35d711dfe6de"
+   },
+   {
+    "name": "Gudul Lurker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "c84d5344-2d15-43da-b536-27e0d308606b"
+   },
+   {
+    "name": "Harmonized Trio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.77,
+    "id": "617208ff-dd9b-44fd-a740-d3188081e5cc"
+   },
+   {
+    "name": "Harrier Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "70ca61a9-8938-41bf-bd14-5759f4de6521"
+   },
+   {
+    "name": "Homunculus Horde",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.54,
+    "id": "470c4d03-340a-4e0e-a59f-f19d05497785"
+   },
+   {
+    "name": "Illvoi Galeblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "769f7d13-a312-4d79-8639-6ae248452448"
+   },
+   {
+    "name": "Laboratory Maniac",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.27,
+    "id": "7a5be94c-08b8-4964-a79d-e22ea6e94be8"
+   },
+   {
+    "name": "Looter il-Kor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7083c77c-166f-4c6f-a2ca-dd1b877ff5f7"
+   },
+   {
+    "name": "Merfolk Windrobber",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "112077b8-1514-4320-a70f-b23f3c7ce18a"
+   },
+   {
+    "name": "Mischievous Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "20d89cec-528b-4b2a-87db-e11ce0000622"
+   },
+   {
+    "name": "Mist-Cloaked Herald",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.44,
+    "id": "1e19ed76-26fe-4e39-8d65-959ae5675d5e"
+   },
+   {
+    "name": "Oneirophage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "a378ac58-1751-40cd-8efd-188b0e05a054"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Shoreline Looter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d5bf8cf0-419a-4dc9-9342-aad55c1af05a"
+   },
+   {
+    "name": "Silver Raven",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "a671ec19-32f4-4fde-8ee0-1224471e79db"
+   },
+   {
+    "name": "Siren Stormtamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "073c301e-5bb6-49fa-bf61-2f662030540f"
+   },
+   {
+    "name": "Slither Blade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.17,
+    "id": "859e5ca5-c184-47ee-a2ea-8075847f46d9"
+   },
+   {
+    "name": "Spectral Sailor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "5ef30b6c-0806-4bf6-9a84-c2aea8d84cf1"
+   },
+   {
+    "name": "Stature, Size Shifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "fe692959-64ca-4065-9f9e-1abe590e3d0f"
+   },
+   {
+    "name": "Triskaidekaphile",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.85,
+    "id": "6750e203-1215-4203-b5b8-3f1b18940839"
+   },
+   {
+    "name": "Triton Shorestalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.43,
+    "id": "511bff25-3213-42c4-8abd-9eda49f8dc96"
+   },
+   {
+    "name": "Coastal Piracy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "3c3d9916-76c4-425a-a215-6226d0921f0b"
+   },
+   {
+    "name": "Combat Research",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "6c44738c-706f-40b2-a09d-b21cd0889049"
+   },
+   {
+    "name": "Curiosity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c353b2d-ba5c-4e5d-8936-c8bff002c713"
+   },
+   {
+    "name": "Ominous Seas",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.44,
+    "id": "ce8965f2-756a-4461-a643-db024a11c2de"
+   },
+   {
+    "name": "Reconnaissance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9fdd83d4-b473-498f-b45e-174f025e1259"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Brainstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "135275a1-0ce7-417f-813f-5034cff5f119"
+   },
+   {
+    "name": "Brainsurge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "2dc20172-4cf0-4ada-a4f3-4ef951cb8207"
+   },
+   {
+    "name": "Consider",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "4f28e706-c488-4525-ad8a-977a5fa77f80"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Flow of Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "5ea316f3-4a68-4cd4-a388-da9d0455d0a9"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "High Tide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.38,
+    "id": "babd2248-5517-4b7b-a159-9a1f7b5583c8"
+   },
+   {
+    "name": "Keep Safe",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "febfa682-76ae-4979-a40c-c1eae1121f3c"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Refute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": null,
+    "id": "b3ef9271-f16e-4912-9e92-75c3777b4102"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Spell Pierce",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "8dd4374f-0301-4b2e-bc99-2cd19568cb3b"
+   },
+   {
+    "name": "Thirst for Discovery",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f7abd6c0-f80c-4216-90e2-0b544c890e97"
+   },
+   {
+    "name": "Thirst for Identity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "536b4f84-8a92-4cd4-ad6c-1c67ff52f35c"
+   },
+   {
+    "name": "Chart a Course",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7599d459-fe71-48f4-8c65-0f519bb63a68"
+   },
+   {
+    "name": "Enter the Enigma",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "cf5479c7-9e46-4a57-abe7-8cc670de89e4"
+   },
+   {
+    "name": "Flux",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "368b28e4-a367-4a38-866d-c3768bd9b7ad"
+   },
+   {
+    "name": "Preordain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.88,
+    "id": "dd29a0e5-c1de-4e8a-8866-715e9f9cde1f"
+   },
+   {
+    "name": "Treasure Cruise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.36,
+    "id": "42c45880-15c7-4259-8066-c04d031d8216"
+   },
+   {
+    "name": "Winged Words",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "4b1ec48d-46d6-4921-9937-ae7ac7154adf"
+   }
+  ],
+  "curve": [
+   8,
+   22,
+   14,
+   8,
+   8,
+   2,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 28,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 17,
+   "Feitiços": 6
+  },
+  "usd": 32,
+  "priced": 59
+ },
+ "upgrades": [
+  {
+   "name": "Teferi's Ageless Insight",
+   "id": "b4077e58-a497-4c8f-8e58-919c3204ad52",
+   "usd": 5.75,
+   "cmc": 4,
+   "type": "Legendary Enchantment",
+   "synergy": 0.46,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Proft's Eidetic Memory",
+   "id": "af5b29b3-974c-4200-8df8-b072c11e1600",
+   "usd": 2.97,
+   "cmc": 2,
+   "type": "Legendary Enchantment",
+   "synergy": 0.45,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Jace, Wielder of Mysteries",
+   "id": "6adb7d73-4482-4930-8497-cffd169b57e2",
+   "usd": 12.42,
+   "cmc": 4,
+   "type": "Legendary Planeswalker — Jace",
+   "synergy": 0.42,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Twenty-Toed Toad",
+   "id": "1b3de0d8-5911-4743-8623-010f12c2055b",
+   "usd": 7.96,
+   "cmc": 4,
+   "type": "Creature — Frog Wizard",
+   "synergy": 0.45,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tolarian Winds",
+   "id": "3fdd9981-bb5e-450d-90c3-4405a7097939",
+   "usd": 1.07,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.43,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Alandra, Sky Dreamer",
+   "id": "54bf48d4-e350-4ca7-87da-ce04fefd4610",
+   "usd": 10.46,
+   "cmc": 4,
+   "type": "Legendary Creature — Merfolk Wizard",
+   "synergy": 0.4,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Windfall",
+   "id": "9ce7113b-08f7-4584-b65f-a7b5caa90c2f",
+   "usd": 5.67,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.32,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Arcane Denial",
+   "id": "5eb843ef-b223-40d0-a461-54b16d188d0e",
+   "usd": 2.46,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.26,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Psychosis Crawler",
+    "Scrawling Crawler",
+    "Windfall",
+    "Vnwxt, Verbose Host"
+   ],
+   "results": [
+    "Near-infinite lifeloss"
+   ],
+   "id": "790-2384-6254-6833"
+  },
+  {
+   "cards": [
+    "Mindless Automaton",
+    "Wizard Class",
+    "Vnwxt, Verbose Host"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers"
+   ],
+   "id": "1017-2122-6254"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810",
+   "large": "https://cards.scryfall.io/large/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810",
+   "png": "https://cards.scryfall.io/png/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.png?1783907810",
+   "art": "https://cards.scryfall.io/art_crop/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810",
+   "border": "https://cards.scryfall.io/border_crop/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810"
+  },
+  "set": "Aetherdrift",
+  "artist": "Chris Seaman"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Chris Seaman",
+   "illustration": "37b24412-11a9-48a3-9fd8-a8588682b0ef",
+   "usd": 1.59,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/356/vnwxt-verbose-host?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810",
+     "large": "https://cards.scryfall.io/large/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810",
+     "png": "https://cards.scryfall.io/png/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.png?1783907810",
+     "art": "https://cards.scryfall.io/art_crop/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810",
+     "border": "https://cards.scryfall.io/border_crop/front/a/7/a7d0d849-d400-43fc-a42a-0eeb27131d1b.jpg?1783907810"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Izzy",
+   "illustration": "28cf55b5-3ce4-4b1e-80e3-7f1a1e536032",
+   "usd": 15.68,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/443/vnwxt-verbose-host?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/6/7642f9db-3eee-471d-ada6-60e990ec3fab.jpg?1783907784",
+     "large": "https://cards.scryfall.io/large/front/7/6/7642f9db-3eee-471d-ada6-60e990ec3fab.jpg?1783907784",
+     "png": "https://cards.scryfall.io/png/front/7/6/7642f9db-3eee-471d-ada6-60e990ec3fab.png?1783907784",
+     "art": "https://cards.scryfall.io/art_crop/front/7/6/7642f9db-3eee-471d-ada6-60e990ec3fab.jpg?1783907784",
+     "border": "https://cards.scryfall.io/border_crop/front/7/6/7642f9db-3eee-471d-ada6-60e990ec3fab.jpg?1783907784"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vnwxt lidera um deck mono-azul que esvazia o grimório dos oponentes, comprando muitas cartas. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vnwxt custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Mande cartas do grimório dos oponentes direto pro cemitério. Cartas que brilham aqui: Slither Blade, Psychosis Crawler, Spectral Sailor."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Quem não tiver carta pra comprar perde o jogo."
+   }
+  ],
+  "keyCards": [
+   "Slither Blade",
+   "Psychosis Crawler",
+   "Spectral Sailor",
+   "Laboratory Maniac"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "6 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 6
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 37 cartas da lista também. A mão raramente fica vazia.",
+    "n": 41
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 1
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 2
+   }
+  ],
+  "roles": {
+   "draw": 41,
+   "removal": 1,
+   "wipe": 0,
+   "counter": 6,
+   "ramp": 2,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Você não tem limite de cartas na mão. Ele tem velocidade, que sobe quando oponentes perdem vida no seu turno; na velocidade máxima, toda compra de carta vira duas.",
+   "use": "Cause dano cedo para subir a velocidade. Depois, cada carta comprada vira duas, e cartas que se beneficiam de mão cheia ficam enormes."
+  }
+ }
+}

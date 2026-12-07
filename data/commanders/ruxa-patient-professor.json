@@ -1,0 +1,915 @@
+{
+ "name": "Ruxa, Patient Professor",
+ "slug": "ruxa-patient-professor",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 3367,
+ "type": "Legendary Creature — Bear Druid",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.jpg?1783927589",
+  "art": "https://cards.scryfall.io/art_crop/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.jpg?1783927589",
+  "small": "https://cards.scryfall.io/small/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.jpg?1783927589"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.55,
+  "voltron": 0.08,
+  "stompy": 0.31
+ },
+ "motors": {
+  "landfall": 0.06,
+  "counters": 0.29
+ },
+ "table": {
+  "aggro": 0.51,
+  "engine": 0.31
+ },
+ "tribes": {},
+ "topTags": [
+  "Vanilla",
+  "Tokens",
+  "Aggro",
+  "Ramp",
+  "+1/+1 Counters",
+  "Stompy"
+ ],
+ "oracle": "Whenever Ruxa enters or attacks, return target creature card with no abilities from your graveyard to your hand.\nCreatures you control with no abilities get +1/+1.\nFor each creature you control with no abilities, you may have that creature assign its combat damage as though it weren't blocked.",
+ "manaCost": "{2}{G}{G}",
+ "scryfall": "https://scryfall.com/card/c21/66/ruxa-patient-professor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/ruxa-patient-professor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jasmine Boreal of the Seven",
+  "Ayula, Queen Among Bears",
+  "Goreclaw, Terror of Qal Sisma",
+  "Surrak and Goreclaw",
+  "Baru, Wurmspeaker",
+  "Yargle and Multani"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Hall of Triumph",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "634fd988-5d5c-4637-b7fd-05a41798ead8"
+   },
+   {
+    "name": "Heraldic Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "743ea709-dbb3-4db8-a2ce-544f47eb6339"
+   },
+   {
+    "name": "Lifecrafter's Bestiary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "cfb90c0c-50e7-4602-a64b-eeba9ec32e17"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Forest",
+    "qty": 34,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Mosswort Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "fbf2148a-e8d8-453f-9901-2941bf0d15d4"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Oran-Rief, the Vastwood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "d46d3ef7-b81f-42f4-9c1b-fa53f11eae65"
+   },
+   {
+    "name": "Alpine Grizzly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "38bbf983-df71-4403-86f3-2e86aa8765b8"
+   },
+   {
+    "name": "Ancient Brontodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.2,
+    "id": "39421ce8-86d5-4739-b6fd-78d63c0bb258"
+   },
+   {
+    "name": "Centaur Courser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "e8b67ee8-3189-4426-8b1a-b540267768fd"
+   },
+   {
+    "name": "Colossapede",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.08,
+    "id": "7642bfc5-ace8-419e-b57b-2b881bfe023e"
+   },
+   {
+    "name": "Elvish Warrior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "c3d0485a-209d-4040-94ab-856bdee83b81"
+   },
+   {
+    "name": "Ferocious Zheng",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "7a6d1184-15e0-4b41-ba2d-4f68e91c61d4"
+   },
+   {
+    "name": "Garruk's Gorehorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "3928bbce-87b7-4b28-9af4-20362935c909"
+   },
+   {
+    "name": "Gigantosaurus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.97,
+    "id": "c1db84d8-d426-4c0d-b44e-5be7b0f5f5bf"
+   },
+   {
+    "name": "Grizzled Outrider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "4a1d4473-5317-4bdd-9cb9-93670acf52e9"
+   },
+   {
+    "name": "Grizzly Bears",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "409f9b88-f03e-40b6-9883-68c14c37c0de"
+   },
+   {
+    "name": "Harrier Naga",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "bcdc68c9-f5f3-4c5b-80df-85508cf15f84"
+   },
+   {
+    "name": "Hollowhenge Beast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "052ab91f-ac01-43f4-9276-9af35dbfbf71"
+   },
+   {
+    "name": "Kalonian Tusker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "135946fc-fe67-401f-821d-d7145c63f030"
+   },
+   {
+    "name": "Keeper of Fables",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3e7d8c13-bfab-4501-8773-64adbfeb0957"
+   },
+   {
+    "name": "Leatherback Baloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "55f97b4c-42c7-4986-a150-0b8de11f0537"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Murasa Brute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "efe1c5b2-4356-41ae-ab7e-ad9fc835a911"
+   },
+   {
+    "name": "Norwood Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.07,
+    "id": "4ebf3a7c-e065-468b-a73c-6f986cde3a3d"
+   },
+   {
+    "name": "Nyxborn Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "8b4f003c-1e99-4e53-ad6d-81ff3c592b2c"
+   },
+   {
+    "name": "Orazca Frillback",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "20471a3b-90f9-4463-9b43-fc7b9b28f5d1"
+   },
+   {
+    "name": "Primordial Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.09,
+    "id": "fc0e8298-adac-4922-8824-a1fafa089f72"
+   },
+   {
+    "name": "Quakestrider Ceratops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "067f72c2-ead6-4879-bc9d-696c9f87c0b2"
+   },
+   {
+    "name": "Quilled Slagwurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "12c597b9-5024-42bd-b500-5ef6a3accda6"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Rumbling Baloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "93a56610-482b-4ddf-88e1-e4a2edf4fa0f"
+   },
+   {
+    "name": "Runeclaw Bear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "d1995238-79cc-4381-9595-71ef11ea1e36"
+   },
+   {
+    "name": "Swordwise Centaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "1776ebd7-91fc-49e1-a978-f2012162d1cf"
+   },
+   {
+    "name": "Terrain Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "32b89e5c-ffb4-406f-99d1-ec2797aca061"
+   },
+   {
+    "name": "Terrian, World Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "b44255cf-5264-4ead-9de0-20cc0f7cac6f"
+   },
+   {
+    "name": "Vorstclaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.19,
+    "id": "79719ed0-468d-4946-8dfc-fb7e2b2e305e"
+   },
+   {
+    "name": "Colossal Majesty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.06,
+    "id": "db1cadc7-f79e-4cc9-855b-68cb1ef25d5f"
+   },
+   {
+    "name": "Gaea's Anthem",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "43febc63-597d-4392-b8ea-a00841148c45"
+   },
+   {
+    "name": "Gardenize",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.95,
+    "id": "930b89c3-4433-48de-829f-20fc3dbfced9"
+   },
+   {
+    "name": "Muraganda Petroglyphs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.62,
+    "id": "b103cb22-93b2-4206-9f80-5f966155e07e"
+   },
+   {
+    "name": "Sandwurm Convergence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 0.41,
+    "id": "3ad9cb61-4072-449b-9b32-83e2192cb292"
+   },
+   {
+    "name": "Sylvan Anthem",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.12,
+    "id": "a119edc2-9e0f-43d1-a13d-25827f86e3e3"
+   },
+   {
+    "name": "Unnatural Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dee1f36-a81c-4608-b166-36de5b8dc041"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Crash the Party",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "9bfaa187-580f-4bb7-bc9b-0d3998098833"
+   },
+   {
+    "name": "Curious Herd",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "5a20acbc-6ca8-4b0c-ab7e-4bb8d429336b"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Hunter's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "de399acd-e792-4f4a-8025-434f1080c0fc"
+   },
+   {
+    "name": "Primal Bellow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "23b0c6a9-a7c0-4518-8580-653712062265"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Ezuri's Predation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb4184ef-88a5-4f89-a9cf-5b14a768d6ba"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Howl of the Night Pack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.21,
+    "id": "20fc5ff1-b8bd-44d5-a659-17eeae06736a"
+   },
+   {
+    "name": "Klothys's Design",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.19,
+    "id": "b1b6b7a7-0ac8-470a-949b-4779ded95359"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Migration Path",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "21e3dfad-69b6-416c-966b-0d9c876d22fe"
+   },
+   {
+    "name": "Mouth // Feed",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.22,
+    "id": "a47070a0-fd05-4ed9-a175-847a864478da"
+   },
+   {
+    "name": "Nissa's Pilgrimage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ccf744d0-4349-4338-99aa-db0780c7296f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   }
+  ],
+  "curve": [
+   3,
+   5,
+   10,
+   17,
+   6,
+   9,
+   7,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 30,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 12
+  },
+  "usd": 28,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Garruk, Primal Hunter",
+   "id": "79cfc0d7-fccb-47fb-87b6-08dd32528be6",
+   "usd": 2.24,
+   "cmc": 5,
+   "type": "Legendary Planeswalker — Garruk",
+   "synergy": 0.49,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Beastmaster Ascension",
+   "id": "f404d133-fc1a-4751-ac72-554e6553e486",
+   "usd": 6.52,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.42,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Jibbirik Omnivore",
+   "id": "68a0569b-65c8-49ce-91ac-e639b8faf939",
+   "usd": 0.18,
+   "cmc": 2,
+   "type": "Creature — Beast",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Ordinary Bear",
+   "id": "0feb9817-56e1-465a-851c-b2fe202aa8ae",
+   "usd": 0.16,
+   "cmc": 4,
+   "type": "Creature — Bear",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Elemental Bond",
+   "id": "8efbc925-54ac-4dda-82af-9091b1cf2fda",
+   "usd": 3.47,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.32,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Wrap in Vigor",
+   "id": "92d53533-b10e-430a-a6f6-58ecb508be77",
+   "usd": 2.06,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.28,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Balduvian Bears",
+   "id": "ef5297cb-e763-4871-9cd3-0e2dbcc52095",
+   "usd": 0.24,
+   "cmc": 2,
+   "type": "Creature — Bear",
+   "synergy": 0.3,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Primeval Bounty",
+   "id": "332c9742-dc3b-48e5-8736-7724fae1b4c4",
+   "usd": 0.38,
+   "cmc": 6,
+   "type": "Enchantment",
+   "synergy": 0.29,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Ruxa, Patient Professor",
+    "Nim Deathmantle",
+    "Ashnod's Altar",
+    "Memnite"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite death triggers"
+   ],
+   "id": "1778-2034-3856-5003"
+  },
+  {
+   "cards": [
+    "Ruxa, Patient Professor",
+    "Nim Deathmantle",
+    "Ashnod's Altar",
+    "Phyrexian Walker"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite death triggers"
+   ],
+   "id": "1003-2034-3856-5003"
+  }
+ ],
+ "featured": {
+  "kind": "fullart",
+  "label": "Full art",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699",
+   "large": "https://cards.scryfall.io/large/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699",
+   "png": "https://cards.scryfall.io/png/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.png?1787745699",
+   "art": "https://cards.scryfall.io/art_crop/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699",
+   "border": "https://cards.scryfall.io/border_crop/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699"
+  },
+  "set": "The Zeta Set",
+  "artist": "MSCHF"
+ },
+ "printings": [
+  {
+   "kind": "fullart",
+   "label": "Full art",
+   "set": "The Zeta Set",
+   "setCode": "slz",
+   "released": "2026-09-02",
+   "artist": "MSCHF",
+   "illustration": "37f542ac-8fd3-4dd6-8d72-b9861aaec2be",
+   "usd": 1.26,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slz/83/ruxa-patient-professor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699",
+     "large": "https://cards.scryfall.io/large/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699",
+     "png": "https://cards.scryfall.io/png/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.png?1787745699",
+     "art": "https://cards.scryfall.io/art_crop/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699",
+     "border": "https://cards.scryfall.io/border_crop/front/2/c/2ce6f43a-5267-41bb-b364-c22d45258b97.jpg?1787745699"
+    }
+   ]
+  },
+  {
+   "kind": "fullart",
+   "label": "Full art",
+   "set": "The Zeta Set",
+   "setCode": "slz",
+   "released": "2026-09-02",
+   "artist": "MSCHF",
+   "illustration": "e4fe2d67-9e93-407d-a718-a41052b615eb",
+   "usd": 7.5,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slz/204/ruxa-patient-professor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/1/51a06796-3623-4501-a1f8-e9423f7af6d0.jpg?1787745677",
+     "large": "https://cards.scryfall.io/large/front/5/1/51a06796-3623-4501-a1f8-e9423f7af6d0.jpg?1787745677",
+     "png": "https://cards.scryfall.io/png/front/5/1/51a06796-3623-4501-a1f8-e9423f7af6d0.png?1787745677",
+     "art": "https://cards.scryfall.io/art_crop/front/5/1/51a06796-3623-4501-a1f8-e9423f7af6d0.jpg?1787745677",
+     "border": "https://cards.scryfall.io/border_crop/front/5/1/51a06796-3623-4501-a1f8-e9423f7af6d0.jpg?1787745677"
+    }
+   ]
+  },
+  {
+   "kind": "fullart",
+   "label": "Full art",
+   "set": "The Zeta Set",
+   "setCode": "slz",
+   "released": "2026-09-02",
+   "artist": "MSCHF",
+   "illustration": "3920be10-328b-4bfa-a684-8556dfa91986",
+   "usd": 48.78,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slz/325/ruxa-patient-professor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/c/7cb10182-3142-4d36-becc-8321c31a7947.jpg?1787745667",
+     "large": "https://cards.scryfall.io/large/front/7/c/7cb10182-3142-4d36-becc-8321c31a7947.jpg?1787745667",
+     "png": "https://cards.scryfall.io/png/front/7/c/7cb10182-3142-4d36-becc-8321c31a7947.png?1787745667",
+     "art": "https://cards.scryfall.io/art_crop/front/7/c/7cb10182-3142-4d36-becc-8321c31a7947.jpg?1787745667",
+     "border": "https://cards.scryfall.io/border_crop/front/7/c/7cb10182-3142-4d36-becc-8321c31a7947.jpg?1787745667"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Ilse Gort",
+   "illustration": "f172c7d7-64ef-4efd-b693-10035ee0a099",
+   "usd": 7.87,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/393/ruxa-patient-professor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/2/72de20ad-82dc-4161-9627-42ac2e1258c1.jpg?1783927453",
+     "large": "https://cards.scryfall.io/large/front/7/2/72de20ad-82dc-4161-9627-42ac2e1258c1.jpg?1783927453",
+     "png": "https://cards.scryfall.io/png/front/7/2/72de20ad-82dc-4161-9627-42ac2e1258c1.png?1783927453",
+     "art": "https://cards.scryfall.io/art_crop/front/7/2/72de20ad-82dc-4161-9627-42ac2e1258c1.jpg?1783927453",
+     "border": "https://cards.scryfall.io/border_crop/front/7/2/72de20ad-82dc-4161-9627-42ac2e1258c1.jpg?1783927453"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Ilse Gort",
+   "illustration": "f172c7d7-64ef-4efd-b693-10035ee0a099",
+   "usd": 6.49,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/66/ruxa-patient-professor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.jpg?1783927589",
+     "large": "https://cards.scryfall.io/large/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.jpg?1783927589",
+     "png": "https://cards.scryfall.io/png/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.png?1783927589",
+     "art": "https://cards.scryfall.io/art_crop/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.jpg?1783927589",
+     "border": "https://cards.scryfall.io/border_crop/front/e/0/e07b8142-6a49-46e7-b862-41f89a59b894.jpg?1783927589"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Ruxa lidera um deck mono-verde que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Ruxa custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Leatherback Baloth, Gigantosaurus, Muraganda Petroglyphs."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Leatherback Baloth",
+   "Gigantosaurus",
+   "Muraganda Petroglyphs",
+   "Kalonian Tusker"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 2,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Quando entra ou ataca, recupera do cemitério uma criatura sem habilidades. Criaturas sem habilidades ganham +1/+1 e podem causar dano como se não fossem bloqueadas.",
+   "use": "Jogue criaturas grandes sem texto. Elas acertam o jogador mesmo bloqueadas."
+  }
+ }
+}

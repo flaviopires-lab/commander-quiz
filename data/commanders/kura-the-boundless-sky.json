@@ -1,0 +1,834 @@
+{
+ "name": "Kura, the Boundless Sky",
+ "slug": "kura-the-boundless-sky",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 867,
+ "type": "Legendary Creature — Dragon Spirit",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg?1783923843",
+  "art": "https://cards.scryfall.io/art_crop/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg?1783923843",
+  "small": "https://cards.scryfall.io/small/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg?1783923843"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 52,
+ "strategies": {
+  "tokens": 0.09,
+  "stompy": 0.41,
+  "aristocrats": 0.09,
+  "combo": 0.2,
+  "reanimator": 0.08
+ },
+ "motors": {
+  "landfall": 1
+ },
+ "table": {
+  "engine": 0.41
+ },
+ "tribes": {
+  "spirits": 0.6
+ },
+ "topTags": [
+  "Lands Matter",
+  "Ramp",
+  "Tron",
+  "Combo",
+  "Toolbox",
+  "Landfall"
+ ],
+ "oracle": "Flying, deathtouch\nWhen Kura dies, choose one —\n• Search your library for up to three land cards, reveal them, put them into your hand, then shuffle.\n• Create an X/X green Spirit creature token, where X is the number of lands you control.",
+ "manaCost": "{3}{G}{G}",
+ "scryfall": "https://scryfall.com/card/neo/200/kura-the-boundless-sky?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kura-the-boundless-sky",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Titania, Protector of Argoth",
+  "Multani, Yavimaya's Avatar",
+  "Ashaya, Soul of the Wild",
+  "Greensleeves, Maro-Sorcerer",
+  "Molimo, Maro-Sorcerer",
+  "Kodama of the East Tree"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Bow of Nylea",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 4.14,
+    "id": "89a2c408-e953-4386-abaf-4af85aba9620"
+   },
+   {
+    "name": "Carnage Altar",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "c08486d3-3d94-49c7-b8c9-61eb8a3e6428"
+   },
+   {
+    "name": "Conjurer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "2d32960e-d182-455f-8e74-eb11b10050da"
+   },
+   {
+    "name": "Mirage Mirror",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "e516bc14-749c-4da6-b5d3-cb5c16316e0c"
+   },
+   {
+    "name": "Oblivion Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "f0cd5548-ce7b-493a-8119-62f000839e4d"
+   },
+   {
+    "name": "Ranger's Longbow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "34c99b32-353c-4930-a6ee-3fb44cf70253"
+   },
+   {
+    "name": "Staff of Nin",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 1.26,
+    "id": "4eca883f-4e6e-4ccc-ad69-a706e24ee151"
+   },
+   {
+    "name": "Echoing Deeps",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.68,
+    "id": "244c06b3-532d-426e-8bee-ee9461d092a6"
+   },
+   {
+    "name": "Forest",
+    "qty": 35,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Thespian's Stage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.44,
+    "id": "269a926d-7788-4668-8bd8-7572dbf5f5eb"
+   },
+   {
+    "name": "Urza's Mine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.45,
+    "id": "396bbb7d-ae61-4d8d-b931-9ed2f712832e"
+   },
+   {
+    "name": "Urza's Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.35,
+    "id": "1e9f09b3-dd2d-4ba9-a57e-4f3c1793f752"
+   },
+   {
+    "name": "Augur of Autumn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "f3016946-2641-48fb-a77b-9c028592e8f2"
+   },
+   {
+    "name": "Bane of Bala Ged",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.47,
+    "id": "c3cb0fff-da50-40b9-9839-68cdf25a0193"
+   },
+   {
+    "name": "Bloomvine Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.54,
+    "id": "10e0a9a3-f63a-4f92-a083-9d181580e498"
+   },
+   {
+    "name": "Boreal Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 4.06,
+    "id": "473d3633-6dc7-4026-a50e-3ea76b9e8c20"
+   },
+   {
+    "name": "Bounteous Kirin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.39,
+    "id": "1d7fe65e-81b1-4e69-913a-25fc99d96d81"
+   },
+   {
+    "name": "Budoka Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "58164521-aeec-43fc-9db9-d595432dea6f"
+   },
+   {
+    "name": "Bygone Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7d38e276-d47f-4b13-a38b-617fd12911df"
+   },
+   {
+    "name": "Dungrove Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.76,
+    "id": "b8b4ebbf-1613-42a0-97ff-2f36dc8d984a"
+   },
+   {
+    "name": "Grothama, All-Devouring",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.74,
+    "id": "ab8935b1-ec87-4330-9952-9ef8cd344531"
+   },
+   {
+    "name": "Iron Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.18,
+    "id": "e48cf6d5-4d32-4b66-80be-3495ecd3e906"
+   },
+   {
+    "name": "Krosan Wayfarer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.6,
+    "id": "5356e684-c2fc-465e-a16c-7300824d2a8d"
+   },
+   {
+    "name": "Maelstrom Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.54,
+    "id": "d7e724d7-05e7-4717-b4d9-dc7a5cf00e3b"
+   },
+   {
+    "name": "Magus of the Order",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "a93e5fa9-cfe3-487b-af77-0dbf6c68ee04"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Mistcutter Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.81,
+    "id": "3c844ed7-8ed2-4a39-9134-e14e476ab0c4"
+   },
+   {
+    "name": "Myr Battlesphere",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "71e7ef4a-2032-4571-afc6-5207d4b40c3d"
+   },
+   {
+    "name": "Myr Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.58,
+    "id": "78a6ec6a-b59d-4c39-a0fa-7e1d2a8a0df3"
+   },
+   {
+    "name": "Oakhame Adversary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "9fb4e77f-e189-4ad3-9fca-8da04289e396"
+   },
+   {
+    "name": "Phyrexian Triniform",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 1.2,
+    "id": "b55fcddd-e7c8-4f57-8f49-dd86e2d5fe49"
+   },
+   {
+    "name": "PuPu UFO",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "989b52f7-d8a5-4488-9a5d-f14a1d48686d"
+   },
+   {
+    "name": "Silklash Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.88,
+    "id": "0edd614b-f85f-476c-bf55-ad2db5c30cd7"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Soul of New Phyrexia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.78,
+    "id": "c3b6480a-9b25-42a2-b62c-1f375216b211"
+   },
+   {
+    "name": "Su-Chi Cave Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.2,
+    "id": "bb04dad2-4561-4cef-9cee-80d6f1a44bee"
+   },
+   {
+    "name": "Triplicate Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 1.16,
+    "id": "568dd5a6-86f4-4039-87d7-812120c8ab94"
+   },
+   {
+    "name": "Twins of Discord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "b3c237a5-1d2a-457a-be4e-c07483b31799"
+   },
+   {
+    "name": "Ulamog's Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "699c0f6f-b26b-4741-8140-8a6030cad127"
+   },
+   {
+    "name": "Ulamog's Dreadsire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 10,
+    "usd": 4.57,
+    "id": "b5821c21-8133-40f7-a28d-addf64b1e35f"
+   },
+   {
+    "name": "Venerable Kumo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.04,
+    "id": "308566ed-18cc-4e3b-b5ab-d5b17795f2f1"
+   },
+   {
+    "name": "Abundance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.3,
+    "id": "9bc359b0-8886-415b-a497-e98a2241084e"
+   },
+   {
+    "name": "Boseiju Reaches Skyward",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "1144014b-f13b-4397-97ed-a8de46371a2c"
+   },
+   {
+    "name": "Dawn's Reflection",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "1366d406-4539-408f-93c1-f940327c1ba2"
+   },
+   {
+    "name": "Dormant Grove",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "e7d3012e-1798-4f72-8d9a-b2d16f817502"
+   },
+   {
+    "name": "Evolutionary Leap",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.77,
+    "id": "4d007d3c-3356-4394-9bcd-2b2c1031c20b"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Verdant Haven",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "beec869b-fe2c-4f30-ae36-9ce5bdc555e1"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Crop Rotation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 3.49,
+    "id": "523414cb-f8db-407a-808a-01454e03d8b9"
+   },
+   {
+    "name": "Grapple with the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "76c25c9a-245b-41c7-a75d-8061eb231389"
+   },
+   {
+    "name": "Khalni Ambush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "99535539-aa73-41ed-86ab-21c97b92620d"
+   },
+   {
+    "name": "Resize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "c5dded16-e516-430e-a528-c49a483f03b4"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Enter the Unknown",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "96acf94b-75bb-4f0e-92be-978ce5920710"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Flare of Cultivation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "bda2fa87-81c0-41ac-8831-556ce392c058"
+   },
+   {
+    "name": "Genesis Wave",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "d46f7ddb-f986-4f1f-b096-ae1a02d0bdc8"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Metamorphosis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "fc73bd94-6e14-4798-b9ff-163ba7bdd663"
+   },
+   {
+    "name": "Primal Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "6664675f-1ef6-49ba-8f08-cfeac2f38ec7"
+   },
+   {
+    "name": "Primal Might",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "69b3f7b9-9499-4883-b5c5-c5474e470b21"
+   },
+   {
+    "name": "Summer Bloom",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "7383f71d-3f51-4632-9ea0-27d47fa2fa50"
+   },
+   {
+    "name": "Yuna's Decision",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "5044eedb-f7d9-4b65-aa5b-fb494d00facd"
+   }
+  ],
+  "curve": [
+   2,
+   8,
+   10,
+   13,
+   8,
+   4,
+   2,
+   13
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 39,
+   "Criaturas": 29,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 11
+  },
+  "usd": 52,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Dark Depths",
+   "id": "3a8b11ad-d077-40b6-988c-0462e118fe3d",
+   "usd": 3.69,
+   "cmc": 0,
+   "type": "Legendary Snow Land",
+   "synergy": 0.74,
+   "inclusion": 0.76,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Life's Legacy",
+   "id": "bf0e70d2-5f1a-441b-99b9-d003fa15b999",
+   "usd": 5.13,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.67,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Azusa, Lost but Seeking",
+   "id": "3ab9ec17-efcf-489d-a2db-52ada3145d61",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.58,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Momentous Fall",
+   "id": "91a6f558-a754-4437-8328-00a6ca47f9b5",
+   "usd": 3.54,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.6,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Greater Good",
+   "id": "9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9",
+   "usd": 1.92,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.56,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Eldritch Evolution",
+   "id": "606caf13-c0d3-4a61-9a1a-32f13b6448ab",
+   "usd": 3.66,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.51,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Exploration",
+   "id": "188bd186-18f8-4e61-8f85-9487126a1c4d",
+   "usd": 14.63,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.45,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cultivator Colossus",
+   "id": "d1ac6e20-c32b-4bda-a53e-1656bc3d0087",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.47,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762",
+   "large": "https://cards.scryfall.io/large/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762",
+   "png": "https://cards.scryfall.io/png/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.png?1783923762",
+   "art": "https://cards.scryfall.io/art_crop/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762",
+   "border": "https://cards.scryfall.io/border_crop/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762"
+  },
+  "set": "Kamigawa: Neon Dynasty",
+  "artist": "Satoru Senda"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Satoru Senda",
+   "illustration": "63632602-7e79-45a1-934f-830a94c409e1",
+   "usd": 5.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/411/kura-the-boundless-sky?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762",
+     "large": "https://cards.scryfall.io/large/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762",
+     "png": "https://cards.scryfall.io/png/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.png?1783923762",
+     "art": "https://cards.scryfall.io/art_crop/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762",
+     "border": "https://cards.scryfall.io/border_crop/front/0/9/0986e1a1-749d-4f34-9cdf-b347f2041c5c.jpg?1783923762"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Donato Giancola",
+   "illustration": "3035d080-fef4-45e4-99c1-09fdea96651a",
+   "usd": 3.6,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/478/kura-the-boundless-sky?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/7/d765ad05-069b-4224-80ed-2f9bdced2dae.jpg?1783923734",
+     "large": "https://cards.scryfall.io/large/front/d/7/d765ad05-069b-4224-80ed-2f9bdced2dae.jpg?1783923734",
+     "png": "https://cards.scryfall.io/png/front/d/7/d765ad05-069b-4224-80ed-2f9bdced2dae.png?1783923734",
+     "art": "https://cards.scryfall.io/art_crop/front/d/7/d765ad05-069b-4224-80ed-2f9bdced2dae.jpg?1783923734",
+     "border": "https://cards.scryfall.io/border_crop/front/d/7/d765ad05-069b-4224-80ed-2f9bdced2dae.jpg?1783923734"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Donato Giancola",
+   "illustration": "3035d080-fef4-45e4-99c1-09fdea96651a",
+   "usd": 2.21,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/200/kura-the-boundless-sky?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg?1783923843",
+     "large": "https://cards.scryfall.io/large/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg?1783923843",
+     "png": "https://cards.scryfall.io/png/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.png?1783923843",
+     "art": "https://cards.scryfall.io/art_crop/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg?1783923843",
+     "border": "https://cards.scryfall.io/border_crop/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg?1783923843"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kura lidera um deck mono-verde de Espíritos que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kura custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Flare of Cultivation, Summer Bloom, Crop Rotation."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Flare of Cultivation",
+   "Summer Bloom",
+   "Crop Rotation",
+   "Mirage Mirror"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 16 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 7,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 20,
+   "tutor": 2,
+   "graveyard": 2,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 9,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Voa e toque mortífero. Quando morre, busca três terrenos ou cria um espírito do tamanho dos terrenos.",
+   "use": "Jogue Kura cedo para bloquear com toque mortífero. Quando morrer, busque terrenos ou crie um espírito enorme."
+  }
+ }
+}

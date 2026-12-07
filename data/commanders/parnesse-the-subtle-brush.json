@@ -1,0 +1,918 @@
+{
+ "name": "Parnesse, the Subtle Brush",
+ "slug": "parnesse-the-subtle-brush",
+ "colors": [
+  "B",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1494,
+ "type": "Legendary Creature — Vampire Wizard",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg?1783923379",
+  "art": "https://cards.scryfall.io/art_crop/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg?1783923379",
+  "small": "https://cards.scryfall.io/small/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg?1783923379"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 38,
+ "strategies": {
+  "tokens": 0.06,
+  "burn": 0.27,
+  "control": 0.34,
+  "theft": 0.13,
+  "combo": 0.11,
+  "spells": 1,
+  "chaos": 0.26
+ },
+ "motors": {
+  "permanents": 0.05
+ },
+ "table": {
+  "reactive": 0.34,
+  "politics": 0.39
+ },
+ "tribes": {},
+ "topTags": [
+  "Spell Copy",
+  "Spellslinger",
+  "Group Hug",
+  "Control",
+  "Group Slug",
+  "Chaos"
+ ],
+ "oracle": "Whenever you or a permanent you control becomes the target of a spell or ability an opponent controls, counter that spell or ability unless that player pays 4 life.\nWhenever you copy a spell, up to one target opponent may also copy that spell. They may choose new targets for that copy.",
+ "manaCost": "{2}{U}{B}{R}",
+ "scryfall": "https://scryfall.com/card/ncc/8/parnesse-the-subtle-brush?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/parnesse-the-subtle-brush",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Anhelo, the Painter",
+  "Zevlor, Elturel Exile",
+  "Kess, Dissident Mage",
+  "Cormela, Glamour Thief",
+  "Jeleva, Nephalia's Scourge",
+  "Veyran, Voice of Duality"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Creativity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "201a1c88-4faa-4fb2-86e8-706c2745b942"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Mountain",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Seething Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "661fc907-7003-45c6-820c-9616e9a71c30"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Temple of Epiphany",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "cc63cd97-de9e-4d31-babb-aaad1277169e"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Alania, Divergent Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "436d6a84-4cea-4ca7-94aa-9d08280652af"
+   },
+   {
+    "name": "Archmage Emeritus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.77,
+    "id": "dd547601-d650-4a02-a3a4-890bcef03a7c"
+   },
+   {
+    "name": "Ashling, Rekindled",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "392640da-5f83-4577-95c8-f9ac90088989"
+   },
+   {
+    "name": "Cormela, Glamour Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "34f32baf-4903-40fc-b118-8edffe7a6597"
+   },
+   {
+    "name": "Errant, Street Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "61d23407-9fe0-4cbf-b4b5-bc1e132c36e4"
+   },
+   {
+    "name": "Exterminator Magmarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f3c7f177-1a21-4e35-b3bb-88a7b63e6bbe"
+   },
+   {
+    "name": "Goblin Electromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "bd9eca71-2430-4112-a23a-fba76ca2efb4"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Izzet Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "5058ac2d-7b16-4b1c-acdd-e328bc5adc1a"
+   },
+   {
+    "name": "Mizzix of the Izmagnus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.66,
+    "id": "82f949d0-41a0-4491-9057-bfb2bb20bdb3"
+   },
+   {
+    "name": "Mocking Sprite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d52d16be-c74b-4e40-94f9-2ffa497b6337"
+   },
+   {
+    "name": "Muddle, the Ever-Changing",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.57,
+    "id": "916d3e31-3243-47b3-b7d2-ce9a6dd47aba"
+   },
+   {
+    "name": "Nightscape Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "4cf1918f-ad58-4f62-bd8c-649919de0e75"
+   },
+   {
+    "name": "Nivix Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "3669d445-197d-41ad-9ff4-1d5895378fb6"
+   },
+   {
+    "name": "Rootha, Mercurial Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "32f323e0-3613-4943-8fd4-a2427f996eb4"
+   },
+   {
+    "name": "Sanar, Unfinished Genius",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "173157aa-712d-44f2-89ba-dd2511a07f26"
+   },
+   {
+    "name": "Storm-Kiln Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.84,
+    "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5"
+   },
+   {
+    "name": "Stormcatch Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f1bbb5ad-a293-48f3-a3d0-7ac85a7b8467"
+   },
+   {
+    "name": "Double Vision",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.71,
+    "id": "1b597992-8e11-41a0-ac87-33fffd82b993"
+   },
+   {
+    "name": "Dual Casting",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "7aa45bfd-7075-470d-8aaa-16e34109eb5a"
+   },
+   {
+    "name": "Propaganda",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.01,
+    "id": "ac943e31-26bc-4b54-b73f-460e6e402d86"
+   },
+   {
+    "name": "Spellweaver Volute",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.12,
+    "id": "79cc73ea-3f07-4d11-9961-dc31ac598b73"
+   },
+   {
+    "name": "Swarm Intelligence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 7,
+    "usd": 0.38,
+    "id": "2c573d12-4c69-4a54-b1b9-236c003ba98a"
+   },
+   {
+    "name": "Thousand-Year Storm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.96,
+    "id": "76c48a67-1410-40f1-9b93-0172d85e4688"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Blood Pact",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "ee769671-655b-40d6-a6d8-bf8c901df17f"
+   },
+   {
+    "name": "Brainstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "135275a1-0ce7-417f-813f-5034cff5f119"
+   },
+   {
+    "name": "Chef's Kiss",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "44306173-9afb-4440-9d71-dd8a88ea2d70"
+   },
+   {
+    "name": "Expansion // Explosion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "65c091fa-00a8-4f20-8148-46db3fc3c67d"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Feed the Flames",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.06,
+    "id": "59740755-c353-4b6c-a84c-3b76133ce3ec"
+   },
+   {
+    "name": "Galvanic Iteration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "4e148c83-09d1-4055-b1a6-5c624c67810d"
+   },
+   {
+    "name": "Geistblast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "19b1dfd9-b717-4c23-b8e5-a6ec835b278a"
+   },
+   {
+    "name": "Increasing Vengeance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "2a362d78-76a1-4dbc-80cc-0360e98ba280"
+   },
+   {
+    "name": "Insidious Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "8eafb2bb-58bf-4c6b-ae8f-91bcea12c7d2"
+   },
+   {
+    "name": "Maestros Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "3dcdedb6-3c24-4a29-b9b9-27cc47d8ee56"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Ral's Outburst",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "6be3dd3e-50d2-4729-9caa-b2cd984f4c97"
+   },
+   {
+    "name": "Teach by Example",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "516baae5-f7bf-4a90-a80d-192ff19dbae5"
+   },
+   {
+    "name": "Tempt with Mayhem",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.15,
+    "id": "7af47a1b-8dc8-47d4-ab89-f6f07160a71a"
+   },
+   {
+    "name": "Twinferno",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cee71274-4386-4920-a28b-579b88797533"
+   },
+   {
+    "name": "Ancient Craving",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "f9b3ad9c-ef51-4ba6-a126-ec25d8f25b78"
+   },
+   {
+    "name": "Blood Money",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 3.15,
+    "id": "bbbc5c9d-110a-44cd-a2c9-8bad7dac4b5f"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "d650dd8c-edd8-44e4-ae95-aaaf84557a72"
+   },
+   {
+    "name": "Doublecast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "55a3153e-4259-4e03-bf79-8979d3c0db36"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Parting Thoughts",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "2e60b5a1-923c-4c67-ae06-2a498dc46506"
+   },
+   {
+    "name": "Phthisis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "98b84356-fa97-4f61-bd84-e8efd7f46e38"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Sins of the Past",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "5c518792-a50f-40b1-b6fb-674432093b6a"
+   },
+   {
+    "name": "Spiteful Repossession",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "354790c1-ce19-4ed5-9cef-f2e2ee621578"
+   },
+   {
+    "name": "Syphon Soul",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "dc308882-1c12-4da0-8eae-caf4cc3d43e1"
+   }
+  ],
+  "curve": [
+   11,
+   2,
+   19,
+   10,
+   11,
+   4,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 18,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 17,
+   "Feitiços": 13
+  },
+  "usd": 38,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Narset's Reversal",
+   "id": "4ede8d68-6870-445c-b140-da98adbc246a",
+   "usd": 2.35,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.51,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Twinning Staff",
+   "id": "5cdcc324-1427-453c-9940-c21f5d04c997",
+   "usd": 18.03,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Return the Favor",
+   "id": "a9cc02d1-799d-42aa-9bc2-4c05452b63b4",
+   "usd": 1.63,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.48,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wandering Archaic",
+   "id": "18a2bdc8-b705-4eb5-b3a5-ff2e2ab8f312",
+   "usd": 7.93,
+   "cmc": 5,
+   "type": "Creature — Avatar // Sorcery",
+   "synergy": 0.46,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Arcane Bombardment",
+   "id": "ef7e6e2d-d984-483e-b117-b1c5d640dc23",
+   "usd": 4.48,
+   "cmc": 6,
+   "type": "Enchantment",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Reverberate",
+   "id": "5996feb4-02ac-45e8-a7f2-966cf74391dc",
+   "usd": 2.75,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Veyran, Voice of Duality",
+   "id": "1cb06c70-7ff2-4c88-9931-1bfe8a3226d9",
+   "usd": 2.37,
+   "cmc": 3,
+   "type": "Legendary Creature — Efreet Wizard",
+   "synergy": 0.38,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Harmonic Prodigy",
+   "id": "63a565e3-d7a8-469d-898f-49fef634c107",
+   "usd": 6,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337",
+   "large": "https://cards.scryfall.io/large/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337",
+   "png": "https://cards.scryfall.io/png/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.png?1783923337",
+   "art": "https://cards.scryfall.io/art_crop/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337",
+   "border": "https://cards.scryfall.io/border_crop/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337"
+  },
+  "set": "New Capenna Commander",
+  "artist": "Svetlin Velinov"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "New Capenna Commander",
+   "setCode": "ncc",
+   "released": "2022-04-29",
+   "artist": "Svetlin Velinov",
+   "illustration": "0a2a4be3-d71c-4cb0-9dc6-d3cd78c2e1e3",
+   "usd": 0.47,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ncc/106/parnesse-the-subtle-brush?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337",
+     "large": "https://cards.scryfall.io/large/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337",
+     "png": "https://cards.scryfall.io/png/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.png?1783923337",
+     "art": "https://cards.scryfall.io/art_crop/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337",
+     "border": "https://cards.scryfall.io/border_crop/front/2/0/20f06fae-4677-4245-bd19-fa49edf4a87b.jpg?1783923337"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "New Capenna Commander",
+   "setCode": "ncc",
+   "released": "2022-04-29",
+   "artist": "Svetlin Velinov",
+   "illustration": "0a2a4be3-d71c-4cb0-9dc6-d3cd78c2e1e3",
+   "usd": 0.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ncc/8/parnesse-the-subtle-brush?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg?1783923379",
+     "large": "https://cards.scryfall.io/large/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg?1783923379",
+     "png": "https://cards.scryfall.io/png/front/3/6/36458554-b8b8-4768-a138-eba615b480af.png?1783923379",
+     "art": "https://cards.scryfall.io/art_crop/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg?1783923379",
+     "border": "https://cards.scryfall.io/border_crop/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg?1783923379"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Parnesse lidera um deck azul, preto e vermelho (Grixis) que conjura uma tempestade de mágicas, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Parnesse custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Double Vision, Tempt with Mayhem, Archmage Emeritus."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Double Vision",
+   "Tempt with Mayhem",
+   "Archmage Emeritus",
+   "Storm-Kiln Artist"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [],
+  "roles": {
+   "draw": 10,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 6,
+   "tutor": 2,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Mirar você ou suas permanentes custa 4 de vida aos oponentes. Quando você copia mágicas, um oponente também pode.",
+   "use": "Use cópias de mágicas e proteja-se."
+  }
+ }
+}

@@ -1,0 +1,873 @@
+{
+ "name": "Liliana the Repentant",
+ "slug": "liliana-the-repentant",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 1180,
+ "type": "Legendary Creature — Human Warlock",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg?1788329273",
+  "art": "https://cards.scryfall.io/art_crop/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg?1788329273",
+  "small": "https://cards.scryfall.io/small/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg?1788329273"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 118,
+ "strategies": {
+  "tokens": 0.11,
+  "aristocrats": 0.14,
+  "mill": 0.32,
+  "combo": 0.11,
+  "reanimator": 1
+ },
+ "motors": {},
+ "table": {},
+ "tribes": {
+  "zombies": 0.24
+ },
+ "topTags": [
+  "Reanimator",
+  "Graveyard",
+  "Self-Mill",
+  "Mill",
+  "Zombies",
+  "Aristocrats"
+ ],
+ "oracle": "Whenever another creature or planeswalker you control enters, mill two cards.\nExhaust — {5}{B}: Return target creature or planeswalker card from your graveyard to the battlefield. Put a +1/+1 counter on Liliana. Activate only as a sorcery. (Activate each exhaust ability only once.)",
+ "manaCost": "{1}{B}",
+ "scryfall": "https://scryfall.com/card/fra/231/liliana-the-repentant?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/liliana-the-repentant",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Chainer, Dementia Master",
+  "Whisper, Blood Liturgist",
+  "Sheoldred, Whispering One",
+  "Balthor the Defiled",
+  "Meren of Clan Nel Toth",
+  "Karador, Ghost Chieftain"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bontu's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 4.14,
+    "id": "171a9a3f-6278-4921-9848-2b8459869d6c"
+   },
+   {
+    "name": "Matzalantli, the Great Door",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.28,
+    "id": "b4c31b29-06ba-436d-a3d9-18f4796c39be"
+   },
+   {
+    "name": "Patchwork Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.29,
+    "id": "537ea7e7-e8e8-4736-bdd9-1085f1a7c259"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Barren Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.66,
+    "id": "380eb7fd-bc79-4cad-9c2b-9b2b10761a72"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Castle Locthwain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.26,
+    "id": "19336e3a-2242-4a30-a563-32f2e4fc18e9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Geier Reach Sanitarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.05,
+    "id": "4b9c92f0-4242-4a3e-9ede-6a4935f5c75d"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Swamp",
+    "qty": 28,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Witch's Cottage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.78,
+    "id": "b87891cd-b457-4dff-8d18-a7eaf6748fc6"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Archon of Cruelty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 2.02,
+    "id": "95ff951b-a098-409c-86c8-373b6c9f8331"
+   },
+   {
+    "name": "Avacyn, Angel of Horror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 12.44,
+    "id": "ff65f46b-0f82-49b8-93b9-7ac0243ce941"
+   },
+   {
+    "name": "Ayara, First of Locthwain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 5.18,
+    "id": "ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1"
+   },
+   {
+    "name": "Carrion Feeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.08,
+    "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53"
+   },
+   {
+    "name": "Cemetery Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "9008e94a-cfec-473f-ae75-57586e45098d"
+   },
+   {
+    "name": "Champion of the Perished",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.65,
+    "id": "8d8e6941-ad6e-4d2f-93c0-be79e75bdf06"
+   },
+   {
+    "name": "Cryptbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.03,
+    "id": "629e37d1-c0f3-44f2-926e-41eb3687c1d9"
+   },
+   {
+    "name": "Dawnhand Dissident",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "6ac1f765-f348-4813-88dc-26376e0f3f33"
+   },
+   {
+    "name": "Death Baron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.44,
+    "id": "34a27142-cf45-4164-9e10-373e5c8bf7c6"
+   },
+   {
+    "name": "Diregraf Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.81,
+    "id": "02351d67-2d73-43e3-82f7-5277c532d7ac"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Foulmire Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4676c019-886c-4b0d-9849-c044c0e03da3"
+   },
+   {
+    "name": "God-Eternal Bontu",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "142b0860-8a82-4830-a4ff-2bbfc102437e"
+   },
+   {
+    "name": "Grave Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "3b4faa6e-5013-4c59-80f5-662a386672eb"
+   },
+   {
+    "name": "Gravecrawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.03,
+    "id": "6987d609-ba0f-42bf-9b61-bdfb943c03b5"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Josu Vess, Lich Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "30553f61-6edf-4e7b-b60f-b8f62ca2bcad"
+   },
+   {
+    "name": "Liliana's Devotee",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6cffbebb-db4c-4bbd-aa4d-9ddae4c88a44"
+   },
+   {
+    "name": "Lord of the Accursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "20bfecb3-2dc8-4549-9297-413131de8fdc"
+   },
+   {
+    "name": "Loyal Subordinate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7dce1768-41de-439f-a17e-77ffd84cd13f"
+   },
+   {
+    "name": "Mire Triton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "a070b7af-7c85-4129-81ca-e2ec0540085e"
+   },
+   {
+    "name": "Murderous Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "80fffad3-2486-4350-8dff-54a215ebfc28"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Undead Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "9c3baad6-d087-436f-a9f4-c138639e3422"
+   },
+   {
+    "name": "Undead Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "57c485c7-bf67-444d-ac07-fbe659716dcd"
+   },
+   {
+    "name": "Undead Hand Ninja",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "059bffc0-d509-4c3c-8af3-bd44959f2d82"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Zul Ashur, Lich Lord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "34ad4fdb-9805-45b3-ba20-e47a15d6ff38"
+   },
+   {
+    "name": "Endless Ranks of the Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 4.57,
+    "id": "155ae16c-f32b-421d-a92a-bf13d9f32891"
+   },
+   {
+    "name": "Kaya's Ghostform",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.23,
+    "id": "98f3be88-24e2-433f-9138-f0cb59d09a0f"
+   },
+   {
+    "name": "Open the Graves",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.53,
+    "id": "130978d1-0b20-4dfa-85f5-3ff2bc2cfda3"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48"
+   },
+   {
+    "name": "Ripples of Undeath",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 9.11,
+    "id": "a201d1bc-e3fe-4f59-bd48-3683996ac308"
+   },
+   {
+    "name": "Bitter Triumph",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "cfe118f0-f727-41a6-aaaf-9638fe1dad49"
+   },
+   {
+    "name": "Consuming Corruption",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "9068b3a4-9130-42d8-a26b-52010b7daa8b"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Lethal Scheme",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "b2d9c467-6e56-401c-ade1-95dad7e4e766"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Withering Torment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.66,
+    "id": "06d44ada-f98e-405f-89d3-ac1002bfb854"
+   },
+   {
+    "name": "Liliana of the Veil",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "a6a55b7d-cab2-4efe-b8f3-da75ec2eee82"
+   },
+   {
+    "name": "Liliana, Death's Majesty",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.67,
+    "id": "69264ed3-b31f-4b92-aec1-e46f91b2068d"
+   },
+   {
+    "name": "Liliana, Untouched by Death",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 3.35,
+    "id": "a7939170-f84e-44c6-b8bc-a180cf7f85d9"
+   },
+   {
+    "name": "Bubbling Muck",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 4.59,
+    "id": "6ca76614-78a1-4535-9162-70469d1e8a13"
+   },
+   {
+    "name": "Buried Alive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "76878b19-2916-4f3f-bee5-20846bc9e2db"
+   },
+   {
+    "name": "Command the Dreadhorde",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "de7ec307-45e0-4853-85fe-9ce859b188c2"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Dread Summons",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "dfb5dd33-6e5b-4d78-92fa-678c9f01c606"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Lich-Knights' Conquest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.72,
+    "id": "59cd67d3-3327-42ad-9db1-50e2f591818c"
+   },
+   {
+    "name": "Mutilate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.16,
+    "id": "04587192-e5a6-46f6-98b5-3b349d618880"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Revenge of the Rats",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "1f463c55-39a0-4f2f-aae3-0c5540bde5b7"
+   },
+   {
+    "name": "Rise of the Dark Realms",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 6.8,
+    "id": "8645bf0c-631f-4003-bd24-3e069ae23513"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Syphon Flesh",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "63124d37-d16c-48d6-b1a2-a1a3834b3dc1"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   7,
+   12,
+   12,
+   15,
+   6,
+   7,
+   2,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 35,
+   "Criaturas": 30,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 3,
+   "Feitiços": 14
+  },
+  "usd": 118,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Liliana, Dreadhorde General",
+   "id": "cb28d217-795e-4320-a032-cd713f7ecc8a",
+   "usd": 11.12,
+   "cmc": 6,
+   "type": "Legendary Planeswalker — Liliana",
+   "synergy": 0.41,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Grave Researcher",
+   "id": "8b1e10e8-ea14-4761-910b-4072e2a18456",
+   "usd": 1.9,
+   "cmc": 3,
+   "type": "Creature — Troll Warlock // Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.29,
+   "inclusion": 0.71,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Twilight Diviner",
+   "id": "443b6f30-1493-4d48-93d9-a91e22a7ebb3",
+   "usd": 3.05,
+   "cmc": 3,
+   "type": "Creature — Elf Cleric",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Stitch Together",
+   "id": "8423c98d-4cb6-4a70-8bf2-3ac24c025c4e",
+   "usd": 1.43,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Dark Matter Manipulator",
+   "id": "4ec912d5-cbe7-4d07-9ece-b03ac02d3055",
+   "usd": 3.03,
+   "cmc": 1,
+   "type": "Creature — Human Warlock",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.33,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Living Death",
+   "id": "4ac29c46-f8ee-42ba-a98c-d785ba65485e",
+   "usd": 5.9,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.35,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483",
+   "large": "https://cards.scryfall.io/large/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483",
+   "png": "https://cards.scryfall.io/png/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.png?1788329483",
+   "art": "https://cards.scryfall.io/art_crop/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483",
+   "border": "https://cards.scryfall.io/border_crop/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483"
+  },
+  "set": "Reality Fracture",
+  "artist": "Aleksi Briclot"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Reality Fracture",
+   "setCode": "fra",
+   "released": "2026-10-02",
+   "artist": "Aleksi Briclot",
+   "illustration": "f39f927b-89b5-4e22-a9ff-e3d43bbe2cbb",
+   "usd": 2.6,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fra/305/liliana-the-repentant?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483",
+     "large": "https://cards.scryfall.io/large/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483",
+     "png": "https://cards.scryfall.io/png/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.png?1788329483",
+     "art": "https://cards.scryfall.io/art_crop/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483",
+     "border": "https://cards.scryfall.io/border_crop/front/d/d/ddefddbc-c769-4e53-a9b3-087578ae8bc0.jpg?1788329483"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Reality Fracture",
+   "setCode": "fra",
+   "released": "2026-10-02",
+   "artist": "Marta Nael",
+   "illustration": "001ac18e-ad8e-4b7e-96a7-9dd747cf700e",
+   "usd": 1.11,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fra/231/liliana-the-repentant?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg?1788329273",
+     "large": "https://cards.scryfall.io/large/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg?1788329273",
+     "png": "https://cards.scryfall.io/png/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.png?1788329273",
+     "art": "https://cards.scryfall.io/art_crop/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg?1788329273",
+     "border": "https://cards.scryfall.io/border_crop/front/1/e/1eb25a6c-d6b4-465d-990e-f1ab86b26b69.jpg?1788329273"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Liliana the Repentant lidera um deck mono-preto que traz criaturas poderosas de volta do cemitério. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Liliana the Repentant custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Stitcher's Supplier, Liliana, Death's Majesty, Dread Return."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Stitcher's Supplier",
+   "Liliana, Death's Majesty",
+   "Dread Return",
+   "Avacyn, Angel of Horror"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 6 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 10
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "12 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 6,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 10,
+   "selfmill": 10,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 12,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Criaturas e planeswalkers que entram moem duas cartas. Uma vez, pagando 6, traz uma criatura ou planeswalker do cemitério.",
+   "use": "Encha o cemitério e reanime a melhor carta."
+  }
+ }
+}

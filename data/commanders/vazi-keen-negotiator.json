@@ -1,0 +1,939 @@
+{
+ "name": "Vazi, Keen Negotiator",
+ "slug": "vazi-keen-negotiator",
+ "colors": [
+  "B",
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 4623,
+ "type": "Legendary Creature — Human Advisor",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.jpg?1783923340",
+  "art": "https://cards.scryfall.io/art_crop/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.jpg?1783923340",
+  "small": "https://cards.scryfall.io/small/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.jpg?1783923340"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 71,
+ "strategies": {
+  "tokens": 0.46,
+  "stompy": 0.08,
+  "aristocrats": 0.06,
+  "burn": 0.31,
+  "control": 0.05,
+  "theft": 0.06
+ },
+ "motors": {
+  "counters": 0.23,
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.08,
+  "politics": 0.58
+ },
+ "tribes": {},
+ "topTags": [
+  "Treasure",
+  "Group Hug",
+  "Tokens",
+  "Group Slug",
+  "Artifacts",
+  "+1/+1 Counters"
+ ],
+ "oracle": "Haste\n{T}: Target opponent creates X Treasure tokens, where X is the number of Treasure tokens you created this turn.\nWhenever an opponent casts a spell or activates an ability, if mana from a Treasure was spent to cast it or activate it, put a +1/+1 counter on target creature, then draw a card.",
+ "manaCost": "{2}{B}{R}{G}",
+ "scryfall": "https://scryfall.com/card/ncc/92/vazi-keen-negotiator?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vazi-keen-negotiator",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Yurlok of Scorch Thrash",
+  "Kibo, Uktabi Prince",
+  "Jolene, the Plunder Queen",
+  "Korvold, Fae-Cursed King",
+  "Ziatora, the Incinerator",
+  "Ognis, the Dragon's Lash"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bootleggers' Stash",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.65,
+    "id": "80b5b7e1-52c2-4453-b3c0-efe2cebad6ce"
+   },
+   {
+    "name": "Bucknard's Everfull Purse",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.88,
+    "id": "57073533-dcd8-4a86-9aa8-d7205d3799e1"
+   },
+   {
+    "name": "Diamond Pick-Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "4ae30fa7-3d1d-417f-80d7-a668236cb2c1"
+   },
+   {
+    "name": "Hoard Hauler",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "19f190e9-52f3-4e34-8fb6-88174c189ee7"
+   },
+   {
+    "name": "Inspiring Statuary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "4f7e4c0a-683b-4b22-9ea5-ed6470b8b1d7"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Treasure Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "a924fe1e-a85e-4e14-88d2-ac55130638ab"
+   },
+   {
+    "name": "Vat of Rebirth",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "20a961ea-0639-4f5d-8cf4-f909c59a4ae1"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Forest",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Mountain",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Savage Lands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "428df1ff-e13e-48a3-bcc9-301bdc9470fb"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Treasure Vault",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.02,
+    "id": "a0931eb3-b403-4b1a-ad46-a7b0a51bb9a4"
+   },
+   {
+    "name": "Twisted Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.16,
+    "id": "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8"
+   },
+   {
+    "name": "Axgard Artisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "af130b37-d3e0-4839-8193-5c62a91f0218"
+   },
+   {
+    "name": "Biotech Specialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "127c221f-94e7-4a0e-a7a6-79ef399862d3"
+   },
+   {
+    "name": "Captain Lannery Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "60a457e2-6cc7-47f0-9a24-df5459395358"
+   },
+   {
+    "name": "Crime Novelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.04,
+    "id": "14a5cd7c-b0b1-4ffa-a806-bb0e73baffad"
+   },
+   {
+    "name": "Disciple of the Vault",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.92,
+    "id": "4c539843-4e3f-47a7-92e1-412eaaa2d9c5"
+   },
+   {
+    "name": "Fain, the Broker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.11,
+    "id": "7f1ff9e5-3d69-43a9-965c-2d87951cfd2b"
+   },
+   {
+    "name": "Fangren Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "f5cf62a2-d03a-495d-924a-bf79524175fa"
+   },
+   {
+    "name": "Gala Greeters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.62,
+    "id": "3c1baaa2-bd0b-4627-b93a-0753e0acd0f2"
+   },
+   {
+    "name": "Glittermonger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "1a3d70d2-0604-41b3-8dd1-bfeb05832271"
+   },
+   {
+    "name": "Hoarding Ogre",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "746fec80-5ddb-42b8-bc54-728bcd3863b3"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Ingenious Artillerist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.39,
+    "id": "1d8dd6c3-3699-4dd1-a019-fdb569eaf722"
+   },
+   {
+    "name": "Jolene, the Plunder Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 8.32,
+    "id": "61c217d9-21d5-45ef-938a-138192a901f4"
+   },
+   {
+    "name": "Juri, Master of the Revue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5006eae5-3b77-45ab-a907-f5094b2eaf1f"
+   },
+   {
+    "name": "Kalain, Reclusive Painter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "e45e9552-7737-4c61-89b0-5a3bec3c8f34"
+   },
+   {
+    "name": "Magda, the Hoardmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.31,
+    "id": "4443d112-209b-49ec-bc40-3a11dcdb092e"
+   },
+   {
+    "name": "Marching Duodrone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "822e46fc-1ebc-4151-bfd3-333fa6b77816"
+   },
+   {
+    "name": "Marionette Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.5,
+    "id": "dd21a925-c76f-4c1d-b5b8-8d3352730e5f"
+   },
+   {
+    "name": "Mayhem Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "674f3a8a-4552-4289-b92a-06ce158f115c"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "bc9926d7-91b7-4067-b590-a0430bf68d16"
+   },
+   {
+    "name": "Pain Distributor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.86,
+    "id": "3a3a0170-444e-4147-96b6-b14bb5649108"
+   },
+   {
+    "name": "Rankle and Torbran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "32316153-e57b-45a2-a0fb-153426c5735e"
+   },
+   {
+    "name": "Reckless Fireweaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "63ffac51-62c4-4170-85b3-a43d7cfae7d7"
+   },
+   {
+    "name": "Rose Room Treasurer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "2167439d-792d-471e-9137-ee46dbf7a82d"
+   },
+   {
+    "name": "Sardian Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.38,
+    "id": "593b4a4f-5644-44be-9bfe-752732ffe59e"
+   },
+   {
+    "name": "Skullport Merchant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "3362080e-57e9-4da1-9065-d28932869fe5"
+   },
+   {
+    "name": "Tireless Provisioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.14,
+    "id": "5dbc2162-238d-492b-b629-94f771230d92"
+   },
+   {
+    "name": "Ziatora, the Incinerator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "876a2f2c-104b-46ea-94ba-6861ff1bf6ba"
+   },
+   {
+    "name": "Rain of Riches",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.79,
+    "id": "d633a188-f533-4d28-b3f0-a19f4d78cc40"
+   },
+   {
+    "name": "Shiny Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "cc36705f-9b1a-42fe-bebd-f23c7af8a368"
+   },
+   {
+    "name": "Sticky Fingers",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3678fa3d-d41f-4b7a-b25e-6fc5f78876c7"
+   },
+   {
+    "name": "Stimulus Package",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "ecbe7459-8613-4ab8-84dc-deab19c08511"
+   },
+   {
+    "name": "Viridian Revel",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.08,
+    "id": "2d7f565e-0fb8-40c8-9540-213d35af846a"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Fake Your Own Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "693635a6-df50-44c5-9598-0c79b45d4df4"
+   },
+   {
+    "name": "Gold Rush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "15845be1-919d-4450-9de6-3552c52e8623"
+   },
+   {
+    "name": "Prizefight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "544c810b-5f90-4535-aa76-14f8c6b9428a"
+   },
+   {
+    "name": "Riveteers Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "784a5915-bc42-49d6-8a1b-45da7749f03a"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Unexpected Windfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "bae6a5fb-39f5-4cf8-85f7-661cb4570507"
+   },
+   {
+    "name": "Blood Money",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 3.15,
+    "id": "bbbc5c9d-110a-44cd-a2c9-8bad7dac4b5f"
+   },
+   {
+    "name": "Brass's Bounty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.62,
+    "id": "65fe7127-b0ec-400f-97f1-6e17ab8e319d"
+   },
+   {
+    "name": "Crack Open",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "829af103-68b4-4a4b-94b4-d272b38e45cd"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Hell to Pay",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.96,
+    "id": "84ad8ed7-1429-432e-8217-a4db3b97675c"
+   },
+   {
+    "name": "Hit the Mother Lode",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.49,
+    "id": "e75f460c-43e2-4353-8b73-71ff8651a79d"
+   },
+   {
+    "name": "Pirate's Pillage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "1097e866-9d24-43b6-bafb-b6da05b47a30"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   }
+  ],
+  "curve": [
+   4,
+   6,
+   19,
+   16,
+   10,
+   1,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 37,
+   "Criaturas": 29,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 10
+  },
+  "usd": 71,
+  "priced": 75
+ },
+ "upgrades": [
+  {
+   "name": "Xorn",
+   "id": "f042d203-ae34-4f05-9397-913017138884",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.72,
+   "inclusion": 0.77,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Generous Plunderer",
+   "id": "4c6cf93a-d073-48ac-88db-c46bf3e10beb",
+   "usd": 19.03,
+   "cmc": 2,
+   "type": "Creature — Human Rogue",
+   "synergy": 0.72,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "id": "17d48e42-dbc7-4253-8279-0f7b85e0a688",
+   "usd": 2.35,
+   "cmc": 3,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.65,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Descent into Avernus",
+   "id": "faadf72f-b2d5-4271-8d5c-a586acf63453",
+   "usd": 12.41,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.64,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "id": "13c86e8e-44cb-4884-b8b7-11d438983a2a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.61,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Tempting Contract",
+   "id": "94ac96b6-5e67-43fb-ba65-fbcccb82bf1c",
+   "usd": 9.3,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.62,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Cavern-Hoard Dragon",
+   "id": "c67e509e-a219-4f7f-b7eb-8c446cc0620a",
+   "usd": 20.49,
+   "cmc": 9,
+   "type": "Creature — Dragon",
+   "synergy": 0.54,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Smaug, Wicked Worm",
+   "id": "19cc91f0-e724-41ac-b6d8-9a293bd63b42",
+   "usd": 1.02,
+   "cmc": 5,
+   "type": "Legendary Creature — Dragon",
+   "synergy": 0.5,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331",
+   "large": "https://cards.scryfall.io/large/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331",
+   "png": "https://cards.scryfall.io/png/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.png?1783923331",
+   "art": "https://cards.scryfall.io/art_crop/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331",
+   "border": "https://cards.scryfall.io/border_crop/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331"
+  },
+  "set": "New Capenna Commander",
+  "artist": "José Parodi"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "New Capenna Commander",
+   "setCode": "ncc",
+   "released": "2022-04-29",
+   "artist": "José Parodi",
+   "illustration": "17ae675f-cc44-42c7-a825-3056ff57b866",
+   "usd": 0.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ncc/110/vazi-keen-negotiator?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331",
+     "large": "https://cards.scryfall.io/large/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331",
+     "png": "https://cards.scryfall.io/png/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.png?1783923331",
+     "art": "https://cards.scryfall.io/art_crop/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331",
+     "border": "https://cards.scryfall.io/border_crop/front/f/a/fa1f1295-0b9c-45ac-beec-0850b970cd33.jpg?1783923331"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "New Capenna Commander",
+   "setCode": "ncc",
+   "released": "2022-04-29",
+   "artist": "José Parodi",
+   "illustration": "17ae675f-cc44-42c7-a825-3056ff57b866",
+   "usd": 0.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/ncc/92/vazi-keen-negotiator?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.jpg?1783923340",
+     "large": "https://cards.scryfall.io/large/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.jpg?1783923340",
+     "png": "https://cards.scryfall.io/png/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.png?1783923340",
+     "art": "https://cards.scryfall.io/art_crop/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.jpg?1783923340",
+     "border": "https://cards.scryfall.io/border_crop/front/5/5/551a6ff5-0f6e-4925-98c7-4d426358e959.jpg?1783923340"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vazi lidera um deck preto, vermelho e verde (Jund) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vazi custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Jolene, the Plunder Queen, Viridian Revel, Pain Distributor."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Jolene, the Plunder Queen",
+   "Viridian Revel",
+   "Pain Distributor",
+   "Bootleggers' Stash"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "37 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 37
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. A mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 15,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 37,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Virando, dá tesouros a um oponente igual aos que você criou no turno. Quando um oponente usa mana de tesouro, uma criatura sua ganha marcador +1/+1 e você compra uma carta.",
+   "use": "Crie tesouros e dê para os oponentes. Cada uso deles compra carta para você."
+  }
+ }
+}

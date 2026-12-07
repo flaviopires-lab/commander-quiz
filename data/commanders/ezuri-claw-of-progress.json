@@ -1,0 +1,944 @@
+{
+ "name": "Ezuri, Claw of Progress",
+ "slug": "ezuri-claw-of-progress",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 7542,
+ "type": "Legendary Creature — Phyrexian Elf Warrior",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/b/6bf721b0-2b5a-4085-b50c-89cbe7420673.jpg?1783921838",
+  "art": "https://cards.scryfall.io/art_crop/front/6/b/6bf721b0-2b5a-4085-b50c-89cbe7420673.jpg?1783921838",
+  "small": "https://cards.scryfall.io/small/front/6/b/6bf721b0-2b5a-4085-b50c-89cbe7420673.jpg?1783921838"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "tokens": 0.1,
+  "stompy": 0.06,
+  "poison": 0.12,
+  "combo": 0.08
+ },
+ "motors": {
+  "counters": 1
+ },
+ "table": {
+  "aggro": 0.1,
+  "engine": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Infect",
+  "Aggro",
+  "Experience Counters",
+  "Tokens",
+  "Combo"
+ ],
+ "oracle": "Whenever a creature you control with power 2 or less enters, you get an experience counter.\nAt the beginning of combat on your turn, put X +1/+1 counters on another target creature you control, where X is the number of experience counters you have.",
+ "manaCost": "{2}{G}{U}",
+ "scryfall": "https://scryfall.com/card/2x2/211/ezuri-claw-of-progress?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/ezuri-claw-of-progress",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Marchesa, the Black Rose",
+  "Ghave, Guru of Spores",
+  "Atraxa, Praetors' Voice",
+  "Kyler, Sigardian Emissary",
+  "Hamza, Guardian of Arashin",
+  "Mikaeus, the Lunarch"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Contagion Clasp",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "edd7f08a-3baf-4fb0-921e-b0e7b4a1a545"
+   },
+   {
+    "name": "Lifecrafter's Bestiary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "cfb90c0c-50e7-4602-a64b-eeba9ec32e17"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Island",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Q Continuum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "cd424080-e8ad-4a56-a820-20d8534fba31"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Champion of Lambholt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.42,
+    "id": "46eff31d-f460-48f2-aab7-8b9b89cd87fe"
+   },
+   {
+    "name": "Chasm Skulker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "794e01e7-430c-43cf-ba2b-1028cd088148"
+   },
+   {
+    "name": "Coiling Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "559ff1b1-018c-4e08-9531-8af20af47d05"
+   },
+   {
+    "name": "Cold-Eyed Selkie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "8c39dc54-611e-48a8-adba-9cc31afa87d0"
+   },
+   {
+    "name": "Cultivator of Blades",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "c2e6e8a1-2e69-43de-964d-72f722439d4a"
+   },
+   {
+    "name": "Devoted Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.76,
+    "id": "22589a81-3ea8-4e78-98c9-c015e7539cf9"
+   },
+   {
+    "name": "Duskshell Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "66a3918e-978e-4bfb-ba83-6519704dee92"
+   },
+   {
+    "name": "Elusive Otter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "563a2e85-9694-4a9d-89ec-bbd0949aeea9"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Evolution Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4d89283e-9783-4006-9294-4ae0473d2ce6"
+   },
+   {
+    "name": "Ezuri, Stalker of Spheres",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "d38961ce-0257-412f-acec-c5c9886061f8"
+   },
+   {
+    "name": "Fathom Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "22be6c55-f95e-498e-b6d2-65b7ed57d2d3"
+   },
+   {
+    "name": "Fertilid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2d73ea23-52ab-4b92-b263-dc8b9e5a1010"
+   },
+   {
+    "name": "Forgotten Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479"
+   },
+   {
+    "name": "Fyndhorn Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.68,
+    "id": "450744cf-7eba-491b-97b0-ca80c6368bbb"
+   },
+   {
+    "name": "Hooded Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "828f752e-cf94-4d0e-913d-aa425a005849"
+   },
+   {
+    "name": "Hornet Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "b2af9184-df81-413b-abcf-331c4471e6d4"
+   },
+   {
+    "name": "Ingenious Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "8d242dc2-5117-4bd6-a0c9-813d36d01e11"
+   },
+   {
+    "name": "Invisible Stalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "14d265aa-c1d8-4faa-b282-5c273ab725fd"
+   },
+   {
+    "name": "Iridescent Hornbeetle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "214ef641-b08c-42d0-94a5-3054fa7fcebc"
+   },
+   {
+    "name": "Kid Loki",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "5c9ff69e-6489-49f3-b401-64856f0b7c11"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Maraleaf Pixie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "e6d7f9c9-dd83-4684-a949-1c22f316138a"
+   },
+   {
+    "name": "Master Biomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "6f4436d1-7c6a-4ad2-8eba-d5949f960650"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Prime Speaker Zegana",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.16,
+    "id": "d2f007b0-b578-44f8-be65-cd9e2ac56e09"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Simic Manipulator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "e3dff9e6-5e0c-4e5b-8184-f0ae9cf347b3"
+   },
+   {
+    "name": "Tainted Observer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "b9cba67a-b714-49b0-9797-24aca283f162"
+   },
+   {
+    "name": "Tervigon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.74,
+    "id": "50909e0e-0bed-423a-beb4-a24b14e95edc"
+   },
+   {
+    "name": "Thranduil, Sindarin Liege",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "481870ee-d1f7-421b-86e1-570ea933bbbc"
+   },
+   {
+    "name": "Thrummingbird",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "f10db847-6598-49a5-8f10-67afd5187d32"
+   },
+   {
+    "name": "Trygon Predator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "cdb88a22-8086-4bf7-89e8-cce929440dd8"
+   },
+   {
+    "name": "Vorel of the Hull Clade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "82c8cac8-29ce-43cc-bdb4-428c614d8545"
+   },
+   {
+    "name": "Wild Beastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "bc52bf91-a8fc-43de-9e28-3b40cd08445a"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Zameck Guildmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "feeaf99b-7720-42e3-8cb1-23218b646458"
+   },
+   {
+    "name": "Bred for the Hunt",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "d11dffef-98c8-400d-98a2-d4fa506f18c7"
+   },
+   {
+    "name": "Feed the Pack",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "9831e3cc-659b-4408-b5d8-a27ae2738680"
+   },
+   {
+    "name": "Primal Empathy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "b8099a93-c59d-40a9-96e2-f3dd2a6dd8b8"
+   },
+   {
+    "name": "Simic Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.88,
+    "id": "fec1ffcd-84d3-44b3-b1d5-b33a4fee348a"
+   },
+   {
+    "name": "Filter Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "a81a9eb1-240b-40fd-9282-0f5abec63449"
+   },
+   {
+    "name": "Fuel for the Cause",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "4126e0e5-9b23-496f-8a09-7a35499f9a09"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Repulsive Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "71701c28-f113-4d38-8fd3-a19cd9749661"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Serum Snare",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "d326bff1-5370-4817-8370-6da87a061058"
+   },
+   {
+    "name": "Steady Progress",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "71106361-b5b9-403c-b3b1-afe3337e9e3d"
+   },
+   {
+    "name": "Windswift Slice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "f8097193-1d32-4235-afd4-f6839602e4fb"
+   },
+   {
+    "name": "Contentious Plan",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "8e30deb6-9e1f-4545-ae30-c30ba6c7b3a0"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Curse of the Swine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "91eb9067-0bc7-4497-ba9c-c1ea41e5a379"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Tezzeret's Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "29ad5bb3-927d-41d0-a000-3826ea117e52"
+   },
+   {
+    "name": "Thirsting Roots",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "75a4a340-453b-471a-82ba-48ebf20b271a"
+   },
+   {
+    "name": "Unnatural Restoration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.69,
+    "id": "4d4e6a91-59cc-4f7f-af25-16acabdafb1a"
+   }
+  ],
+  "curve": [
+   6,
+   5,
+   18,
+   20,
+   8,
+   4,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 35,
+   "Criaturas": 39,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 7
+  },
+  "usd": 35,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Gyre Sage",
+   "id": "be573ae7-967a-4b98-9058-ec3ff82ff63f",
+   "usd": 1.84,
+   "cmc": 2,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.55,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kami of Whispered Hopes",
+   "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+   "usd": 4.82,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.48,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Herald of Secret Streams",
+   "id": "e6e1f2ab-e437-444e-9edb-73278d9c7616",
+   "usd": 9.15,
+   "cmc": 4,
+   "type": "Creature — Merfolk Warrior",
+   "synergy": 0.45,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Incubation Druid",
+   "id": "b3d8c95e-09b9-46d6-80e9-95adb2c2ea9d",
+   "usd": 2.35,
+   "cmc": 2,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.43,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sage of Hours",
+   "id": "8cb55caf-fc95-40dc-80af-5144f94333ee",
+   "usd": 9.49,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.43,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Beast Whisperer",
+   "id": "daf4bcd2-3ae4-4803-9ea1-3bcc3de5ca59",
+   "usd": 9.35,
+   "cmc": 4,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.4,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Blighted Agent",
+   "id": "cddaebde-a060-4510-8c97-68432d931987",
+   "usd": 1.03,
+   "cmc": 2,
+   "type": "Creature — Phyrexian Human Rogue",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Hardened Scales",
+   "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55",
+   "usd": 2.61,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.29,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Sage of Hours",
+    "Ezuri, Claw of Progress"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "1494-2356"
+  },
+  {
+   "cards": [
+    "Flash",
+    "Protean Hulk",
+    "Ezuri, Claw of Progress",
+    "Sage of Hours",
+    "Dryad Arbor",
+    "Ornithopter",
+    "Memnite",
+    "Phyrexian Walker"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "1003-1494-1778-2356-2366-2890-3652-4892"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797",
+   "large": "https://cards.scryfall.io/large/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797",
+   "png": "https://cards.scryfall.io/png/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.png?1783916797",
+   "art": "https://cards.scryfall.io/art_crop/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797",
+   "border": "https://cards.scryfall.io/border_crop/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797"
+  },
+  "set": "Multiverse Legends",
+  "artist": "JungShan"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "JungShan",
+   "illustration": "ab19ad5a-cb86-4ea7-a274-711d58a31dfe",
+   "usd": 36.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/168/ezuri-claw-of-progress?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797",
+     "large": "https://cards.scryfall.io/large/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797",
+     "png": "https://cards.scryfall.io/png/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.png?1783916797",
+     "art": "https://cards.scryfall.io/art_crop/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797",
+     "border": "https://cards.scryfall.io/border_crop/front/4/f/4fab3acf-820f-444a-9169-08cb6f11f6c2.jpg?1783916797"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "James Ryman",
+   "illustration": "02e4b91f-797a-40d5-8dcf-763d6789b84a",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/103/ezuri-claw-of-progress?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/5/05b55c95-a04e-424e-ab53-889b44067ca2.jpg?1783916840",
+     "large": "https://cards.scryfall.io/large/front/0/5/05b55c95-a04e-424e-ab53-889b44067ca2.jpg?1783916840",
+     "png": "https://cards.scryfall.io/png/front/0/5/05b55c95-a04e-424e-ab53-889b44067ca2.png?1783916840",
+     "art": "https://cards.scryfall.io/art_crop/front/0/5/05b55c95-a04e-424e-ab53-889b44067ca2.jpg?1783916840",
+     "border": "https://cards.scryfall.io/border_crop/front/0/5/05b55c95-a04e-424e-ab53-889b44067ca2.jpg?1783916840"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Judge Gift Cards 2021",
+   "setCode": "pj21",
+   "released": "2021-12-01",
+   "artist": "Livia Prima",
+   "illustration": "c0ca41fb-3552-41ff-a670-6abec3355011",
+   "usd": 6.34,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pj21/4/ezuri-claw-of-progress?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/6/8607993c-84b6-4625-926c-0e4191e9c60f.jpg?1783924569",
+     "large": "https://cards.scryfall.io/large/front/8/6/8607993c-84b6-4625-926c-0e4191e9c60f.jpg?1783924569",
+     "png": "https://cards.scryfall.io/png/front/8/6/8607993c-84b6-4625-926c-0e4191e9c60f.png?1783924569",
+     "art": "https://cards.scryfall.io/art_crop/front/8/6/8607993c-84b6-4625-926c-0e4191e9c60f.jpg?1783924569",
+     "border": "https://cards.scryfall.io/border_crop/front/8/6/8607993c-84b6-4625-926c-0e4191e9c60f.jpg?1783924569"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Ezuri lidera um deck azul e verde (Simic) que envenena os oponentes até eles caírem, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Ezuri custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Espalhe marcadores de veneno e use proliferar pra acelerar. Cartas que brilham aqui: Fathom Mage, Champion of Lambholt, Thrummingbird."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Quem chegar a 10 marcadores de veneno está fora do jogo."
+   }
+  ],
+  "keyCards": [
+   "Fathom Mage",
+   "Champion of Lambholt",
+   "Thrummingbird",
+   "Cold-Eyed Selkie"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 2,
+   "wipe": 0,
+   "counter": 2,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 9,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Toda criatura sua com poder 2 ou menos que entra dá um marcador de experiência. No início do combate, outra criatura sua ganha marcadores +1/+1 iguais à experiência.",
+   "use": "Jogue muitas criaturas pequenas. A experiência acumula e cada combate deixa uma criatura enorme."
+  }
+ }
+}

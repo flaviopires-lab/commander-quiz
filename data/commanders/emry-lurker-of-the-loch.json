@@ -1,0 +1,944 @@
+{
+ "name": "Emry, Lurker of the Loch",
+ "slug": "emry-lurker-of-the-loch",
+ "colors": [
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 6941,
+ "type": "Legendary Creature — Merfolk Wizard",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044",
+  "art": "https://cards.scryfall.io/art_crop/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044",
+  "small": "https://cards.scryfall.io/small/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 34,
+ "strategies": {
+  "mill": 0.16,
+  "control": 0.06,
+  "combo": 0.47,
+  "spells": 0.08,
+  "reanimator": 0.1
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "reactive": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Combo",
+  "Mill",
+  "Affinity",
+  "Graveyard",
+  "Self-Mill"
+ ],
+ "oracle": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Emry enters, mill four cards.\n{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)",
+ "manaCost": "{2}{U}",
+ "scryfall": "https://scryfall.com/card/eoc/71/emry-lurker-of-the-loch?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/emry-lurker-of-the-loch",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Silas Renn, Seeker Adept",
+  "Urza, Lord High Artificer",
+  "Sai, Master Thopterist",
+  "Sharuum the Hegemon",
+  "Muzzio, Visionary Architect",
+  "Arcum Dagsson"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Aether Spellbomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "a54e8ce9-edd7-4ae7-9521-6fb6727cf63b"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Chromatic Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "edabc8b2-4413-48e4-8d6f-521b19d839a6"
+   },
+   {
+    "name": "Chromatic Star",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c2e8d492-2c67-410b-b556-c157a14c4cec"
+   },
+   {
+    "name": "Codex Shredder",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4f5a3293-f3e7-4f68-af6a-b478959226c1"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Conjurer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "2d32960e-d182-455f-8e74-eb11b10050da"
+   },
+   {
+    "name": "Cryogen Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Golden Egg",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "525142c3-f17c-4e02-a02d-fa385215aa12"
+   },
+   {
+    "name": "Guild Globe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "a7faf99e-f61f-46cb-a275-2e12c41f1e31"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Mishra's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 2.43,
+    "id": "45bbbf9b-8fee-4c32-a513-02dac6ac8a39"
+   },
+   {
+    "name": "Mystic Forge",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 3.67,
+    "id": "bc0de77a-c503-4000-9eb5-aa28a5e91082"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Soul-Guide Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1402754e-f314-4909-a7bd-bfb7555c6c5a"
+   },
+   {
+    "name": "Surgical Skullbomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "98c2b2af-739f-413c-8c36-da6f78df0acb"
+   },
+   {
+    "name": "Tormod's Crypt",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.52,
+    "id": "752bf493-5839-47e8-95f2-6d8201907428"
+   },
+   {
+    "name": "Traveler's Amulet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "26a7e5f0-0d60-4118-ad10-b27c7382511a"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Witching Well",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "c4b664b0-e8ff-49f4-90a4-113444b169c9"
+   },
+   {
+    "name": "Buried Ruin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.62,
+    "id": "7ab1a074-9d92-4125-9200-84cd035f8f53"
+   },
+   {
+    "name": "Darksteel Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.2,
+    "id": "2ba7597d-6d76-45b8-b172-342999e401bd"
+   },
+   {
+    "name": "Island",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Power Depot",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "032eba04-0a63-4823-85e1-64861330a8d7"
+   },
+   {
+    "name": "Seat of the Synod",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.43,
+    "id": "57a194b3-2899-4dee-977a-c77df0b94dfe"
+   },
+   {
+    "name": "Artificer's Assistant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "deadf867-b999-49b2-88d8-91da975a3cc5"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Corridor Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "df3f6598-18a7-472d-8d05-715203379089"
+   },
+   {
+    "name": "Etherium Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b"
+   },
+   {
+    "name": "Filigree Attendant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "599baa0b-57bd-4d26-8404-355b1ec187e7"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Jhoira's Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.19,
+    "id": "7b89a074-9aca-4f7f-953a-b401199be1cb"
+   },
+   {
+    "name": "Kappa Cannoneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.54,
+    "id": "99cd996f-be74-4dbb-9460-6d650cedfca6"
+   },
+   {
+    "name": "Metalwork Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 11,
+    "usd": 0.4,
+    "id": "d7e2d686-1fbc-449a-9af4-f00a71ff7911"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Mirran Spy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "50e576ad-3e03-424c-8857-88ec8898a92e"
+   },
+   {
+    "name": "Ornithopter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "305078a5-ac18-4721-bba2-3434eba5b1cf"
+   },
+   {
+    "name": "Riddlesmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "640ff8a9-9dff-4fc7-bafa-6afaa3d9c153"
+   },
+   {
+    "name": "Sage of Lat-Nam",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "f7395b77-f7f7-404b-8639-9db6dc28d558"
+   },
+   {
+    "name": "Sai, Master Thopterist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08"
+   },
+   {
+    "name": "Scrap Trawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1ceb4ed0-7f31-4c3a-b69f-95aa74007437"
+   },
+   {
+    "name": "Shimmer Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "4f61479b-05e1-4c89-bf11-b79c06ace5e2"
+   },
+   {
+    "name": "Shuri, Wakandan Inventor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "65005522-555e-4479-939c-be16e0262f6f"
+   },
+   {
+    "name": "Silver Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.58,
+    "id": "3ebcc053-21c6-4708-b9fc-532e3749962f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Thought Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "18a6ea89-417c-4ee0-a410-8a0067b92967"
+   },
+   {
+    "name": "Transplant Theorist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "f912c4ec-08e9-4524-a2ba-98f6dfabdc18"
+   },
+   {
+    "name": "Traxos, Scourge Eternal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "05102c46-96f8-44a0-a1e6-e388fa5e0841"
+   },
+   {
+    "name": "Trinket Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.59,
+    "id": "9a7800f7-95cd-4f5c-b054-4afad8924367"
+   },
+   {
+    "name": "Valkyrie Aerial Unit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.18,
+    "id": "b40a055f-ea66-44d4-b058-a328a3d10994"
+   },
+   {
+    "name": "Efficient Construction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "af4d2f70-816c-4410-b3a3-9b9a4b69df52"
+   },
+   {
+    "name": "Ominous Roost",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "daf2b49a-56f9-4093-960f-9ec7af8983b5"
+   },
+   {
+    "name": "Secrets of the Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "066311f5-51fc-4da9-a5fa-fa5059a88e5b"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Disruption Protocol",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "053ab598-06a4-43ae-b9fd-c291bd05642c"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Reality Heist",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.2,
+    "id": "5bc954d7-322a-45b8-9e25-6e9a97fbde61"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Resculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5443f46d-03f9-468e-a78d-a059529b1151"
+   },
+   {
+    "name": "Stoic Rebuttal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "e9f8146e-ca33-4fa2-8f39-5a44b0db4bd6"
+   },
+   {
+    "name": "Thirst for Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "34577b57-06d6-4182-b29f-12c00bf22de1"
+   },
+   {
+    "name": "Ravenform",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "f2d5e87b-1ee8-47db-9bc3-f5becfe79b37"
+   },
+   {
+    "name": "Rise and Shine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "e851f976-35ac-40c7-bcef-6c01e1ad5843"
+   },
+   {
+    "name": "Thoughtcast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "cdc3f611-5aaf-4e12-8751-adb815aa23f8"
+   }
+  ],
+  "curve": [
+   12,
+   10,
+   16,
+   11,
+   8,
+   1,
+   1,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 22,
+   "Terrenos": 36,
+   "Criaturas": 25,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 3
+  },
+  "usd": 34,
+  "priced": 60
+ },
+ "upgrades": [
+  {
+   "name": "Chakram Retriever",
+   "id": "b57d518c-21bb-4451-8248-9ee838460c09",
+   "usd": 4.84,
+   "cmc": 5,
+   "type": "Creature — Elemental Dog",
+   "synergy": 0.47,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Lotus Petal",
+   "id": "f85ab5f9-508e-45de-8fa1-ce1f16552ffc",
+   "usd": null,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Fabricate",
+   "id": "44e49332-b1e1-4b88-b508-516b55c67a1d",
+   "usd": 10.91,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Urza's Bauble",
+   "id": "29175e6b-a2ab-4373-8093-cb372aa8c7d0",
+   "usd": null,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Whir of Invention",
+   "id": "0279fd3c-9252-4958-9d7a-5f33aa25907e",
+   "usd": 5.57,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.36,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Grinding Station",
+   "id": "df1df511-b52c-45cd-9503-ffce4271a802",
+   "usd": 8.92,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Inventors' Fair",
+   "id": "275471e3-ded1-40ac-91ef-369dce5764d9",
+   "usd": 17.29,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.32,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Cloud Key",
+   "id": "b851ab76-e40e-4232-b120-0bc1905ef0b4",
+   "usd": 2.19,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.33,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Emry, Lurker of the Loch",
+    "Mindslaver"
+   ],
+   "results": [
+    "You control one opponent on each of their turns",
+    "Lock"
+   ],
+   "id": "1167-1329"
+  },
+  {
+   "cards": [
+    "Emry, Lurker of the Loch",
+    "Mirran Spy",
+    "Mishra's Bauble"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "1329-2478-3338"
+  },
+  {
+   "cards": [
+    "Emry, Lurker of the Loch",
+    "The One Ring",
+    "Krark-Clan Ironworks"
+   ],
+   "results": [
+    "Prevent all damage that would be dealt to you",
+    "You have protection from everything",
+    "Lock"
+   ],
+   "id": "1329-3363-4659"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224",
+   "large": "https://cards.scryfall.io/large/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224",
+   "png": "https://cards.scryfall.io/png/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.png?1783920224",
+   "art": "https://cards.scryfall.io/art_crop/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224",
+   "border": "https://cards.scryfall.io/border_crop/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224"
+  },
+  "set": "Secret Lair Countdown",
+  "artist": "Brandi Milne"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Countdown",
+   "setCode": "slc",
+   "released": "2022-11-01",
+   "artist": "Brandi Milne",
+   "illustration": "1afe926e-e65c-48de-8766-86c12a5e2a58",
+   "usd": 6.05,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slc/2019/emry-lurker-of-the-loch?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224",
+     "large": "https://cards.scryfall.io/large/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224",
+     "png": "https://cards.scryfall.io/png/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.png?1783920224",
+     "art": "https://cards.scryfall.io/art_crop/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224",
+     "border": "https://cards.scryfall.io/border_crop/front/2/4/24e85f3d-a2f5-43ac-937a-ebb754de2f8a.jpg?1783920224"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Wylie Beckert",
+   "illustration": "29b27a27-6fc5-4e14-99fc-fa6ca8d90387",
+   "usd": 26.7,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/139/emry-lurker-of-the-loch?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/2/4212be53-cdf2-491e-b5f8-f836a1ac2631.jpg?1783916820",
+     "large": "https://cards.scryfall.io/large/front/4/2/4212be53-cdf2-491e-b5f8-f836a1ac2631.jpg?1783916820",
+     "png": "https://cards.scryfall.io/png/front/4/2/4212be53-cdf2-491e-b5f8-f836a1ac2631.png?1783916820",
+     "art": "https://cards.scryfall.io/art_crop/front/4/2/4212be53-cdf2-491e-b5f8-f836a1ac2631.jpg?1783916820",
+     "border": "https://cards.scryfall.io/border_crop/front/4/2/4212be53-cdf2-491e-b5f8-f836a1ac2631.jpg?1783916820"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Throne of Eldraine",
+   "setCode": "eld",
+   "released": "2019-10-04",
+   "artist": "Livia Prima",
+   "illustration": "73c8b021-1f61-4a74-95b6-1bb9a59dcaba",
+   "usd": 7.4,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/eld/342/emry-lurker-of-the-loch?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/5/157f343d-8583-4827-a77d-d916e6a5caa1.jpg?1783932541",
+     "large": "https://cards.scryfall.io/large/front/1/5/157f343d-8583-4827-a77d-d916e6a5caa1.jpg?1783932541",
+     "png": "https://cards.scryfall.io/png/front/1/5/157f343d-8583-4827-a77d-d916e6a5caa1.png?1783932541",
+     "art": "https://cards.scryfall.io/art_crop/front/1/5/157f343d-8583-4827-a77d-d916e6a5caa1.jpg?1783932541",
+     "border": "https://cards.scryfall.io/border_crop/front/1/5/157f343d-8583-4827-a77d-d916e6a5caa1.jpg?1783932541"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "The Brothers' War Commander",
+   "setCode": "brc",
+   "released": "2022-11-18",
+   "artist": "Livia Prima",
+   "illustration": "73c8b021-1f61-4a74-95b6-1bb9a59dcaba",
+   "usd": 2.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/brc/81/emry-lurker-of-the-loch?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/a/aa6592b0-c809-4711-bb39-4c9a9e55657e.jpg?1783919690",
+     "large": "https://cards.scryfall.io/large/front/a/a/aa6592b0-c809-4711-bb39-4c9a9e55657e.jpg?1783919690",
+     "png": "https://cards.scryfall.io/png/front/a/a/aa6592b0-c809-4711-bb39-4c9a9e55657e.png?1783919690",
+     "art": "https://cards.scryfall.io/art_crop/front/a/a/aa6592b0-c809-4711-bb39-4c9a9e55657e.jpg?1783919690",
+     "border": "https://cards.scryfall.io/border_crop/front/a/a/aa6592b0-c809-4711-bb39-4c9a9e55657e.jpg?1783919690"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Edge of Eternities Commander",
+   "setCode": "eoc",
+   "released": "2025-08-01",
+   "artist": "Livia Prima",
+   "illustration": "73c8b021-1f61-4a74-95b6-1bb9a59dcaba",
+   "usd": 0.94,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/eoc/71/emry-lurker-of-the-loch?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044",
+     "large": "https://cards.scryfall.io/large/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044",
+     "png": "https://cards.scryfall.io/png/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.png?1783906044",
+     "art": "https://cards.scryfall.io/art_crop/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044",
+     "border": "https://cards.scryfall.io/border_crop/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Emry lidera um deck mono-azul que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Emry custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Mirran Spy, Etherium Sculptor, Mishra's Bauble."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Mirran Spy",
+   "Etherium Sculptor",
+   "Mishra's Bauble",
+   "Aether Spellbomb"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "21 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 21
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 21,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 4,
+   "ramp": 13,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 6,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Fica mais barata para cada artefato seu. Ao entrar, coloca 4 cartas do topo no cemitério. Virando, você pode conjurar um artefato do cemitério no turno.",
+   "use": "Use artefatos baratos que se sacrificam, como os que compram cartas. Emry deixa usá-los de novo todo turno."
+  }
+ }
+}

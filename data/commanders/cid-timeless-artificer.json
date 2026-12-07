@@ -1,0 +1,941 @@
+{
+ "name": "Cid, Timeless Artificer",
+ "slug": "cid-timeless-artificer",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1628,
+ "type": "Legendary Creature — Human Artificer",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.jpg?1783906575",
+  "art": "https://cards.scryfall.io/art_crop/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.jpg?1783906575",
+  "small": "https://cards.scryfall.io/small/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.jpg?1783906575"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 108,
+ "strategies": {
+  "tokens": 0.31,
+  "voltron": 0.06,
+  "theft": 0.08,
+  "reanimator": 0.07
+ },
+ "motors": {
+  "counters": 0.1,
+  "permanents": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Artificers",
+  "Cycling",
+  "Tokens",
+  "Heroes",
+  "Historic"
+ ],
+ "oracle": "Artifact creatures and Heroes you control get +1/+1 for each Artificer you control and each Artificer card in your graveyard.\nA deck can have any number of cards named Cid, Timeless Artificer.\nCycling {W}{U} ({W}{U}, Discard this card: Draw a card.)",
+ "manaCost": "{2}{W}{U}",
+ "scryfall": "https://scryfall.com/card/fin/216/cid-timeless-artificer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/cid-timeless-artificer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Urza, Prince of Kroog",
+  "Shorikai, Genesis Engine",
+  "Hanna, Ship's Navigator",
+  "Tawnos, Solemn Survivor",
+  "Kotori, Pilot Prodigy",
+  "Katsumasa, the Animator"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Dragoon's Lance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "96630531-8eb7-4e3e-8d63-60c562a5571b"
+   },
+   {
+    "name": "Encroaching Mycosynth",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "65a2fcc9-2317-48a1-a5eb-234fb3300364"
+   },
+   {
+    "name": "Explorer's Scope",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "be120499-fe2f-4c21-982c-566d0dbbddff"
+   },
+   {
+    "name": "Machinist's Arsenal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.77,
+    "id": "ff976428-2145-4630-aab1-08870b90b2f0"
+   },
+   {
+    "name": "Magitek Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "59c4a1a2-623c-43b2-8005-ecb5c6436c10"
+   },
+   {
+    "name": "Maskwood Nexus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.6,
+    "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b"
+   },
+   {
+    "name": "Paladin's Arms",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "446506c5-5e1d-4b42-aef3-ea247d7881ef"
+   },
+   {
+    "name": "Sage's Nouliths",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "a0923d9e-efd8-4c02-b08c-631b1f94a5b9"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "The Regalia",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.58,
+    "id": "dc420e79-c483-474f-97cd-e9c6a636c306"
+   },
+   {
+    "name": "Thief's Knife",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "c2dcfd0a-3f52-4616-a09a-fd2db8b6b93e"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "Adarkar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.48,
+    "id": "42e0aa15-639a-4e88-9bd8-ce5e7c7d7649"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Razortide Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "0bbd24cd-48f7-40d7-9741-f30108f04b84"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Automated Artificer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "b8c30ffb-b4f5-40b0-87b8-800a42bded2b"
+   },
+   {
+    "name": "Captain America, Living Legend",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6516f292-469d-4092-b099-97c698f373cd"
+   },
+   {
+    "name": "Cid, Timeless Artificer",
+    "qty": 16,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 4.68,
+    "id": "7fb99393-d2b6-40a6-8de7-317efdc4c50b"
+   },
+   {
+    "name": "Etherium Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Gold Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.99,
+    "id": "12331b1d-a561-4a8c-8e85-ed3a607ce508"
+   },
+   {
+    "name": "Hanna, Ship's Navigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "65b41982-6e79-4e04-a0f3-d985da92e8c1"
+   },
+   {
+    "name": "Memory Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "6b199ce2-0ea0-47e5-a36c-36373be53fec"
+   },
+   {
+    "name": "Ornithopter of Paradise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.54,
+    "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4"
+   },
+   {
+    "name": "Padeem, Consul of Innovation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb60b54d-e4b1-4c0a-ae45-b11059934e65"
+   },
+   {
+    "name": "SP//dr, Piloted by Peni",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "c47c1d83-e76d-4939-9ed6-05a9e709dea1"
+   },
+   {
+    "name": "Sai, Master Thopterist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Starfleet Spanner Jockey",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "16bc9660-2bef-4926-b0e6-f49b22817bea"
+   },
+   {
+    "name": "The Vision",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.02,
+    "id": "2961cf20-33c8-4e66-9d0f-6daca8ea7880"
+   },
+   {
+    "name": "Thought Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "18a6ea89-417c-4ee0-a410-8a0067b92967"
+   },
+   {
+    "name": "Urza, Prince of Kroog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "5a7329cd-95af-4d71-984f-f5f28982520c"
+   },
+   {
+    "name": "Voyager Quickwelder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "f6dcdc8c-fba1-4ea1-bf93-65072d10f0da"
+   },
+   {
+    "name": "Whirler Rogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "d1054d2b-a424-466d-8ec6-36f014849e43"
+   },
+   {
+    "name": "Champions from Beyond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "d1031ce5-063f-4c38-a6a9-abc15d254dfc"
+   },
+   {
+    "name": "Efficient Construction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "af4d2f70-816c-4410-b3a3-9b9a4b69df52"
+   },
+   {
+    "name": "Thopter Spy Network",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "babc5799-31f3-452e-a61d-5c11f9f81bf9"
+   },
+   {
+    "name": "Azorius Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9740ceaf-4ef9-48dd-ab7d-cd5eb3be8cec"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Dispatch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77"
+   },
+   {
+    "name": "Dovin's Veto",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 4.43,
+    "id": "5d6b5054-2224-4f68-9d82-3ed17c5dacc4"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Aerith Rescue Mission",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "3123d16c-e1e6-4659-a7a3-2ec6efc6bf08"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "The Crystal's Chosen",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.19,
+    "id": "d4df4373-0ee6-44e3-81c6-0881c070014c"
+   }
+  ],
+  "curve": [
+   6,
+   5,
+   13,
+   7,
+   28,
+   3,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 16,
+   "Terrenos": 35,
+   "Criaturas": 34,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 3
+  },
+  "usd": 108,
+  "priced": 54
+ },
+ "upgrades": [
+  {
+   "name": "Mirror Box",
+   "id": "d507daa3-3f16-4ab1-81ea-794e5bb488fc",
+   "usd": 3.66,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Seat of the Synod",
+   "id": "57a194b3-2899-4dee-977a-c77df0b94dfe",
+   "usd": 1.43,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.38,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Losheel, Clockwork Scholar",
+   "id": "ee6b54de-8e79-4f60-b642-3d259bf74ea0",
+   "usd": 3.27,
+   "cmc": 3,
+   "type": "Legendary Creature — Elephant Artificer",
+   "synergy": 0.41,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Oltec Matterweaver",
+   "id": "f4f2a818-9fd1-41db-967e-7d2c9b4e4c2f",
+   "usd": 2.18,
+   "cmc": 3,
+   "type": "Creature — Human Artificer",
+   "synergy": 0.33,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Stridehangar Automaton",
+   "id": "4c398d11-a2fc-43e2-96e9-7f3383e1a43c",
+   "usd": 7.06,
+   "cmc": 3,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.32,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thoughtcast",
+   "id": "cdc3f611-5aaf-4e12-8751-adb815aa23f8",
+   "usd": 0.38,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.26,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Shuri, Wakandan Inventor",
+   "id": "65005522-555e-4479-939c-be16e0262f6f",
+   "usd": 0.43,
+   "cmc": 2,
+   "type": "Legendary Creature — Human Artificer Hero",
+   "synergy": 0.28,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Voyage Home",
+   "id": "4ba835da-0247-4716-9079-1b605297f6d5",
+   "usd": 0.35,
+   "cmc": 7,
+   "type": "Sorcery",
+   "synergy": 0.24,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468",
+   "large": "https://cards.scryfall.io/large/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468",
+   "png": "https://cards.scryfall.io/png/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.png?1783906468",
+   "art": "https://cards.scryfall.io/art_crop/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468",
+   "border": "https://cards.scryfall.io/border_crop/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468"
+  },
+  "set": "Final Fantasy",
+  "artist": "Lius Lasahido"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Lius Lasahido",
+   "illustration": "183c5d2d-379a-4d66-b6af-e1b512247a04",
+   "usd": 3.43,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/480/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468",
+     "large": "https://cards.scryfall.io/large/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468",
+     "png": "https://cards.scryfall.io/png/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.png?1783906468",
+     "art": "https://cards.scryfall.io/art_crop/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468",
+     "border": "https://cards.scryfall.io/border_crop/front/d/b/db9830c7-1f40-4ff2-8e99-7c6393d4a968.jpg?1783906468"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Russell Dongjun Lu",
+   "illustration": "03f3bca9-b651-49db-a1f8-26a7488d819e",
+   "usd": 2.94,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/418/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/1/0148fa7c-b6d6-458c-8cdd-a6c4e6dd4e59.jpg?1785650681",
+     "large": "https://cards.scryfall.io/large/front/0/1/0148fa7c-b6d6-458c-8cdd-a6c4e6dd4e59.jpg?1785650681",
+     "png": "https://cards.scryfall.io/png/front/0/1/0148fa7c-b6d6-458c-8cdd-a6c4e6dd4e59.png?1785650681",
+     "art": "https://cards.scryfall.io/art_crop/front/0/1/0148fa7c-b6d6-458c-8cdd-a6c4e6dd4e59.jpg?1785650681",
+     "border": "https://cards.scryfall.io/border_crop/front/0/1/0148fa7c-b6d6-458c-8cdd-a6c4e6dd4e59.jpg?1785650681"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Narendra Bintara Adi",
+   "illustration": "97d1c4e7-a157-4301-86bc-2725de8a6670",
+   "usd": 2.74,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/409/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/b/2bbab097-acb3-480d-a433-e4f81dde62e4.jpg?1783906498",
+     "large": "https://cards.scryfall.io/large/front/2/b/2bbab097-acb3-480d-a433-e4f81dde62e4.jpg?1783906498",
+     "png": "https://cards.scryfall.io/png/front/2/b/2bbab097-acb3-480d-a433-e4f81dde62e4.png?1783906498",
+     "art": "https://cards.scryfall.io/art_crop/front/2/b/2bbab097-acb3-480d-a433-e4f81dde62e4.jpg?1783906498",
+     "border": "https://cards.scryfall.io/border_crop/front/2/b/2bbab097-acb3-480d-a433-e4f81dde62e4.jpg?1783906498"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Magali Villeneuve",
+   "illustration": "10b498bd-43f2-455f-8f7a-cae20a31505c",
+   "usd": 5.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/420/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/c/2c1b48ba-b158-4b9d-802c-5cbfdf96dca5.jpg?1783906493",
+     "large": "https://cards.scryfall.io/large/front/2/c/2c1b48ba-b158-4b9d-802c-5cbfdf96dca5.jpg?1783906493",
+     "png": "https://cards.scryfall.io/png/front/2/c/2c1b48ba-b158-4b9d-802c-5cbfdf96dca5.png?1783906493",
+     "art": "https://cards.scryfall.io/art_crop/front/2/c/2c1b48ba-b158-4b9d-802c-5cbfdf96dca5.jpg?1783906493",
+     "border": "https://cards.scryfall.io/border_crop/front/2/c/2c1b48ba-b158-4b9d-802c-5cbfdf96dca5.jpg?1783906493"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Arif Wijaya",
+   "illustration": "6c136626-468a-4a83-8405-30ae5c61c87d",
+   "usd": 3.06,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/417/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/9/3952bbbb-6fe4-4d13-8825-e93df1d048e9.jpg?1783906495",
+     "large": "https://cards.scryfall.io/large/front/3/9/3952bbbb-6fe4-4d13-8825-e93df1d048e9.jpg?1783906495",
+     "png": "https://cards.scryfall.io/png/front/3/9/3952bbbb-6fe4-4d13-8825-e93df1d048e9.png?1783906495",
+     "art": "https://cards.scryfall.io/art_crop/front/3/9/3952bbbb-6fe4-4d13-8825-e93df1d048e9.jpg?1783906495",
+     "border": "https://cards.scryfall.io/border_crop/front/3/9/3952bbbb-6fe4-4d13-8825-e93df1d048e9.jpg?1783906495"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kevin Glint",
+   "illustration": "a08d9b46-b090-41e0-85a1-034edb7fba40",
+   "usd": 3.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/414/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/b/4bd892ea-b5bc-4b57-b317-741113381b50.jpg?1783906497",
+     "large": "https://cards.scryfall.io/large/front/4/b/4bd892ea-b5bc-4b57-b317-741113381b50.jpg?1783906497",
+     "png": "https://cards.scryfall.io/png/front/4/b/4bd892ea-b5bc-4b57-b317-741113381b50.png?1783906497",
+     "art": "https://cards.scryfall.io/art_crop/front/4/b/4bd892ea-b5bc-4b57-b317-741113381b50.jpg?1783906497",
+     "border": "https://cards.scryfall.io/border_crop/front/4/b/4bd892ea-b5bc-4b57-b317-741113381b50.jpg?1783906497"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "David Astruga",
+   "illustration": "89a4e399-9f3e-4c26-9be5-1abc62619a72",
+   "usd": 4.19,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/412/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/a/5a9b1404-3061-4979-81eb-e056bc212205.jpg?1783906497",
+     "large": "https://cards.scryfall.io/large/front/5/a/5a9b1404-3061-4979-81eb-e056bc212205.jpg?1783906497",
+     "png": "https://cards.scryfall.io/png/front/5/a/5a9b1404-3061-4979-81eb-e056bc212205.png?1783906497",
+     "art": "https://cards.scryfall.io/art_crop/front/5/a/5a9b1404-3061-4979-81eb-e056bc212205.jpg?1783906497",
+     "border": "https://cards.scryfall.io/border_crop/front/5/a/5a9b1404-3061-4979-81eb-e056bc212205.jpg?1783906497"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Jason Kiantoro",
+   "illustration": "f4eec06d-e7b2-477f-adc7-e23b7f341e6e",
+   "usd": 2.46,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/419/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/d/7d8b2dfc-ecaf-403b-932f-a5efc8b713e6.jpg?1783906493",
+     "large": "https://cards.scryfall.io/large/front/7/d/7d8b2dfc-ecaf-403b-932f-a5efc8b713e6.jpg?1783906493",
+     "png": "https://cards.scryfall.io/png/front/7/d/7d8b2dfc-ecaf-403b-932f-a5efc8b713e6.png?1783906493",
+     "art": "https://cards.scryfall.io/art_crop/front/7/d/7d8b2dfc-ecaf-403b-932f-a5efc8b713e6.jpg?1783906493",
+     "border": "https://cards.scryfall.io/border_crop/front/7/d/7d8b2dfc-ecaf-403b-932f-a5efc8b713e6.jpg?1783906493"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Lius Lasahido",
+   "illustration": "183c5d2d-379a-4d66-b6af-e1b512247a04",
+   "usd": 4.68,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/216/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.jpg?1783906575",
+     "large": "https://cards.scryfall.io/large/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.jpg?1783906575",
+     "png": "https://cards.scryfall.io/png/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.png?1783906575",
+     "art": "https://cards.scryfall.io/art_crop/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.jpg?1783906575",
+     "border": "https://cards.scryfall.io/border_crop/front/7/f/7fb99393-d2b6-40a6-8de7-317efdc4c50b.jpg?1783906575"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Nijihayashi",
+   "illustration": "5252ae44-8e76-4a11-af5a-93e89201b91b",
+   "usd": 2.89,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/411/cid-timeless-artificer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/2/8200a5e1-0c8b-45a4-b468-03e5067e9f81.jpg?1783906497",
+     "large": "https://cards.scryfall.io/large/front/8/2/8200a5e1-0c8b-45a4-b468-03e5067e9f81.jpg?1783906497",
+     "png": "https://cards.scryfall.io/png/front/8/2/8200a5e1-0c8b-45a4-b468-03e5067e9f81.png?1783906497",
+     "art": "https://cards.scryfall.io/art_crop/front/8/2/8200a5e1-0c8b-45a4-b468-03e5067e9f81.jpg?1783906497",
+     "border": "https://cards.scryfall.io/border_crop/front/8/2/8200a5e1-0c8b-45a4-b468-03e5067e9f81.jpg?1783906497"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Cid lidera um deck branco e azul (Azorius) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode usar as cartas dos oponentes contra eles.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Cid custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Cid, Timeless Artificer, Sai, Master Thopterist, Etherium Sculptor."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Cid, Timeless Artificer",
+   "Sai, Master Thopterist",
+   "Etherium Sculptor",
+   "Thopter Spy Network"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Criaturas-artefato e heróis ganham +1/+1 por artífice em campo e no cemitério. O deck pode ter várias cópias de Cid.",
+   "use": "Jogue várias cópias de Cid. O bônus soma rápido."
+  }
+ }
+}

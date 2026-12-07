@@ -1,0 +1,976 @@
+{
+ "name": "Tameshi, Reality Architect",
+ "slug": "tameshi-reality-architect",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3461,
+ "type": "Legendary Creature — Moonfolk Wizard",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894",
+  "art": "https://cards.scryfall.io/art_crop/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894",
+  "small": "https://cards.scryfall.io/small/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "mill": 0.11,
+  "control": 0.57,
+  "combo": 0.72,
+  "reanimator": 0.23
+ },
+ "motors": {
+  "landfall": 0.38,
+  "blink": 0.06,
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.12,
+  "reactive": 0.57
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Combo",
+  "Enchantress",
+  "Control",
+  "Unnatural",
+  "Lands Matter"
+ ],
+ "oracle": "Whenever one or more noncreature permanents are returned to hand, draw a card. This ability triggers only once each turn.\n{X}{W}, Return a land you control to its owner's hand: Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield. Activate only as a sorcery.",
+ "manaCost": "{2}{U}",
+ "scryfall": "https://scryfall.com/card/neo/82/tameshi-reality-architect?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/tameshi-reality-architect",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Hanna, Ship's Navigator",
+  "Patron of the Moon",
+  "Meloku the Clouded Mirror",
+  "Brago, King Eternal",
+  "Emry, Lurker of the Loch",
+  "Teshar, Ancestor's Apostle"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Aether Spellbomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "a54e8ce9-edd7-4ae7-9521-6fb6727cf63b"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Chromatic Star",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c2e8d492-2c67-410b-b556-c157a14c4cec"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cryogen Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75"
+   },
+   {
+    "name": "Flight Spellbomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "0fa09e06-08fd-4ecd-83fe-f0e0856547a5"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Mnemonic Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "1a15d8d9-0575-4add-ae8d-4576e8ed2cbe"
+   },
+   {
+    "name": "Moonsnare Prototype",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9d8bc0e9-a536-4bca-92a6-8dca85e1e984"
+   },
+   {
+    "name": "Nevinyrral's Disk",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.02,
+    "id": "36fb6ee3-bd54-4e5b-b055-c2c42515c162"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Soul-Guide Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1402754e-f314-4909-a7bd-bfb7555c6c5a"
+   },
+   {
+    "name": "Traveler's Amulet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "26a7e5f0-0d60-4118-ad10-b27c7382511a"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Ancient Den",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.81,
+    "id": "d9a7b0f6-97f9-4937-865c-e25c142c3ed7"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Darksteel Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.2,
+    "id": "2ba7597d-6d76-45b8-b172-342999e401bd"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Irrigated Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f94855f6-9aa8-4635-a1c1-8713f9d7aa13"
+   },
+   {
+    "name": "Island",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Razortide Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "0bbd24cd-48f7-40d7-9741-f30108f04b84"
+   },
+   {
+    "name": "Seat of the Synod",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.43,
+    "id": "57a194b3-2899-4dee-977a-c77df0b94dfe"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Alseid of Life's Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "36c8c075-9597-412e-9fc4-9d73b4405d12"
+   },
+   {
+    "name": "Azorius Aethermage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "6b640ff8-8baa-4069-b5a9-8a4fb22a056e"
+   },
+   {
+    "name": "Barrin, Tolarian Archmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "cb078fbb-beb9-4c0b-be93-ed1e73e6f8d8"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Cataclysmic Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "d5b8efa8-2d62-45b8-9e48-6be0a4ee944d"
+   },
+   {
+    "name": "Diversion Unit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "e04d4fa6-1fa3-4bfd-a462-47c23ccf9124"
+   },
+   {
+    "name": "Drafna, Founder of Lat-Nam",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "f7355905-2b3b-4191-a89c-a0fc1494928b"
+   },
+   {
+    "name": "Emeria Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "2406ab7c-c6be-421a-a92c-048441a01acd"
+   },
+   {
+    "name": "Fear of Isolation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "69aa6054-8c59-4bbc-a283-adb453639786"
+   },
+   {
+    "name": "Geist of Saint Thalia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.07,
+    "id": "9c334530-0880-46b5-a358-9603eee3cecf"
+   },
+   {
+    "name": "Genku, Future Shaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "0cbcc962-65c4-496d-8034-75c8d204dba3"
+   },
+   {
+    "name": "Meloku the Clouded Mirror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.7,
+    "id": "60b9db96-a6ab-454b-99a7-910ef77560d7"
+   },
+   {
+    "name": "Miles O'Brien, Transporter Ops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "e4f041b3-e785-45ba-9a7e-33878614d3b0"
+   },
+   {
+    "name": "Patron of the Moon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 5.16,
+    "id": "5e5fcd6f-1653-44bf-a796-4c9ff9adf390"
+   },
+   {
+    "name": "PuPu UFO",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "989b52f7-d8a5-4488-9a5d-f14a1d48686d"
+   },
+   {
+    "name": "Sai, Master Thopterist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08"
+   },
+   {
+    "name": "Scaretiller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "23eb0fce-2e69-4280-8ee3-85736765fbbd"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Uyo, Silent Prophet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "50840915-545b-4de2-94bb-22a0b1e0dc7a"
+   },
+   {
+    "name": "Voyager Quickwelder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "f6dcdc8c-fba1-4ea1-bf93-65072d10f0da"
+   },
+   {
+    "name": "Walking Atlas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.63,
+    "id": "53515042-e729-4a7c-ac3b-36ef70dbbe8d"
+   },
+   {
+    "name": "Wonderscape Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "c949c600-cfb5-43e1-a410-e718cf36164a"
+   },
+   {
+    "name": "Angelic Renewal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "a03fc1f1-31f6-4e52-87d0-e3d18ea60d3b"
+   },
+   {
+    "name": "Confounding Conundrum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "95e37936-913e-4b16-a5a8-8aed733d702d"
+   },
+   {
+    "name": "Felidar Retreat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.96,
+    "id": "89e3cc09-5057-4c05-88fc-d6cda809fc74"
+   },
+   {
+    "name": "Imprisoned in the Moon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "0d150547-09f5-45ce-a825-89944b066bd4"
+   },
+   {
+    "name": "Inventive Iteration",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "ea6d3242-8059-4203-aa06-58a6a3925eda"
+   },
+   {
+    "name": "Observed Stasis",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "6301c10c-8c27-4595-a0a7-30c621332b2c"
+   },
+   {
+    "name": "Primary Research",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "f6fdb814-45c6-4d14-afff-7f5bd1bd10a1"
+   },
+   {
+    "name": "Retreat to Coralhelm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "cf8246c1-1db2-409f-9440-222d6dc78297"
+   },
+   {
+    "name": "Roads Go Ever, Ever On",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "b3c1ebd6-967f-4b8c-8f1f-442ce8c1da24"
+   },
+   {
+    "name": "Seal of Cleansing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "22a6673b-1528-4e0f-b316-bd482c7ed8aa"
+   },
+   {
+    "name": "Seal of Removal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "6dfc7060-e374-486f-8029-d3fdfe4b61e7"
+   },
+   {
+    "name": "Soul Snare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "18f3a850-b2e1-4970-9971-5f662fb3df31"
+   },
+   {
+    "name": "The Restoration of Eiganjo",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "a11a33ae-e7fa-4bd4-8cd8-3a3239a29bcc"
+   },
+   {
+    "name": "Witness Protection",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "f231e981-0069-43ce-ac1c-c85ced613e93"
+   },
+   {
+    "name": "Deprive",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "2efecdd9-bd3a-4b79-92da-6485589d5bde"
+   },
+   {
+    "name": "Desculpting Blast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "77fdbf32-b5f4-4346-846d-d8e0e53e6e53"
+   },
+   {
+    "name": "Disruption Protocol",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "053ab598-06a4-43ae-b9fd-c291bd05642c"
+   },
+   {
+    "name": "Geistwave",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "f0e3d1ac-bec2-4bba-a6cf-a823996dde2d"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Reroute Systems",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "3bbdba38-2b99-4226-98e3-6d2580345d6d"
+   },
+   {
+    "name": "Thirst for Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "34577b57-06d6-4182-b29f-12c00bf22de1"
+   },
+   {
+    "name": "Dance of the Manse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.92,
+    "id": "4b32891f-ea17-4543-92ea-54097996a3cb"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   4,
+   11,
+   23,
+   10,
+   8,
+   4,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 16,
+   "Terrenos": 37,
+   "Criaturas": 23,
+   "Encantamentos": 14,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 2
+  },
+  "usd": 36,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Lotus Bloom",
+   "id": "db89ae4d-1cc2-41d8-a4de-a54b958c4429",
+   "usd": 3.63,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.73,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Mystic Remora",
+   "id": "40140991-cffa-4b52-9a25-37e9a8aa9ddd",
+   "usd": 15.78,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.45,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Expedition Map",
+   "id": "08e66835-c228-48fa-bcaa-eb96edbd4f5a",
+   "usd": 1.42,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Archaeomancer's Map",
+   "id": "3679b9c8-ebae-474a-b862-6397edbcc4ea",
+   "usd": 1.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Urza's Saga",
+   "id": "c1e0f201-42cb-46a1-901a-65bb4fc18f6c",
+   "usd": 38.1,
+   "cmc": 0,
+   "type": "Enchantment Land — Urza's Saga",
+   "synergy": 0.41,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Artificer's Intuition",
+   "id": "abe37c88-afd7-45ac-9f84-f4bd881a1462",
+   "usd": 4.07,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Mirrormade",
+   "id": "a26cbfbe-fbb8-4804-b065-ab2c42ddad9b",
+   "usd": 2.85,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Lotus Petal",
+   "id": "f85ab5f9-508e-45de-8fa1-ce1f16552ffc",
+   "usd": null,
+   "cmc": 0,
+   "type": "Artifact",
+   "synergy": 0.35,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Tameshi, Reality Architect",
+    "Patron of the Moon",
+    "Lotus Bloom"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite landfall triggers",
+    "Return all artifacts from your graveyard to the battlefield"
+   ],
+   "id": "231-774-3390"
+  },
+  {
+   "cards": [
+    "Tameshi, Reality Architect",
+    "Lotus Bloom",
+    "Mirrormade",
+    "Seat of the Synod"
+   ],
+   "results": [
+    "Infinite landfall triggers",
+    "Infinite storm count"
+   ],
+   "id": "231-2119-2210-3390"
+  },
+  {
+   "cards": [
+    "Tameshi, Reality Architect",
+    "Lotus Bloom",
+    "Mirrormade",
+    "Ancient Den"
+   ],
+   "results": [
+    "Infinite landfall triggers",
+    "Infinite storm count"
+   ],
+   "id": "231-1361-2210-3390"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775",
+   "large": "https://cards.scryfall.io/large/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775",
+   "png": "https://cards.scryfall.io/png/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.png?1783923775",
+   "art": "https://cards.scryfall.io/art_crop/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775",
+   "border": "https://cards.scryfall.io/border_crop/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775"
+  },
+  "set": "Kamigawa: Neon Dynasty",
+  "artist": "Koji Nishino"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Koji Nishino",
+   "illustration": "a858c509-f2f0-4de9-b7be-063396075b68",
+   "usd": 0.63,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/375/tameshi-reality-architect?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775",
+     "large": "https://cards.scryfall.io/large/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775",
+     "png": "https://cards.scryfall.io/png/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.png?1783923775",
+     "art": "https://cards.scryfall.io/art_crop/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775",
+     "border": "https://cards.scryfall.io/border_crop/front/9/1/91c0467d-bc7b-4233-8ac1-adb9d88344fb.jpg?1783923775"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Scott M. Fischer",
+   "illustration": "6d27c482-e808-4fa9-801f-30d801df0892",
+   "usd": 0.56,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/450/tameshi-reality-architect?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/a/ea28d4c2-279e-4f73-a134-a47b7cc2fa9b.jpg?1783923746",
+     "large": "https://cards.scryfall.io/large/front/e/a/ea28d4c2-279e-4f73-a134-a47b7cc2fa9b.jpg?1783923746",
+     "png": "https://cards.scryfall.io/png/front/e/a/ea28d4c2-279e-4f73-a134-a47b7cc2fa9b.png?1783923746",
+     "art": "https://cards.scryfall.io/art_crop/front/e/a/ea28d4c2-279e-4f73-a134-a47b7cc2fa9b.jpg?1783923746",
+     "border": "https://cards.scryfall.io/border_crop/front/e/a/ea28d4c2-279e-4f73-a134-a47b7cc2fa9b.jpg?1783923746"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Kamigawa: Neon Dynasty",
+   "setCode": "neo",
+   "released": "2022-02-18",
+   "artist": "Scott M. Fischer",
+   "illustration": "6d27c482-e808-4fa9-801f-30d801df0892",
+   "usd": 0.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/neo/82/tameshi-reality-architect?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894",
+     "large": "https://cards.scryfall.io/large/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894",
+     "png": "https://cards.scryfall.io/png/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.png?1783923894",
+     "art": "https://cards.scryfall.io/art_crop/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894",
+     "border": "https://cards.scryfall.io/border_crop/front/2/6/26594b52-3e9c-4cde-88df-1f4e9e16676e.jpg?1783923894"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Tameshi lidera um deck branco e azul (Azorius) que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Tameshi custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Aether Spellbomb, Walking Atlas, Seal of Removal."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Aether Spellbomb",
+   "Walking Atlas",
+   "Seal of Removal",
+   "Seal of Cleansing"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 5 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 9
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 19 cartas da lista também. A mão raramente fica vazia.",
+    "n": 23
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "15 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 23,
+   "removal": 6,
+   "wipe": 2,
+   "counter": 4,
+   "ramp": 15,
+   "tutor": 0,
+   "graveyard": 9,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Uma vez por turno, quando permanentes que não são criaturas voltam para a mão, você compra uma carta. Devolvendo um terreno, traz do cemitério um artefato ou encantamento.",
+   "use": "Use terrenos que voltam para a mão e artefatos fortes. É um motor de valor constante."
+  }
+ }
+}

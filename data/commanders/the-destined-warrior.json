@@ -1,0 +1,939 @@
+{
+ "name": "The Destined Warrior",
+ "slug": "the-destined-warrior",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 6215,
+ "type": "Legendary Creature — Human Warrior",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+  "art": "https://cards.scryfall.io/art_crop/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+  "small": "https://cards.scryfall.io/small/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 90,
+ "strategies": {},
+ "motors": {
+  "counters": 0.11,
+  "permanents": 0.08,
+  "lifegain": 0.08
+ },
+ "table": {
+  "aggro": 0.39,
+  "engine": 0.18
+ },
+ "tribes": {
+  "warriors": 0.6,
+  "wizards": 0.6,
+  "clerics": 0.6
+ },
+ "topTags": [
+  "Party",
+  "Clerics",
+  "Rogues",
+  "Wizards",
+  "Warriors",
+  "Aggro"
+ ],
+ "oracle": "First strike, vigilance, menace\nCleric, Rogue, Warrior, and Wizard spells you cast cost {1} less to cast.\nAt the beginning of combat on your turn, creatures you control get +1/+0 until end of turn. If you have a full party, creatures you control get +3/+0 until end of turn instead.",
+ "manaCost": "{1}{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/fic/443/the-destined-warrior?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-destined-warrior",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tazri, Beacon of Unity",
+  "Nalia de'Arnise",
+  "Burakos, Party Leader",
+  "Kamiz, Obscura Oculus",
+  "Raffine, Scheming Seer",
+  "Alela, Artful Provocateur"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Maskwood Nexus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.6,
+    "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b"
+   },
+   {
+    "name": "Multiclass Baldric",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.82,
+    "id": "dbb7927d-c3c4-4464-8ada-bcd8466b2012"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Dominance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Thief's Knife",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "c2dcfd0a-3f52-4616-a09a-fd2db8b6b93e"
+   },
+   {
+    "name": "Adarkar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.48,
+    "id": "42e0aa15-639a-4e88-9bd8-ce5e7c7d7649"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Base Camp",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "dc85412e-333d-4e7d-8c85-40618cf1b6c2"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Drowned Catacomb",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "7f6615d6-4307-43fe-a9a1-d2ef956246d0"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Underground River",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "e0747d8a-c878-496f-bdb0-0dddae536e7c"
+   },
+   {
+    "name": "Alisaie Leveilleur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "ba96f831-02cb-4a74-a2e4-7f76444e3cd7"
+   },
+   {
+    "name": "Alphinaud Leveilleur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "65331e86-1ff3-45e4-b789-7afec4ca9bd5"
+   },
+   {
+    "name": "Archetype of Imagination",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.9,
+    "id": "204972f7-8111-4e7d-97c4-53bcdc222230"
+   },
+   {
+    "name": "Archpriest of Iona",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "0b0b1acd-68e5-4922-8b51-06fa7eda984c"
+   },
+   {
+    "name": "Ardbert, Warrior of Darkness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "9fc1ac8a-bbd4-4d17-81d9-fd04876084b1"
+   },
+   {
+    "name": "Barrowin of Clan Undurr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "6896c311-5593-4437-b945-43ade9665e43"
+   },
+   {
+    "name": "Burakos, Party Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.26,
+    "id": "899e278d-5d4e-461a-9878-2b85de16b38d"
+   },
+   {
+    "name": "Changeling Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.37,
+    "id": "ab499df5-ed76-43ad-81b3-70afd0487ccd"
+   },
+   {
+    "name": "Frontline Medic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "3e9ad9ce-f862-4663-9a36-caf0844eb416"
+   },
+   {
+    "name": "Harper Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6bb131fd-d96f-43e0-a40d-fa6394a4b75c"
+   },
+   {
+    "name": "Kamiz, Obscura Oculus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "9ac9638d-901c-48d6-a7a2-56e4f35476b1"
+   },
+   {
+    "name": "Linvala, Shield of Sea Gate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "49b66956-82e1-402f-9088-2201bdc0d4b8"
+   },
+   {
+    "name": "Locke Cole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "bf158578-1959-4dee-9d11-d50d06bacbe6"
+   },
+   {
+    "name": "Mage's Attendant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "e7039d47-276b-4c7c-acc3-94a9baae97e5"
+   },
+   {
+    "name": "Malakir Blood-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3f8a013a-fc88-4c13-9971-0888ac177c7a"
+   },
+   {
+    "name": "Mangara, the Diplomat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "49d0d7ec-4bee-47d3-91a6-43510be65402"
+   },
+   {
+    "name": "Midnight Pathlighter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.54,
+    "id": "8eb6f699-1b5d-412b-a697-ee94b7be07a6"
+   },
+   {
+    "name": "Mindblade Render",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "27e43b25-9a9e-4bfc-9589-77d1f53a3c4b"
+   },
+   {
+    "name": "Mirror Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nalia de'Arnise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.85,
+    "id": "7a1294fd-9885-4dfd-8192-0ca074fc83f7"
+   },
+   {
+    "name": "Nimble Trapfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "1ee1a550-b7e7-48e0-bd96-a41986dbd879"
+   },
+   {
+    "name": "Rilsa Rael, Kingpin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "54484439-6f8a-47f1-8d62-4689af7f00c2"
+   },
+   {
+    "name": "Rosa, Resolute White Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.7,
+    "id": "c44e0ad6-9f44-4e4c-8c3b-3ee99409a740"
+   },
+   {
+    "name": "Seasoned Dungeoneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 5.48,
+    "id": "7fee3f76-20a8-4621-84fb-ddf79c955532"
+   },
+   {
+    "name": "Selfless Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5"
+   },
+   {
+    "name": "Shadowmage Infiltrator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "2ac920d7-013f-40ad-b79f-0bb59062d42a"
+   },
+   {
+    "name": "Solemn Doomguide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "b467929d-5fc3-4104-8a29-a8157835f274"
+   },
+   {
+    "name": "Squad Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "5390bbf3-9906-46a9-81d3-60e23eb89ca1"
+   },
+   {
+    "name": "Sygg, Wanderwine Wisdom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "70adc870-f0db-4d4b-863b-673c2c258751"
+   },
+   {
+    "name": "The Destined Black Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 18.02,
+    "id": "cbba90d0-c45e-4ef1-ba0e-a2160533e27f"
+   },
+   {
+    "name": "The Destined Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.12,
+    "id": "de95250d-294d-4a0e-8049-e0a877078e2e"
+   },
+   {
+    "name": "The Destined White Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 18.09,
+    "id": "8b52f14c-e6b9-4ad0-8515-6644b201e2ea"
+   },
+   {
+    "name": "Champions from Beyond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "d1031ce5-063f-4c38-a6a9-abc15d254dfc"
+   },
+   {
+    "name": "Journey to Oblivion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.1,
+    "id": "47120e3c-73aa-468d-96b7-47aead342e31"
+   },
+   {
+    "name": "Thorough Investigation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.12,
+    "id": "a40e6034-aa05-4542-ac12-78e6a76d86e9"
+   },
+   {
+    "name": "Concerted Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "235c108d-3902-4c2e-919c-a5449cd2dc3c"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Deadly Alliance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "007a5c8c-ed0b-4844-9393-a3d25d4ffa1d"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Practiced Tactics",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "91b448f4-aa0c-42c7-a771-e8dd20e0520c"
+   },
+   {
+    "name": "Spoils of Adventure",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.13,
+    "id": "9b3b1ef0-a653-4adb-8112-82d4822446b4"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Void Rend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "2daab74d-d66b-4164-aa19-24e8d5536f7d"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Coveted Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "5afbc5d3-318f-4545-88d6-fc81e5466238"
+   },
+   {
+    "name": "Damn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.26,
+    "id": "84056124-1a6f-4274-bee2-74cf0debddb5"
+   },
+   {
+    "name": "Skyclave Plunder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "3ff05312-787e-4e5e-a0d5-8f3fb576fc49"
+   },
+   {
+    "name": "Stick Together",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "8d77a57a-e30b-46d7-acb8-1d164c7dff78"
+   },
+   {
+    "name": "Thwart the Grave",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "cc339d3b-9c89-4679-bc83-8399d9a864c7"
+   }
+  ],
+  "curve": [
+   6,
+   7,
+   14,
+   16,
+   9,
+   7,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 6
+  },
+  "usd": 90,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Unsettled Mariner",
+   "id": "eaea2e54-ee50-47b9-a2a5-e3353831248c",
+   "usd": 2.97,
+   "cmc": 2,
+   "type": "Creature — Shapeshifter",
+   "synergy": 0.48,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Grim Hireling",
+   "id": "38326f48-548c-4b18-9ad2-0b7c23385deb",
+   "usd": 11.66,
+   "cmc": 4,
+   "type": "Creature — Tiefling Rogue",
+   "synergy": 0.45,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Black Market Connections",
+   "id": "9d9ca869-e68a-4f53-9f52-85c714dac6f3",
+   "usd": 14.16,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.39,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Mother of Runes",
+   "id": "a5e19147-e459-43a6-8ef0-e37968a462e3",
+   "usd": 11.76,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.39,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Mutavault",
+   "id": "064a2fe8-0867-420f-b35c-71c3231a73ed",
+   "usd": 0.45,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Dark Confidant",
+   "id": "2520ab23-a068-4462-b261-2754409b4108",
+   "usd": 3.93,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Chaos Shrine's Black Crystal",
+   "id": "417d0d15-4c90-45dc-86f8-4c17fc2dd3f4",
+   "usd": 4.84,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Akroma's Will",
+   "id": "608cdbdb-6f7e-438a-bab0-0e7782435f0f",
+   "usd": 19.4,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.31,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+   "large": "https://cards.scryfall.io/large/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+   "png": "https://cards.scryfall.io/png/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.png?1783904658",
+   "art": "https://cards.scryfall.io/art_crop/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+   "border": "https://cards.scryfall.io/border_crop/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658"
+  },
+  "set": "Final Fantasy Commander",
+  "artist": "David Rapoza"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-12-05",
+   "artist": "David Rapoza",
+   "illustration": "0065a4fd-13bd-486f-b0e7-ec7223520ac5",
+   "usd": 4.15,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/443/the-destined-warrior?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+     "large": "https://cards.scryfall.io/large/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+     "png": "https://cards.scryfall.io/png/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.png?1783904658",
+     "art": "https://cards.scryfall.io/art_crop/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658",
+     "border": "https://cards.scryfall.io/border_crop/front/7/4/743ee254-07f1-4d13-9ec7-6cb6358b9303.jpg?1783904658"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Destined Warrior lidera um deck branco, azul e preto (Esper) de Guerreiros que gera vantagem aos poucos até dominar a mesa, fazendo as criaturas crescerem a cada turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Destined Warrior custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Desenvolva o campo e gere vantagem a cada turno. Cartas que brilham aqui: The Destined Thief, The Destined White Mage, Nalia de'Arnise."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Use a vantagem acumulada pra fechar o jogo."
+   }
+  ],
+  "keyCards": [
+   "The Destined Thief",
+   "The Destined White Mage",
+   "Nalia de'Arnise",
+   "Burakos, Party Leader"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "4 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 4
+   },
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "4 cartas deixam seu time difícil de destruir.",
+    "n": 4
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 7,
+   "wipe": 0,
+   "counter": 4,
+   "ramp": 6,
+   "tutor": 1,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 4,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Clérigos, ladinos, guerreiros e magos custam 1 a menos. No início do combate, suas criaturas ganham +1/+0, ou +3/+0 se você tiver um grupo completo (um de cada um desses quatro tipos).",
+   "use": "Monte o deck com esses quatro tipos de criatura e mantenha um de cada em campo. O time inteiro ataca muito mais forte."
+  }
+ }
+}

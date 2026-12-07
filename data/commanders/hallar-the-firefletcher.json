@@ -1,0 +1,892 @@
+{
+ "name": "Hallar, the Firefletcher",
+ "slug": "hallar-the-firefletcher",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1803,
+ "type": "Legendary Creature — Elf Archer",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.jpg?1783934967",
+  "art": "https://cards.scryfall.io/art_crop/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.jpg?1783934967",
+  "small": "https://cards.scryfall.io/small/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.jpg?1783934967"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 22,
+ "strategies": {
+  "voltron": 0.08,
+  "stompy": 0.08,
+  "burn": 0.31,
+  "spells": 0.08
+ },
+ "motors": {
+  "counters": 1
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Kicker",
+  "Burn",
+  "Group Slug",
+  "Aggro",
+  "Ramp"
+ ],
+ "oracle": "Trample\nWhenever you cast a spell, if that spell was kicked, put a +1/+1 counter on Hallar, then Hallar deals damage equal to the number of +1/+1 counters on it to each opponent.",
+ "manaCost": "{1}{R}{G}",
+ "scryfall": "https://scryfall.com/card/dom/196/hallar-the-firefletcher?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/hallar-the-firefletcher",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Verazol, the Split Current",
+  "Shalai and Hallar",
+  "Wort, the Raidmother",
+  "Rosheen Meanderer",
+  "Grumgully, the Generous",
+  "Halana and Alena, Partners"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Ring of Valkas",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "cb3c0bc4-6f89-48e2-b525-5efcb091bc5e"
+   },
+   {
+    "name": "Skyclave Relic",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.27,
+    "id": "a9740bce-4c89-4d98-8941-057515999bf9"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.15,
+    "id": "3ab6c240-c97d-4a5c-bc39-860c2d9901c2"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Opal Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "912553e7-1e67-4045-84fd-0a791754cf6c"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Throne of Makindi",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "d5a0563e-c83b-40df-abf6-51c83bf6792d"
+   },
+   {
+    "name": "Baloth Gorger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "6a39317e-7ea0-4f86-a3ae-97375dbcea3e"
+   },
+   {
+    "name": "Citanul Woodreaders",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "b0cd9af6-3729-4c9c-9669-a2800a693b39"
+   },
+   {
+    "name": "Elfhame Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "5e62226e-3585-42d2-9b7a-2462fcd967f5"
+   },
+   {
+    "name": "Flametongue Yearling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "33ab05b5-d6f5-439c-9aed-1a58ceb282ad"
+   },
+   {
+    "name": "Forgotten Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479"
+   },
+   {
+    "name": "Ghitu Chronicler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "d3ca6dd9-040a-4122-9308-8dcd0d506ada"
+   },
+   {
+    "name": "Gnarlid Colony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "47565d10-96bf-4fb0-820f-f20a44a76b6f"
+   },
+   {
+    "name": "Gnarlid Pack",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.04,
+    "id": "c2716f3a-97ce-419c-9a0f-930cbb660308"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Grunn, the Lonely King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "b6a9aa5c-1501-4958-872a-39c512514033"
+   },
+   {
+    "name": "Kavu Primarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "f53cbda8-805f-42a4-aba4-9939b08e37ca"
+   },
+   {
+    "name": "Keldon Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "ec66b814-9c47-4d17-8c02-1d9be565c76c"
+   },
+   {
+    "name": "Krosan Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "c332dc82-7664-44d0-b92a-a3d867399884"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Mold Shambler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "9b14ea9c-5bad-499d-8c3d-da72b748769b"
+   },
+   {
+    "name": "Murasa Sproutling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "f53472b7-53da-4833-b7f9-204706dfb721"
+   },
+   {
+    "name": "Shatterskull Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "6c6d6bc3-2162-4c2b-a5de-25103e706e37"
+   },
+   {
+    "name": "Skitter of Lizards",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "cbbf2caf-9c5f-48a7-8874-161da9de6c97"
+   },
+   {
+    "name": "Skizzik",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "77af9d28-1639-47bd-b925-7f3d2eefd352"
+   },
+   {
+    "name": "Sprouting Goblin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "f5555845-0424-4cb6-b373-57a722444a4a"
+   },
+   {
+    "name": "Untamed Kavu",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "3c4cf84a-2024-45bb-9e24-8a9a6d9ad247"
+   },
+   {
+    "name": "Verduran Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "cf0a1951-4482-4ba0-b29e-2091adde0628"
+   },
+   {
+    "name": "Viashino Branchrider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "1f08749e-05e0-4fb4-a4ae-35e7187584ab"
+   },
+   {
+    "name": "Vine Gecko",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "7a6f9984-dec7-4a1f-91d6-1e85b5df5e4c"
+   },
+   {
+    "name": "Wolfbriar Elemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.45,
+    "id": "60da801e-c47c-4aac-928c-2e7eab2d24c6"
+   },
+   {
+    "name": "Yavimaya Iconoclast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "1b1af9be-7f5e-48e9-a6e7-9261e199812e"
+   },
+   {
+    "name": "Zhur-Taa Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b82d8359-4841-478c-851b-13a1a0f94737"
+   },
+   {
+    "name": "Beorn's Hospitality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "153ca57e-30f0-4ad7-ae9d-c55cbf0fd4c9"
+   },
+   {
+    "name": "Forced Adaptation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "246c6f63-59df-41a5-8c28-f43e1e89c25f"
+   },
+   {
+    "name": "Hydra's Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.43,
+    "id": "5112ee2a-a6f3-4280-a915-000a97a9cdef"
+   },
+   {
+    "name": "Invigorating Hot Spring",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "59a118d1-30b8-42c0-ac42-6fba0778200a"
+   },
+   {
+    "name": "New Horizons",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "86b3923c-c35c-4eb2-9dd3-b15c13778ecf"
+   },
+   {
+    "name": "Snake Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.47,
+    "id": "106d17d6-5ef2-4634-8dd6-790b12574042"
+   },
+   {
+    "name": "Ancient Animus",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "5ee76006-5272-400d-b6b2-e1548bca9dbf"
+   },
+   {
+    "name": "Burst Lightning",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "aec5d380-d354-4750-931a-6c91853e2edc"
+   },
+   {
+    "name": "Cinderclasm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "5516cf97-805f-4a21-a4c6-2d6e55865336"
+   },
+   {
+    "name": "Colossal Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "d9142f35-75f4-44c7-b03c-79c4a2d43c88"
+   },
+   {
+    "name": "Gift of Growth",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "7a3f8878-5928-47ec-bb31-f4ee24ad982b"
+   },
+   {
+    "name": "Inscription of Abundance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "d0429a79-af7a-4de1-be3a-773498cfdc22"
+   },
+   {
+    "name": "Invigorating Surge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "472ff365-4c52-42be-9024-c3569014e25d"
+   },
+   {
+    "name": "Might of Murasa",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "42914fd9-e56e-4c3e-a445-fdfa45a45178"
+   },
+   {
+    "name": "Overload",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.67,
+    "id": "c91fca91-7296-422e-b251-d571b710ff71"
+   },
+   {
+    "name": "Shivan Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "21b9d339-99ed-4923-8f56-be37f29a0bfa"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Strength of the Tajuru",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "1f123e02-eb74-4cc1-bc06-54989aeab784"
+   },
+   {
+    "name": "Vines of Vastwood",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "6203e3d4-8998-41d6-9f7e-b68af0f1f8b5"
+   },
+   {
+    "name": "Wild Onslaught",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "eb75cf21-08be-4b92-bdf6-014a36090738"
+   },
+   {
+    "name": "Breath of Darigaaz",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "cbb60f03-7bcf-46a3-9310-c2067d9c5396"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Grow from the Ashes",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "42525f8a-aee7-4811-8f05-471b559c2c4a"
+   },
+   {
+    "name": "Hunting Wilds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "0097101d-e63d-4785-8c68-5d2fca3ded78"
+   },
+   {
+    "name": "Molten Disaster",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "17ca6865-e894-4390-ba27-b7cc8b03a424"
+   },
+   {
+    "name": "Primal Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "6664675f-1ef6-49ba-8f08-cfeac2f38ec7"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Reclaim the Wastes",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "b08ddcf3-c31b-4fb5-922c-09747e270c50"
+   },
+   {
+    "name": "Roil Eruption",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "08628e78-a8c5-48bb-a865-bfd33be6f008"
+   },
+   {
+    "name": "Savage Offensive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "356744f3-e444-4f4e-bf00-80bb6b2ef76f"
+   },
+   {
+    "name": "Vastwood Surge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "1dcd904c-fac6-490d-a9dd-ccdf39cbe597"
+   }
+  ],
+  "curve": [
+   5,
+   8,
+   25,
+   15,
+   9,
+   0,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 27,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 14,
+   "Feitiços": 11
+  },
+  "usd": 22,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Comet Storm",
+   "id": "bb5f586d-6bf0-4590-ad73-2d46b2a45b1a",
+   "usd": 2.43,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.62,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hardened Scales",
+   "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55",
+   "usd": 2.61,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.53,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Goblin Bushwhacker",
+   "id": "4085a5bf-a71b-4c73-9b39-0dcc328fe11b",
+   "usd": 1.7,
+   "cmc": 1,
+   "type": "Creature — Goblin Warrior",
+   "synergy": 0.53,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Chocobo Kick",
+   "id": "ff8c8be0-8223-499c-8704-cb68e0a42ce2",
+   "usd": 0.24,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Goblin Ruinblaster",
+   "id": "0d95d1f3-7ec1-4279-ade7-3f339f2f33da",
+   "usd": 0.24,
+   "cmc": 3,
+   "type": "Creature — Goblin Shaman",
+   "synergy": 0.46,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Keen Sense",
+   "id": "d16e927d-0f23-4fac-9b35-3cfcb22ebc26",
+   "usd": 3.11,
+   "cmc": 1,
+   "type": "Enchantment — Aura",
+   "synergy": 0.41,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Halana and Alena, Partners",
+   "id": "b649f459-c9dc-495d-8703-b685996bb80c",
+   "usd": 0.34,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Ranger",
+   "synergy": 0.35,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kami of Whispered Hopes",
+   "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+   "usd": 4.82,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.35,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Hallar, the Firefletcher",
+    "Grafted Exoskeleton"
+   ],
+   "results": [
+    "Each opponent loses the game"
+   ],
+   "id": "1880-3681--147"
+  },
+  {
+   "cards": [
+    "Hallar, the Firefletcher",
+    "Triumph of the Hordes"
+   ],
+   "results": [
+    "Each opponent loses the game"
+   ],
+   "id": "1880-4179--147"
+  },
+  {
+   "cards": [
+    "Hallar, the Firefletcher",
+    "Phyrexian Devourer",
+    "The Ozolith"
+   ],
+   "results": [
+    "Exile your library",
+    "Near-infinite +1/+1 counters on a creature",
+    "Near-infinite damage"
+   ],
+   "id": "1880-4899-5087--147"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria",
+   "setCode": "dom",
+   "released": "2018-04-27",
+   "artist": "Bram Sels",
+   "illustration": "fa1976a5-505a-4eec-94d1-44c091e6880a",
+   "usd": 0.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dom/196/hallar-the-firefletcher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.jpg?1783934967",
+     "large": "https://cards.scryfall.io/large/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.jpg?1783934967",
+     "png": "https://cards.scryfall.io/png/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.png?1783934967",
+     "art": "https://cards.scryfall.io/art_crop/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.jpg?1783934967",
+     "border": "https://cards.scryfall.io/border_crop/front/c/8/c896643e-eeef-49a6-a1ca-2577b55af2b0.jpg?1783934967"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Hallar lidera um deck vermelho e verde (Gruul) que causa dano a todos os oponentes ao mesmo tempo, fazendo as criaturas crescerem a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Hallar custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Grow from the Ashes, Everflowing Chalice, Vines of Vastwood."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Grow from the Ashes",
+   "Everflowing Chalice",
+   "Vines of Vastwood",
+   "Strength of the Tajuru"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "13 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 8,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 13,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 2,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Tem atropelar. Toda mágica com reforço pago dá marcador a Hallar e causa dano igual aos marcadores a cada oponente.",
+   "use": "Encha o deck de cartas com reforço. O dano cresce a cada uma."
+  }
+ }
+}

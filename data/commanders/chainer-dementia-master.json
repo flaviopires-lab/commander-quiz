@@ -1,0 +1,914 @@
+{
+ "name": "Chainer, Dementia Master",
+ "slug": "chainer-dementia-master",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 1984,
+ "type": "Legendary Creature — Human Minion",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.jpg?1783915682",
+  "art": "https://cards.scryfall.io/art_crop/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.jpg?1783915682",
+  "small": "https://cards.scryfall.io/small/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.jpg?1783915682"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 54,
+ "strategies": {
+  "aristocrats": 0.2,
+  "mill": 0.1,
+  "control": 0.07,
+  "combo": 0.18,
+  "reanimator": 1
+ },
+ "motors": {},
+ "table": {
+  "reactive": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Aristocrats",
+  "Combo",
+  "Graveyard",
+  "Mill",
+  "Devotion"
+ ],
+ "oracle": "All Nightmares get +1/+1.\n{B}{B}{B}, Pay 3 life: Put target creature card from a graveyard onto the battlefield under your control. That creature is black and is a Nightmare in addition to its other creature types.\nWhen Chainer leaves the battlefield, exile all Nightmares.",
+ "manaCost": "{3}{B}{B}",
+ "scryfall": "https://scryfall.com/card/cmm/144/chainer-dementia-master?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/chainer-dementia-master",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Geth, Lord of the Vault",
+  "Balthor the Defiled",
+  "Chainer, Nightmare Adept",
+  "Lorcan, Warlock Collector",
+  "Sheoldred, Whispering One",
+  "Whisper, Blood Liturgist"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Demon's Horn",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.31,
+    "id": "cd708b10-472f-44b1-9b62-668da6104ef5"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Perpetual Timepiece",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "6edbedf9-273f-4d7f-80a2-705858bd4d6d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Vat of Rebirth",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "20a961ea-0639-4f5d-8cf4-f909c59a4ae1"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Swamp",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Witch's Cottage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.78,
+    "id": "b87891cd-b457-4dff-8d18-a7eaf6748fc6"
+   },
+   {
+    "name": "Abhorrent Overlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.44,
+    "id": "4415d050-7a76-4f8b-bf78-e33dd21fe4f1"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Apex Witchstalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.1,
+    "id": "cd56f047-6bdc-4e83-8a7c-923ebad26302"
+   },
+   {
+    "name": "Armaggon, Future Shark",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.58,
+    "id": "5989378b-0eac-43cf-bc83-8f7765536789"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Butcher of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.52,
+    "id": "9d805499-0739-403e-8447-ed2707dc9eb2"
+   },
+   {
+    "name": "Disciple of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "01ea8333-38a8-4b7b-9f03-c5534df28353"
+   },
+   {
+    "name": "Disciple of Griselbrand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "30c9c0f0-2668-4163-8158-fada2d953cb3"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Golgari Thug",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "6a8c5d3b-71b4-4e99-82e9-dfc0b98698b0"
+   },
+   {
+    "name": "Grave Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "3b4faa6e-5013-4c59-80f5-662a386672eb"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "K'rrik, Son of Yawgmoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.22,
+    "id": "4f087b1c-97e0-4379-a94d-beac53685314"
+   },
+   {
+    "name": "Massacre Girl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "59957c45-4672-4650-80b1-70e4a60b429e"
+   },
+   {
+    "name": "Massacre Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.96,
+    "id": "670a36cc-34e1-4d11-808e-1b6bc88eb5d8"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Mire Triton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "a070b7af-7c85-4129-81ca-e2ec0540085e"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nightmare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.24,
+    "id": "052022ff-795f-4f50-a45c-91cf8be9fbe9"
+   },
+   {
+    "name": "Nightmare Shepherd",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "c03c1ad6-3122-4267-80d6-94ecf1ff3884"
+   },
+   {
+    "name": "Noxious Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "289c11b7-a460-4a2f-b11a-e1ba54bd1f34"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Proft, Sinister Mastermind",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "d36b0e06-cb82-4c48-bf35-e76f109116f6"
+   },
+   {
+    "name": "Ravenous Chupacabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "a4dfbac0-1849-41c5-853a-1fee108d0b01"
+   },
+   {
+    "name": "Sepulchral Primordial",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "2ed2b1d9-3c23-4f2e-b816-6f2bea74b797"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Ulamog's Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "699c0f6f-b26b-4741-8140-8a6030cad127"
+   },
+   {
+    "name": "Vile Entomber",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "833b5a32-5d77-4e46-a524-25bada29ef59"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Black Market",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.81,
+    "id": "78c80c6d-f3ae-48d3-ba6a-b9b738e1affb"
+   },
+   {
+    "name": "Scion of Halaster",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "c876f9b3-b4f6-4177-9c43-443ae2a028d0"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Hero's Downfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "ad2c01d9-8f54-46c0-9dc9-d4d4764ce1c9"
+   },
+   {
+    "name": "Multiply by Zero",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "90d684a4-9639-4792-8760-2011a7a85370"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Reckoner's Bargain",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.73,
+    "id": "6338942d-d650-4571-8ec6-4d658792c53e"
+   },
+   {
+    "name": "Tragic Slip",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "132ccc20-cb42-4474-b747-7e41a661060e"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Auntie's Sentence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "e64bfe16-7362-4982-9136-1f4e0d335441"
+   },
+   {
+    "name": "Bone Shards",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "b8352bc8-776b-4fa2-a35d-1ff4dfcde44f"
+   },
+   {
+    "name": "Buried Alive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "76878b19-2916-4f3f-bee5-20846bc9e2db"
+   },
+   {
+    "name": "Chainer's Edict",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": null,
+    "id": "a1d194d7-dccf-4421-be8f-8efdcf9fbbeb"
+   },
+   {
+    "name": "Diresight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "144d5261-ee05-4b7f-ba9d-68aefbdab48e"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Exsanguinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "48e18dd3-8ce8-4415-9709-9d110a86049f"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Necromantic Selection",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "2002d779-9ea2-432b-8c15-d61995b8adda"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   7,
+   9,
+   16,
+   11,
+   5,
+   4,
+   5,
+   7
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 35,
+   "Criaturas": 31,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 12
+  },
+  "usd": 54,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Soldevi Adnate",
+   "id": "8b2651b0-1ab2-4d7e-834f-7505797da474",
+   "usd": 1.52,
+   "cmc": 2,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.51,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Altar of Dementia",
+   "id": "169356e0-46dc-4096-8e66-36726454f104",
+   "usd": 14.86,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.48,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Entomb",
+   "id": "3caa9c55-5e3b-436b-84a9-b7ccebf63799",
+   "usd": 18.63,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.45,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kokusho, the Evening Star",
+   "id": "ab56cedb-1bcd-48a5-8503-a8e324e236ad",
+   "usd": 28.11,
+   "cmc": 6,
+   "type": "Legendary Creature — Dragon Spirit",
+   "synergy": 0.47,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.38,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Crypt Ghast",
+   "id": "60bebd79-f88c-44ef-8920-e19031bad1d6",
+   "usd": 20.71,
+   "cmc": 4,
+   "type": "Creature — Spirit",
+   "synergy": 0.24,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Bog Witch",
+   "id": "92662394-c31d-4348-9b9c-0fe619949ea3",
+   "usd": 6.22,
+   "cmc": 3,
+   "type": "Creature — Human Spellshaper",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Vilis, Broker of Blood",
+   "id": "d68ce39b-0847-4132-b3b5-8bc25f2e7be9",
+   "usd": 9.85,
+   "cmc": 8,
+   "type": "Legendary Creature — Demon",
+   "synergy": 0.35,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Chainer, Dementia Master",
+    "K'rrik, Son of Yawgmoth",
+    "Gray Merchant of Asphodel",
+    "Dimir House Guard"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite lifegain"
+   ],
+   "id": "328-3260-4078-4448"
+  },
+  {
+   "cards": [
+    "Chainer, Dementia Master",
+    "K'rrik, Son of Yawgmoth",
+    "Gray Merchant of Asphodel",
+    "Viscera Seer"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite lifegain"
+   ],
+   "id": "328-2292-3260-4078"
+  },
+  {
+   "cards": [
+    "K'rrik, Son of Yawgmoth",
+    "Buried Alive",
+    "Reanimate",
+    "Chainer, Dementia Master",
+    "Viscera Seer",
+    "Gray Merchant of Asphodel"
+   ],
+   "results": [
+    "Each opponent loses the game",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "328-1377-2292-3211-3260-4078"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330",
+   "large": "https://cards.scryfall.io/large/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330",
+   "png": "https://cards.scryfall.io/png/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.png?1783918330",
+   "art": "https://cards.scryfall.io/art_crop/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330",
+   "border": "https://cards.scryfall.io/border_crop/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330"
+  },
+  "set": "Dominaria Remastered",
+  "artist": "Kev Walker"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Dominaria Remastered",
+   "setCode": "dmr",
+   "released": "2023-01-13",
+   "artist": "Kev Walker",
+   "illustration": "a5edb9d6-b9a8-41b5-8edb-fb4b29c42d20",
+   "usd": 0.35,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmr/424/chainer-dementia-master?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330",
+     "large": "https://cards.scryfall.io/large/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330",
+     "png": "https://cards.scryfall.io/png/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.png?1783918330",
+     "art": "https://cards.scryfall.io/art_crop/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330",
+     "border": "https://cards.scryfall.io/border_crop/front/4/6/46958867-db3b-416f-afc5-fbf241c29b7d.jpg?1783918330"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Dominaria Remastered",
+   "setCode": "dmr",
+   "released": "2023-01-13",
+   "artist": "Mark Zug",
+   "illustration": "60d1ddfd-b676-4227-babd-e4a1d60f6c86",
+   "usd": 0.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmr/299/chainer-dementia-master?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/f/3f85a4be-fa18-47ce-b24d-8cac718227ef.jpg?1787728279",
+     "large": "https://cards.scryfall.io/large/front/3/f/3f85a4be-fa18-47ce-b24d-8cac718227ef.jpg?1787728279",
+     "png": "https://cards.scryfall.io/png/front/3/f/3f85a4be-fa18-47ce-b24d-8cac718227ef.png?1787728279",
+     "art": "https://cards.scryfall.io/art_crop/front/3/f/3f85a4be-fa18-47ce-b24d-8cac718227ef.jpg?1787728279",
+     "border": "https://cards.scryfall.io/border_crop/front/3/f/3f85a4be-fa18-47ce-b24d-8cac718227ef.jpg?1787728279"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Mark Zug",
+   "illustration": "60d1ddfd-b676-4227-babd-e4a1d60f6c86",
+   "usd": 0.37,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/144/chainer-dementia-master?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.jpg?1783915682",
+     "large": "https://cards.scryfall.io/large/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.jpg?1783915682",
+     "png": "https://cards.scryfall.io/png/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.png?1783915682",
+     "art": "https://cards.scryfall.io/art_crop/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.jpg?1783915682",
+     "border": "https://cards.scryfall.io/border_crop/front/1/8/186c30e6-2b84-415d-83e4-ecddaeb11ca1.jpg?1783915682"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Chainer lidera um deck mono-preto que traz criaturas poderosas de volta do cemitério. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Chainer custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Buried Alive, Noxious Gearhulk, Viscera Seer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Buried Alive",
+   "Noxious Gearhulk",
+   "Viscera Seer",
+   "Massacre Wurm"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "10 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 10
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 2 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 6
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 9,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 1,
+   "graveyard": 6,
+   "selfmill": 6,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 10
+  },
+  "ability": {
+   "does": "Pagando 3 pretas e 3 de vida, traz uma criatura de qualquer cemitério para você. Pesadelos ganham +1/+1, mas são exilados quando Chainer sai.",
+   "use": "Reanime as melhores criaturas de todos os cemitérios. Proteja Chainer."
+  }
+ }
+}

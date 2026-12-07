@@ -1,0 +1,817 @@
+{
+ "name": "Umori, the Collector",
+ "slug": "umori-the-collector",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 1383,
+ "type": "Legendary Creature — Ooze",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/5/75ac31e0-ac70-4ee6-b2b1-cc445ffa1da9.jpg?1783931008",
+  "art": "https://cards.scryfall.io/art_crop/front/7/5/75ac31e0-ac70-4ee6-b2b1-cc445ffa1da9.jpg?1783931008",
+  "small": "https://cards.scryfall.io/small/front/7/5/75ac31e0-ac70-4ee6-b2b1-cc445ffa1da9.jpg?1783931008"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 87,
+ "strategies": {
+  "tokens": 0.72,
+  "stompy": 0.1,
+  "control": 0.08,
+  "combo": 0.11,
+  "spells": 0.39,
+  "reanimator": 0.1
+ },
+ "motors": {
+  "landfall": 0.06,
+  "counters": 1,
+  "permanents": 0.07
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.1,
+  "reactive": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Oozes",
+  "Tokens",
+  "Slime Against Humanity",
+  "Spellslinger",
+  "Storm"
+ ],
+ "oracle": "Companion — Each nonland card in your starting deck shares a card type. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nAs Umori enters, choose a card type.\nSpells you cast of the chosen type cost {1} less to cast.",
+ "manaCost": "{2}{B/G}{B/G}",
+ "scryfall": "https://scryfall.com/card/iko/231/umori-the-collector?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/umori-the-collector",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Stenn, Paranoid Partisan",
+  "Morophon, the Boundless",
+  "Nylea, Keen-Eyed",
+  "Goreclaw, Terror of Qal Sisma",
+  "Kethis, the Hidden Hand",
+  "Lurrus of the Dream-Den"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cloud Key",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.19,
+    "id": "b851ab76-e40e-4232-b120-0bc1905ef0b4"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Swamp",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Aeve, Progenitor Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "dfe9b1b8-dffe-427d-be1e-2c6b8395bd54"
+   },
+   {
+    "name": "Biogenic Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "0e850205-d010-49af-b68b-262360751b70"
+   },
+   {
+    "name": "Biowaste Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "8bbf476f-ccc8-42ac-8d01-64bb85552acd"
+   },
+   {
+    "name": "Consuming Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.5,
+    "id": "4540fa4b-93e8-4749-a839-9a6e816c1145"
+   },
+   {
+    "name": "Expanding Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "bbdb095d-b826-4e3e-8c61-0d408e52d6b8"
+   },
+   {
+    "name": "Experiment One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "3b551403-47dd-4c2b-95c8-0e2e674d6fcf"
+   },
+   {
+    "name": "Gelatinous Cube",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "03f32eb1-0521-47f7-a7c3-a98a6cac55fe"
+   },
+   {
+    "name": "Green Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.09,
+    "id": "b1beaaae-9406-4beb-8e74-d278822434c7"
+   },
+   {
+    "name": "Inexorable Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "0210ff44-19d9-4d24-9d32-f1f9f219d9e0"
+   },
+   {
+    "name": "Mitotic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "8aacf055-e36f-4428-8a3c-f73fa4b4307c"
+   },
+   {
+    "name": "Necrotic Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.24,
+    "id": "acc3557d-49c6-49cd-a540-1b24897f4e86"
+   },
+   {
+    "name": "Ochre Jelly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "9f23cfb7-c6b6-4f04-abba-5b2a6117ea12"
+   },
+   {
+    "name": "Oran-Rief Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "88874c5c-249f-4560-a05a-64bd1d8db83f"
+   },
+   {
+    "name": "Predator Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "333b3cca-ebbf-4ceb-a6a5-3d49cb2e143a"
+   },
+   {
+    "name": "Ravenous Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.87,
+    "id": "528d8f5e-2d58-4526-875b-21d199267210"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Slurrk, All-Ingesting",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.65,
+    "id": "8107fd21-7d34-44ce-afb8-920eab3b924e"
+   },
+   {
+    "name": "Splitting Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.83,
+    "id": "c940f17e-7ddd-4a1a-8d6b-a012ced97cf9"
+   },
+   {
+    "name": "Uchuulon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 10.17,
+    "id": "ecef5fca-72ec-4aee-af6e-ee5d6f6bc567"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Gutter Grime",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "a9d007a2-163d-4e09-a70b-280a6fa3203b"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48"
+   },
+   {
+    "name": "Unnatural Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1dee1f36-a81c-4608-b166-36de5b8dc041"
+   },
+   {
+    "name": "Utopia Sprawl",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "5ea568df-04a1-4012-98ec-ba75e189e0ca"
+   },
+   {
+    "name": "Assassin's Trophy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.25,
+    "id": "aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Deathsprout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "26a0ae4f-a48c-4333-a53f-70702b5b4c9e"
+   },
+   {
+    "name": "Golgari Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.81,
+    "id": "9d467e61-bbec-4cea-bd5d-f10555910c9d"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Tear Asunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "e408c673-4a1f-45db-827a-75c501e1b3d6"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Slime Against Humanity",
+    "qty": 20,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.01,
+    "id": "1eb21318-d32e-4724-8908-c0d7613de2f4"
+   }
+  ],
+  "curve": [
+   5,
+   3,
+   6,
+   34,
+   5,
+   9,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 36,
+   "Criaturas": 21,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 23
+  },
+  "usd": 87,
+  "priced": 51
+ },
+ "upgrades": [
+  {
+   "name": "Emerald Medallion",
+   "id": "5ddf44fe-9e4e-42a6-a6f8-11ada3ce8a94",
+   "usd": 5.58,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.53,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Thrumming Stone",
+   "id": "14adc0af-de61-4872-916c-3cf480dece46",
+   "usd": 18.64,
+   "cmc": 5,
+   "type": "Legendary Artifact",
+   "synergy": 0.48,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spellweaver Helix",
+   "id": "a48d44b4-1c3b-4109-aaad-8351bf8a7624",
+   "usd": 3.01,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.42,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Rampant Growth",
+   "id": "099c081d-06ae-4ca5-ab3b-f70d01509258",
+   "usd": 0.4,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.25,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Locket of Yesterdays",
+   "id": "b316f198-4465-4fb5-a7a6-a92bf8eae8c1",
+   "usd": 2.65,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "The Earth Crystal",
+   "id": "d585e218-3dc8-4fbd-8ad2-795fbc9b2155",
+   "usd": 13.61,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.34,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "March of the World Ooze",
+   "id": "b1964ec5-0dd1-4b54-917c-cbeab05aba79",
+   "usd": 2.58,
+   "cmc": 6,
+   "type": "Enchantment",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Branching Evolution",
+   "id": "c0f1a736-8b12-4f58-a031-bf1733f65c51",
+   "usd": 6.42,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.29,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Sensei's Divining Top",
+    "Umori, the Collector",
+    "Mystic Forge"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Near-infinite storm count",
+    "Infinite draw triggers"
+   ],
+   "id": "341-985-5078"
+  },
+  {
+   "cards": [
+    "Scrap Trawler",
+    "Myr Retriever",
+    "Ashnod's Altar",
+    "Umori, the Collector"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "341-1020-2034-2866"
+  },
+  {
+   "cards": [
+    "Scrap Trawler",
+    "Myr Retriever",
+    "Krark-Clan Ironworks",
+    "Umori, the Collector"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "341-1020-2866-4659"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778",
+   "large": "https://cards.scryfall.io/large/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778",
+   "png": "https://cards.scryfall.io/png/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.png?1783916778",
+   "art": "https://cards.scryfall.io/art_crop/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778",
+   "border": "https://cards.scryfall.io/border_crop/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Daniel Warren Johnson"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Daniel Warren Johnson",
+   "illustration": "0a632510-576e-45a0-af49-f867b06eb1ae",
+   "usd": 199.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/192z/umori-the-collector?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778",
+     "large": "https://cards.scryfall.io/large/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778",
+     "png": "https://cards.scryfall.io/png/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.png?1783916778",
+     "art": "https://cards.scryfall.io/art_crop/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778",
+     "border": "https://cards.scryfall.io/border_crop/front/4/a/4af29607-8907-4dda-9575-b6ae6ceaf027.jpg?1783916778"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Ikoria: Lair of Behemoths",
+   "setCode": "iko",
+   "released": "2020-04-24",
+   "artist": "Jehan Choo",
+   "illustration": "eeab7dac-e0d0-40a7-bdbb-f36f1067466a",
+   "usd": 0.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/iko/358/umori-the-collector?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/0/10576f29-1ab8-4157-b5a0-8ad94a1ff634.jpg?1783930961",
+     "large": "https://cards.scryfall.io/large/front/1/0/10576f29-1ab8-4157-b5a0-8ad94a1ff634.jpg?1783930961",
+     "png": "https://cards.scryfall.io/png/front/1/0/10576f29-1ab8-4157-b5a0-8ad94a1ff634.png?1783930961",
+     "art": "https://cards.scryfall.io/art_crop/front/1/0/10576f29-1ab8-4157-b5a0-8ad94a1ff634.jpg?1783930961",
+     "border": "https://cards.scryfall.io/border_crop/front/1/0/10576f29-1ab8-4157-b5a0-8ad94a1ff634.jpg?1783930961"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Jehan Choo",
+   "illustration": "eeab7dac-e0d0-40a7-bdbb-f36f1067466a",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/127/umori-the-collector?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/8/98c9cf61-9f32-402b-9db5-f5c11a8a60e6.jpg?1783916829",
+     "large": "https://cards.scryfall.io/large/front/9/8/98c9cf61-9f32-402b-9db5-f5c11a8a60e6.jpg?1783916829",
+     "png": "https://cards.scryfall.io/png/front/9/8/98c9cf61-9f32-402b-9db5-f5c11a8a60e6.png?1783916829",
+     "art": "https://cards.scryfall.io/art_crop/front/9/8/98c9cf61-9f32-402b-9db5-f5c11a8a60e6.jpg?1783916829",
+     "border": "https://cards.scryfall.io/border_crop/front/9/8/98c9cf61-9f32-402b-9db5-f5c11a8a60e6.jpg?1783916829"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Umori lidera um deck preto e verde (Golgari) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Umori custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Slime Against Humanity, Biowaste Blob, Biogenic Ooze."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Slime Against Humanity",
+   "Biowaste Blob",
+   "Biogenic Ooze",
+   "Aeve, Progenitor Ooze"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "29 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 29
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 29,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Escolha um tipo de carta: mágicas desse tipo custam 1 a menos.",
+   "use": "Monte o deck com um tipo principal."
+  }
+ }
+}

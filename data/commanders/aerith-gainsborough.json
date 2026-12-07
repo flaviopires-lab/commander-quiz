@@ -1,0 +1,923 @@
+{
+ "name": "Aerith Gainsborough",
+ "slug": "aerith-gainsborough",
+ "colors": [
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 3877,
+ "type": "Legendary Creature — Human Cleric",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.jpg?1783906655",
+  "art": "https://cards.scryfall.io/art_crop/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.jpg?1783906655",
+  "small": "https://cards.scryfall.io/small/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.jpg?1783906655"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 61,
+ "strategies": {
+  "tokens": 0.05,
+  "voltron": 0.09
+ },
+ "motors": {
+  "counters": 0.75,
+  "permanents": 0.14,
+  "lifegain": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "+1/+1 Counters",
+  "Legends",
+  "Historic",
+  "Voltron",
+  "Tokens"
+ ],
+ "oracle": "Lifelink\nWhenever you gain life, put a +1/+1 counter on Aerith Gainsborough.\nWhen Aerith Gainsborough dies, put X +1/+1 counters on each legendary creature you control, where X is the number of +1/+1 counters on Aerith Gainsborough.",
+ "manaCost": "{2}{W}",
+ "scryfall": "https://scryfall.com/card/fin/4/aerith-gainsborough?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/aerith-gainsborough",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Heliod, Sun-Crowned",
+  "Lathiel, the Bounteous Dawn",
+  "Karlov of the Ghost Council",
+  "Trelasarra, Moon Dancer",
+  "Amalia Benavides Aguirre",
+  "Reyhan, Last of the Abzan"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Pristine Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6b6307f3-bc63-463c-8ffc-a8b8b829e5d7"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "The Wind Crystal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 8.33,
+    "id": "19bd0885-baaa-40f2-9c59-b1ea53807540"
+   },
+   {
+    "name": "Well of Lost Dreams",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 5.2,
+    "id": "a8c10535-c77e-4a40-b19f-23f7cb691230"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "White Mage's Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "30db372e-0b4c-4e16-9667-bf3fda666f72"
+   },
+   {
+    "name": "Adventurer's Inn",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "f0da2ee1-986e-4cbf-92eb-d96fdb572ca5"
+   },
+   {
+    "name": "Idyllic Grange",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ca2c611c-3a6f-44b0-9daa-837a465845e0"
+   },
+   {
+    "name": "Kabira Crossroads",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "7a78246d-4cbd-4b6c-bc3a-277f96db900b"
+   },
+   {
+    "name": "Plains",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Radiant Fountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.97,
+    "id": "7ee5e77f-ca43-480d-ac37-48336d3bf044"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Adelbert Steiner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "1a67a991-1e52-4676-a2e3-2bc7aa943ab3"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Anafenza, Kin-Tree Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "1717da7b-9e87-4694-873b-abd4e3bcd5e2"
+   },
+   {
+    "name": "Anafenza, Unyielding Lineage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "29957f49-9a6b-42f6-b2fb-b48f653ab725"
+   },
+   {
+    "name": "Daxos, Blessed by the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63"
+   },
+   {
+    "name": "Dazzling Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a0bdf4d1-576f-41b6-a077-8725be608331"
+   },
+   {
+    "name": "Distinguished Conjurer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "5ed5bc3d-4056-40b0-a47a-2841692614b3"
+   },
+   {
+    "name": "Doctor Strange, Surgeon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.89,
+    "id": "f872a2cd-e684-47be-885f-27a4666399fa"
+   },
+   {
+    "name": "Elena, Turk Recruit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "d16553a3-65c3-4dec-af92-123d1e5dce10"
+   },
+   {
+    "name": "Gwaihir, Greatest of the Eagles",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "9c17c3bb-aa20-43b0-8a28-b46a18b060ef"
+   },
+   {
+    "name": "Haliya, Guided by Light",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 5.34,
+    "id": "6f7c63ae-5df3-410f-8643-b8c69133ca9d"
+   },
+   {
+    "name": "Hinterland Sanctifier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "632df69e-6377-43d0-bba5-65518a320aa5"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Keleth, Sunmane Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "fc95324a-9a7f-4ed9-a3da-36a3eca91936"
+   },
+   {
+    "name": "Lifecreed Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "ca543405-5e12-48a0-9a77-082ac9bcb2f2"
+   },
+   {
+    "name": "Linden, the Steadfast Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "e0bb07cd-9b74-4ba7-8089-27a565d74197"
+   },
+   {
+    "name": "Lunarch Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "438e3302-daf9-436b-8b08-24b3f33295f6"
+   },
+   {
+    "name": "MJ, Rising Star",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "55428059-6222-470b-8d01-d398d763ffdb"
+   },
+   {
+    "name": "Mangara, the Diplomat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "49d0d7ec-4bee-47d3-91a6-43510be65402"
+   },
+   {
+    "name": "Mikaeus, the Lunarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "4d2e132e-9698-4bf4-927e-994015ec0410"
+   },
+   {
+    "name": "Minwu, White Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "6822144f-f0eb-4e10-a217-52cad36d2973"
+   },
+   {
+    "name": "Night Nurse, Healer of Heroes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "3199907b-9f24-4554-942a-8ab5a7701717"
+   },
+   {
+    "name": "Nykthos Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "8885ac9f-5dfd-4a3b-847e-90252a2ef631"
+   },
+   {
+    "name": "Qala, Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "3cf1e9ab-343d-462c-a71e-e12b101aa0b4"
+   },
+   {
+    "name": "Sage of the Skies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.69,
+    "id": "6ade6918-6d1d-448d-ab56-93996051e9a9"
+   },
+   {
+    "name": "Sarah Jane Smith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "1ba76f68-e647-4786-903c-92dbd3cef05d"
+   },
+   {
+    "name": "Sunscorch Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "da6b530c-5a56-4dc1-8d36-6ed8d2c158a9"
+   },
+   {
+    "name": "Urdnan, Dromoka Warrior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "f239682a-2b81-4f62-a474-60e8db343200"
+   },
+   {
+    "name": "Venat, Heart of Hydaelyn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.4,
+    "id": "2625c00d-0a51-4481-bf36-cf13a2546242"
+   },
+   {
+    "name": "Zack Fair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "f21f9161-5945-40da-8da0-446f6a4a1c23"
+   },
+   {
+    "name": "Ajani's Welcome",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 3.03,
+    "id": "c9045fcb-b633-4c35-8058-6234311551ae"
+   },
+   {
+    "name": "Authority of the Consuls",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 6.33,
+    "id": "42ce2d7f-5924-47c0-b5ed-dacf9f9617a0"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "Cleric Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.19,
+    "id": "47ce8b7e-d8e1-489a-a69e-99089eeb8739"
+   },
+   {
+    "name": "Dawn of Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf2a9e82-8670-4b7f-b5f0-8e10f8aeff1c"
+   },
+   {
+    "name": "Grasp of Fate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "43787574-7700-47ab-b57c-98ef968cce71"
+   },
+   {
+    "name": "Griffin Aerie",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6ea1ee60-5644-4f78-913d-32c36065957f"
+   },
+   {
+    "name": "Pacifism",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "433eed50-81af-4a59-b624-57b6f5f1bb0f"
+   },
+   {
+    "name": "Bilbo's Gambit",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.37,
+    "id": "45ad01f0-cda8-4931-82bb-cb4949e56ae9"
+   },
+   {
+    "name": "Duty Beyond Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "2e92640d-768b-4357-905f-bea017d351cc"
+   },
+   {
+    "name": "Invoke the Divine",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7213d9e1-e9c6-45d8-bb7f-336c41e7b6f7"
+   },
+   {
+    "name": "Moogles' Valor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.76,
+    "id": "caa838a7-60a9-4791-af5b-194f7574c4c8"
+   },
+   {
+    "name": "Restoration Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 2.53,
+    "id": "494e68e9-ecba-4482-82bc-207ad59144c1"
+   },
+   {
+    "name": "Revitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a5ae9732-9332-4f53-8608-52ecea32c5d2"
+   },
+   {
+    "name": "Riot Control",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "d7886607-86db-4221-8752-296104aaaef2"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Sanctify",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "880e071a-6d6c-41c4-b2eb-c9e6626d0c7f"
+   },
+   {
+    "name": "Surgical Precision",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "d3acf176-ef02-4729-88c4-0f0dfbfdada4"
+   },
+   {
+    "name": "Urza's Ruinous Blast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.89,
+    "id": "76b10977-64eb-4a50-a481-d67cc2950f56"
+   },
+   {
+    "name": "What Must Be Done",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "fe034544-e13f-45fc-ae43-83d0f399ed33"
+   }
+  ],
+  "curve": [
+   2,
+   9,
+   22,
+   15,
+   5,
+   8,
+   1,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 37,
+   "Criaturas": 30,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 5
+  },
+  "usd": 61,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Soul Warden",
+   "id": "d96266b3-a7cb-40ce-a328-ac13719fe5f0",
+   "usd": 5.1,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.56,
+   "inclusion": 0.77,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Soul's Attendant",
+   "id": "3223c0ac-cc22-4886-8919-11273b477cc7",
+   "usd": 9.09,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.51,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Gaffer",
+   "id": "863ed552-dc6d-4910-b188-3cefc3ebf0ed",
+   "usd": 6.92,
+   "cmc": 3,
+   "type": "Legendary Creature — Halfling Peasant",
+   "synergy": 0.51,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Heliod, Sun-Crowned",
+   "id": "3245ff74-1f9c-4518-a23f-1579f338f232",
+   "usd": 21.7,
+   "cmc": 3,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.48,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Excalibur II",
+   "id": "d42e5fed-67ac-46d7-a5d4-78f661f3e8b4",
+   "usd": 0.65,
+   "cmc": 1,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.47,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Rosa, Resolute White Mage",
+   "id": "c44e0ad6-9f44-4e4c-8c3b-3ee99409a740",
+   "usd": 1.7,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Noble Cleric",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Exemplar of Light",
+   "id": "b7393efb-da40-4b55-a6ff-ce774f0815f9",
+   "usd": 1.06,
+   "cmc": 4,
+   "type": "Creature — Angel",
+   "synergy": 0.39,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Lae'zel, Vlaakith's Champion",
+   "id": "1a93f587-ab72-42da-88c4-31af1c9cdf1b",
+   "usd": 3.81,
+   "cmc": 3,
+   "type": "Legendary Creature — Gith Warrior",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Agatha's Soul Cauldron",
+    "Walking Ballista",
+    "Aerith Gainsborough"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite lifegain triggers",
+    "Infinite lifegain"
+   ],
+   "id": "3693-4613-6582"
+  },
+  {
+   "cards": [
+    "Agatha's Soul Cauldron",
+    "Triskelion",
+    "Aerith Gainsborough"
+   ],
+   "results": [
+    "Infinite damage",
+    "Infinite lifegain triggers",
+    "Infinite lifegain"
+   ],
+   "id": "1495-4613-6582"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451",
+   "large": "https://cards.scryfall.io/large/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451",
+   "png": "https://cards.scryfall.io/png/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.png?1783906451",
+   "art": "https://cards.scryfall.io/art_crop/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451",
+   "border": "https://cards.scryfall.io/border_crop/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451"
+  },
+  "set": "Final Fantasy",
+  "artist": "Syutsuri"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Syutsuri",
+   "illustration": "15f59f6c-45ae-45d3-88cb-d26d8366a661",
+   "usd": 78.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/519/aerith-gainsborough?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451",
+     "large": "https://cards.scryfall.io/large/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451",
+     "png": "https://cards.scryfall.io/png/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.png?1783906451",
+     "art": "https://cards.scryfall.io/art_crop/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451",
+     "border": "https://cards.scryfall.io/border_crop/front/0/2/024a8033-fb41-40a4-b71d-0aa533e0f378.jpg?1783906451"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Pro Tour Promos",
+   "setCode": "ppro",
+   "released": "2025-06-12",
+   "artist": "Susumu Kuroi",
+   "illustration": "44e11db0-be99-4983-b2ff-ab96a5bc3dca",
+   "usd": 377.42,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/ppro/2025-3/aerith-gainsborough?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/0/f020aa2f-cc1b-4bb4-bf05-4050ea935d66.jpg?1783906657",
+     "large": "https://cards.scryfall.io/large/front/f/0/f020aa2f-cc1b-4bb4-bf05-4050ea935d66.jpg?1783906657",
+     "png": "https://cards.scryfall.io/png/front/f/0/f020aa2f-cc1b-4bb4-bf05-4050ea935d66.png?1783906657",
+     "art": "https://cards.scryfall.io/art_crop/front/f/0/f020aa2f-cc1b-4bb4-bf05-4050ea935d66.jpg?1783906657",
+     "border": "https://cards.scryfall.io/border_crop/front/f/0/f020aa2f-cc1b-4bb4-bf05-4050ea935d66.jpg?1783906657"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Nakamura8",
+   "illustration": "aaa505db-d4d4-46f0-a6b7-67f7e7498439",
+   "usd": 6.72,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/423/aerith-gainsborough?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/a/6a1796e1-30c5-4e55-bec8-7013512606b0.jpg?1783906493",
+     "large": "https://cards.scryfall.io/large/front/6/a/6a1796e1-30c5-4e55-bec8-7013512606b0.jpg?1783906493",
+     "png": "https://cards.scryfall.io/png/front/6/a/6a1796e1-30c5-4e55-bec8-7013512606b0.png?1783906493",
+     "art": "https://cards.scryfall.io/art_crop/front/6/a/6a1796e1-30c5-4e55-bec8-7013512606b0.jpg?1783906493",
+     "border": "https://cards.scryfall.io/border_crop/front/6/a/6a1796e1-30c5-4e55-bec8-7013512606b0.jpg?1783906493"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Nakamura8",
+   "illustration": "aaa505db-d4d4-46f0-a6b7-67f7e7498439",
+   "usd": 1.82,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/4/aerith-gainsborough?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.jpg?1783906655",
+     "large": "https://cards.scryfall.io/large/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.jpg?1783906655",
+     "png": "https://cards.scryfall.io/png/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.png?1783906655",
+     "art": "https://cards.scryfall.io/art_crop/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.jpg?1783906655",
+     "border": "https://cards.scryfall.io/border_crop/front/e/8/e86328b6-ded2-41df-8b6e-4a770e7b171e.jpg?1783906655"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Aerith Gainsborough lidera um deck mono-branco que transforma o próprio comandante num campeão imbatível, ganhando vida a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Aerith Gainsborough custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Daxos, Blessed by the Sun, Linden, the Steadfast Queen, Minwu, White Mage."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Daxos, Blessed by the Sun",
+   "Linden, the Steadfast Queen",
+   "Minwu, White Mage",
+   "The Wind Crystal"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 32 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 36
+   },
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "4 cartas deixam seu time difícil de destruir.",
+    "n": 4
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 10,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 4,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 36
+  },
+  "ability": {
+   "does": "Toda vez que você ganha vida, Aerith ganha marcador +1/+1. Quando morre, suas criaturas lendárias ganham todos os marcadores dela.",
+   "use": "Use cartas que ganham vida e criaturas lendárias. Aerith cresce e, ao cair, passa tudo adiante."
+  }
+ }
+}

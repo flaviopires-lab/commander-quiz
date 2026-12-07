@@ -1,0 +1,934 @@
+{
+ "name": "Kiora, Sovereign of the Deep",
+ "slug": "kiora-sovereign-of-the-deep",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 7825,
+ "type": "Legendary Creature — Merfolk Noble",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513",
+  "art": "https://cards.scryfall.io/art_crop/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513",
+  "small": "https://cards.scryfall.io/small/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 57,
+ "strategies": {
+  "stompy": 0.54,
+  "control": 0.06
+ },
+ "motors": {
+  "landfall": 0.06
+ },
+ "table": {
+  "aggro": 0.07,
+  "engine": 0.54,
+  "reactive": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Sea Creatures",
+  "Ramp",
+  "Cascade",
+  "Big Mana",
+  "Stompy",
+  "Midrange"
+ ],
+ "oracle": "Vigilance, ward {3}\nWhenever you cast a Kraken, Leviathan, Octopus, or Serpent spell from your hand, look at the top X cards of your library, where X is that spell's mana value. You may cast a spell with mana value less than X from among them without paying its mana cost. Put the rest on the bottom of your library in a random order.",
+ "manaCost": "{3}{G}{U}",
+ "scryfall": "https://scryfall.com/card/mat/35/kiora-sovereign-of-the-deep?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/kiora-sovereign-of-the-deep",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kenessos, Priest of Thassa",
+  "Arixmethes, Slumbering Isle",
+  "Runo Stromkirk",
+  "Slinn Voda, the Rising Deep",
+  "Brinelin, the Moon Kraken",
+  "Imoti, Celebrant of Bounty"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bident of Thassa",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "94751d5e-7693-44af-b1b5-e440677dc7a2"
+   },
+   {
+    "name": "Kefnet's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "f5d20f0a-aa7c-4d40-acb2-2b86666afd53"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mosswort Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "fbf2148a-e8d8-453f-9901-2941bf0d15d4"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Tangled Islet",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "bb1920f1-aab3-4066-8be9-029102886d03"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Temple of the False God",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "cd5e9799-00e1-41a9-b5b9-5d5164c71561"
+   },
+   {
+    "name": "Thornwood Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Arixmethes, Slumbering Isle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.84,
+    "id": "bf561379-4e5f-486a-bcdf-6e08e105316e"
+   },
+   {
+    "name": "Benthic Anomaly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.97,
+    "id": "08ff764d-2c0d-4599-a22a-6a64766dad3a"
+   },
+   {
+    "name": "Brinelin, the Moon Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "c606f8ea-815b-4308-8f1d-3dad4f45f70e"
+   },
+   {
+    "name": "Charix, the Raging Isle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "e83a6804-1e3c-428c-af5e-1d56ba11c108"
+   },
+   {
+    "name": "Elder Deep-Fiend",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.33,
+    "id": "10532d06-94e3-47bc-a036-7535be05be98"
+   },
+   {
+    "name": "Goreclaw, Terror of Qal Sisma",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.05,
+    "id": "ee47f23a-3ba9-4615-b170-c89d8ab99d78"
+   },
+   {
+    "name": "Grappling Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "d1f5cab3-3fc0-448d-8252-cd55abf5b596"
+   },
+   {
+    "name": "Hullbreaker Horror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e36fffeb-f7d1-4128-a6d8-6b20bfc29db4"
+   },
+   {
+    "name": "Imoti, Celebrant of Bounty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "8afceb13-877a-4256-9ba6-851b6924ffd9"
+   },
+   {
+    "name": "Inkwell Leviathan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.88,
+    "id": "9f7a6dfb-a8f8-4899-b2db-c48d542dfd55"
+   },
+   {
+    "name": "Kiora's Follower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "3666d3eb-fc62-4966-9149-aa3435650c29"
+   },
+   {
+    "name": "Koma, World-Eater",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.71,
+    "id": "c3b92caa-3401-4b11-9515-152f3e057c05"
+   },
+   {
+    "name": "Kraken of the Straits",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.31,
+    "id": "12ae69b3-afa5-4763-a0c8-c3d9d96f6ddc"
+   },
+   {
+    "name": "Lorthos, the Tidemaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.35,
+    "id": "5f7a64cf-3c7a-4dfc-ae44-8413def80ce2"
+   },
+   {
+    "name": "Monstrosity of the Lake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "d72aa8fc-6808-4865-879e-417a300c40de"
+   },
+   {
+    "name": "Nadir Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "be7b276f-2351-4f56-a104-13e3ec3f0890"
+   },
+   {
+    "name": "Reservoir Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "53cf9152-da16-4289-9a2d-331e7b9cb839"
+   },
+   {
+    "name": "Scourge of Fleets",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.55,
+    "id": "a79471f9-5cc0-48f5-9fa4-1f1374993825"
+   },
+   {
+    "name": "Shipbreaker Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "2e558f0a-f921-4ecf-b1c9-2c93aa2d3fd9"
+   },
+   {
+    "name": "Simic Sky Swallower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "f791b7fa-3d12-409d-b017-cb9fd8b71af7"
+   },
+   {
+    "name": "Slinn Voda, the Rising Deep",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.34,
+    "id": "cebf2c16-bd9d-4a8f-a1b6-6e0c393178bc"
+   },
+   {
+    "name": "Starwinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 2.47,
+    "id": "27d1a010-5790-4b35-9fdc-0e366eed021d"
+   },
+   {
+    "name": "Stormsurge Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.77,
+    "id": "525d742f-dadb-4a59-b70d-3b328bf99cca"
+   },
+   {
+    "name": "Stormtide Leviathan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 1.72,
+    "id": "996bb4c0-dc72-4233-9f44-2e25aef71ad7"
+   },
+   {
+    "name": "Summon: Leviathan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.88,
+    "id": "ea7f26a9-b203-4ee7-88f1-3d9c77a25bcb"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Trench Behemoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.66,
+    "id": "909dc123-8234-4e81-bb7b-77404d94a87c"
+   },
+   {
+    "name": "Tromokratis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.25,
+    "id": "f40ad933-ddd9-4975-a222-21fe3305137c"
+   },
+   {
+    "name": "Troyan, Gutsy Explorer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "72968bfe-0fa4-432f-9599-4c32cb143716"
+   },
+   {
+    "name": "Verdant Kraken",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ef7d02c3-1eb0-4920-9195-04eee8d49744"
+   },
+   {
+    "name": "Xolatoyac, the Smiling Flood",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.53,
+    "id": "1444a798-4e94-4bcc-b16a-0f20334f2550"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Kozilek's Unsealing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e6b44ffe-db9e-4db5-9806-098411c9ece0"
+   },
+   {
+    "name": "Monstrous Vortex",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "162fcdec-bf3c-43ba-9ada-212f7dec5fbd"
+   },
+   {
+    "name": "Ominous Seas",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.44,
+    "id": "ce8965f2-756a-4461-a643-db024a11c2de"
+   },
+   {
+    "name": "Up the Beanstalk",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.82,
+    "id": "2d5e991f-23b2-4db0-a452-7755125b1fd2"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Engulf the Shore",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 5.25,
+    "id": "cdbcb537-86fb-4649-859d-c9da12327f85"
+   },
+   {
+    "name": "Eureka Moment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2e3c4532-62e9-4029-b0a5-1bf1a3424654"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "High Tide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.38,
+    "id": "babd2248-5517-4b7b-a159-9a1f7b5583c8"
+   },
+   {
+    "name": "Joint Exploration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b25ab334-1060-457e-b212-3d7a697c545e"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Plasm Capture",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "11ee15d5-1c93-4c30-911f-32e2aabf020e"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Kiora, Behemoth Beckoner",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "7a61b1a6-a75f-47b0-b215-de9708b6d773"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Migration Path",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "21e3dfad-69b6-416c-966b-0d9c876d22fe"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Rishkar's Expertise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 3.59,
+    "id": "efa9d2dc-b3b8-4475-bbfc-2db457ee4ffd"
+   },
+   {
+    "name": "Urban Evolution",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "85df7b1b-7cd6-499d-aa9d-5599a79a3512"
+   },
+   {
+    "name": "Whelming Wave",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 1.35,
+    "id": "ddb863a0-3ff8-42a3-a151-4ea9aa433336"
+   }
+  ],
+  "curve": [
+   6,
+   2,
+   11,
+   8,
+   10,
+   6,
+   5,
+   14
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 31,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 57,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Serpent of Yawning Depths",
+   "id": "a4ac18ae-0d1e-43f5-9cc9-722fa6e36fe5",
+   "usd": 10.77,
+   "cmc": 6,
+   "type": "Enchantment Creature — Serpent",
+   "synergy": 0.77,
+   "inclusion": 0.83,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spawning Kraken",
+   "id": "44917638-3c84-4c21-b139-5084e6e1efc6",
+   "usd": 14.59,
+   "cmc": 6,
+   "type": "Creature — Kraken",
+   "synergy": 0.72,
+   "inclusion": 0.78,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Koma, Cosmos Serpent",
+   "id": "d7ff6278-b9a3-460e-a233-ff8e79e638da",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.67,
+   "inclusion": 0.81,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Aesi, Tyrant of Gyre Strait",
+   "id": "673c21f8-02b6-4ac4-b2fc-df065b4ac662",
+   "usd": 13.47,
+   "cmc": 6,
+   "type": "Legendary Creature — Serpent",
+   "synergy": 0.6,
+   "inclusion": 0.77,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Breaching Leviathan",
+   "id": "e02e3d91-7723-46b8-a393-855b6e89d877",
+   "usd": 4.48,
+   "cmc": 9,
+   "type": "Creature — Leviathan",
+   "synergy": 0.47,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Deep-Sea Kraken",
+   "id": "df5a543e-8416-4f01-91f5-e1ed87f1a510",
+   "usd": 1.44,
+   "cmc": 10,
+   "type": "Creature — Kraken",
+   "synergy": 0.43,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "The Unagi of Kyoshi Island",
+   "id": "0ecd8b38-9ee5-41a5-9b93-21c33fc1a6ff",
+   "usd": 2.39,
+   "cmc": 5,
+   "type": "Legendary Creature — Serpent",
+   "synergy": 0.41,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Quest for Ula's Temple",
+   "id": "77983bbf-6761-4126-82b4-bdcdd6b8e1dc",
+   "usd": 8.65,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422",
+   "large": "https://cards.scryfall.io/large/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422",
+   "png": "https://cards.scryfall.io/png/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.png?1783916422",
+   "art": "https://cards.scryfall.io/art_crop/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422",
+   "border": "https://cards.scryfall.io/border_crop/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422"
+  },
+  "set": "March of the Machine: The Aftermath",
+  "artist": "Dominik Mayer"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Dominik Mayer",
+   "illustration": "81c8864c-0523-4f52-8e3c-ee41ab5faf5f",
+   "usd": 57.15,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/214/kiora-sovereign-of-the-deep?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422",
+     "large": "https://cards.scryfall.io/large/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422",
+     "png": "https://cards.scryfall.io/png/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.png?1783916422",
+     "art": "https://cards.scryfall.io/art_crop/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422",
+     "border": "https://cards.scryfall.io/border_crop/front/4/6/4611fd39-a212-4d04-8c9e-d5d9c2bf3c7d.jpg?1783916422"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Chris Rallis",
+   "illustration": "b06d1dc6-ca75-4e7c-a9b0-2c6c886c6b47",
+   "usd": 7.89,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/170/kiora-sovereign-of-the-deep?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/6/56444b2d-a842-4e2c-b29b-7e578a49b3e0.jpg?1783916444",
+     "large": "https://cards.scryfall.io/large/front/5/6/56444b2d-a842-4e2c-b29b-7e578a49b3e0.jpg?1783916444",
+     "png": "https://cards.scryfall.io/png/front/5/6/56444b2d-a842-4e2c-b29b-7e578a49b3e0.png?1783916444",
+     "art": "https://cards.scryfall.io/art_crop/front/5/6/56444b2d-a842-4e2c-b29b-7e578a49b3e0.jpg?1783916444",
+     "border": "https://cards.scryfall.io/border_crop/front/5/6/56444b2d-a842-4e2c-b29b-7e578a49b3e0.jpg?1783916444"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Chris Rallis",
+   "illustration": "b06d1dc6-ca75-4e7c-a9b0-2c6c886c6b47",
+   "usd": 8.45,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/35/kiora-sovereign-of-the-deep?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513",
+     "large": "https://cards.scryfall.io/large/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513",
+     "png": "https://cards.scryfall.io/png/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.png?1783916513",
+     "art": "https://cards.scryfall.io/art_crop/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513",
+     "border": "https://cards.scryfall.io/border_crop/front/7/b/7b599f53-614c-4b1f-9899-15d5d1e35879.jpg?1783916513"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Kiora lidera um deck azul e verde (Simic) que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Kiora custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Slinn Voda, the Rising Deep, Arixmethes, Slumbering Isle, Whelming Wave."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Slinn Voda, the Rising Deep",
+   "Arixmethes, Slumbering Isle",
+   "Whelming Wave",
+   "Scourge of Fleets"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "4 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 4
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "14 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 14
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "15 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 2
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 15,
+   "removal": 2,
+   "wipe": 2,
+   "counter": 3,
+   "ramp": 14,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 4,
+   "theft": 1,
+   "tokens": 6,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Toda criatura marinha (kraken, leviatã, polvo ou serpente) que você conjura da mão revela cartas do topo e conjura de graça uma mais barata.",
+   "use": "Encha o deck dessas criaturas marinhas grandes. Cada uma traz outra carta de graça."
+  }
+ }
+}

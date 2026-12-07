@@ -1,0 +1,937 @@
+{
+ "name": "Syr Gwyn, Hero of Ashvale",
+ "slug": "syr-gwyn-hero-of-ashvale",
+ "colors": [
+  "B",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 9269,
+ "type": "Legendary Creature — Human Knight",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/a/3/a33add37-379d-4a90-9c04-529dff676986.jpg?1783932546",
+  "art": "https://cards.scryfall.io/art_crop/front/a/3/a33add37-379d-4a90-9c04-529dff676986.jpg?1783932546",
+  "small": "https://cards.scryfall.io/small/front/a/3/a33add37-379d-4a90-9c04-529dff676986.jpg?1783932546"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 55,
+ "strategies": {
+  "voltron": 1
+ },
+ "motors": {
+  "counters": 0.07,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.11
+ },
+ "tribes": {
+  "knights": 0.6
+ },
+ "topTags": [
+  "Equipment",
+  "Knights",
+  "Voltron",
+  "Aggro",
+  "Artifacts",
+  "Modified Creatures"
+ ],
+ "oracle": "Vigilance, menace\nWhenever an equipped creature you control attacks, you draw a card and you lose 1 life.\nEquipment you control have equip Knight {0}.",
+ "manaCost": "{3}{R}{W}{B}",
+ "scryfall": "https://scryfall.com/card/eld/330/syr-gwyn-hero-of-ashvale?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/syr-gwyn-hero-of-ashvale",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Akiri, Fearless Voyager",
+  "Wyleth, Soul of Steel",
+  "Bruenor Battlehammer",
+  "Nahiri, Forged in Fury",
+  "Ardenn, Intrepid Archaeologist",
+  "Sram, Senior Edificer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Argentum Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 2.7,
+    "id": "fb1b7468-85f9-472e-9f7c-b268f84aea1c"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Bloodforged Battle-Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.99,
+    "id": "14f12690-377e-46ae-bbae-f17c27b6acb4"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Cloak of the Bat",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "2f508a65-ff32-480a-b9c6-075074d0c3c3"
+   },
+   {
+    "name": "Colossus Hammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.02,
+    "id": "897a134e-7e61-4fe1-bbae-23ef1fe5c0cf"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Diamond Pick-Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "4ae30fa7-3d1d-417f-80d7-a668236cb2c1"
+   },
+   {
+    "name": "Heirloom Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "49fe8b13-3f83-4a35-aa2d-2292b96f3d3e"
+   },
+   {
+    "name": "Loxodon Warhammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.32,
+    "id": "13eeff85-9e4a-46c9-841f-f3b1c556ef18"
+   },
+   {
+    "name": "Mace of the Valiant",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "01f9de40-af40-4b94-8517-da9f12fb61c4"
+   },
+   {
+    "name": "Masterwork of Ingenuity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "80b38b13-fc19-4ffc-8100-249f9eb8cca6"
+   },
+   {
+    "name": "Maul of the Skyclaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "213dd8d4-4be1-40ce-88a2-962056903282"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Plate Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "37132291-e1f5-4db1-aabb-58c1b1890875"
+   },
+   {
+    "name": "Shining Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7791f46e-f772-4d3f-824e-52b4fc721b58"
+   },
+   {
+    "name": "Sigiled Sword of Valeron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "4ce8022a-40f7-4f9d-8d2f-057e21798114"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Steelclaw Lance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "cafcf909-d726-4bc2-adf6-c12ca242f0c1"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Sword of Vengeance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.44,
+    "id": "f21b5fc1-7611-44ac-ad8d-1f0c6d4fc9a3"
+   },
+   {
+    "name": "The Circle of Loyalty",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.6,
+    "id": "81910ade-a742-4ed7-ab15-bca95850f8b5"
+   },
+   {
+    "name": "Thran Power Suit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.56,
+    "id": "17bfb8c5-9105-41e4-a58f-9c9eee32b18a"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Nomad Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "69cb108d-0ab0-46a4-b4f2-a86988b820d3"
+   },
+   {
+    "name": "Orzhov Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "a917be03-0c17-4454-b044-c4375e5c8085"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rakdos Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e1f01964-c610-4d0f-a2b4-f52e46dc50d2"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tournament Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "cd438d51-a778-4b38-8b4b-a6a9cd9b4b22"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Acclaimed Contender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "a508ffbe-aa58-4dae-b366-fea688b60755"
+   },
+   {
+    "name": "Aryel, Knight of Windgrace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "216d7afe-3acf-4293-b474-8b27730cdefb"
+   },
+   {
+    "name": "Belle of the Brawl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "2c3c992a-70b5-4d3c-9a96-93c3365691ac"
+   },
+   {
+    "name": "Blacklance Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "fe0a63bb-dd94-429f-aa9b-21f3d1c53ae5"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Danitha Capashen, Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "21b78c55-20cf-4a65-b50b-2f8093465646"
+   },
+   {
+    "name": "Danitha, Benalia's Hope",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "498a024f-550b-4a0f-920f-e28530d4718b"
+   },
+   {
+    "name": "Embereth Shieldbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "e2f789b3-3274-4a93-b44b-fabc44c1833c"
+   },
+   {
+    "name": "Fervent Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "c52d66db-5570-48a1-99cf-e0417517747b"
+   },
+   {
+    "name": "Foulmire Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4676c019-886c-4b0d-9849-c044c0e03da3"
+   },
+   {
+    "name": "Inspiring Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "0c3f372d-259d-4a31-9491-2d369b3f3f8b"
+   },
+   {
+    "name": "Knight Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.78,
+    "id": "8400f1a7-ebf0-49b2-a51d-3b2056c05b61"
+   },
+   {
+    "name": "Knight of the Ebon Legion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.76,
+    "id": "29425426-7bf2-4872-aa35-c12c22801edd"
+   },
+   {
+    "name": "Knight of the White Orchid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.32,
+    "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d"
+   },
+   {
+    "name": "Merry, Esquire of Rohan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "b7c5fe73-1684-4edc-9f9b-976b2246d5ea"
+   },
+   {
+    "name": "Midnight Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f229b0e6-1ffd-410e-b04b-a0afc179c58c"
+   },
+   {
+    "name": "Order of Midnight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "84c63c27-6095-4fbc-9064-0ef602e1ced8"
+   },
+   {
+    "name": "Puresteel Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.48,
+    "id": "d8f8a324-006d-4cb8-9816-620a603b4229"
+   },
+   {
+    "name": "Silverwing Squadron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "4f674d39-e437-4efb-843b-30b18b567e98"
+   },
+   {
+    "name": "Skyknight Legionnaire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "e22b3239-0f4f-4628-b8fb-0bdeb9b744b1"
+   },
+   {
+    "name": "Smitten Swordmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "1cd477f5-53e9-446a-b717-5796d87672ba"
+   },
+   {
+    "name": "Tori D'Avenant, Fury Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "9c873c5b-61f6-49b9-8993-2d5e9823de62"
+   },
+   {
+    "name": "Valiant Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "5a85b8d6-36f7-4bde-a5f5-12509adac68f"
+   },
+   {
+    "name": "Wintermoor Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "414a25b5-2b4f-4935-8564-4b507db12dbc"
+   },
+   {
+    "name": "Worthy Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "bdbfe895-f806-4490-9ae6-b39b28ea4e28"
+   },
+   {
+    "name": "Blacksmith's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "4bb318fa-481d-40a7-978e-f01b49101ae0"
+   },
+   {
+    "name": "Forging the Tyrite Sword",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "3ce46100-461d-424e-afa4-7a0bb7d0a822"
+   },
+   {
+    "name": "Knights' Charge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.85,
+    "id": "53d74710-7396-4984-afd8-fe47059e3d12"
+   },
+   {
+    "name": "Crackling Doom",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a66e5673-e34b-46e8-a0e4-55f3ee20f99a"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Response // Resurgence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.38,
+    "id": "2502d3bf-1956-4294-b4d5-38eee79eeda1"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Bond of Discipline",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "bb7c78bb-9f2a-47a4-adc4-b497bb38f46f"
+   },
+   {
+    "name": "Federation Resupply",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.75,
+    "id": "5626c58f-9245-437a-9844-b023320cf709"
+   },
+   {
+    "name": "Open the Armory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.39,
+    "id": "6db45698-9da9-4cea-b9bf-0f84ab276b51"
+   },
+   {
+    "name": "Ruinous Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0"
+   },
+   {
+    "name": "Single Combat",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.48,
+    "id": "ce0e7c6a-e628-4327-a16f-2062c5a662df"
+   }
+  ],
+  "curve": [
+   4,
+   10,
+   22,
+   17,
+   3,
+   2,
+   3,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 24,
+   "Terrenos": 36,
+   "Criaturas": 25,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 5
+  },
+  "usd": 55,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Armored Skyhunter",
+   "id": "707e9d2e-3934-4b90-878d-4699ac1cbe89",
+   "usd": 0.39,
+   "cmc": 4,
+   "type": "Creature — Cat Knight",
+   "synergy": 0.59,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sword of the Animist",
+   "id": "64401acc-d080-4763-b67a-95164c11c69e",
+   "usd": 4.05,
+   "cmc": 2,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.55,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sram, Senior Edificer",
+   "id": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207",
+   "usd": 1.75,
+   "cmc": 2,
+   "type": "Legendary Creature — Dwarf Advisor",
+   "synergy": 0.54,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sigarda's Aid",
+   "id": "531da950-dc96-4050-94a8-e01b73ddd965",
+   "usd": 17.72,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.52,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Embercleave",
+   "id": "aaae15dd-11b6-4421-99e9-365c7fe4a5d6",
+   "usd": 8.59,
+   "cmc": 6,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.49,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Steelshaper's Gift",
+   "id": "55d61383-b739-4422-a76c-d8cbca13c5b2",
+   "usd": 8.83,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.44,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Shadowspear",
+   "id": "939c6e19-4b27-4023-bb9c-ae440f91e21c",
+   "usd": 34.14,
+   "cmc": 1,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.43,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Sword of Feast and Famine",
+   "id": "c7710eb5-c56a-437b-8847-2a829c404d47",
+   "usd": 39.48,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.41,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Syr Gwyn, Hero of Ashvale",
+    "Crackdown Construct"
+   ],
+   "results": [
+    "Infinitely large creature until end of turn"
+   ],
+   "id": "3626-4944"
+  },
+  {
+   "cards": [
+    "Syr Gwyn, Hero of Ashvale",
+    "Haakon, Stromgald Scourge",
+    "Lotus Ring",
+    "Anger"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "1374-3626-4068-5499--24"
+  },
+  {
+   "cards": [
+    "Syr Gwyn, Hero of Ashvale",
+    "Haakon, Stromgald Scourge",
+    "Lotus Ring",
+    "Fervor"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "969-1374-3626-5499--24"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Throne of Eldraine",
+   "setCode": "eld",
+   "released": "2019-10-04",
+   "artist": "Lie Setiawan",
+   "illustration": "a49f01bd-9009-4ca6-8bb0-c1d393a97e42",
+   "usd": 2.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/eld/330/syr-gwyn-hero-of-ashvale?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/3/a33add37-379d-4a90-9c04-529dff676986.jpg?1783932546",
+     "large": "https://cards.scryfall.io/large/front/a/3/a33add37-379d-4a90-9c04-529dff676986.jpg?1783932546",
+     "png": "https://cards.scryfall.io/png/front/a/3/a33add37-379d-4a90-9c04-529dff676986.png?1783932546",
+     "art": "https://cards.scryfall.io/art_crop/front/a/3/a33add37-379d-4a90-9c04-529dff676986.jpg?1783932546",
+     "border": "https://cards.scryfall.io/border_crop/front/a/3/a33add37-379d-4a90-9c04-529dff676986.jpg?1783932546"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Syr Gwyn lidera um deck branco, preto e vermelho (Mardu) de Cavaleiros que transforma o próprio comandante num campeão imbatível, acumulando artefatos e encantamentos.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Syr Gwyn custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Puresteel Paladin, Danitha Capashen, Paragon, Colossus Hammer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Puresteel Paladin",
+   "Danitha Capashen, Paragon",
+   "Colossus Hammer",
+   "Knight Exemplar"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "4 cartas procuram no deck exatamente o que você precisa.",
+    "n": 4
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 4,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 9,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Quando uma criatura equipada sua ataca, você compra uma carta e perde 1 de vida. Equipar cavaleiros não custa nada.",
+   "use": "Use cavaleiros e muitos equipamentos. Equipe de graça e ataque com vários: cada um compra uma carta."
+  }
+ }
+}

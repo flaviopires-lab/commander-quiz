@@ -1,0 +1,895 @@
+{
+ "name": "Oros, the Avenger",
+ "slug": "oros-the-avenger",
+ "colors": [
+  "B",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 414,
+ "type": "Legendary Creature — Dragon",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.jpg?1783936227",
+  "art": "https://cards.scryfall.io/art_crop/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.jpg?1783936227",
+  "small": "https://cards.scryfall.io/small/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.jpg?1783936227"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 50,
+ "strategies": {
+  "tokens": 0.26,
+  "voltron": 0.37,
+  "stompy": 0.11,
+  "combat": 0.11,
+  "poison": 0.05,
+  "aristocrats": 0.11,
+  "burn": 1,
+  "mill": 0.05,
+  "control": 0.47,
+  "combo": 0.21,
+  "spells": 0.05,
+  "reanimator": 0.16
+ },
+ "motors": {
+  "counters": 0.05,
+  "permanents": 0.11,
+  "lifegain": 0.89
+ },
+ "table": {
+  "aggro": 0.26,
+  "engine": 0.26,
+  "reactive": 0.47,
+  "politics": 0.11
+ },
+ "tribes": {
+  "dragons": 0.21
+ },
+ "topTags": [
+  "Burn",
+  "Lifegain",
+  "Control",
+  "Voltron",
+  "Deathtouch",
+  "Group Slug"
+ ],
+ "oracle": "Flying\nWhenever Oros deals combat damage to a player, you may pay {2}{W}. If you do, Oros deals 3 damage to each nonwhite creature.",
+ "manaCost": "{3}{R}{W}{B}",
+ "scryfall": "https://scryfall.com/card/cma/188/oros-the-avenger?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/oros-the-avenger",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Teneb, the Harvester",
+  "Numot, the Devastator",
+  "Intet, the Dreamer",
+  "Vorosh, the Hunter",
+  "Piru, the Volatile",
+  "Crosis, the Purger"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Cliffhaven Kitesail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "6b21b1dc-a0a7-44c6-8412-4a9330fb3de8"
+   },
+   {
+    "name": "Mardu Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "fe10c56d-a8e1-495d-a03a-0b920b44182f"
+   },
+   {
+    "name": "Orzhov Locket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "52f5b969-2f5a-4f9d-9301-2cbfbc7d76e0"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Soul Foundry",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.08,
+    "id": "6c7a441b-e4af-41ba-85a4-fcb4f40534c3"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Desert of the Fervent",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "af1a1c41-2cdf-4ba9-83ad-989eb8717641"
+   },
+   {
+    "name": "Dormant Volcano",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.73,
+    "id": "83f90da4-9b01-431d-83b1-f54c132efec1"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Mountain",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Slayers' Stronghold",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "3b2c82ea-6793-407c-ac9f-5fc14d4d09ea"
+   },
+   {
+    "name": "Sunscorched Desert",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "405434c7-9206-45b7-af0f-d59aae294d39"
+   },
+   {
+    "name": "Swamp",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Balduvian Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": null,
+    "id": "c9aee135-65f6-4abb-b0ca-ee5ceb958a24"
+   },
+   {
+    "name": "Benalish Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.69,
+    "id": "fc395215-a2ec-49e1-9b1b-f8fcfe73e361"
+   },
+   {
+    "name": "Blood Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ca71a9fb-f169-4804-8275-985d941bbb97"
+   },
+   {
+    "name": "Danitha Capashen, Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "21b78c55-20cf-4a65-b50b-2f8093465646"
+   },
+   {
+    "name": "Devout Chaplain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "4be0f70c-6bee-4208-8111-735b2fa31b4d"
+   },
+   {
+    "name": "Drakuseth, Maw of Flames",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.56,
+    "id": "9e9b40f5-3dd0-4607-a78d-b004d57fa4ea"
+   },
+   {
+    "name": "Fallen Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "d3baa621-1b50-4a7f-9ed4-4ae0e0e9e4e7"
+   },
+   {
+    "name": "Goblin Tinkerer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "e6529852-8b3e-4a70-a4a1-029e012231c6"
+   },
+   {
+    "name": "Goremand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "32838e71-c51a-4ef4-9348-58444b317da0"
+   },
+   {
+    "name": "Goring Ceratops",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.65,
+    "id": "8309f684-5912-4191-9f64-d573f1cc84c9"
+   },
+   {
+    "name": "Hammer Dropper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "9efac789-587b-45c1-b16e-616e9486b59b"
+   },
+   {
+    "name": "Harvester of Souls",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.77,
+    "id": "3e02dd03-cced-43b7-ba8f-cdcf9083252a"
+   },
+   {
+    "name": "Havoc Demon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "5ad8ecef-bc09-4d30-bff1-4d21c239b2fb"
+   },
+   {
+    "name": "Ichor Shade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "0fd86fbf-eac2-456b-b4bb-437ff9be9b58"
+   },
+   {
+    "name": "Kambal, Consul of Allocation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 6.76,
+    "id": "b3e47d49-e5b5-487b-a1ec-373dbf89b2ec"
+   },
+   {
+    "name": "Mindclaw Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "0f342fe9-aa73-4222-b908-d4035b5746be"
+   },
+   {
+    "name": "Nalia de'Arnise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.85,
+    "id": "7a1294fd-9885-4dfd-8192-0ca074fc83f7"
+   },
+   {
+    "name": "Nefarox, Overlord of Grixis",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "abc382f3-fdb9-4987-acf4-bf1ac4fd2ef7"
+   },
+   {
+    "name": "Pawn of Ulamog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.76,
+    "id": "c1b0377c-efd6-4fab-89f0-b219ca2c4c22"
+   },
+   {
+    "name": "Restoration Gearsmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "228ea9c6-5732-4a2a-ac25-a768ea7d433b"
+   },
+   {
+    "name": "Reya Dawnbringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 4.1,
+    "id": "44b45bdd-829a-4fc1-ad37-17c2bd57fac8"
+   },
+   {
+    "name": "Seizan, Perverter of Truth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.71,
+    "id": "e1e61750-f7d7-4e6d-9d68-e1e357868a8d"
+   },
+   {
+    "name": "Sylvia Brightspear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.62,
+    "id": "ab2b349a-1555-4aaa-8302-28667404e630"
+   },
+   {
+    "name": "Thalia's Lancers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "9930d08d-5965-4c16-a84d-43c8ccf2ad0b"
+   },
+   {
+    "name": "Torch Fiend",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "60c3aa66-2436-40a3-a541-185f457bd55a"
+   },
+   {
+    "name": "Truefire Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "eddcf0fd-bcbb-4ce9-ab94-9d4b81c0222d"
+   },
+   {
+    "name": "Twisted Abomination",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.09,
+    "id": "7bcaee2c-fad7-4ee2-8fe7-20b2c1eee5c5"
+   },
+   {
+    "name": "Wardscale Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "d4290215-3aec-40b8-aac5-e5c39c035cfe"
+   },
+   {
+    "name": "Clawing Torment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "0842bf7b-5913-4257-9a46-2a52ed5a9a96"
+   },
+   {
+    "name": "Dragon Breath",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "0900c3b6-cf56-4089-a1e3-c1f53edcf23a"
+   },
+   {
+    "name": "Dragon Scales",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "8e78b364-015d-4074-ad9e-55c973ce2f4b"
+   },
+   {
+    "name": "Etchings of the Chosen",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "496e4759-9d6b-42fa-833c-1fff2c9d03f2"
+   },
+   {
+    "name": "Faith's Fetters",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "4c943591-3674-444d-bec1-1d7b0dde6077"
+   },
+   {
+    "name": "Goblin War Drums",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.21,
+    "id": "6d18b250-cbfb-4248-96c6-c1b36f8299b8"
+   },
+   {
+    "name": "Marshal's Anthem",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "7c84cbf6-cab0-4b53-ab60-470ade5c3654"
+   },
+   {
+    "name": "Battle Hymn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.81,
+    "id": "43b5d46e-7054-44f8-9a14-b412f2f0ab86"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Douse in Gloom",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "e34fa15b-4559-4a8f-aa29-5c43eb4eeef9"
+   },
+   {
+    "name": "Geistflame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "c671b096-17a4-4cdb-b954-7b04981e7aef"
+   },
+   {
+    "name": "Invoke the Divine",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7213d9e1-e9c6-45d8-bb7f-336c41e7b6f7"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Otherworldly Journey",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "5cd220e4-2e2a-437e-aa4e-1007247c8e4d"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Undying Evil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "325f2243-54fd-484b-a742-166cea7ec179"
+   },
+   {
+    "name": "Kaya, Bane of the Dead",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "a9b575d3-f3f9-4ff4-8e5c-da7c2ec69882"
+   },
+   {
+    "name": "The Wanderer",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "c6ec3686-cecd-4dee-8a68-c3e4baec25ca"
+   },
+   {
+    "name": "Morbid Curiosity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "03898f46-a26c-4765-8f1e-ea976fc53d7e"
+   },
+   {
+    "name": "Mythos of Snapdax",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "2712a1a3-dd28-44c8-a661-5bcf68d3acaa"
+   },
+   {
+    "name": "Open the Armory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.39,
+    "id": "6db45698-9da9-4cea-b9bf-0f84ab276b51"
+   },
+   {
+    "name": "Remorseless Punishment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "1dde9379-b335-400f-9748-a7ca3e293ee0"
+   },
+   {
+    "name": "Tivadar's Crusade",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": null,
+    "id": "af57687b-da90-41df-85a3-cb92933f2ca8"
+   },
+   {
+    "name": "Unburial Rites",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "7023aa24-ef49-4973-8978-7d0d3af719d3"
+   },
+   {
+    "name": "Witness the End",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.04,
+    "id": "0c06d8ec-55ab-4be9-a470-77c79d643d1f"
+   },
+   {
+    "name": "Wrath of God",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.53,
+    "id": "1eac116d-bc78-4585-8b97-2775c3d0bdb4"
+   }
+  ],
+  "curve": [
+   5,
+   4,
+   11,
+   16,
+   11,
+   6,
+   6,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 28,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 10,
+   "Planeswalkers": 2,
+   "Feitiços": 8
+  },
+  "usd": 50,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Basilisk Collar",
+   "id": "7b36fba7-71f7-4b7f-bde5-b3a9752ad21c",
+   "usd": 3.19,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.58,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Brash Taunter",
+   "id": "275f8721-a6e5-489b-851f-1676aad5ec39",
+   "usd": 3.54,
+   "cmc": 5,
+   "type": "Creature — Goblin",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Stuffy Doll",
+   "id": "978c2c7d-6898-4be2-aed7-e673210ce654",
+   "usd": 5.68,
+   "cmc": 5,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.42,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Barbed Servitor",
+   "id": "1c34e4ae-9bf3-4098-88f1-267e7d6cfa35",
+   "usd": 0.35,
+   "cmc": 4,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Repercussion",
+   "id": "d0f3c78e-16c0-4fbc-8ef4-fbf610f9d464",
+   "usd": 16.26,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spirit Link",
+   "id": "fc046a97-4699-438d-8da4-022560a18564",
+   "usd": 0.32,
+   "cmc": 1,
+   "type": "Enchantment — Aura",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Vizkopa Guildmage",
+   "id": "dfdce9d1-a163-40e1-a70a-1f09cf400a6c",
+   "usd": 0.38,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Command Tower",
+   "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": -0.02,
+   "inclusion": 0.9,
+   "gameChanger": false,
+   "list": "Lands"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Anthology",
+   "setCode": "cma",
+   "released": "2017-06-09",
+   "artist": "Daren Bader",
+   "illustration": "d3590a7a-bbf2-4639-a773-8438491a3bdb",
+   "usd": 0.8,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cma/188/oros-the-avenger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.jpg?1783936227",
+     "large": "https://cards.scryfall.io/large/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.jpg?1783936227",
+     "png": "https://cards.scryfall.io/png/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.png?1783936227",
+     "art": "https://cards.scryfall.io/art_crop/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.jpg?1783936227",
+     "border": "https://cards.scryfall.io/border_crop/front/f/c/fc4d7aa2-ee1b-435c-8876-44111fafc97a.jpg?1783936227"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Planar Chaos Promos",
+   "setCode": "pplc",
+   "released": "2007-01-20",
+   "artist": "Daren Bader",
+   "illustration": "f6c27109-252e-49e4-871c-e902521cc294",
+   "usd": 2.36,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pplc/161%E2%98%85/oros-the-avenger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/2/c287d593-cfd0-46b6-bde0-0c04a83d828b.jpg?1783943171",
+     "large": "https://cards.scryfall.io/large/front/c/2/c287d593-cfd0-46b6-bde0-0c04a83d828b.jpg?1783943171",
+     "png": "https://cards.scryfall.io/png/front/c/2/c287d593-cfd0-46b6-bde0-0c04a83d828b.png?1783943171",
+     "art": "https://cards.scryfall.io/art_crop/front/c/2/c287d593-cfd0-46b6-bde0-0c04a83d828b.jpg?1783943171",
+     "border": "https://cards.scryfall.io/border_crop/front/c/2/c287d593-cfd0-46b6-bde0-0c04a83d828b.jpg?1783943171"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Oros lidera um deck branco, preto e vermelho (Mardu) que causa dano a todos os oponentes ao mesmo tempo, ganhando vida a cada turno. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Oros custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Rakdos Charm, Boros Signet, Kambal, Consul of Allocation."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Rakdos Charm",
+   "Boros Signet",
+   "Kambal, Consul of Allocation",
+   "Mythos of Snapdax"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "7 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 7
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 12,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 2,
+   "graveyard": 7,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Dragão voador. Quando causa dano, pagando 3, causa 3 de dano a toda criatura não branca.",
+   "use": "Use criaturas brancas. O dano de Oros não as atinge."
+  }
+ }
+}

@@ -1,0 +1,873 @@
+{
+ "name": "Professor Zei, Anthropologist",
+ "slug": "professor-zei-anthropologist",
+ "colors": [
+  "R",
+  "U"
+ ],
+ "universe": "avatar",
+ "popularity": 180,
+ "type": "Legendary Creature — Human Advisor Ally",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.jpg?1783904921",
+  "art": "https://cards.scryfall.io/art_crop/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.jpg?1783904921",
+  "small": "https://cards.scryfall.io/small/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.jpg?1783904921"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 16,
+ "strategies": {
+  "stompy": 0.17,
+  "burn": 0.5,
+  "control": 0.25,
+  "theft": 0.08,
+  "combo": 0.25,
+  "spells": 1,
+  "reanimator": 0.17
+ },
+ "motors": {
+  "draw": 0.42,
+  "landfall": 0.08,
+  "permanents": 0.08
+ },
+ "table": {
+  "engine": 0.17,
+  "reactive": 0.25
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "Burn",
+  "Card Draw",
+  "Discard",
+  "Combo",
+  "Control"
+ ],
+ "oracle": "{T}, Discard a card: Draw a card.\n{1}, {T}, Sacrifice Professor Zei: Return target instant or sorcery card from your graveyard to your hand. Activate only during your turn.",
+ "manaCost": "{U/R}{U/R}",
+ "scryfall": "https://scryfall.com/card/tla/238/professor-zei-anthropologist?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/professor-zei-anthropologist",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Jace, Vryn's Prodigy",
+  "Vohar, Vodalian Desecrator",
+  "Rielle, the Everwise",
+  "Kess, Dissident Mage",
+  "Lier, Disciple of the Drowned",
+  "Rootha, Mercurial Artist"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Barrels of Blasting Jelly",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "4fd83083-3779-41f0-90a0-a00e3270e4e6"
+   },
+   {
+    "name": "Bender's Waterskin",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "6d4a1712-d19e-4475-9614-a0b1af4da610"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Thrór's Map",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ad0dba36-d056-4bc1-987a-391da26ad267"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Island",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mountain",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Spectacle Summit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "a0a66f7b-eab4-45da-8895-c2c2c7eb05f8"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Thriving Bluff",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "82c96473-d7b9-48dc-9569-cdb649c78463"
+   },
+   {
+    "name": "Thriving Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "58a3b5a5-eba0-4b4e-869a-5387ec7dd2b8"
+   },
+   {
+    "name": "Boar-q-pine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "087a445c-5f63-45d6-83e8-20d22650db20"
+   },
+   {
+    "name": "Dragonfly Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "16be5cc4-b15a-4c5e-8a6e-05c87b519127"
+   },
+   {
+    "name": "Fire Sages",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "71a9fa44-306f-417a-a9d9-991aff95025c"
+   },
+   {
+    "name": "First-Time Flyer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "ea22d29d-3a62-4ae2-91d5-21a678be9b48"
+   },
+   {
+    "name": "Flexible Waterbender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "1447ebce-7e48-4b21-a39c-740920538bdd"
+   },
+   {
+    "name": "Forecasting Fortune Teller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "023e7ad4-6af0-4f29-a716-27a313974227"
+   },
+   {
+    "name": "Geyser Leaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "4d25428d-e5a5-43c4-8544-43120ed1c4d5"
+   },
+   {
+    "name": "Giant Koi",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.14,
+    "id": "3938ec1f-979c-48e5-bb13-bebace006a8f"
+   },
+   {
+    "name": "Goblin Electromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "bd9eca71-2430-4112-a23a-fba76ca2efb4"
+   },
+   {
+    "name": "Gran-Gran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "fa434b41-e5f7-4989-865a-95db67b05cb1"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Iguana Parrot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "7faa3e3d-c08a-4908-85ef-1370d3f90815"
+   },
+   {
+    "name": "Katara, Bending Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "e8372167-383f-4302-a8ea-b6bf495c870c"
+   },
+   {
+    "name": "Knowledge Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "8554e862-f78a-42f5-b876-076aac6c9504"
+   },
+   {
+    "name": "Lakeshore Apothecary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "abfbb255-a39b-4df5-bfb6-5298584e89f0"
+   },
+   {
+    "name": "Master's Councillors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "addcefdd-e012-4adf-9052-e60376a8d2d3"
+   },
+   {
+    "name": "Mongoose Lizard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.13,
+    "id": "7d40b9cb-82ef-44c5-8d3c-c8bb4ce9891c"
+   },
+   {
+    "name": "Otter-Penguin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "480b6279-bb34-4b3f-a639-868b52af92b9"
+   },
+   {
+    "name": "Rough Rhino Cavalry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.13,
+    "id": "a8bc29cf-f6f8-4bb8-b722-f016b58b6d2d"
+   },
+   {
+    "name": "Rowdy Snowballers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "17d71522-b133-4003-b787-0c742a2fd70e"
+   },
+   {
+    "name": "Serpent of the Pass",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.19,
+    "id": "87595843-15bc-48bb-8a81-3e6ad924ed44"
+   },
+   {
+    "name": "The Scarlet Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "407e8993-e56d-477d-ab85-d10a2522eab3"
+   },
+   {
+    "name": "Troop of Ponies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+   },
+   {
+    "name": "Yuyan Archers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "99244462-a996-4a5b-91fb-947045647d6d"
+   },
+   {
+    "name": "Zuko, Exiled Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "6a73b372-9c0e-4a85-89d2-440163330687"
+   },
+   {
+    "name": "Burn, Burn, Tree and Fern",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "fceb1a2d-121e-49ad-acf2-1bb5aebec116"
+   },
+   {
+    "name": "Enchanted River's Grasp",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "ad40a4b9-9fab-49c1-8e9f-6e0776966833"
+   },
+   {
+    "name": "Honest Work",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "57e0ccb0-22f0-4e4d-9a47-c4fec2c7f251"
+   },
+   {
+    "name": "Spider-Man No More",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "72dbab11-96ed-43db-8b59-ceca47c8cd22"
+   },
+   {
+    "name": "Watery Grasp",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "26bcff57-428e-4f30-a153-a778fbfc437d"
+   },
+   {
+    "name": "Abandon Attachments",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "74ca45a4-97ab-4255-9129-884e8b42b984"
+   },
+   {
+    "name": "Accumulate Wisdom",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a6335319-6c92-40d4-ab2d-c06c79049c30"
+   },
+   {
+    "name": "Consider",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "4f28e706-c488-4525-ad8a-977a5fa77f80"
+   },
+   {
+    "name": "Cunning Maneuver",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "0ff7c993-ba29-43b0-9639-7c4bc0292fa2"
+   },
+   {
+    "name": "Fire Nation Attacks",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "9cc10845-8989-46ca-a57a-fd728fca0729"
+   },
+   {
+    "name": "Firebending Lesson",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "fa940e68-010e-4b68-be8a-555d7068f7b4"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "How to Start a Riot",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "23b3bf1e-ea85-47f5-8473-4d16615f68d7"
+   },
+   {
+    "name": "It'll Quench Ya!",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "47c25e41-f43c-4447-81b5-b9631448bd29"
+   },
+   {
+    "name": "Lightning Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+   },
+   {
+    "name": "Lost Days",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "db8e88e3-0931-403f-90e7-3c22c0b61dac"
+   },
+   {
+    "name": "Octopus Form",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "ce96a826-53a0-4029-bf34-46779d133b13"
+   },
+   {
+    "name": "Pinecone Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "ea174cea-40e5-424e-9734-e39aae6c6b17"
+   },
+   {
+    "name": "Reckless Ransacking",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "24a5b025-4cdb-416d-aad6-0fc7e8da3df2"
+   },
+   {
+    "name": "Sokka's Haiku",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "004be4bc-ac3c-4026-8d36-f4687ab18c70"
+   },
+   {
+    "name": "Thranduil's Decree",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "e4ded4c1-0e3e-47c5-8fdc-e7c187f68b12"
+   },
+   {
+    "name": "Zuko's Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "9090b055-3406-4fed-a8c6-3f6353a9600e"
+   },
+   {
+    "name": "Aang's Journey",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "5e51f727-5a9b-4bc7-83a9-dbcf1c933e15"
+   },
+   {
+    "name": "Ember Island Production",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "0f79a7fc-36b1-4397-8e67-6638379d3a38"
+   },
+   {
+    "name": "Flow State",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.19,
+    "id": "47d6093b-b1b6-4956-8bfd-02cce899f832"
+   },
+   {
+    "name": "Iroh's Demonstration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "18d15fed-1f8f-4407-a221-a47ce75001a8"
+   },
+   {
+    "name": "Jet's Brainwashing",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "b17e8bdb-4b91-4a9d-bfe1-8a55f0bd040b"
+   },
+   {
+    "name": "Nova Flame",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "1b5f713f-6ad9-445e-ae4c-56250bb3aecb"
+   },
+   {
+    "name": "Price of Freedom",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9fbe94e9-a71d-4a31-9210-c599abe08e3f"
+   },
+   {
+    "name": "Procrastinate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "1edb449d-620f-4e21-9d76-2c840635eb9d"
+   },
+   {
+    "name": "Waterbending Lesson",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "4f81e3b5-a0a9-4764-8c2d-b499ce1740b4"
+   },
+   {
+    "name": "Wisdom of Ages",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "b227ef04-33e4-44e8-a357-0ea3dfe5d49b"
+   }
+  ],
+  "curve": [
+   2,
+   9,
+   24,
+   11,
+   5,
+   7,
+   3,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 36,
+   "Criaturas": 25,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 17,
+   "Feitiços": 10
+  },
+  "usd": 16,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Faithless Looting",
+   "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c",
+   "usd": 0.4,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.16,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Deep Analysis",
+   "id": "5c95b040-90cf-48e7-beaf-e989a9eee1ec",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.2,
+   "inclusion": 0.27,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Monument to Endurance",
+   "id": "d21433ba-0a14-42bc-ad0b-a4ef823a3295",
+   "usd": 14.22,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.21,
+   "inclusion": 0.24,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Circular Logic",
+   "id": "4b19fdac-da3e-4ebd-ae7b-6f31a97b2a0f",
+   "usd": 0.32,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.21,
+   "inclusion": 0.22,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Obsessive Search",
+   "id": "1d97436e-329a-49a4-a7c9-671ec9ba90cc",
+   "usd": 0.21,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.2,
+   "inclusion": 0.21,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Containment Construct",
+   "id": "feb09084-0fdb-4226-b536-56d856354b5a",
+   "usd": 0.3,
+   "cmc": 2,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.18,
+   "inclusion": 0.2,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Sphinx's Approach",
+   "id": "f49be090-c745-40e5-bc1c-605b8d98acdf",
+   "usd": 0.55,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.15,
+   "inclusion": 0.16,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Rielle, the Everwise",
+   "id": "5f03c944-1929-4cb2-a373-d57eefa29ed1",
+   "usd": 3.91,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Wizard",
+   "synergy": 0.14,
+   "inclusion": 0.17,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Professor Zei, Anthropologist",
+    "Mind Over Matter",
+    "Teferi's Ageless Insight"
+   ],
+   "results": [
+    "Infinite self-discard triggers",
+    "Infinite draw triggers",
+    "Near-infinite looting"
+   ],
+   "id": "4067-5042-7064"
+  },
+  {
+   "cards": [
+    "Professor Zei, Anthropologist",
+    "Mind Over Matter",
+    "Alhammarret's Archive"
+   ],
+   "results": [
+    "Infinite self-discard triggers",
+    "Infinite draw triggers",
+    "Near-infinite looting"
+   ],
+   "id": "4067-4435-7064"
+  },
+  {
+   "cards": [
+    "Professor Zei, Anthropologist",
+    "Mind Over Matter",
+    "Vnwxt, Verbose Host"
+   ],
+   "results": [
+    "Infinite self-discard triggers",
+    "Infinite draw triggers",
+    "Near-infinite looting"
+   ],
+   "id": "4067-6254-7064"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Pauline Voss",
+   "illustration": "df1bc294-a825-408a-92cf-8b819a045ebc",
+   "usd": 0.22,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/238/professor-zei-anthropologist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.jpg?1783904921",
+     "large": "https://cards.scryfall.io/large/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.jpg?1783904921",
+     "png": "https://cards.scryfall.io/png/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.png?1783904921",
+     "art": "https://cards.scryfall.io/art_crop/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.jpg?1783904921",
+     "border": "https://cards.scryfall.io/border_crop/front/2/7/27baccc0-7e25-4f39-be0d-31cd98ca0dc5.jpg?1783904921"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Professor Zei lidera um deck azul e vermelho (Izzet) que conjura uma tempestade de mágicas, comprando muitas cartas. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Professor Zei custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Abandon Attachments, Bender's Waterskin, It'll Quench Ya!."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Abandon Attachments",
+   "Bender's Waterskin",
+   "It'll Quench Ya!",
+   "Waterbending Lesson"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 2 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 6
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 13 cartas da lista também. A mão raramente fica vazia.",
+    "n": 17
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 17,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 3,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Virando e descartando, compra uma carta. Sacrificando, devolve uma mágica do cemitério.",
+   "use": "Filtre a mão e reutilize mágicas."
+  }
+ }
+}

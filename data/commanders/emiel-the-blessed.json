@@ -1,0 +1,934 @@
+{
+ "name": "Emiel the Blessed",
+ "slug": "emiel-the-blessed",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2093,
+ "type": "Legendary Creature — Unicorn",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/f/0f594562-7e9f-47e6-a033-fb70e3cf1e10.jpg?1783921937",
+  "art": "https://cards.scryfall.io/art_crop/front/0/f/0f594562-7e9f-47e6-a033-fb70e3cf1e10.jpg?1783921937",
+  "small": "https://cards.scryfall.io/small/front/0/f/0f594562-7e9f-47e6-a033-fb70e3cf1e10.jpg?1783921937"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 41,
+ "strategies": {
+  "tokens": 0.21,
+  "stompy": 0.06,
+  "control": 0.08,
+  "combo": 0.33
+ },
+ "motors": {
+  "blink": 1,
+  "counters": 0.43,
+  "lifegain": 0.15
+ },
+ "table": {
+  "engine": 0.09,
+  "reactive": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "Blink",
+  "+1/+1 Counters",
+  "Combo",
+  "Unicorns",
+  "Tokens",
+  "ETB"
+ ],
+ "oracle": "{3}: Exile another target creature you control, then return it to the battlefield under its owner's control.\nWhenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. ({G/W} can be paid with either {G} or {W}.)",
+ "manaCost": "{2}{W}{W}",
+ "scryfall": "https://scryfall.com/card/2x2/10/emiel-the-blessed?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/emiel-the-blessed",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Roon of the Hidden Realm",
+  "Lagrella, the Magpie",
+  "Chulane, Teller of Tales",
+  "Livio, Oathsworn Sentinel",
+  "Preston, the Vanisher",
+  "Elesh Norn, Mother of Machines"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Unity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 4.55,
+    "id": "89e8443d-daf4-4cef-9080-d7568b5c540e"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Radiant Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "466fd4e6-f1dd-40c9-92df-1da48ab729d6"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Thriving Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "eef65ebc-12d6-4438-a908-2a0c28329124"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Benevolent Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "2a243bd7-af98-4e44-af6e-3b0b71d4837b"
+   },
+   {
+    "name": "Brightmare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "e1f3af80-3fdd-4a35-b7a4-a8a419057e23"
+   },
+   {
+    "name": "Capashen Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "ec3e5741-88d7-4837-9b43-ba8304d9ee74"
+   },
+   {
+    "name": "Celestial Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "92663b89-488b-4b8e-82b7-a998ec99256d"
+   },
+   {
+    "name": "Clifftop Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "662d3bcc-65f3-4c69-8ea1-446870a1193d"
+   },
+   {
+    "name": "Daybreak Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "ff87a671-054f-4357-8a62-450d36559a1b"
+   },
+   {
+    "name": "Elvish Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "6d2f4a37-453f-4a2c-bfba-2d1227394c90"
+   },
+   {
+    "name": "End-Raze Forerunners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.76,
+    "id": "47a74813-6d8b-4b11-8a5e-5b83d2d98c34"
+   },
+   {
+    "name": "Eternal Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.31,
+    "id": "39704000-65d3-4d39-849e-a3b617376bbc"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Good-Fortune Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "eabbe163-2b15-42e3-89ce-7363e6250d3a"
+   },
+   {
+    "name": "Hornet Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "b2af9184-df81-413b-abcf-331c4471e6d4"
+   },
+   {
+    "name": "Inspiring Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "3320865c-ef02-4f18-82b0-47a6d845de0f"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Lathiel, the Bounteous Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "29d3484f-abd1-43fe-99f8-e0fa0a7b6692"
+   },
+   {
+    "name": "Llanowar Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "c2635b0c-c990-4cce-9ac4-97602a757cf0"
+   },
+   {
+    "name": "Lonesome Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "99083707-2152-42c0-b5c3-b4f97ec20190"
+   },
+   {
+    "name": "Loyal Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "c1d7203b-55ed-4d08-ac2e-2c4b4b93c274"
+   },
+   {
+    "name": "Majestic Auricorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "8df320c9-449a-457e-8688-f611aceb3352"
+   },
+   {
+    "name": "Mesa Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "ae56c64b-47f7-4a73-94a0-95ad328ce1b7"
+   },
+   {
+    "name": "Neighborhood Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "0438d482-b74c-4d5e-a2bc-7063c1ae73fa"
+   },
+   {
+    "name": "Opaline Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "160d39b0-76c5-4218-97e5-5903f781dafc"
+   },
+   {
+    "name": "Prized Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.62,
+    "id": "baac1604-379f-4f03-97ae-9ec10921167c"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Regal Bunnicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.78,
+    "id": "03c7d409-90e7-44d7-a8c6-4eda35fbcc83"
+   },
+   {
+    "name": "Regal Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "54ca9b1c-fead-4bb6-800f-8b762a82fda7"
+   },
+   {
+    "name": "Ronom Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "cdb44ffc-db94-4098-a43b-f6ae9b7188dd"
+   },
+   {
+    "name": "Skyclave Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e671de25-c47c-48a1-919b-6aa30dab142f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Splendor Mare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "535ccc75-b24e-4071-b6a0-fc5267a454e3"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Thragtusk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "beda7acd-e970-4222-9577-5133765d6052"
+   },
+   {
+    "name": "Topiary Stomper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.92,
+    "id": "420a077c-1660-4921-9c0c-724ca8e33916"
+   },
+   {
+    "name": "Valorous Steed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "aa01cb8c-f080-456b-a91a-f1d7943a70b2"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Yavimaya Dryad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "9807f9a8-a994-4fb2-ad33-3d80d9702bfe"
+   },
+   {
+    "name": "Zebra Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "a663ee9d-78f1-4c89-af9e-c788e165fa91"
+   },
+   {
+    "name": "Blessed Sanctuary",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 3.76,
+    "id": "ff80029e-650e-469d-8393-0edf7d9cd695"
+   },
+   {
+    "name": "Call for Unity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "eeca4557-98aa-433b-a3ee-050e4a3e6d88"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Omnipresence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 1.72,
+    "id": "eaf9dc77-c83b-49cf-84be-6bd791cb925e"
+   },
+   {
+    "name": "Wilderness Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 3.64,
+    "id": "5e6c0cb4-f17d-48ae-9bbf-9498505a23b0"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Flicker of Fate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "59e19bac-176c-4e37-bfc8-27c00de7c37f"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Pledge of Unity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "ca9b3518-7fcd-49e2-a4c4-e5daa8be6c21"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Ajani, the Greathearted",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.18,
+    "id": "6cc78151-8cb0-4521-9674-fb0c67e24a17"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Overcome",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "396b07b4-ccd7-4c6c-8b33-4db127fd3334"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   }
+  ],
+  "curve": [
+   6,
+   2,
+   11,
+   20,
+   9,
+   10,
+   1,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 36,
+   "Criaturas": 39,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 8,
+   "Planeswalkers": 1,
+   "Feitiços": 6
+  },
+  "usd": 41,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.53,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ephemerate",
+   "id": "dfde3f35-7993-45cd-9e08-4246cae3885a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.46,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wall of Blossoms",
+   "id": "df901113-e273-4fe0-a264-8e9e26e70905",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Plant Wall",
+   "synergy": 0.46,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wall of Omens",
+   "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Wall",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Knight of Autumn",
+   "id": "c9cd7448-6f8b-4ce4-bde5-2c17271dcef7",
+   "usd": 0.64,
+   "cmc": 3,
+   "type": "Creature — Dryad Knight",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Guardian Project",
+   "id": "5e45740f-a38a-4c73-9f81-0741aa98767b",
+   "usd": 3.88,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.34,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spirited Companion",
+   "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68",
+   "usd": 0.31,
+   "cmc": 2,
+   "type": "Enchantment Creature — Dog",
+   "synergy": 0.33,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Eerie Interlude",
+   "id": "4ba9f15f-00d2-4797-9228-91b320e85705",
+   "usd": 7.02,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Emiel the Blessed",
+    "Enduring Vitality"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite colored mana",
+    "Infinite creature tokens with haste"
+   ],
+   "id": "4499-6006--85--92"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223",
+   "large": "https://cards.scryfall.io/large/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223",
+   "png": "https://cards.scryfall.io/png/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.png?1787577223",
+   "art": "https://cards.scryfall.io/art_crop/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223",
+   "border": "https://cards.scryfall.io/border_crop/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Justyna Dura"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-09-14",
+   "artist": "Justyna Dura",
+   "illustration": "6db30ec8-efc6-400e-9673-1e990c3dad8f",
+   "usd": 8.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2780/emiel-the-blessed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223",
+     "large": "https://cards.scryfall.io/large/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223",
+     "png": "https://cards.scryfall.io/png/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.png?1787577223",
+     "art": "https://cards.scryfall.io/art_crop/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223",
+     "border": "https://cards.scryfall.io/border_crop/front/2/4/24582390-bd5c-414f-acff-305d1820e3c4.jpg?1787577223"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Double Masters 2022",
+   "setCode": "2x2",
+   "released": "2022-07-08",
+   "artist": "Martina Pilcerova",
+   "illustration": "96f67dd8-e7f9-4b17-83fc-2997b6a47517",
+   "usd": 23.94,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/2x2/338/emiel-the-blessed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/3/e3331a24-e4c0-45ca-9b72-ae14d5cd94eb.jpg?1783921778",
+     "large": "https://cards.scryfall.io/large/front/e/3/e3331a24-e4c0-45ca-9b72-ae14d5cd94eb.jpg?1783921778",
+     "png": "https://cards.scryfall.io/png/front/e/3/e3331a24-e4c0-45ca-9b72-ae14d5cd94eb.png?1783921778",
+     "art": "https://cards.scryfall.io/art_crop/front/e/3/e3331a24-e4c0-45ca-9b72-ae14d5cd94eb.jpg?1783921778",
+     "border": "https://cards.scryfall.io/border_crop/front/e/3/e3331a24-e4c0-45ca-9b72-ae14d5cd94eb.jpg?1783921778"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2026-10-19",
+   "artist": "Antonio José Manzanedo",
+   "illustration": "87cb9f6a-9ea0-4f25-a0ab-fa9382e677f1",
+   "usd": 9.37,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/J22-180/emiel-the-blessed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/e/9e298109-b4c4-4148-b7b5-4c9a987399f5.jpg?1787681065",
+     "large": "https://cards.scryfall.io/large/front/9/e/9e298109-b4c4-4148-b7b5-4c9a987399f5.jpg?1787681065",
+     "png": "https://cards.scryfall.io/png/front/9/e/9e298109-b4c4-4148-b7b5-4c9a987399f5.png?1787681065",
+     "art": "https://cards.scryfall.io/art_crop/front/9/e/9e298109-b4c4-4148-b7b5-4c9a987399f5.jpg?1787681065",
+     "border": "https://cards.scryfall.io/border_crop/front/9/e/9e298109-b4c4-4148-b7b5-4c9a987399f5.jpg?1787681065"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Year of the Horse 2026",
+   "setCode": "pl26",
+   "released": "2026-02-17",
+   "artist": "Fang Bing",
+   "illustration": "1face7b8-7a21-4270-bf09-a55560e67859",
+   "usd": 71.53,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pl26/3/emiel-the-blessed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/c/8ca42619-2f85-4bdd-acb8-a299a384b1c7.jpg?1783904236",
+     "large": "https://cards.scryfall.io/large/front/8/c/8ca42619-2f85-4bdd-acb8-a299a384b1c7.jpg?1783904236",
+     "png": "https://cards.scryfall.io/png/front/8/c/8ca42619-2f85-4bdd-acb8-a299a384b1c7.png?1783904236",
+     "art": "https://cards.scryfall.io/art_crop/front/8/c/8ca42619-2f85-4bdd-acb8-a299a384b1c7.jpg?1783904236",
+     "border": "https://cards.scryfall.io/border_crop/front/8/c/8ca42619-2f85-4bdd-acb8-a299a384b1c7.jpg?1783904236"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Emiel the Blessed lidera um deck branco e verde (Selesnya) que monta uma combinação de cartas que vence de uma vez, fazendo criaturas saírem e voltarem do campo. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Emiel the Blessed custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Blessed Sanctuary, Eternal Witness, Wood Elves."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Blessed Sanctuary",
+   "Eternal Witness",
+   "Wood Elves",
+   "Brightmare"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 12
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 12,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 2,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 9
+  },
+  "ability": {
+   "does": "Pagando 3, exila outra criatura sua e traz de volta. Criaturas que entram podem ganhar marcador.",
+   "use": "Use criaturas com efeitos ao entrar. Repita todo turno."
+  }
+ }
+}

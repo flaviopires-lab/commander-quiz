@@ -1,0 +1,885 @@
+{
+ "name": "Thromok the Insatiable",
+ "slug": "thromok-the-insatiable",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 3068,
+ "type": "Legendary Creature — Hellion",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.jpg?1783936819",
+  "art": "https://cards.scryfall.io/art_crop/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.jpg?1783936819",
+  "small": "https://cards.scryfall.io/small/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.jpg?1783936819"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 44,
+ "strategies": {
+  "tokens": 1,
+  "voltron": 0.16,
+  "stompy": 0.11,
+  "aristocrats": 0.13,
+  "burn": 0.07,
+  "combo": 0.06
+ },
+ "motors": {
+  "counters": 0.45
+ },
+ "table": {
+  "aggro": 0.18,
+  "engine": 0.11
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "+1/+1 Counters",
+  "Aggro",
+  "Voltron",
+  "Fling",
+  "Sacrifice"
+ ],
+ "oracle": "Devour X, where X is the number of creatures devoured this way (As this creature enters, you may sacrifice any number of creatures. It enters with X +1/+1 counters on it for each of those creatures.)",
+ "manaCost": "{3}{R}{G}",
+ "scryfall": "https://scryfall.com/card/pca/106/thromok-the-insatiable?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/thromok-the-insatiable",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Prossh, Skyraider of Kher",
+  "Korvold, Fae-Cursed King",
+  "Ulasht, the Hate Seed",
+  "Kresh the Bloodbraided",
+  "Minsc & Boo, Timeless Heroes",
+  "Grismold, the Dreadsower"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e"
+   },
+   {
+    "name": "Mage Slayer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.61,
+    "id": "e3226808-493e-4df2-9446-cb7cb47aaf2c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Khalni Garden",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.21,
+    "id": "3e0f6ae6-b303-405a-8efa-91de9692768e"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Skarrg, the Rage Pits",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.61,
+    "id": "3340d094-fe13-4087-abba-27e8c9a7f3c7"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Anger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "e886a604-e3ce-4c6a-b63e-2c7f910a177a"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Beetleback Chief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2d19a474-b008-4088-8a31-333c0b2d9d65"
+   },
+   {
+    "name": "Brawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.7,
+    "id": "8c05568e-fa50-46e9-aec4-1ba5e814029e"
+   },
+   {
+    "name": "Dragonlair Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.11,
+    "id": "a9e2bb08-9be0-4046-9c22-7b132ce5f506"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Farhaven Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "320d0a4c-c556-4468-b934-bfdf17961a53"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Goblin Instigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "b36a1bc7-a080-4fb6-b975-c59bb33a090a"
+   },
+   {
+    "name": "Hornet Queen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "b2af9184-df81-413b-abcf-331c4471e6d4"
+   },
+   {
+    "name": "Kozilek's Predator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "fa828bc7-0f5a-45de-9608-da42dda8f3f9"
+   },
+   {
+    "name": "Krenko, Mob Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.68,
+    "id": "824b2d73-2151-4e5e-9f05-8f63e2bdcaa9"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Mitotic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "8aacf055-e36f-4428-8a3c-f73fa4b4307c"
+   },
+   {
+    "name": "Mycoloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "924976cf-9b46-4cbf-ab27-07ca72a21608"
+   },
+   {
+    "name": "Nest Invader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "3085f5b1-d2e3-4dd4-8263-024b2b5da4b4"
+   },
+   {
+    "name": "Phylath, World Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "e7af88c9-70ca-484c-bddf-b705e0ea7bc7"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Ribtruss Roaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "8217100d-8244-4565-97bd-6c0f38c3e2f0"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Siege-Gang Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "7d67e614-03d2-4034-b82f-25962fc378d4"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Stalking Vengeance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "22ab5c53-932e-465d-84b7-2c8263c835e9"
+   },
+   {
+    "name": "Twitching Doll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.08,
+    "id": "416c025b-e40e-4d95-a774-ba3961f43808"
+   },
+   {
+    "name": "Ulasht, the Hate Seed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "002fe870-eae5-42cc-a44c-32906f60719e"
+   },
+   {
+    "name": "Undercellar Myconid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "fbd215e0-0de9-4382-9d8f-9b8d1ec5449d"
+   },
+   {
+    "name": "Verdant Force",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.33,
+    "id": "1d972f97-1945-440b-8bd3-63038db22257"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Awakening Zone",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "13724768-83d3-4da2-82d7-35787c4f9877"
+   },
+   {
+    "name": "Fecundity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "b979578b-a82f-4d5e-8871-9e45401038a8"
+   },
+   {
+    "name": "Fists of Ironwood",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "862a2871-57be-42f5-9097-d821013d3b58"
+   },
+   {
+    "name": "Footfall Crater",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "f1b75aac-54e3-4181-bac5-5a142757ec05"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "One with the Kami",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "d753c296-8cef-492d-ab41-e7ddb233d46e"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Artifact Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.93,
+    "id": "fed09083-a259-4ab5-bb85-aeab9d0b1f7c"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Fling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a8beb929-b502-4ed5-940a-d6de233c09a6"
+   },
+   {
+    "name": "Fresh Meat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "78bbdc81-d47f-4f0a-b359-c146cc07931d"
+   },
+   {
+    "name": "Kazuul's Fury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "75240bbc-adc7-48ff-9523-c79776d710d3"
+   },
+   {
+    "name": "Ram Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "44063a90-e4cf-4bcd-a128-792de15371a7"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Soul's Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "239a9f2e-145b-4f31-8128-4d376af1079d"
+   },
+   {
+    "name": "Xenagos, the Reveler",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.54,
+    "id": "edfd90ee-a142-4a80-b383-802bbee2cef1"
+   },
+   {
+    "name": "Chandra's Ignition",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 4.63,
+    "id": "960f45a3-f9cf-41e6-b813-f3dee620a944"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dragon Fodder",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f9abe517-f601-4784-8d62-2350bd755146"
+   },
+   {
+    "name": "Fungal Sprouting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "97413ae3-037e-4786-85a3-e92604acd771"
+   },
+   {
+    "name": "Glimpse the Impossible",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "133ad0dd-5b61-4c38-9264-0b0e75b95d95"
+   },
+   {
+    "name": "Gravitic Punch",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "05fe0428-6e7d-49d4-9a29-80a3589f565a"
+   },
+   {
+    "name": "Growth Spasm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "d8a6849b-6391-4c2c-97bd-267a31e57b38"
+   },
+   {
+    "name": "Hordeling Outburst",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "e4138531-ef42-4c56-864e-d3525a4f2082"
+   },
+   {
+    "name": "Krenko's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "699295ea-edf4-46f4-972e-82359c80bb2e"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Sylvan Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "cd68c02d-aa09-47ee-b989-65965e82b9f3"
+   },
+   {
+    "name": "Tempt with Vengeance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "44ffb919-7b7c-4b7f-b616-cff8369409f2"
+   },
+   {
+    "name": "Thud",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "11bed78a-c579-424a-8fcc-322ce2630dbc"
+   }
+  ],
+  "curve": [
+   4,
+   5,
+   13,
+   15,
+   13,
+   6,
+   4,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 36,
+   "Criaturas": 28,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 13
+  },
+  "usd": 44,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Scute Swarm",
+   "id": "50a6e8fd-180c-40f8-b03b-3b2d5a2c7277",
+   "usd": 3.51,
+   "cmc": 3,
+   "type": "Creature — Insect",
+   "synergy": 0.53,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Tendershoot Dryad",
+   "id": "def3571c-01dd-4eee-8f60-0ac4d1928d33",
+   "usd": 1.36,
+   "cmc": 5,
+   "type": "Creature — Dryad",
+   "synergy": 0.49,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Arachnogenesis",
+   "id": "f5f18431-64c0-4ae5-bdc1-1e953313f086",
+   "usd": 4.51,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.49,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Avenger of Zendikar",
+   "id": "c6f1e60f-a195-4590-80b0-86767de6c423",
+   "usd": 0.59,
+   "cmc": 7,
+   "type": "Creature — Elemental",
+   "synergy": 0.46,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dragon Broodmother",
+   "id": "f7f99431-ae43-4b68-82f0-faf940216c91",
+   "usd": 5.95,
+   "cmc": 6,
+   "type": "Creature — Dragon",
+   "synergy": 0.48,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pest Infestation",
+   "id": "c9b8626d-d3d8-4460-9adf-112f48f173f6",
+   "usd": 0.47,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Song of Totentanz",
+   "id": "940e8bb7-0251-4fac-945c-d83618c10447",
+   "usd": 3.85,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.42,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Thromok the Insatiable",
+    "Chandra's Ignition"
+   ],
+   "results": [
+    "Near-infinite damage"
+   ],
+   "id": "1630-2560"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Planechase Anthology",
+   "setCode": "pca",
+   "released": "2016-11-25",
+   "artist": "Terese Nielsen",
+   "illustration": "6aaec7fc-4520-4245-91e7-1fc002dde146",
+   "usd": 2.94,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/pca/106/thromok-the-insatiable?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.jpg?1783936819",
+     "large": "https://cards.scryfall.io/large/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.jpg?1783936819",
+     "png": "https://cards.scryfall.io/png/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.png?1783936819",
+     "art": "https://cards.scryfall.io/art_crop/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.jpg?1783936819",
+     "border": "https://cards.scryfall.io/border_crop/front/2/4/240f10df-2115-4db3-aab6-731a413e074d.jpg?1783936819"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Thromok the Insatiable lidera um deck vermelho e verde (Gruul) que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Thromok the Insatiable custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Artifact Mutation, Mycoloth, Dragonlair Spider."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Artifact Mutation",
+   "Mycoloth",
+   "Dragonlair Spider",
+   "Soul's Fire"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "32 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 32
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "17 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 3
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 3,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 17,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 32,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Ao entrar, pode sacrificar criaturas e ganha marcadores por cada uma, crescendo cada vez mais rápido.",
+   "use": "Crie muitas fichas e depois devore todas. Thromok entra gigante."
+  }
+ }
+}

@@ -1,0 +1,919 @@
+{
+ "name": "Yawgmoth, Thran Physician",
+ "slug": "yawgmoth-thran-physician",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 7449,
+ "type": "Legendary Creature — Human Cleric",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.jpg?1783918469",
+  "art": "https://cards.scryfall.io/art_crop/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.jpg?1783918469",
+  "small": "https://cards.scryfall.io/small/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.jpg?1783918469"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 83,
+ "strategies": {
+  "tokens": 0.13,
+  "poison": 0.11,
+  "aristocrats": 1,
+  "burn": 0.09,
+  "control": 0.13,
+  "combo": 0.52,
+  "reanimator": 0.19
+ },
+ "motors": {
+  "lifegain": 0.06
+ },
+ "table": {
+  "engine": 0.05,
+  "reactive": 0.13
+ },
+ "tribes": {
+  "humans": 0.6
+ },
+ "topTags": [
+  "Aristocrats",
+  "-1/-1 Counters",
+  "Combo",
+  "Reanimator",
+  "Sacrifice",
+  "Control"
+ ],
+ "oracle": "Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+ "manaCost": "{2}{B}{B}",
+ "scryfall": "https://scryfall.com/card/dmr/110/yawgmoth-thran-physician?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/yawgmoth-thran-physician",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Erebos, Bleak-Hearted",
+  "Ayara, First of Locthwain",
+  "Braids, Arisen Nightmare",
+  "Krav, the Unredeemed",
+  "Yahenni, Undying Partisan",
+  "K'rrik, Son of Yawgmoth"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Genesis Chamber",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.88,
+    "id": "93bd7e73-63dc-45b2-aaa8-984be8b900ab"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Swamp",
+    "qty": 34,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Ayara, First of Locthwain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 5.18,
+    "id": "ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1"
+   },
+   {
+    "name": "Blood Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ca71a9fb-f169-4804-8275-985d941bbb97"
+   },
+   {
+    "name": "Bloodsoaked Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "275d6137-5eff-4e82-8232-64e8679bc11c"
+   },
+   {
+    "name": "Butcher Ghoul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "c4ef03c8-2047-4170-9ac4-f26cc14ebf96"
+   },
+   {
+    "name": "Carrier Thrall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "772e551c-0b47-4ccb-8893-f192de92908e"
+   },
+   {
+    "name": "Deathgreeter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.03,
+    "id": "561b8539-cb84-42f0-97f2-2c94839777e3"
+   },
+   {
+    "name": "Endrek Sahr, Master Breeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "123490fb-5908-45f2-b376-7959ccdf9c3e"
+   },
+   {
+    "name": "Evernight Shade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "96ab331f-41eb-40af-b02d-1df0c5760e85"
+   },
+   {
+    "name": "Falkenrath Noble",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2d97757e-f1fb-4ce6-9e14-3deedda7a03a"
+   },
+   {
+    "name": "Forsaken Miner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.2,
+    "id": "1679f74d-00f8-436c-9f8c-aa3f843a546c"
+   },
+   {
+    "name": "Geralf's Messenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.41,
+    "id": "bffaad78-97ff-431f-bfb0-e96c7558f974"
+   },
+   {
+    "name": "Gravecrawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.03,
+    "id": "6987d609-ba0f-42bf-9b61-bdfb943c03b5"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Hancock, Ghoulish Mayor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "39bda1b4-3f02-4cbc-9573-f5b6e6c991d5"
+   },
+   {
+    "name": "Ichor Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.58,
+    "id": "2013aed6-7415-4bf0-a3bb-46d6beecbaff"
+   },
+   {
+    "name": "Jadar, Ghoulcaller of Nephalia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.65,
+    "id": "49d5d62b-72ed-446a-b280-ad04c38bdd0c"
+   },
+   {
+    "name": "K'rrik, Son of Yawgmoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.22,
+    "id": "4f087b1c-97e0-4379-a94d-beac53685314"
+   },
+   {
+    "name": "Leaden Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "3a709559-fec3-44f4-a2bf-3396989b9189"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Ogre Slumlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "76995067-81a3-41c5-bc95-bfa5a953700d"
+   },
+   {
+    "name": "Ophiomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.43,
+    "id": "baf793b6-9612-43f3-9f1b-2e53e81cb89f"
+   },
+   {
+    "name": "Pawn of Ulamog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.76,
+    "id": "c1b0377c-efd6-4fab-89f0-b219ca2c4c22"
+   },
+   {
+    "name": "Pitiless Plunderer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.53,
+    "id": "1ac61e84-94d6-4ff7-a00f-29de93f09a38"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Sengir Autocrat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "83fa8a17-ff86-465e-9092-0968081f4e28"
+   },
+   {
+    "name": "Sifter of Skulls",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.61,
+    "id": "be57a5aa-44f1-483f-9274-aa68f5a2bf1f"
+   },
+   {
+    "name": "Sightless Ghoul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "018bd4ae-cdea-410d-9ce6-6a70f12de966"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Tenacious Dead",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "7d88901c-3fa8-4b73-a584-3efa118338f1"
+   },
+   {
+    "name": "Vengeful Bloodwitch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bd0c12dd-f138-45c0-9614-d83a1d8e8399"
+   },
+   {
+    "name": "Vindictive Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "335cf2ae-90c3-407e-9e4a-5e18aab74744"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Blight Mound",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "dc060028-e01c-4bc7-8b52-7d0e2a350061"
+   },
+   {
+    "name": "Dreadhorde Invasion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "9bbfad2d-a3b5-4119-aea4-0793b7a9da88"
+   },
+   {
+    "name": "Nest of Scarabs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 5.33,
+    "id": "97aa6b45-055a-411e-b2db-b373a4d3826d"
+   },
+   {
+    "name": "Open the Graves",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.53,
+    "id": "130978d1-0b20-4dfa-85f5-3ff2bc2cfda3"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.15,
+    "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Defile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.28,
+    "id": "5bcb4398-edd1-41a7-a496-b12bce22ceb6"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Mausoleum Secrets",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.75,
+    "id": "26f7cf38-78cc-4139-9f2a-4dd0be7d9da8"
+   },
+   {
+    "name": "Tragic Slip",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "132ccc20-cb42-4474-b747-7e41a661060e"
+   },
+   {
+    "name": "Black Sun's Zenith",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "eda98f51-a918-4ef7-a123-7d4200c79620"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "d650dd8c-edd8-44e4-ae95-aaaf84557a72"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Final Parting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.48,
+    "id": "94f24b7c-4952-4abc-aaba-22a529012468"
+   },
+   {
+    "name": "Infectious Inquiry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "0a10f284-b043-4307-bdc7-6dad47cc9221"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   5,
+   9,
+   18,
+   14,
+   9,
+   6,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 9
+  },
+  "usd": 83,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Mikaeus, the Unhallowed",
+   "id": "854704df-72b8-46b0-8fc9-21f9e3bb7c27",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.42,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Phyrexian Tower",
+   "id": "e823fdf2-4cec-4a1d-aedd-ed64ead7ab04",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.29,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Nether Traitor",
+   "id": "fae5d1cb-ead9-41e1-84ce-2f06dc8cf6ba",
+   "usd": 0.97,
+   "cmc": 2,
+   "type": "Creature — Spirit",
+   "synergy": 0.35,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.21,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.28,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Necroskitter",
+   "id": "1743ff46-7bfe-46f7-a2cf-170dd92bf28f",
+   "usd": 0.38,
+   "cmc": 3,
+   "type": "Creature — Elemental",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Jet Medallion",
+   "id": "d423365c-a32c-4060-b178-3221e3200387",
+   "usd": 18.43,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.12,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Culling the Weak",
+   "id": "81021bbd-d4c8-450e-843e-ab53dcb4dfc2",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Yawgmoth, Thran Physician",
+    "Zulaport Cutthroat",
+    "Pawn of Ulamog"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "1385-4279-4314--216"
+  },
+  {
+   "cards": [
+    "Yawgmoth, Thran Physician",
+    "Blood Artist",
+    "Pawn of Ulamog"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "2842-4279-4314--216"
+  },
+  {
+   "cards": [
+    "Yawgmoth, Thran Physician",
+    "Bastion of Remembrance",
+    "Pawn of Ulamog"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "3025-4279-4314--216"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+   "large": "https://cards.scryfall.io/large/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+   "png": "https://cards.scryfall.io/png/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.png?1783906392",
+   "art": "https://cards.scryfall.io/art_crop/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+   "border": "https://cards.scryfall.io/border_crop/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392"
+  },
+  "set": "Final Fantasy: Through the Ages",
+  "artist": "Yoshitaka Amano"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy: Through the Ages",
+   "setCode": "fca",
+   "released": "2025-06-13",
+   "artist": "Yoshitaka Amano",
+   "illustration": "8adc9ffc-7654-4fa9-af20-d21b72d57eac",
+   "usd": 25.97,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fca/11/yawgmoth-thran-physician?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+     "large": "https://cards.scryfall.io/large/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+     "png": "https://cards.scryfall.io/png/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.png?1783906392",
+     "art": "https://cards.scryfall.io/art_crop/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+     "border": "https://cards.scryfall.io/border_crop/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Dominaria Remastered",
+   "setCode": "dmr",
+   "released": "2023-01-13",
+   "artist": "Greg Staples",
+   "illustration": "1a45f4ea-cc66-4944-b03b-92a4b8e7a30f",
+   "usd": 24.87,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmr/431/yawgmoth-thran-physician?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/9/09ed98e1-898b-494b-a27d-7c1ab28cd9f1.jpg?1783918331",
+     "large": "https://cards.scryfall.io/large/front/0/9/09ed98e1-898b-494b-a27d-7c1ab28cd9f1.jpg?1783918331",
+     "png": "https://cards.scryfall.io/png/front/0/9/09ed98e1-898b-494b-a27d-7c1ab28cd9f1.png?1783918331",
+     "art": "https://cards.scryfall.io/art_crop/front/0/9/09ed98e1-898b-494b-a27d-7c1ab28cd9f1.jpg?1783918331",
+     "border": "https://cards.scryfall.io/border_crop/front/0/9/09ed98e1-898b-494b-a27d-7c1ab28cd9f1.jpg?1783918331"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Dominaria Remastered",
+   "setCode": "dmr",
+   "released": "2023-01-13",
+   "artist": "Mark Winters",
+   "illustration": "b7ae43df-a9b6-4e11-9053-a4309c0e9df0",
+   "usd": 23.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmr/315/yawgmoth-thran-physician?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/e/4ef603c2-b09c-40e9-b3ab-fceb4964aafd.jpg?1787730730",
+     "large": "https://cards.scryfall.io/large/front/4/e/4ef603c2-b09c-40e9-b3ab-fceb4964aafd.jpg?1787730730",
+     "png": "https://cards.scryfall.io/png/front/4/e/4ef603c2-b09c-40e9-b3ab-fceb4964aafd.png?1787730730",
+     "art": "https://cards.scryfall.io/art_crop/front/4/e/4ef603c2-b09c-40e9-b3ab-fceb4964aafd.jpg?1787730730",
+     "border": "https://cards.scryfall.io/border_crop/front/4/e/4ef603c2-b09c-40e9-b3ab-fceb4964aafd.jpg?1787730730"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria Remastered",
+   "setCode": "dmr",
+   "released": "2023-01-13",
+   "artist": "Mark Winters",
+   "illustration": "b7ae43df-a9b6-4e11-9053-a4309c0e9df0",
+   "usd": 26.76,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmr/110/yawgmoth-thran-physician?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.jpg?1783918469",
+     "large": "https://cards.scryfall.io/large/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.jpg?1783918469",
+     "png": "https://cards.scryfall.io/png/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.png?1783918469",
+     "art": "https://cards.scryfall.io/art_crop/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.jpg?1783918469",
+     "border": "https://cards.scryfall.io/border_crop/front/b/5/b5a79f5d-d0df-4799-ac3a-84305e3af0c9.jpg?1783918469"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Yawgmoth lidera um deck mono-preto de Humanos que sacrifica as próprias criaturas pra drenar a vida dos outros, ganhando vida a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Yawgmoth custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Nest of Scarabs, Butcher Ghoul, Geralf's Messenger."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Nest of Scarabs",
+   "Butcher Ghoul",
+   "Geralf's Messenger",
+   "Zulaport Cutthroat"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "10 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 10
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "14 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 14
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 2,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 14,
+   "lifegain": 10
+  },
+  "ability": {
+   "does": "Pagando 1 de vida e sacrificando outra criatura, você coloca um marcador -1/-1 numa criatura e compra uma carta. Pagando 2 e descartando, faz proliferar.",
+   "use": "Use criaturas que voltam ao morrer e fichas. Cada sacrifício compra uma carta e enfraquece os oponentes."
+  }
+ }
+}

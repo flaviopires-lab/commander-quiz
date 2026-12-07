@@ -1,0 +1,914 @@
+{
+ "name": "Vorinclex, Voice of Hunger",
+ "slug": "vorinclex-voice-of-hunger",
+ "colors": [
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 1106,
+ "type": "Legendary Creature — Phyrexian Praetor",
+ "cmc": 8,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/f/9fe3af8c-109d-486c-aa34-3f023abda5b7.jpg?1783935514",
+  "art": "https://cards.scryfall.io/art_crop/front/9/f/9fe3af8c-109d-486c-aa34-3f023abda5b7.jpg?1783935514",
+  "small": "https://cards.scryfall.io/small/front/9/f/9fe3af8c-109d-486c-aa34-3f023abda5b7.jpg?1783935514"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 56,
+ "strategies": {
+  "stompy": 1,
+  "poison": 0.13,
+  "control": 0.57,
+  "combo": 0.13
+ },
+ "motors": {
+  "landfall": 0.5,
+  "counters": 0.3
+ },
+ "table": {
+  "aggro": 0.17,
+  "engine": 1,
+  "reactive": 0.57
+ },
+ "tribes": {},
+ "topTags": [
+  "Ramp",
+  "Stax",
+  "Lands Matter",
+  "+1/+1 Counters",
+  "Big Mana",
+  "Aggro"
+ ],
+ "oracle": "Trample\nWhenever you tap a land for mana, add one mana of any type that land produced.\nWhenever an opponent taps a land for mana, that land doesn't untap during its controller's next untap step.",
+ "manaCost": "{6}{G}{G}",
+ "scryfall": "https://scryfall.com/card/ima/189/vorinclex-voice-of-hunger?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vorinclex-voice-of-hunger",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Omnath, Locus of Mana",
+  "Selvala, Heart of the Wilds",
+  "Jin-Gitaxias, Core Augur",
+  "Elesh Norn, Grand Cenobite",
+  "Sheoldred, Whispering One",
+  "Urabrask the Hidden"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Heaped Harvest",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3b5349db-0e0a-4b15-886e-0db403ef49cb"
+   },
+   {
+    "name": "Lightning Greaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.43,
+    "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78"
+   },
+   {
+    "name": "Meltstrider's Gear",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "d75629cb-91e2-46fa-9c80-6feb29e1ceb8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Forest",
+    "qty": 33,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Lair of the Hydra",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "69cdb2ff-f7cf-4cb1-943a-f663daa46409"
+   },
+   {
+    "name": "Llanowar Reborn",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "284e165e-9ab6-47fc-9685-0fb03de237df"
+   },
+   {
+    "name": "Reliquary Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.67,
+    "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9"
+   },
+   {
+    "name": "Ankle Biter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "424972d6-3b2c-449b-b786-749a77020fa1"
+   },
+   {
+    "name": "Arboreal Grazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "9eb7b2ae-a364-485b-ae75-10dbb0af5541"
+   },
+   {
+    "name": "Azusa, Lost but Seeking",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "3ab9ec17-efcf-489d-a2db-52ada3145d61"
+   },
+   {
+    "name": "Beanstalk Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "71096773-69dd-4fb7-a088-e0fe096eaf6b"
+   },
+   {
+    "name": "Blooming Stinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "2ee859bd-d99c-4b1d-9372-7ff4fc1e8c6a"
+   },
+   {
+    "name": "Citanul Stalwart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "a842a945-21d9-432c-b970-6da65b16f309"
+   },
+   {
+    "name": "Copper Host Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.25,
+    "id": "af527344-9d88-4641-8f6d-0263a6797df3"
+   },
+   {
+    "name": "Deadly Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "d432d17e-052b-4a81-bad8-14babf6e593f"
+   },
+   {
+    "name": "Dungrove Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.76,
+    "id": "b8b4ebbf-1613-42a0-97ff-2f36dc8d984a"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Elvish Pioneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "88244522-1cf3-40a6-9ff7-bb78f2151b60"
+   },
+   {
+    "name": "Fang of Shigeki",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "2dd0fef1-209f-4de5-a736-8f9bca2faa0a"
+   },
+   {
+    "name": "Fierce Empath",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "28a1dd7f-2e42-4062-a941-b489b98a49fc"
+   },
+   {
+    "name": "Gatecreeper Vine",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "e1ebaed7-b3d5-4eb8-93f7-3a65fd7b89b6"
+   },
+   {
+    "name": "Grasping Longneck",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "7fddcd48-3efe-4b56-9d69-9659b3dc6021"
+   },
+   {
+    "name": "Keeper of Fables",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3e7d8c13-bfab-4501-8773-64adbfeb0957"
+   },
+   {
+    "name": "Leatherback Baloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "55f97b4c-42c7-4986-a150-0b8de11f0537"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Llanowar Tribe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "407c1b95-dc0c-4154-a441-fe25537df45c"
+   },
+   {
+    "name": "Loot, Exuberant Explorer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.96,
+    "id": "09980ce6-425b-4e03-94d0-0f02043cb361"
+   },
+   {
+    "name": "Ojer Kaslem, Deepest Growth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 6.51,
+    "id": "0cbc43a3-8cba-4988-9de1-c89aedd79ada"
+   },
+   {
+    "name": "Predator Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "333b3cca-ebbf-4ceb-a6a5-3d49cb2e143a"
+   },
+   {
+    "name": "Primal Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "e928f694-c53b-46c5-8390-fa24b53f559c"
+   },
+   {
+    "name": "Rampaging Brontodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.36,
+    "id": "ea3f71d6-e333-4e50-9545-deb73749413c"
+   },
+   {
+    "name": "Sakura-Tribe Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.33,
+    "id": "9cbdda50-8a27-4094-849d-b6f66def82ce"
+   },
+   {
+    "name": "Skyshroud Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.94,
+    "id": "9a2fd9e5-1986-4998-b08c-80897b9b27e7"
+   },
+   {
+    "name": "Skystinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "dfea9941-3675-4c0f-bc4d-981c28deed36"
+   },
+   {
+    "name": "Strangleroot Geist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "bf1fb137-205c-480f-b6dc-dfa137793ae3"
+   },
+   {
+    "name": "Summon: Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.64,
+    "id": "5ce6ea96-7293-496d-b9c8-8ed6d6109a4d"
+   },
+   {
+    "name": "Thornweald Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "189f6199-f2fe-49a5-89ca-3c4cb39fbf2b"
+   },
+   {
+    "name": "Titanoth Rex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.31,
+    "id": "9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88"
+   },
+   {
+    "name": "Tukatongue Thallid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "d90794bf-2d48-4a53-8197-b931d26292fb"
+   },
+   {
+    "name": "Wall of Tanglecord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "792e2aed-ce6e-4fa1-a31c-a4574e5cf1f5"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Yedora, Grave Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "7b852b55-bee1-46fc-87e4-5c01b90bbd43"
+   },
+   {
+    "name": "Abundant Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f9987dad-cc10-42c6-a0f3-8755b32a3b21"
+   },
+   {
+    "name": "Boseiju Reaches Skyward",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "1144014b-f13b-4397-97ed-a8de46371a2c"
+   },
+   {
+    "name": "Case of the Locked Hothouse",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 3.14,
+    "id": "0929a1bd-e35c-4ca5-8c8c-dd304cf4b830"
+   },
+   {
+    "name": "Druid Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.49,
+    "id": "09278e95-eaae-4cd4-a0d8-a2d15b0abb58"
+   },
+   {
+    "name": "Season of Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "65b9a718-01b9-46b2-85eb-55f6206ee5e4"
+   },
+   {
+    "name": "Wolfwillow Haven",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "72b886c3-234c-49ce-9a11-456c1e8f092f"
+   },
+   {
+    "name": "Blossoming Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "3cce80d0-b937-4325-a603-1278c110f244"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Nature's Claim",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.84,
+    "id": "d24b6640-ef2f-4c92-beb3-afdf78f9c2d5"
+   },
+   {
+    "name": "Pulse of Murasa",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a4b9f8f4-d704-4f16-8495-cf8185285859"
+   },
+   {
+    "name": "Nissa, Vital Force",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 3.24,
+    "id": "bbaaa98a-ec40-4ff1-8762-a719cf1c475d"
+   },
+   {
+    "name": "Wrenn and Seven",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 2.31,
+    "id": "302f0dc1-88ab-4961-b78c-fbe7980dca18"
+   },
+   {
+    "name": "Bala Ged Recovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 6.74,
+    "id": "c5cb3052-358d-44a7-8cfd-cd31b236494a"
+   },
+   {
+    "name": "Broken Bond",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "b4dcb59f-2a47-4461-9831-204ad15696b5"
+   },
+   {
+    "name": "Bushwhack",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "03ebdb36-55e0-49dd-a514-785fbeb4ae19"
+   },
+   {
+    "name": "Commune with Beavers",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "784287c2-43c5-4210-93ae-cdd33b9acb1b"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Over the Edge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "23dddddb-5409-4c28-bf32-e6473f2cc620"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Say Its Name",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "94c58683-b5f2-4863-9562-6f6be1ec21fe"
+   }
+  ],
+  "curve": [
+   4,
+   15,
+   17,
+   13,
+   3,
+   6,
+   0,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 35,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 4,
+   "Planeswalkers": 2,
+   "Feitiços": 10
+  },
+  "usd": 56,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Nyxbloom Ancient",
+   "id": "a391da36-0b40-46ea-b771-50d2b920207e",
+   "usd": 27.45,
+   "cmc": 7,
+   "type": "Enchantment Creature — Elemental",
+   "synergy": 0.39,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Omnath, Locus of Mana",
+   "id": "acf0cab3-da50-4561-8797-cd179af39216",
+   "usd": 3.81,
+   "cmc": 3,
+   "type": "Legendary Creature — Elemental",
+   "synergy": 0.39,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Skyshroud Claim",
+   "id": "71081c50-6498-4d45-a60a-6ec6e192d89f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.3,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Apex Devastator",
+   "id": "8fa281e1-5c48-4bba-b8e9-88c6f5f53abb",
+   "usd": 7.51,
+   "cmc": 10,
+   "type": "Creature — Chimera Hydra",
+   "synergy": 0.33,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Archetype of Endurance",
+   "id": "3145ca68-7a9d-4161-9456-518591251b56",
+   "usd": 1.12,
+   "cmc": 8,
+   "type": "Enchantment Creature — Boar",
+   "synergy": 0.35,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Garruk's Uprising",
+   "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.2,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nissa, Who Shakes the World",
+   "id": "f857bbe4-5619-4733-a0c7-69700f2ef4f3",
+   "usd": 3.34,
+   "cmc": 5,
+   "type": "Legendary Planeswalker — Nissa",
+   "synergy": 0.29,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Kodama's Reach",
+   "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d",
+   "usd": 2.06,
+   "cmc": 3,
+   "type": "Sorcery — Arcane",
+   "synergy": 0.19,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Ashaya, Soul of the Wild",
+    "Magus of the Candelabra",
+    "Vorinclex, Voice of Hunger"
+   ],
+   "results": [
+    "Infinite mana lands you control can produce",
+    "Infinite green mana"
+   ],
+   "id": "539-2203-4657"
+  },
+  {
+   "cards": [
+    "Vorinclex, Voice of Hunger",
+    "Magus of the Candelabra",
+    "Staff of Domination"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Infinite lifegain"
+   ],
+   "id": "2203-2645-4657"
+  },
+  {
+   "cards": [
+    "Springheart Nantuko",
+    "Dryad Arbor",
+    "Concordant Crossroads",
+    "Vorinclex, Voice of Hunger"
+   ],
+   "results": [
+    "Infinite creature tokens with haste",
+    "Infinite creature ETB",
+    "Infinite landfall triggers"
+   ],
+   "id": "1322-2203-2366-5702"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461",
+   "large": "https://cards.scryfall.io/large/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461",
+   "png": "https://cards.scryfall.io/png/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.png?1786456461",
+   "art": "https://cards.scryfall.io/art_crop/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461",
+   "border": "https://cards.scryfall.io/border_crop/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Nakamura8"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-08-10",
+   "artist": "Nakamura8",
+   "illustration": "9f4cc9fd-cc12-4263-bace-480be5e40b3f",
+   "usd": 27.93,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2439/vorinclex-voice-of-hunger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461",
+     "large": "https://cards.scryfall.io/large/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461",
+     "png": "https://cards.scryfall.io/png/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.png?1786456461",
+     "art": "https://cards.scryfall.io/art_crop/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461",
+     "border": "https://cards.scryfall.io/border_crop/front/6/a/6aebcc3b-504e-40fc-b232-a2aa21a0521b.jpg?1786456461"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-05-13",
+   "artist": "Aaron J. Riley & Scott Okumura",
+   "illustration": "aa60e8d5-9bf4-4d62-8bb9-22ded7f0f584",
+   "usd": 20.92,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1623/vorinclex-voice-of-hunger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/8/182dc47c-897e-4922-ba9d-80204bed7b5a.jpg?1783911482",
+     "large": "https://cards.scryfall.io/large/front/1/8/182dc47c-897e-4922-ba9d-80204bed7b5a.jpg?1783911482",
+     "png": "https://cards.scryfall.io/png/front/1/8/182dc47c-897e-4922-ba9d-80204bed7b5a.png?1783911482",
+     "art": "https://cards.scryfall.io/art_crop/front/1/8/182dc47c-897e-4922-ba9d-80204bed7b5a.jpg?1783911482",
+     "border": "https://cards.scryfall.io/border_crop/front/1/8/182dc47c-897e-4922-ba9d-80204bed7b5a.jpg?1783911482"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "JungShan",
+   "illustration": "d95bade6-d0ab-45ab-be20-4c9635709fb5",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/159z/vorinclex-voice-of-hunger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/2/02831922-f225-4cc6-8797-aef31265b1cd.jpg?1783916804",
+     "large": "https://cards.scryfall.io/large/front/0/2/02831922-f225-4cc6-8797-aef31265b1cd.jpg?1783916804",
+     "png": "https://cards.scryfall.io/png/front/0/2/02831922-f225-4cc6-8797-aef31265b1cd.png?1783916804",
+     "art": "https://cards.scryfall.io/art_crop/front/0/2/02831922-f225-4cc6-8797-aef31265b1cd.jpg?1783916804",
+     "border": "https://cards.scryfall.io/border_crop/front/0/2/02831922-f225-4cc6-8797-aef31265b1cd.jpg?1783916804"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Karl Kopinski",
+   "illustration": "3f5f3485-3d63-4249-ae25-0bac6ae5f347",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/94/vorinclex-voice-of-hunger?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/b/5bad83b2-3b03-441a-8cbd-5a5317bfa5ea.jpg?1783916843",
+     "large": "https://cards.scryfall.io/large/front/5/b/5bad83b2-3b03-441a-8cbd-5a5317bfa5ea.jpg?1783916843",
+     "png": "https://cards.scryfall.io/png/front/5/b/5bad83b2-3b03-441a-8cbd-5a5317bfa5ea.png?1783916843",
+     "art": "https://cards.scryfall.io/art_crop/front/5/b/5bad83b2-3b03-441a-8cbd-5a5317bfa5ea.jpg?1783916843",
+     "border": "https://cards.scryfall.io/border_crop/front/5/b/5bad83b2-3b03-441a-8cbd-5a5317bfa5ea.jpg?1783916843"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vorinclex lidera um deck mono-verde que coloca em campo monstros que ninguém segura, jogando terrenos que disparam efeitos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vorinclex custa 8 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Azusa, Lost but Seeking, Wood Elves, Harmonize."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Azusa, Lost but Seeking",
+   "Wood Elves",
+   "Harmonize",
+   "Llanowar Tribe"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 23 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 27
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 27,
+   "tutor": 2,
+   "graveyard": 6,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Atropelar. Seus terrenos geram mana em dobro. Terrenos virados dos oponentes não desviram no próximo turno.",
+   "use": "Acelere sua mana e trave a dos oponentes."
+  }
+ }
+}

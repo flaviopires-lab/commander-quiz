@@ -1,0 +1,920 @@
+{
+ "name": "Sin, Unending Cataclysm",
+ "slug": "sin-unending-cataclysm",
+ "colors": [
+  "G",
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1585,
+ "type": "Legendary Creature — Leviathan Avatar",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341",
+  "art": "https://cards.scryfall.io/art_crop/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341",
+  "small": "https://cards.scryfall.io/small/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 139,
+ "strategies": {
+  "voltron": 0.15,
+  "stompy": 0.1,
+  "combo": 0.07
+ },
+ "motors": {
+  "counters": 1
+ },
+ "table": {
+  "engine": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Voltron",
+  "Counters Matter",
+  "Ramp",
+  "Combo",
+  "Proliferate"
+ ],
+ "oracle": "Flying, trample\nAs Sin enters, remove all counters from any number of artifacts, creatures, and enchantments. Sin enters with X +1/+1 counters on it, where X is twice the number of counters removed this way.\nWhen Sin dies, put its counters on target creature you control, then shuffle this card into its owner's library.",
+ "manaCost": "{5}{G}{U}",
+ "scryfall": "https://scryfall.com/card/fic/95/sin-unending-cataclysm?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sin-unending-cataclysm",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Roalesk, Apex Hybrid",
+  "Reyhan, Last of the Abzan",
+  "Vorel of the Hull Clade",
+  "Ezuri, Claw of Progress",
+  "Toothy, Imaginary Friend",
+  "Prime Speaker Zegana"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Atmospheric Greenhouse",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "bf05e378-7a0c-49e3-8c6e-c0fd56796434"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Everflowing Chalice",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "fa293bcc-39aa-4642-8e34-6e4fbb30f962"
+   },
+   {
+    "name": "Lightning Greaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.43,
+    "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "The Millennium Calendar",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.83,
+    "id": "deabba7f-05ef-41cf-ae3a-d950d051cf1e"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Flooded Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "df797e0d-8ae2-4fdb-a33d-4ba7852b0172"
+   },
+   {
+    "name": "Forest",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hinterland Harbor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "be99af65-ca51-48f4-a004-baf21e267cc8"
+   },
+   {
+    "name": "Island",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Overflowing Basin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "6357d665-2b28-4747-ab43-b90176d78d42"
+   },
+   {
+    "name": "Tangled Islet",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "bb1920f1-aab3-4066-8be9-029102886d03"
+   },
+   {
+    "name": "Temple of Mystery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d6389dee-0095-4e35-98fb-ba36aec8b8c4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Vineglimmer Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cc43a85a-9b96-442b-acd1-cbf114a0543c"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Altered Ego",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "d51e076a-be33-4b2b-b52f-fe7b5bc56206"
+   },
+   {
+    "name": "Bane of Progress",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.39,
+    "id": "54c98a43-d358-4bb5-ba65-dff25c2f12ea"
+   },
+   {
+    "name": "Beast, Erudite Aerialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "a92a95d2-9529-417a-b7d5-b4244d7fdca7"
+   },
+   {
+    "name": "Blue Marvel, Adam Brashear",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "de5c8482-462a-49ee-ae4d-1e0e8e0a4b97"
+   },
+   {
+    "name": "Brawn, Amadeus Cho",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "813ef553-28f2-46d5-b14b-76ebcbe061d4"
+   },
+   {
+    "name": "Bushmaster, Coiled Henchman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "0e249024-f9d6-459e-ac2e-53209abb7d53"
+   },
+   {
+    "name": "Chasm Skulker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "794e01e7-430c-43cf-ba2b-1028cd088148"
+   },
+   {
+    "name": "Drix Fatemaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "1beb7566-305e-4091-bdc4-cf4c789ac05a"
+   },
+   {
+    "name": "Duskshell Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "66a3918e-978e-4bfb-ba83-6519704dee92"
+   },
+   {
+    "name": "Fathom Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "22be6c55-f95e-498e-b6d2-65b7ed57d2d3"
+   },
+   {
+    "name": "Forgotten Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479"
+   },
+   {
+    "name": "Generous Patron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.9,
+    "id": "59ea095b-af0e-4178-b6f4-816abb635fc0"
+   },
+   {
+    "name": "Incubation Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.35,
+    "id": "b3d8c95e-09b9-46d6-80e9-95adb2c2ea9d"
+   },
+   {
+    "name": "Kami of Whispered Hopes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.82,
+    "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3"
+   },
+   {
+    "name": "Kid Loki",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "5c9ff69e-6489-49f3-b401-64856f0b7c11"
+   },
+   {
+    "name": "Kimahri, Valiant Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "60078126-4ee4-41c1-b249-d2e9f0276766"
+   },
+   {
+    "name": "Lulu, Stern Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "9c0b1d5d-2b10-4dde-bb95-8cbf780cca97"
+   },
+   {
+    "name": "Maester Seymour",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "f6a4267b-aa76-4dec-bc72-252236c44968"
+   },
+   {
+    "name": "Mister Hyde, Monster Within",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "3cf30476-ed92-4dc2-86b7-2b5fd60a2de7"
+   },
+   {
+    "name": "Rampant Rejuvenator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.79,
+    "id": "16b06b17-f256-428f-9bed-f115af270f27"
+   },
+   {
+    "name": "Reed Richards, Smartest Man",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "040dfd14-57e1-4f28-a42b-6d8874b44fea"
+   },
+   {
+    "name": "Rikku, Resourceful Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 74.39,
+    "id": "b62cd4af-7d7a-4b0b-b2d6-2086281c7b21"
+   },
+   {
+    "name": "Summon: Magus Sisters",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "76a8cae7-e6ea-45eb-be8d-0e6a29b98aa6"
+   },
+   {
+    "name": "Topiary Lecturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "4f16a1c2-0a80-45e4-b025-3aa0c0b03812"
+   },
+   {
+    "name": "Tromell, Seymour's Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "0f4f6de2-1c3d-4f3b-b999-70879f9cbb26"
+   },
+   {
+    "name": "Vorel of the Hull Clade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "82c8cac8-29ce-43cc-bdb4-428c614d8545"
+   },
+   {
+    "name": "Bred for the Hunt",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "d11dffef-98c8-400d-98a2-d4fa506f18c7"
+   },
+   {
+    "name": "Claim the Kingdom",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "cf13bfb1-5b44-4363-8de9-ece234233870"
+   },
+   {
+    "name": "Greater Good",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9"
+   },
+   {
+    "name": "Hardened Scales",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.61,
+    "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55"
+   },
+   {
+    "name": "Inexorable Tide",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.39,
+    "id": "40441345-23ca-47e4-b349-bd13d986e41e"
+   },
+   {
+    "name": "Simic Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.88,
+    "id": "fec1ffcd-84d3-44b3-b1d5-b33a4fee348a"
+   },
+   {
+    "name": "Sphere Grid",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 4.94,
+    "id": "51188b1d-cb45-40f7-a3c2-5652b0679e02"
+   },
+   {
+    "name": "Training Regimen",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "a27aee6d-1fc3-4307-bb16-b964d723fe2f"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Brainstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "135275a1-0ce7-417f-813f-5034cff5f119"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Ram Through",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "44063a90-e4cf-4bcd-a128-792de15371a7"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Repulsive Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "71701c28-f113-4d38-8fd3-a19cd9749661"
+   },
+   {
+    "name": "Voidslime",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "87e802b0-52a1-4108-ab4c-cb8ddc27e000"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Curse of the Swine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "91eb9067-0bc7-4497-ba9c-c1ea41e5a379"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Go Nuts!",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "152a7b5b-2d95-45d3-8fd9-0ca1d5a79f8b"
+   },
+   {
+    "name": "Growth Curve",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "1675a445-86ae-413b-b95a-a1c254a7f252"
+   },
+   {
+    "name": "Nature's Lore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.87,
+    "id": "6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d"
+   },
+   {
+    "name": "Preordain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.88,
+    "id": "dd29a0e5-c1de-4e8a-8866-715e9f9cde1f"
+   },
+   {
+    "name": "Tezzeret's Gambit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "29ad5bb3-927d-41d0-a000-3826ea117e52"
+   },
+   {
+    "name": "Three Visits",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 5.43,
+    "id": "99bf792f-963e-4509-8d3c-7db129c6a77f"
+   }
+  ],
+  "curve": [
+   7,
+   5,
+   20,
+   15,
+   10,
+   4,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 26,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 10
+  },
+  "usd": 139,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Zimone, Paradox Sculptor",
+   "id": "20ccbfdd-ddae-440c-9bc0-38b15a56fdd1",
+   "usd": 2.98,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Wizard",
+   "synergy": 0.53,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Gyre Sage",
+   "id": "be573ae7-967a-4b98-9058-ec3ff82ff63f",
+   "usd": 1.84,
+   "cmc": 2,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.52,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Managorger Hydra",
+   "id": "e9c124d7-b4b1-43cf-9830-1244053cc056",
+   "usd": 1.36,
+   "cmc": 3,
+   "type": "Creature — Hydra",
+   "synergy": 0.53,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Earth Crystal",
+   "id": "d585e218-3dc8-4fbd-8ad2-795fbc9b2155",
+   "usd": 13.61,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.51,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Branching Evolution",
+   "id": "c0f1a736-8b12-4f58-a031-bf1733f65c51",
+   "usd": 6.42,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.47,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Deepglow Skate",
+   "id": "6fb36f7b-6d31-413d-8392-ae4f8ca3c0c4",
+   "usd": 0.85,
+   "cmc": 5,
+   "type": "Creature — Fish",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "The Ozolith",
+   "id": "9341ed06-53db-4604-b60a-3ea9129afbc2",
+   "usd": 56.84,
+   "cmc": 1,
+   "type": "Legendary Artifact",
+   "synergy": 0.45,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Evolution Sage",
+   "id": "1d58d08d-cd62-416d-8d8e-7d9c56d5c4da",
+   "usd": 2.83,
+   "cmc": 3,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.39,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Sin, Unending Cataclysm",
+    "Body of Research",
+    "Sage of Hours"
+   ],
+   "results": [
+    "Lock",
+    "Near-infinite turns"
+   ],
+   "id": "648-1494-6730"
+  },
+  {
+   "cards": [
+    "Sin, Unending Cataclysm",
+    "Verdant Succession",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite colored mana"
+   ],
+   "id": "4050-4215-6730"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309",
+   "large": "https://cards.scryfall.io/large/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309",
+   "png": "https://cards.scryfall.io/png/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.png?1783906309",
+   "art": "https://cards.scryfall.io/art_crop/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309",
+   "border": "https://cards.scryfall.io/border_crop/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309"
+  },
+  "set": "Final Fantasy Commander",
+  "artist": "Aldo Domínguez"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Aldo Domínguez",
+   "illustration": "e58f3d6c-507e-4e60-8bc1-145b317cb3ca",
+   "usd": 0.96,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/185/sin-unending-cataclysm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309",
+     "large": "https://cards.scryfall.io/large/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309",
+     "png": "https://cards.scryfall.io/png/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.png?1783906309",
+     "art": "https://cards.scryfall.io/art_crop/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309",
+     "border": "https://cards.scryfall.io/border_crop/front/8/e/8e6e92aa-43bc-4be5-97a5-0817e7c3c9a9.jpg?1783906309"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-06-13",
+   "artist": "Aldo Domínguez",
+   "illustration": "e58f3d6c-507e-4e60-8bc1-145b317cb3ca",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/95/sin-unending-cataclysm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341",
+     "large": "https://cards.scryfall.io/large/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341",
+     "png": "https://cards.scryfall.io/png/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.png?1783906341",
+     "art": "https://cards.scryfall.io/art_crop/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341",
+     "border": "https://cards.scryfall.io/border_crop/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sin lidera um deck azul e verde (Simic) que transforma o próprio comandante num campeão imbatível, fazendo as criaturas crescerem a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sin custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: The Millennium Calendar, Forgotten Ancient, Fathom Mage."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "The Millennium Calendar",
+   "Forgotten Ancient",
+   "Fathom Mage",
+   "Vorel of the Hull Clade"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 3,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 11,
+   "tutor": 2,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 1,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Voa e tem atropelar. Ao entrar, tira todos os marcadores escolhidos e ganha o dobro. Quando morre, passa os marcadores a outra criatura.",
+   "use": "Use contra mesas com marcadores. Sin rouba todos."
+  }
+ }
+}

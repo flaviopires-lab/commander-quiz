@@ -1,0 +1,967 @@
+{
+ "name": "Ob Nixilis, Captive Kingpin",
+ "slug": "ob-nixilis-captive-kingpin",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 11004,
+ "type": "Legendary Creature — Demon",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/d/ddb68233-3683-41bd-9b6e-4f07a1b54244.jpg?1783916511",
+  "art": "https://cards.scryfall.io/art_crop/front/d/d/ddb68233-3683-41bd-9b6e-4f07a1b54244.jpg?1783916511",
+  "small": "https://cards.scryfall.io/small/front/d/d/ddb68233-3683-41bd-9b6e-4f07a1b54244.jpg?1783916511"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 64,
+ "strategies": {
+  "voltron": 0.19,
+  "aristocrats": 0.06,
+  "burn": 0.93,
+  "control": 0.06,
+  "combo": 1,
+  "spells": 0.49
+ },
+ "motors": {
+  "draw": 0.12,
+  "counters": 0.82,
+  "permanents": 0.14
+ },
+ "table": {
+  "aggro": 0.2,
+  "engine": 0.22,
+  "reactive": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Combo",
+  "Burn",
+  "+1/+1 Counters",
+  "Storm",
+  "Group Slug",
+  "Pingers"
+ ],
+ "oracle": "Flying, trample\nWhenever one or more opponents each lose exactly 1 life, put a +1/+1 counter on Ob Nixilis. Exile the top card of your library. Until your next end step, you may play that card.",
+ "manaCost": "{2}{B}{R}",
+ "scryfall": "https://scryfall.com/card/mat/41/ob-nixilis-captive-kingpin?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/ob-nixilis-captive-kingpin",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Prosper, Tome-Bound",
+  "Florian, Voldaren Scion",
+  "Ghyrson Starn, Kelermorph",
+  "Rakdos, Lord of Riots",
+  "Judith, the Scourge Diva",
+  "Laelia, the Blade Reforged"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Cryptolith Fragment",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "262b7b55-0b32-4c4f-a2ca-02f0b83fa7a2"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Unstable Amulet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9d9949f5-8d6c-4ea9-b203-99e8a57a6c60"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Jagged Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "5d809f5b-d965-4cb1-a9f8-2048f8534373"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Rakdos Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e1f01964-c610-4d0f-a2b4-f52e46dc50d2"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Sunscorched Desert",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "405434c7-9206-45b7-af0f-d59aae294d39"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Blisterspit Gremlin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "4ec65b97-d5c0-4609-8a60-3c4daa3e59c1"
+   },
+   {
+    "name": "Blood Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "fe88cbee-5f6c-47e0-8a84-192c4c2ca984"
+   },
+   {
+    "name": "Cinder Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "b6125689-0098-4e52-bed8-24840d22cdc1"
+   },
+   {
+    "name": "Coruscation Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.69,
+    "id": "dc2c1de0-6233-469a-be72-a050b97d2c8f"
+   },
+   {
+    "name": "Fate Unraveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.42,
+    "id": "30250c4d-2c16-4d03-874e-aec39d8e72a9"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Garna, Bloodfist of Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e7fe2e22-ce4e-4406-b03c-efc28e561c81"
+   },
+   {
+    "name": "Gideon the Oathless",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "c985b0d1-25bd-4069-aab7-a566ff27a8f6"
+   },
+   {
+    "name": "Goblin Fireslinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "c6f2399f-b26d-4fa2-a26d-874cb51e5742"
+   },
+   {
+    "name": "Kardur, Doomscourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9"
+   },
+   {
+    "name": "Kessig Flamebreather",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.37,
+    "id": "303ad78a-b02a-44dc-afe6-7f95781a5062"
+   },
+   {
+    "name": "Koth, the Geomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "54f64e95-5a97-4d7c-9939-7f33a3165562"
+   },
+   {
+    "name": "Laelia, the Blade Reforged",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.63,
+    "id": "2cb16354-1211-4230-90e2-4858ba68f348"
+   },
+   {
+    "name": "Mayhem Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "674f3a8a-4552-4289-b92a-06ce158f115c"
+   },
+   {
+    "name": "Nightshade Harvester",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "fac55604-3635-4af1-b9ca-10d1f89db504"
+   },
+   {
+    "name": "Rug of Smothering",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "a73d1cb0-d0dc-4f2a-9cf2-954d5889dd08"
+   },
+   {
+    "name": "Sawblade Scamp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "7f04c2e5-9100-439a-9aa4-28d388518e4a"
+   },
+   {
+    "name": "Screeching Soulbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "738667a1-c184-43ea-829f-49fbb69b6fc0"
+   },
+   {
+    "name": "Soot Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.23,
+    "id": "7df777c3-281b-4a2d-b852-4e2663672c06"
+   },
+   {
+    "name": "Spear Spewer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "dbee1daa-b4ba-49ee-bed1-e70fa09942a2"
+   },
+   {
+    "name": "Stormfist Crusader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.79,
+    "id": "0b420ce8-3dd1-430b-a090-4b4e8dcb6aa9"
+   },
+   {
+    "name": "Thermo-Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "78b194b3-108a-4152-bd37-52c302e25ad6"
+   },
+   {
+    "name": "Unruly Catapult",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "3dc275f8-f060-4c15-9b8f-63cf3857eaa7"
+   },
+   {
+    "name": "Witty Roastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "71d13f19-482b-4a2e-9692-b7d7caf2f9f5"
+   },
+   {
+    "name": "Ill-Gotten Inheritance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "abf2a55e-3112-452c-ac6a-6a3b9986ca99"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Manabarbs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 5.24,
+    "id": "adf081d5-e644-4f46-8bc8-a754b089acb4"
+   },
+   {
+    "name": "Pestilence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.61,
+    "id": "29d852c4-bd53-4a3b-b1e2-896917cbc27f"
+   },
+   {
+    "name": "Revenge of Ravens",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "3474289a-193e-452d-b248-e53ee99e22c0"
+   },
+   {
+    "name": "Roiling Vortex",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.36,
+    "id": "0b057eb7-8439-4d26-89df-c345ab2773e1"
+   },
+   {
+    "name": "Spiteful Visions",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 1.62,
+    "id": "3be610eb-790f-4f47-a92a-34fe704cc8e0"
+   },
+   {
+    "name": "Theater of Horrors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.65,
+    "id": "f0b88e4f-070f-48d1-a5f9-c22dfc7ab31b"
+   },
+   {
+    "name": "Underworld Dreams",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.23,
+    "id": "03919c86-1c4a-43b0-a2db-54ca6ae1ac57"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Armor of Shadows",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "32f5d5be-777f-4e7b-b18c-ce4a9cedb7d0"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Flick a Coin",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "673a67b2-fbb0-4be4-9edd-93946a583f23"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Gut Shot",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 5.06,
+    "id": "461987da-8860-4a04-8f93-d182523ca311"
+   },
+   {
+    "name": "Professor's Warning",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "862fded6-e474-4b20-86d8-fd9af5f25b1a"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Spikefield Hazard",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "a69541db-3f4e-412f-aa8e-dec1e74f74dc"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Ob Nixilis, the Hate-Twisted",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "14916e2d-73af-4747-a927-d2d4cb3e32db"
+   },
+   {
+    "name": "Cornered by Black Mages",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "688fcf8a-0a44-416a-8086-83acf9a6fe69"
+   },
+   {
+    "name": "End the Festivities",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 1.06,
+    "id": "bec748e6-7245-4a71-aeee-cefed8346948"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Grapeshot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "e3e2d90a-3557-49d5-9986-cb50fd31f396"
+   },
+   {
+    "name": "Light Up the Stage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "912b94c9-7200-452d-940f-df0a7cceb377"
+   },
+   {
+    "name": "Tectonic Hazard",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "5204c781-f568-4c7f-b3f7-ce4dd678689b"
+   },
+   {
+    "name": "Vicious Rumors",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "b1939952-608e-4786-beeb-a6ff0fa36624"
+   }
+  ],
+  "curve": [
+   4,
+   13,
+   19,
+   18,
+   8,
+   1,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 24,
+   "Encantamentos": 9,
+   "Mágicas instantâneas": 12,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 64,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Kederekt Parasite",
+   "id": "bc5da9e8-c070-4cf4-a21b-24ff2178d751",
+   "usd": 8.27,
+   "cmc": 1,
+   "type": "Creature — Horror",
+   "synergy": 0.73,
+   "inclusion": 0.84,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Razorkin Needlehead",
+   "id": "77cca794-a7ca-490b-a342-4d28605441dd",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.69,
+   "inclusion": 0.8,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Prosper, Tome-Bound",
+   "id": "d743336e-d5c7-4053-a23d-92ec7581f74e",
+   "usd": 7.55,
+   "cmc": 4,
+   "type": "Legendary Creature — Tiefling Warlock",
+   "synergy": 0.67,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Shadow of the Goblin",
+   "id": "854b6898-c480-435b-8952-a077c7977cec",
+   "usd": 0.46,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.59,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Scrawling Crawler",
+   "id": "35a75e5c-d0d3-48ca-87c4-364aec800dc0",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.55,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Orcish Bowmasters",
+   "id": "df829ad9-90dd-4bd1-b067-a3bdf4e2a878",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.51,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "All Will Be One",
+   "id": "6d75e1f4-bd63-428e-8e6e-131594b3ba44",
+   "usd": 15.63,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.53,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Mount Doom",
+   "id": "b5bc71a1-2344-4bc6-aa60-658cec19d0d6",
+   "usd": 6.61,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.48,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Lands"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Ob Nixilis, Captive Kingpin",
+    "All Will Be One"
+   ],
+   "results": [
+    "Exile your library",
+    "Infinite +1/+1 counters on a creature",
+    "Infinite damage"
+   ],
+   "id": "2390-4166"
+  },
+  {
+   "cards": [
+    "Ob Nixilis, Captive Kingpin",
+    "Agatha's Soul Cauldron",
+    "Walking Ballista"
+   ],
+   "results": [
+    "Exile your library",
+    "Infinite damage"
+   ],
+   "id": "3693-4166-4613"
+  },
+  {
+   "cards": [
+    "Ob Nixilis, Captive Kingpin",
+    "Prosper, Tome-Bound",
+    "Sensei's Divining Top",
+    "Reckless Fireweaver"
+   ],
+   "results": [
+    "Near-infinite +1/+1 counters on a creature",
+    "Near-infinite damage",
+    "Near-infinite storm count"
+   ],
+   "id": "967-2257-4166-5078"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484",
+   "large": "https://cards.scryfall.io/large/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484",
+   "png": "https://cards.scryfall.io/png/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.png?1783916484",
+   "art": "https://cards.scryfall.io/art_crop/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484",
+   "border": "https://cards.scryfall.io/border_crop/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484"
+  },
+  "set": "March of the Machine: The Aftermath",
+  "artist": "Krharts"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Krharts",
+   "illustration": "e908f5c7-5152-41f4-8707-001d6c0753de",
+   "usd": 21.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/91/ob-nixilis-captive-kingpin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484",
+     "large": "https://cards.scryfall.io/large/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484",
+     "png": "https://cards.scryfall.io/png/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.png?1783916484",
+     "art": "https://cards.scryfall.io/art_crop/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484",
+     "border": "https://cards.scryfall.io/border_crop/front/8/4/840a442f-a220-408f-b670-0c73e2ffa704.jpg?1783916484"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Zezhou Chen",
+   "illustration": "085783f4-b0a9-4b32-853f-a6b9b42deddd",
+   "usd": 19.58,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/176/ob-nixilis-captive-kingpin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/f/7f613db0-3303-4d54-a060-1bd8b37a208f.jpg?1783916443",
+     "large": "https://cards.scryfall.io/large/front/7/f/7f613db0-3303-4d54-a060-1bd8b37a208f.jpg?1783916443",
+     "png": "https://cards.scryfall.io/png/front/7/f/7f613db0-3303-4d54-a060-1bd8b37a208f.png?1783916443",
+     "art": "https://cards.scryfall.io/art_crop/front/7/f/7f613db0-3303-4d54-a060-1bd8b37a208f.jpg?1783916443",
+     "border": "https://cards.scryfall.io/border_crop/front/7/f/7f613db0-3303-4d54-a060-1bd8b37a208f.jpg?1783916443"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Zezhou Chen",
+   "illustration": "085783f4-b0a9-4b32-853f-a6b9b42deddd",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/141/ob-nixilis-captive-kingpin?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/2/82c9077d-fdbf-4087-85a5-1d59c2ba7678.jpg?1783916460",
+     "large": "https://cards.scryfall.io/large/front/8/2/82c9077d-fdbf-4087-85a5-1d59c2ba7678.jpg?1783916460",
+     "png": "https://cards.scryfall.io/png/front/8/2/82c9077d-fdbf-4087-85a5-1d59c2ba7678.png?1783916460",
+     "art": "https://cards.scryfall.io/art_crop/front/8/2/82c9077d-fdbf-4087-85a5-1d59c2ba7678.jpg?1783916460",
+     "border": "https://cards.scryfall.io/border_crop/front/8/2/82c9077d-fdbf-4087-85a5-1d59c2ba7678.jpg?1783916460"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Ob Nixilis lidera um deck preto e vermelho (Rakdos) que monta uma combinação de cartas que vence de uma vez, fazendo as criaturas crescerem a cada turno. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Ob Nixilis custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Unstable Amulet, Kessig Flamebreather, Grapeshot."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Unstable Amulet",
+   "Kessig Flamebreather",
+   "Grapeshot",
+   "Coruscation Mage"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "11 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 11
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. A mão raramente fica vazia.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 15,
+   "removal": 11,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Sempre que oponentes perdem exatamente 1 de vida, Ob Nixilis ganha um marcador +1/+1 e você exila a carta do topo, podendo jogá-la até o próximo turno.",
+   "use": "Use cartas que causam 1 de dano repetidas vezes. Cada ping deixa Ob Nixilis maior e dá uma carta extra."
+  }
+ }
+}

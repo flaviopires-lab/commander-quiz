@@ -1,0 +1,968 @@
+{
+ "name": "The Mimeoplasm",
+ "slug": "the-mimeoplasm",
+ "colors": [
+  "B",
+  "G",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 6978,
+ "type": "Legendary Creature — Ooze",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.jpg?1783911897",
+  "art": "https://cards.scryfall.io/art_crop/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.jpg?1783911897",
+  "small": "https://cards.scryfall.io/small/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.jpg?1783911897"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 33,
+ "strategies": {
+  "tokens": 0.1,
+  "voltron": 0.2,
+  "stompy": 0.12,
+  "poison": 0.07,
+  "mill": 0.83,
+  "theft": 0.14,
+  "combo": 0.14,
+  "reanimator": 1
+ },
+ "motors": {
+  "counters": 0.45
+ },
+ "table": {
+  "engine": 0.12
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Mill",
+  "Graveyard",
+  "Self-Mill",
+  "+1/+1 Counters",
+  "Dredge"
+ ],
+ "oracle": "As The Mimeoplasm enters, you may exile two creature cards from graveyards. If you do, it enters as a copy of one of those cards with a number of additional +1/+1 counters on it equal to the power of the other card.",
+ "manaCost": "{2}{B}{G}{U}",
+ "scryfall": "https://scryfall.com/card/otc/234/the-mimeoplasm?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/the-mimeoplasm",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Volrath, the Shapestealer",
+  "Lazav, the Multifarious",
+  "Brokkos, Apex of Forever",
+  "Muldrotha, the Gravetide",
+  "Rayami, First of the Fallen",
+  "Lazav, Dimir Mastermind"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Simic Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "bf222c78-f12e-4857-93da-fade99c740b8"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Foreboding Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "cf53f97c-dd4c-44bd-93ba-faa6d64c985a"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Island",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Opulent Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Simic Growth Chamber",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "212d97c5-c144-483b-b42e-00623477e928"
+   },
+   {
+    "name": "Simic Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "96590855-1ee5-4d69-9070-776e23f71976"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Yavimaya Coast",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "2821db42-5609-49d0-86bf-a4be94de749c"
+   },
+   {
+    "name": "Acidic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "932d48fb-42b5-4aaa-a91c-d35cdb5e41a3"
+   },
+   {
+    "name": "Aeve, Progenitor Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "dfe9b1b8-dffe-427d-be1e-2c6b8395bd54"
+   },
+   {
+    "name": "Biowaste Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "8bbf476f-ccc8-42ac-8d01-64bb85552acd"
+   },
+   {
+    "name": "Brawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.7,
+    "id": "8c05568e-fa50-46e9-aec4-1ba5e814029e"
+   },
+   {
+    "name": "Colossal Skyturtle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "f40bd797-4d12-4098-a1a8-d7e5b7b82ac9"
+   },
+   {
+    "name": "Consuming Aberration",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "497fba45-201d-4688-b420-d093beb4e8f4"
+   },
+   {
+    "name": "Experiment Kraj",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.38,
+    "id": "6d938197-2557-421a-985e-5add932d4bac"
+   },
+   {
+    "name": "Experiment One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "3b551403-47dd-4c2b-95c8-0e2e674d6fcf"
+   },
+   {
+    "name": "Gelatinous Cube",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "03f32eb1-0521-47f7-a7c3-a98a6cac55fe"
+   },
+   {
+    "name": "Inexorable Blob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "0210ff44-19d9-4d24-9d32-f1f9f219d9e0"
+   },
+   {
+    "name": "Krosan Tusker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "e2a49801-9838-4487-9ec6-cf087e1bb053"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Mitotic Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "8aacf055-e36f-4428-8a3c-f73fa4b4307c"
+   },
+   {
+    "name": "Necroplasm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.07,
+    "id": "1f5f3202-fee4-4336-998f-f6710984f6d2"
+   },
+   {
+    "name": "Necrotic Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.24,
+    "id": "acc3557d-49c6-49cd-a540-1b24897f4e86"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Ochre Jelly",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "9f23cfb7-c6b6-4f04-abba-5b2a6117ea12"
+   },
+   {
+    "name": "Old Stickfingers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1226b247-97f3-4afa-9698-0be701ff71b8"
+   },
+   {
+    "name": "Oran-Rief Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "88874c5c-249f-4560-a05a-64bd1d8db83f"
+   },
+   {
+    "name": "Predator Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "333b3cca-ebbf-4ceb-a6a5-3d49cb2e143a"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Simic Sky Swallower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.34,
+    "id": "f791b7fa-3d12-409d-b017-cb9fd8b71af7"
+   },
+   {
+    "name": "Slogurk, the Overslime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "f94e888b-6eeb-4ef3-ab21-5ed2bf0036a3"
+   },
+   {
+    "name": "Slurrk, All-Ingesting",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.65,
+    "id": "8107fd21-7d34-44ce-afb8-920eab3b924e"
+   },
+   {
+    "name": "Splitting Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.83,
+    "id": "c940f17e-7ddd-4a1a-8d6b-a012ced97cf9"
+   },
+   {
+    "name": "Titanoth Rex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.31,
+    "id": "9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88"
+   },
+   {
+    "name": "Umori, the Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "75ac31e0-ac70-4ee6-b2b1-cc445ffa1da9"
+   },
+   {
+    "name": "Urborg Lhurgoyf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "a6f97236-1497-4811-8189-0545707451da"
+   },
+   {
+    "name": "Void Beckoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.25,
+    "id": "a1523cda-c47d-4419-a5d3-fd6ed9867c56"
+   },
+   {
+    "name": "Wonder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.28,
+    "id": "567abd78-d4a3-4a33-9b5b-b5ca361059cc"
+   },
+   {
+    "name": "Yargle and Multani",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.94,
+    "id": "9c15e244-14cc-46a5-abd4-66a58d1c0dd0"
+   },
+   {
+    "name": "Bred for the Hunt",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "d11dffef-98c8-400d-98a2-d4fa506f18c7"
+   },
+   {
+    "name": "Cemetery Tampering",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "b6d4cf14-c43e-454b-ae76-3678617067f8"
+   },
+   {
+    "name": "Gutter Grime",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "a9d007a2-163d-4e09-a70b-280a6fa3203b"
+   },
+   {
+    "name": "Sultai Ascendancy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "3314d77a-039f-43e4-a457-6ceba20c0ffe"
+   },
+   {
+    "name": "Titans' Nest",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "75d4e6f3-73cb-4799-bcb9-c1f5bc234a02"
+   },
+   {
+    "name": "Deathsprout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "26a0ae4f-a48c-4333-a53f-70702b5b4c9e"
+   },
+   {
+    "name": "Fact or Fiction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "eb1a25c5-1918-40f3-b54f-5d31cf6b4eb2"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Growth Spiral",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63"
+   },
+   {
+    "name": "Mystic Genesis",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "56b93af3-f7b9-4b66-8a66-366134ebb896"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Plasm Capture",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "11ee15d5-1c93-4c30-911f-32e2aabf020e"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Sultai Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "72af6c1f-33a0-4e02-95b7-74ecaa6a6d87"
+   },
+   {
+    "name": "Convert to Slime",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "a4dfb147-10f6-49f1-b777-12125e87189b"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Extract from Darkness",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "e0769e3f-d27d-4aff-8da0-f03c10b8650b"
+   },
+   {
+    "name": "Gelatinous Genesis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "4e5c2be0-76ab-4873-a1fc-9ff65a9347c7"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Miming Slime",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "80d816cd-9ca6-4118-893e-5c6b167d9d81"
+   },
+   {
+    "name": "Mythos of Brokkos",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "fa4fc5b1-6666-4c60-898f-f927212c7923"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Slime Molding",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "0daf6a74-57f7-4c44-9413-a28002f3de4c"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   4,
+   4,
+   11,
+   16,
+   10,
+   9,
+   3,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 10
+  },
+  "usd": 33,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Buried Alive",
+   "id": "76878b19-2916-4f3f-bee5-20846bc9e2db",
+   "usd": 2.31,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.48,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lord of Extinction",
+   "id": "4aaf4d64-b5ef-44ae-b25a-7a5ea8f72170",
+   "usd": 0.83,
+   "cmc": 5,
+   "type": "Creature — Elemental",
+   "synergy": 0.45,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Windfall",
+   "id": "9ce7113b-08f7-4584-b65f-a7b5caa90c2f",
+   "usd": 5.67,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.39,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.22,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.25,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Entomb",
+   "id": "3caa9c55-5e3b-436b-84a9-b7ccebf63799",
+   "usd": 18.63,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.25,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Impervious Greatwurm",
+   "id": "a1aa77ae-f685-48ee-85dc-ba6084cd30ba",
+   "usd": 4.48,
+   "cmc": 10,
+   "type": "Creature — Wurm",
+   "synergy": 0.28,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Skull Prophet",
+   "id": "ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126",
+   "usd": 0.58,
+   "cmc": 2,
+   "type": "Creature — Human Druid",
+   "synergy": 0.23,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209",
+   "large": "https://cards.scryfall.io/large/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209",
+   "png": "https://cards.scryfall.io/png/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.png?1783909209",
+   "art": "https://cards.scryfall.io/art_crop/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209",
+   "border": "https://cards.scryfall.io/border_crop/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Leonardo Santanna"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-09-30",
+   "artist": "Leonardo Santanna",
+   "illustration": "375ffa99-0b07-4a75-a851-7ecfe3a012fc",
+   "usd": 5.21,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1773/the-mimeoplasm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209",
+     "large": "https://cards.scryfall.io/large/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209",
+     "png": "https://cards.scryfall.io/png/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.png?1783909209",
+     "art": "https://cards.scryfall.io/art_crop/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209",
+     "border": "https://cards.scryfall.io/border_crop/front/a/d/ada30541-faea-45af-853c-de85ff8e251e.jpg?1783909209"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Double Masters 2022",
+   "setCode": "2x2",
+   "released": "2022-07-08",
+   "artist": "Mark Tedin",
+   "illustration": "b61db484-4080-4f73-b740-9ef5523a4d30",
+   "usd": 0.58,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/2x2/383/the-mimeoplasm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/b/eb32086e-47a1-4088-a36b-85025daee5fe.jpg?1783921759",
+     "large": "https://cards.scryfall.io/large/front/e/b/eb32086e-47a1-4088-a36b-85025daee5fe.jpg?1783921759",
+     "png": "https://cards.scryfall.io/png/front/e/b/eb32086e-47a1-4088-a36b-85025daee5fe.png?1783921759",
+     "art": "https://cards.scryfall.io/art_crop/front/e/b/eb32086e-47a1-4088-a36b-85025daee5fe.jpg?1783921759",
+     "border": "https://cards.scryfall.io/border_crop/front/e/b/eb32086e-47a1-4088-a36b-85025daee5fe.jpg?1783921759"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-08-19",
+   "artist": "Wizard of Barge",
+   "illustration": "5a8df3ca-e69a-4649-bb36-1e69cbe104c5",
+   "usd": 7.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/136/the-mimeoplasm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/4/142076ee-870e-4962-8471-be4ae2e6e07c.jpg?1783929773",
+     "large": "https://cards.scryfall.io/large/front/1/4/142076ee-870e-4962-8471-be4ae2e6e07c.jpg?1783929773",
+     "png": "https://cards.scryfall.io/png/front/1/4/142076ee-870e-4962-8471-be4ae2e6e07c.png?1783929773",
+     "art": "https://cards.scryfall.io/art_crop/front/1/4/142076ee-870e-4962-8471-be4ae2e6e07c.jpg?1783929773",
+     "border": "https://cards.scryfall.io/border_crop/front/1/4/142076ee-870e-4962-8471-be4ae2e6e07c.jpg?1783929773"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Outlaws of Thunder Junction Commander",
+   "setCode": "otc",
+   "released": "2024-04-19",
+   "artist": "Svetlin Velinov",
+   "illustration": "72c5f471-fb0c-49b2-a954-4f8a9d4cb71f",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otc/234/the-mimeoplasm?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.jpg?1783911897",
+     "large": "https://cards.scryfall.io/large/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.jpg?1783911897",
+     "png": "https://cards.scryfall.io/png/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.png?1783911897",
+     "art": "https://cards.scryfall.io/art_crop/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.jpg?1783911897",
+     "border": "https://cards.scryfall.io/border_crop/front/9/9/998b86f3-e53f-4ebb-b111-6f14577fded1.jpg?1783911897"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "The Mimeoplasm lidera um deck azul, preto e verde (Sultai) que traz criaturas poderosas de volta do cemitério, fazendo as criaturas crescerem a cada turno. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "The Mimeoplasm custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Yargle and Multani, Titanoth Rex, Consuming Aberration."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Yargle and Multani",
+   "Titanoth Rex",
+   "Consuming Aberration",
+   "Frantic Search"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 3,
+   "ramp": 12,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 7,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 11,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Ao entrar, você exila duas criaturas de qualquer cemitério: Mimeoplasm vira cópia de uma delas e ganha marcadores +1/+1 iguais ao poder da outra.",
+   "use": "Encha os cemitérios com criaturas fortes e grandes. Mimeoplasm vira a melhor delas, ainda maior."
+  }
+ }
+}

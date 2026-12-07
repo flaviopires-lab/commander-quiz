@@ -1,0 +1,967 @@
+{
+ "name": "Gisela, Blade of Goldnight",
+ "slug": "gisela-blade-of-goldnight",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3051,
+ "type": "Legendary Creature — Angel",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg?1783912978",
+  "art": "https://cards.scryfall.io/art_crop/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg?1783912978",
+  "small": "https://cards.scryfall.io/small/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg?1783912978"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 55,
+ "strategies": {
+  "tokens": 0.1,
+  "voltron": 0.25,
+  "combat": 0.2,
+  "burn": 1,
+  "control": 0.13,
+  "combo": 0.11,
+  "spells": 0.1
+ },
+ "motors": {
+  "counters": 0.08,
+  "permanents": 0.25,
+  "lifegain": 0.37
+ },
+ "table": {
+  "aggro": 0.58,
+  "engine": 0.1,
+  "reactive": 0.13,
+  "politics": 0.17
+ },
+ "tribes": {
+  "angels": 0.95
+ },
+ "topTags": [
+  "Burn",
+  "Angels",
+  "Aggro",
+  "Lifegain",
+  "Flying",
+  "Group Slug"
+ ],
+ "oracle": "Flying, first strike\nIf a source would deal damage to an opponent or a permanent an opponent controls, that source deals double that damage to that player or permanent instead.\nIf a source would deal damage to you or a permanent you control, prevent half that damage, rounded up.",
+ "manaCost": "{4}{R}{W}{W}",
+ "scryfall": "https://scryfall.com/card/mkc/211/gisela-blade-of-goldnight?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/gisela-blade-of-goldnight",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Rem Karolus, Stalwart Slayer",
+  "Aurelia, the Warleader",
+  "Iroas, God of Victory",
+  "Solphim, Mayhem Dominus",
+  "Torbran, Thane of Red Fell",
+  "Razia, Boros Archangel"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Cluestone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "3084f7ac-6b9b-48ad-b39c-3d7b7fb79422"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Spatial Anomaly",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "c4954c50-53b9-4a62-98df-0bd29c85e70f"
+   },
+   {
+    "name": "Subspace Anomaly",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ed62600f-84ae-421e-970a-fd0682c8f280"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Aegis Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.44,
+    "id": "3d27e65f-6d55-420e-a843-16097b50f7a2"
+   },
+   {
+    "name": "Alexander, Ship's Fool",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "7c7d8bbd-7ee3-4e02-9978-403a84c29fe5"
+   },
+   {
+    "name": "Anya, Merciless Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "0526277f-538b-42d0-8c75-c390f599b94e"
+   },
+   {
+    "name": "Archive Arbiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "024bce1e-a5f3-4292-bc17-d0355a5d65e1"
+   },
+   {
+    "name": "Aurelia, the Law Above",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "59ef188b-0ff7-43bf-8f6b-b7d7c9fd461b"
+   },
+   {
+    "name": "Aurelia, the Warleader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 5.03,
+    "id": "bc6ffc1c-575b-4116-83c9-d13b29886c35"
+   },
+   {
+    "name": "Balefire Liege",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "6f236f33-f6d2-4b07-a69d-42165670bd45"
+   },
+   {
+    "name": "Boros Reckoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "55a2f767-5928-44c5-91b7-2300bade458f"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Commander William Riker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "2b78058a-8434-4b0a-9c69-56c9bcdda65a"
+   },
+   {
+    "name": "Firemane Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "c04d0f5a-b1e4-490d-b119-95378535ac5d"
+   },
+   {
+    "name": "Giada, Font of Hope",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "8ae6fc26-cfad-4da8-98d9-49c27c24d293"
+   },
+   {
+    "name": "Glóin the Mighty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "5793b8eb-2fc5-454d-8fa2-20346fef167a"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Heartflame Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "811b283f-22f3-47b1-a802-11dc8c25d0ee"
+   },
+   {
+    "name": "Herald of the Host",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "e8d57d75-275d-45c8-85f4-aab230af35b2"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Koth, the Geomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "54f64e95-5a97-4d7c-9939-7f33a3165562"
+   },
+   {
+    "name": "Lyra Dawnbringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.75,
+    "id": "f9fa30b6-3a33-46fd-8b32-ac1cfa41500d"
+   },
+   {
+    "name": "Rem Karolus, Stalwart Slayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "b31e307a-9689-4e11-8c5f-96b7a4b50bed"
+   },
+   {
+    "name": "Savvy Profiteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "8256376f-011f-4cc8-9be4-47f5121ca75e"
+   },
+   {
+    "name": "Serra Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "b8c5e74c-96e7-4a1f-93b7-14d776fe4b2d"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Teyo, Lightshield Expert",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "5f7521d7-9f1f-4f03-b2ea-dd2a1b1e4e5b"
+   },
+   {
+    "name": "Tomik, Izzet Sparkmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "5c5afd5f-6f37-4c3e-83f0-68fdcea98810"
+   },
+   {
+    "name": "Victory's Herald",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.48,
+    "id": "33366563-6cb8-46f6-82c9-d7541a52af33"
+   },
+   {
+    "name": "Ajani's Anguish",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d8e22864-a05a-4ec0-806f-3569db27cf20"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "City on Fire",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 9.72,
+    "id": "6f455cc1-a822-44ef-ba7c-bfcff69bd45e"
+   },
+   {
+    "name": "Death to Our Enemies",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "f2a8f518-c0b5-4e15-aab2-49b5ef29fb41"
+   },
+   {
+    "name": "Dictate of the Twin Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.41,
+    "id": "69cc93f2-8198-45b1-9193-7cfd1cf7ced4"
+   },
+   {
+    "name": "Pacifism",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "433eed50-81af-4a59-b624-57b6f5f1bb0f"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Boros Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 4.75,
+    "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc"
+   },
+   {
+    "name": "Deflecting Palm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.24,
+    "id": "c5bda1a7-537f-4a80-95a0-c45eb127969b"
+   },
+   {
+    "name": "Encounter the Unknown",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "9a49f66c-7017-4ddd-8787-21d68fe1bff5"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Lightning Helix",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "4101e3fe-b0e7-4f0f-b9ac-9b61a4d628b3"
+   },
+   {
+    "name": "Lightning Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+   },
+   {
+    "name": "Loyal Tutor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.87,
+    "id": "490dae91-94ce-42a9-a11f-6c5e77c4e486"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Shock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b23900fb-efe9-43ab-9f67-4545dd01fb9c"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Chandra, Torch of Defiance",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 2.11,
+    "id": "40cb22c8-cb03-45c9-bb0e-b8cabdcc43cd"
+   },
+   {
+    "name": "70,000 Light-Years from Home",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "02080f42-863a-471b-992b-67e35ef1b7b7"
+   },
+   {
+    "name": "Avengers Disassembled",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.8,
+    "id": "72d3e750-870b-497d-80d7-e3df097db554"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Earthquake",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "7cf2f3c7-66b2-48f6-97ef-09150903df7e"
+   },
+   {
+    "name": "Fiery Confluence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "85d431c2-e4fa-426d-83cb-ecb782e7e87d"
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065"
+   },
+   {
+    "name": "Tormenting Voice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "6da46103-a14c-4aa2-92fc-fd758335caf4"
+   },
+   {
+    "name": "Transporter Malfunction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "85b108c3-00b5-4dfb-90de-57fa483c4926"
+   }
+  ],
+  "curve": [
+   6,
+   6,
+   19,
+   12,
+   6,
+   7,
+   5,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 26,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 12,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 55,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Heartless Hidetsugu",
+   "id": "7b3ff07c-9653-4197-ad3d-638e712e8465",
+   "usd": 2.43,
+   "cmc": 5,
+   "type": "Legendary Creature — Ogre Shaman",
+   "synergy": 0.37,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Avacyn, Angel of Hope",
+   "id": "74e5dcec-ef1d-4461-bb23-61d98ff082dd",
+   "usd": 42.48,
+   "cmc": 8,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Fiery Emancipation",
+   "id": "0b12e4b7-2c45-4795-94d3-901f89b8f290",
+   "usd": 11.23,
+   "cmc": 6,
+   "type": "Enchantment",
+   "synergy": 0.32,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Starnheim Aspirant",
+   "id": "ea007a18-b31a-4881-92c4-86120dc5729b",
+   "usd": 3.04,
+   "cmc": 3,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Herald of War",
+   "id": "4d7342ad-8e5a-45c6-a09c-f5d6df2db5f5",
+   "usd": 1.83,
+   "cmc": 5,
+   "type": "Creature — Angel",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Boros Garrison",
+   "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1",
+   "usd": 0.23,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.16,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Sephara, Sky's Blade",
+   "id": "729ee848-6c27-4202-b2bc-605f45209468",
+   "usd": 2.18,
+   "cmc": 7,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.28,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Lightning Greaves",
+   "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78",
+   "usd": 3.43,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.16,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Gisela, Blade of Goldnight",
+    "Heartless Hidetsugu"
+   ],
+   "results": [
+    "Each opponent with an even life total loses the game",
+    "Near-infinite damage"
+   ],
+   "id": "1694-3011"
+  },
+  {
+   "cards": [
+    "Brion Stoutarm",
+    "Malignus",
+    "Gisela, Blade of Goldnight"
+   ],
+   "results": [
+    "Near-infinite damage to one opponent",
+    "Near-infinite lifegain",
+    "Target opponent loses the game"
+   ],
+   "id": "1694-3059-5253"
+  },
+  {
+   "cards": [
+    "Gisela, Blade of Goldnight",
+    "Malignus",
+    "Warstorm Surge"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Target opponent loses the game"
+   ],
+   "id": "1694-2773-3059"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498",
+   "large": "https://cards.scryfall.io/large/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498",
+   "png": "https://cards.scryfall.io/png/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.png?1783915498",
+   "art": "https://cards.scryfall.io/art_crop/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498",
+   "border": "https://cards.scryfall.io/border_crop/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498"
+  },
+  "set": "Commander Masters",
+  "artist": "Alex Dos Diaz"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Alex Dos Diaz",
+   "illustration": "4ef2ca7f-5f26-4594-9240-caa8bee2207f",
+   "usd": 7.46,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/682/gisela-blade-of-goldnight?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498",
+     "large": "https://cards.scryfall.io/large/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498",
+     "png": "https://cards.scryfall.io/png/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.png?1783915498",
+     "art": "https://cards.scryfall.io/art_crop/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498",
+     "border": "https://cards.scryfall.io/border_crop/front/4/7/477f06ee-b986-4de2-97e9-97ba7ec7c45d.jpg?1783915498"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2021-02-12",
+   "artist": "Brandi Milne",
+   "illustration": "e6871bb0-5a29-4753-80f9-8397d904e042",
+   "usd": 12.88,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/218/gisela-blade-of-goldnight?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/c/ac2a2178-8e1f-4d64-9711-5b7264632200.jpg?1783927987",
+     "large": "https://cards.scryfall.io/large/front/a/c/ac2a2178-8e1f-4d64-9711-5b7264632200.jpg?1783927987",
+     "png": "https://cards.scryfall.io/png/front/a/c/ac2a2178-8e1f-4d64-9711-5b7264632200.png?1783927987",
+     "art": "https://cards.scryfall.io/art_crop/front/a/c/ac2a2178-8e1f-4d64-9711-5b7264632200.jpg?1783927987",
+     "border": "https://cards.scryfall.io/border_crop/front/a/c/ac2a2178-8e1f-4d64-9711-5b7264632200.jpg?1783927987"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor Commander",
+   "setCode": "mkc",
+   "released": "2024-02-09",
+   "artist": "Jason Chan",
+   "illustration": "ddf4595c-2fbd-41f1-bf45-f096c9c4154a",
+   "usd": 6.9,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkc/211/gisela-blade-of-goldnight?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg?1783912978",
+     "large": "https://cards.scryfall.io/large/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg?1783912978",
+     "png": "https://cards.scryfall.io/png/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.png?1783912978",
+     "art": "https://cards.scryfall.io/art_crop/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg?1783912978",
+     "border": "https://cards.scryfall.io/border_crop/front/9/0/900b8908-ba51-472e-ab7a-43bd07f90577.jpg?1783912978"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Gisela lidera um deck branco e vermelho (Boros) de Anjos que causa dano a todos os oponentes ao mesmo tempo, ganhando vida a cada turno. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Gisela custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Giada, Font of Hope, Aurelia, the Warleader, Lyra Dawnbringer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Giada, Font of Hope",
+   "Aurelia, the Warleader",
+   "Lyra Dawnbringer",
+   "Aurelia, the Law Above"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "7 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 7
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "15 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 15
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 8,
+   "removal": 15,
+   "wipe": 7,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 1,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 2,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Dano a oponentes e às coisas deles é dobrado. Dano a você e às suas coisas é reduzido pela metade.",
+   "use": "Ataque e cause dano direto. Tudo dobra e você sofre pouco."
+  }
+ }
+}

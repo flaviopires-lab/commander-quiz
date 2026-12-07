@@ -1,0 +1,994 @@
+{
+ "name": "Inalla, Archmage Ritualist",
+ "slug": "inalla-archmage-ritualist",
+ "colors": [
+  "B",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 15164,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.jpg?1783935937",
+  "art": "https://cards.scryfall.io/art_crop/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.jpg?1783935937",
+  "small": "https://cards.scryfall.io/small/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.jpg?1783935937"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 51,
+ "strategies": {
+  "tokens": 0.21,
+  "burn": 0.16,
+  "control": 0.17,
+  "theft": 0.22,
+  "combo": 0.56,
+  "spells": 0.3,
+  "reanimator": 0.19
+ },
+ "motors": {
+  "blink": 0.14
+ },
+ "table": {
+  "engine": 0.08,
+  "reactive": 0.17
+ },
+ "tribes": {
+  "wizards": 1
+ },
+ "topTags": [
+  "Wizards",
+  "Combo",
+  "Spellslinger",
+  "Clones",
+  "Tokens",
+  "Reanimator"
+ ],
+ "oracle": "Eminence — Whenever another nontoken Wizard you control enters, if Inalla is in the command zone or on the battlefield, you may pay {1}. If you do, create a token that's a copy of that Wizard. The token gains haste. Exile it at the beginning of the next end step.\nTap five untapped Wizards you control: Target player loses 7 life.",
+ "manaCost": "{2}{U}{B}{R}",
+ "scryfall": "https://scryfall.com/card/c17/38/inalla-archmage-ritualist?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/inalla-archmage-ritualist",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Azami, Lady of Scrolls",
+  "Naban, Dean of Iteration",
+  "Obeka, Brute Chronologist",
+  "Kess, Dissident Mage",
+  "Adeliz, the Cinder Wind",
+  "Veyran, Voice of Duality"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Black Mage's Rod",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "35e8f140-055f-4fc7-a765-fb030d828214"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Grixis Panorama",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e49dd5f0-1afa-4301-acdb-28424e2553b9"
+   },
+   {
+    "name": "Island",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Jwar Isle Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "6d103181-25a1-4928-ac37-adf11038d5b5"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Riptide Laboratory",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.66,
+    "id": "25a9cb87-e572-4885-8561-1d4b158ec7e4"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Vivid Creek",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "c9082527-aa88-42f7-b2f2-de21878cb179"
+   },
+   {
+    "name": "Aether Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d5859a42-5a82-47db-9f1d-ffe3f2b61a02"
+   },
+   {
+    "name": "Anathemancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.34,
+    "id": "ab106855-bd85-4c00-b596-c46d34f8cdd0"
+   },
+   {
+    "name": "Apprentice Necromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.02,
+    "id": "18d86ad3-e0a1-43da-9dc1-a9028b719c99"
+   },
+   {
+    "name": "Arcanis the Omnipotent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "9d31e3e3-f398-4c0e-a2c9-4c614a4d41de"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Azami, Lady of Scrolls",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "520bb85f-023f-415b-acfb-8274d4613f45"
+   },
+   {
+    "name": "Basalt Ravager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "b32aea04-04f7-48a8-a8ab-8b38fa53da3b"
+   },
+   {
+    "name": "Black Waltz No. 3",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "fe86e41b-b0f6-4aa1-8827-c095c721f304"
+   },
+   {
+    "name": "Bloodline Necromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "6b1e719c-4679-4cf0-8ca4-ae740eb0ba92"
+   },
+   {
+    "name": "Cloudkin Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "f2ada531-a5e2-444f-9e08-8aaf1dc8ece9"
+   },
+   {
+    "name": "Cyclone Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d2b022cc-42ba-45b2-904f-183253a3920c"
+   },
+   {
+    "name": "Docent of Perfection",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "96658239-3169-42ef-9983-cd4da24e0f4c"
+   },
+   {
+    "name": "Galecaster Colossus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 2.13,
+    "id": "9e57f6be-44d0-4823-a130-b79dbd025994"
+   },
+   {
+    "name": "Harbinger of the Tides",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9ca4f70d-ec17-49a4-8968-598ecdbe8243"
+   },
+   {
+    "name": "Havengul Lich",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.56,
+    "id": "ecbeb845-a7b7-4020-b28a-61f83e78dcc2"
+   },
+   {
+    "name": "Izzet Chronarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "d2f8fe93-8d20-41d4-8205-597a9c9b8bbe"
+   },
+   {
+    "name": "Kess, Dissident Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.54,
+    "id": "e83e6d7a-3af0-4955-8004-2310f051e306"
+   },
+   {
+    "name": "Kuja, Genome Sorcerer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.32,
+    "id": "008782d2-72b0-4554-b1ce-2db99969a4d8"
+   },
+   {
+    "name": "Marchesa, the Black Rose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.38,
+    "id": "3242a9f0-2ba3-4852-ac8f-366772ac1c62"
+   },
+   {
+    "name": "Merchant of Secrets",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "10227a24-d4f7-4dfa-a54d-eaf183fd7e79"
+   },
+   {
+    "name": "Mysidian Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "6bc39af4-be19-4889-b930-df7ebf7b9481"
+   },
+   {
+    "name": "Naban, Dean of Iteration",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "ea4a20e1-4d45-46ee-a1ea-206743b98acc"
+   },
+   {
+    "name": "Naru Meha, Master Wizard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.06,
+    "id": "cf44910a-4e24-4e36-a58e-ae7f463db368"
+   },
+   {
+    "name": "Portal Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "fe9924a6-2470-44b6-9f54-766996aef57f"
+   },
+   {
+    "name": "Puppeteer Clique",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "ffb08d08-9936-4525-bd72-3c2b77783d7d"
+   },
+   {
+    "name": "Sea Gate Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "498743ce-0ca5-488a-ae5e-d348b274bf3b"
+   },
+   {
+    "name": "Shadowmage Infiltrator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "2ac920d7-013f-40ad-b79f-0bb59062d42a"
+   },
+   {
+    "name": "Stonybrook Banneret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "1b3bc8fd-97bd-4383-9ce4-8cfe7a6c1e62"
+   },
+   {
+    "name": "Vedalken Aethermage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "496eb37d-5c8f-4dd7-a0a7-3ed1bd2210d6"
+   },
+   {
+    "name": "Vela the Night-Clad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.63,
+    "id": "610737cd-d1ef-49c0-8010-988320ed64d5"
+   },
+   {
+    "name": "Vindictive Lich",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.6,
+    "id": "0120b644-477d-4297-b94f-56120a384bc2"
+   },
+   {
+    "name": "Watcher for Tomorrow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "dab2899e-0a3f-48ea-b521-2b526ba63c4d"
+   },
+   {
+    "name": "Curse of Opulence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 4.15,
+    "id": "494a6f50-9cd3-4bfc-9382-dce4f7047a81"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Reflections of Littjara",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.69,
+    "id": "578a1846-8c1a-4013-b669-1d3f4ddbbaa3"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Crosis's Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "b5e1e94d-6876-4351-9c6e-98882e277ccc"
+   },
+   {
+    "name": "Displace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "8ab850c5-6f5e-41b7-ab52-094579caca12"
+   },
+   {
+    "name": "Ghostly Flicker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082"
+   },
+   {
+    "name": "Go for the Throat",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.45,
+    "id": "7fdafc6a-a53e-421d-8494-2a34f945d178"
+   },
+   {
+    "name": "Illusionist's Stratagem",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "a7eede83-6f1b-4054-b01c-0da17b197bad"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Silumgar's Command",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "6c7cfb9c-58e4-4f4a-9a2c-ba5a7ba34f03"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Wizard's Retort",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "979cd394-80ce-4559-9f3a-57cd84299182"
+   },
+   {
+    "name": "Circle of Power",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "c969bd0f-f174-4e2f-b95c-c9ccd5d0b8ba"
+   },
+   {
+    "name": "Cornered by Black Mages",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "688fcf8a-0a44-416a-8086-83acf9a6fe69"
+   },
+   {
+    "name": "Decree of Pain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "bfdcc324-311a-4a76-aa14-0c02487c0df3"
+   },
+   {
+    "name": "Kindred Dominance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 4.52,
+    "id": "f6cd7c08-f5d4-4bdc-a254-809d900b0fc3"
+   },
+   {
+    "name": "Necromantic Selection",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "2002d779-9ea2-432b-8c15-d61995b8adda"
+   },
+   {
+    "name": "Spelltwine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "ab3332a9-cbed-4ebd-8aac-eb87325221fa"
+   },
+   {
+    "name": "Step Through",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "716534cb-aa89-4de7-9aa5-8d8aa4422a6a"
+   }
+  ],
+  "curve": [
+   8,
+   1,
+   15,
+   14,
+   10,
+   8,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 32,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 7
+  },
+  "usd": 51,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Harmonic Prodigy",
+   "id": "63a565e3-d7a8-469d-898f-49fef634c107",
+   "usd": 6,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.52,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dualcaster Mage",
+   "id": "defcc4a3-40e0-4f5d-b23c-6cd6a614abc1",
+   "usd": 3.66,
+   "cmc": 3,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.47,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spellseeker",
+   "id": "a749c591-2fbe-41d8-ac5b-56ebce82d33e",
+   "usd": 17.28,
+   "cmc": 3,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.46,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Archmage of Echoes",
+   "id": "c8a40d37-6bd7-4476-9968-36b1988f36e2",
+   "usd": 11.91,
+   "cmc": 5,
+   "type": "Creature — Faerie Wizard",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Flame of Anor",
+   "id": "04779a7e-b453-48b9-b392-6d6fd0b8d283",
+   "usd": 2.86,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.37,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Unearth",
+   "id": "b1f73271-b70f-40ae-be64-f8de7805923a",
+   "usd": 0.39,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.37,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Ruthless Technomancer",
+   "id": "5a9832da-b790-47a7-b19a-360e5f90dc25",
+   "usd": 2.52,
+   "cmc": 4,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.35,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Venser, Shaper Savant",
+   "id": "61c1b191-e471-479b-96a8-6d0325965767",
+   "usd": 0.39,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Wizard",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Inalla, Archmage Ritualist",
+    "Bloodline Necromancer",
+    "Ruthless Technomancer"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite artifact sacrifice triggers"
+   ],
+   "id": "1869-2721-3719"
+  },
+  {
+   "cards": [
+    "Timestream Navigator",
+    "Riptide Laboratory",
+    "Inalla, Archmage Ritualist"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "536-1061-1869"
+  },
+  {
+   "cards": [
+    "Inalla, Archmage Ritualist",
+    "Bloodline Necromancer",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite creature tokens with haste",
+    "Infinite death triggers"
+   ],
+   "id": "1869-2034-2721"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379",
+   "large": "https://cards.scryfall.io/large/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379",
+   "png": "https://cards.scryfall.io/png/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.png?1783906379",
+   "art": "https://cards.scryfall.io/art_crop/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379",
+   "border": "https://cards.scryfall.io/border_crop/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379"
+  },
+  "set": "Final Fantasy: Through the Ages",
+  "artist": "Square Enix"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy: Through the Ages",
+   "setCode": "fca",
+   "released": "2025-06-13",
+   "artist": "Square Enix",
+   "illustration": "b5576a0e-c19d-444a-a42b-e89928b010b4",
+   "usd": 1.9,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fca/52/inalla-archmage-ritualist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379",
+     "large": "https://cards.scryfall.io/large/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379",
+     "png": "https://cards.scryfall.io/png/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.png?1783906379",
+     "art": "https://cards.scryfall.io/art_crop/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379",
+     "border": "https://cards.scryfall.io/border_crop/front/7/8/786a3daa-41a6-4cf3-97bc-c59e1c7cd674.jpg?1783906379"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-04-08",
+   "artist": "Rovina Cai",
+   "illustration": "7b3fb084-d81e-4331-b813-b6c8e13674ab",
+   "usd": 14.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1639/inalla-archmage-ritualist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/8/5887d320-2c65-4295-bd6e-9e49eb1bc2e6.jpg?1783912015",
+     "large": "https://cards.scryfall.io/large/front/5/8/5887d320-2c65-4295-bd6e-9e49eb1bc2e6.jpg?1783912015",
+     "png": "https://cards.scryfall.io/png/front/5/8/5887d320-2c65-4295-bd6e-9e49eb1bc2e6.png?1783912015",
+     "art": "https://cards.scryfall.io/art_crop/front/5/8/5887d320-2c65-4295-bd6e-9e49eb1bc2e6.jpg?1783912015",
+     "border": "https://cards.scryfall.io/border_crop/front/5/8/5887d320-2c65-4295-bd6e-9e49eb1bc2e6.jpg?1783912015"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2017",
+   "setCode": "c17",
+   "released": "2017-08-25",
+   "artist": "Yongjae Choi",
+   "illustration": "a5343de9-a77a-43c4-a6a8-53c7e0217ed1",
+   "usd": 3.64,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c17/38/inalla-archmage-ritualist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.jpg?1783935937",
+     "large": "https://cards.scryfall.io/large/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.jpg?1783935937",
+     "png": "https://cards.scryfall.io/png/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.png?1783935937",
+     "art": "https://cards.scryfall.io/art_crop/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.jpg?1783935937",
+     "border": "https://cards.scryfall.io/border_crop/front/7/c/7c6e803a-451c-4aa6-97a2-400077f32c47.jpg?1783935937"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Inalla lidera um deck azul, preto e vermelho (Grixis) de Magos que monta uma combinação de cartas que vence de uma vez, fazendo criaturas saírem e voltarem do campo. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Inalla custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Bloodline Necromancer, Step Through, Naban, Dean of Iteration."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Bloodline Necromancer",
+   "Step Through",
+   "Naban, Dean of Iteration",
+   "Archaeomancer"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 8,
+   "wipe": 2,
+   "counter": 3,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 11,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Quando um mago seu entra, você pode pagar 1 para criar uma cópia dele com ímpeto, que some no fim do turno; funciona até com Inalla na zona de comando. Virando cinco magos, um jogador perde 7 de vida.",
+   "use": "Use magos com efeitos fortes ao entrar em campo: cada um chega duas vezes. Com cinco magos, Inalla tira 7 de vida de um alvo por vez."
+  }
+ }
+}

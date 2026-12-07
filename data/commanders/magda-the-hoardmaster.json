@@ -1,0 +1,864 @@
+{
+ "name": "Magda, the Hoardmaster",
+ "slug": "magda-the-hoardmaster",
+ "colors": [
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 1343,
+ "type": "Legendary Creature — Dwarf Berserker",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819",
+  "art": "https://cards.scryfall.io/art_crop/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819",
+  "small": "https://cards.scryfall.io/small/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 29,
+ "strategies": {
+  "tokens": 0.52,
+  "burn": 0.26,
+  "spells": 0.08
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.24,
+  "engine": 0.08
+ },
+ "tribes": {
+  "dragons": 0.6
+ },
+ "topTags": [
+  "Treasure",
+  "Tokens",
+  "Dragons",
+  "Artifacts",
+  "Crime",
+  "Burn"
+ ],
+ "oracle": "Whenever you commit a crime, create a tapped Treasure token. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)\nSacrifice three Treasures: Create a 4/4 red Scorpion Dragon creature token with flying and haste. Activate only as a sorcery.",
+ "manaCost": "{1}{R}",
+ "scryfall": "https://scryfall.com/card/otj/133/magda-the-hoardmaster?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/magda-the-hoardmaster",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Magda, Brazen Outlaw",
+  "Captain Lannery Storm",
+  "Rose, Cutthroat Raider",
+  "Gadrak, the Crown-Scourge",
+  "Atsushi, the Blazing Sky",
+  "Jolene, the Plunder Queen"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bandit's Haul",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "68b2e74b-933b-4285-963b-dda3a986a914"
+   },
+   {
+    "name": "Codex Shredder",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4f5a3293-f3e7-4f68-af6a-b478959226c1"
+   },
+   {
+    "name": "Collector's Vault",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "967a4f27-8cd6-437d-8c05-8aedbc7ddc4b"
+   },
+   {
+    "name": "Diamond Pick-Axe",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.56,
+    "id": "4ae30fa7-3d1d-417f-80d7-a668236cb2c1"
+   },
+   {
+    "name": "Dragon's Hoard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "3ee80876-6e87-46c4-a6fd-ff6752db3032"
+   },
+   {
+    "name": "Gold Pan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "dc098aae-3d9b-453b-a37e-e102f81a8311"
+   },
+   {
+    "name": "Goldvein Pick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a241317d-2277-467e-a8f9-aa71c944e244"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Scrabbling Claws",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "67b06cb5-5e74-456f-81b1-fced1346cc47"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "def316dd-0fed-4595-9c8d-23a0123d8d20"
+   },
+   {
+    "name": "Mountain",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Sunscorched Desert",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "405434c7-9206-45b7-af0f-d59aae294d39"
+   },
+   {
+    "name": "Volatile Fault",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "9385abf3-b067-4586-bf3d-175526cf8f0a"
+   },
+   {
+    "name": "Axgard Cavalry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "fe3cc41a-adae-4c9b-b4d3-03f3ca862fed"
+   },
+   {
+    "name": "Brazen Freebooter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "45657345-b564-4e5f-a57a-01dc54df7e7c"
+   },
+   {
+    "name": "Captain Lannery Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "60a457e2-6cc7-47f0-9a24-df5459395358"
+   },
+   {
+    "name": "Chandra's Magmutt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "91d3e366-4da5-42c8-bbd5-a0c178c0da28"
+   },
+   {
+    "name": "Crime Novelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.04,
+    "id": "14a5cd7c-b0b1-4ffa-a806-bb0e73baffad"
+   },
+   {
+    "name": "Gadrak, the Crown-Scourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "249bf4b2-9239-4303-9c5d-81d06f6b7fb1"
+   },
+   {
+    "name": "Ganax, Astral Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 4.35,
+    "id": "9f5bb319-29b2-4a7c-82e9-f8b5e47909a1"
+   },
+   {
+    "name": "Goblin Fireslinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "c6f2399f-b26d-4fa2-a26d-874cb51e5742"
+   },
+   {
+    "name": "Hoarding Ogre",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "746fec80-5ddb-42b8-bc54-728bcd3863b3"
+   },
+   {
+    "name": "Humble Defector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d17c10a1-12fe-4a58-81ed-03a8bdd06686"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Kindlespark Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "a839fba3-1b66-4dd1-bf43-9b015b44fc81"
+   },
+   {
+    "name": "Koth, the Geomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "54f64e95-5a97-4d7c-9939-7f33a3165562"
+   },
+   {
+    "name": "Long-Bodied Grey Dog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "d1a1e520-1fe2-4529-8afb-c187bb80da3c"
+   },
+   {
+    "name": "Marwyn, the Clearcutter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "f93da73c-ca8b-438e-8387-6109dac3fc1a"
+   },
+   {
+    "name": "Plundering Barbarian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "d875881c-c285-47f1-8a37-e4a0239d47ec"
+   },
+   {
+    "name": "Plundering Pirate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "5bb2552f-8370-4931-83e1-93706d51413a"
+   },
+   {
+    "name": "Pompous Battlemage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "aa0f77ac-741a-444a-8bf0-a42c644726bf"
+   },
+   {
+    "name": "Rapacious Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "1098504a-977a-4733-a1ee-086461113a84"
+   },
+   {
+    "name": "Rose Room Treasurer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "2167439d-792d-471e-9137-ee46dbf7a82d"
+   },
+   {
+    "name": "Swashbuckler Extraordinaire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "b06604f3-c70c-44d6-b1b9-e915552084e0"
+   },
+   {
+    "name": "Weftstalker Ardent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ab09664c-7171-418c-83cc-84fd03ac25ac"
+   },
+   {
+    "name": "Óin the Brave",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "9984b9ef-e81c-48f4-aa33-0504171a2d3c"
+   },
+   {
+    "name": "Ghirapur Aether Grid",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "4ec852e9-bff8-4a07-8bc9-165484494c62"
+   },
+   {
+    "name": "Korvold and the Noble Thief",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "a811b2cb-ffc7-4100-ac3e-bc4125842bb2"
+   },
+   {
+    "name": "Shiny Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "cc36705f-9b1a-42fe-bebd-f23c7af8a368"
+   },
+   {
+    "name": "Way of the Pyromancer",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "c1a00020-7c14-4503-a057-5763704bb83e"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Ancestors' Aid",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e90d5b7d-e27d-42d6-ba7a-d4a6b0dd8549"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Expedite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "b86c0628-0b61-44f2-91cc-1c3c309631ce"
+   },
+   {
+    "name": "Explosive Derailment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "f0e3df9c-0a86-4e6f-a3c7-84a883328a3d"
+   },
+   {
+    "name": "Flick a Coin",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "673a67b2-fbb0-4be4-9edd-93946a583f23"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Reckless Ransacking",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "24a5b025-4cdb-416d-aad6-0fc7e8da3df2"
+   },
+   {
+    "name": "Shock",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b23900fb-efe9-43ab-9f67-4545dd01fb9c"
+   },
+   {
+    "name": "Spit Flame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "5fb4fa09-2864-4973-aa49-088043f6a6d1"
+   },
+   {
+    "name": "Sudden Breakthrough",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b011707a-471b-41c2-bc73-376a55d26bee"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Brass's Bounty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.62,
+    "id": "65fe7127-b0ec-400f-97f1-6e17ab8e319d"
+   },
+   {
+    "name": "Hell to Pay",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.96,
+    "id": "84ad8ed7-1429-432e-8217-a4db3b97675c"
+   },
+   {
+    "name": "Improvised Weaponry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "29d5fd00-c616-4079-a91e-4da0bcaf9120"
+   },
+   {
+    "name": "Involuntary Employment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "f3ad3d62-2f24-4562-b3fa-809213dbc4a4"
+   },
+   {
+    "name": "Jet's Brainwashing",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "b17e8bdb-4b91-4a9d-bfe1-8a55f0bd040b"
+   },
+   {
+    "name": "No Admittance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "11ba4fdd-cc03-4bb6-a493-91a9785771d0"
+   },
+   {
+    "name": "Pirate's Pillage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.54,
+    "id": "1097e866-9d24-43b6-bafb-b6da05b47a30"
+   },
+   {
+    "name": "Renegade Tactics",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "6062f91d-7ef0-4417-b5af-f4ee2105e559"
+   },
+   {
+    "name": "Scorching Shot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "f93d8357-83bd-4157-a389-68e4aa4985c8"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   },
+   {
+    "name": "Strike It Rich",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 1.59,
+    "id": "1c7c2814-a617-4123-acdf-1b01b2768210"
+   }
+  ],
+  "curve": [
+   5,
+   15,
+   15,
+   18,
+   7,
+   2,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 36,
+   "Criaturas": 23,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 14,
+   "Feitiços": 11
+  },
+  "usd": 29,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Xorn",
+   "id": "f042d203-ae34-4f05-9397-913017138884",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.58,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Idol of Oblivion",
+   "id": "cbc25725-1485-4d98-abe1-906520f868d8",
+   "usd": 3.6,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "id": "13c86e8e-44cb-4884-b8b7-11d438983a2a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.42,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Glasses of Urza",
+   "id": "4bd9f45f-30b3-4bff-9fd3-9a71137ac741",
+   "usd": null,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "id": "17d48e42-dbc7-4253-8279-0f7b85e0a688",
+   "usd": 2.35,
+   "cmc": 3,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.36,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Draconic Visitor",
+   "id": "af9668fa-0520-4155-b679-f2510f209c45",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.41,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Magda, Brazen Outlaw",
+   "id": "079e6263-e54c-4899-a336-5315909b9322",
+   "usd": 6.34,
+   "cmc": 2,
+   "type": "Legendary Creature — Dwarf Berserker",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dragon Tempest",
+   "id": "39ac7ad0-e570-4209-988c-7c0f9b9d2004",
+   "usd": 2.52,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751",
+   "large": "https://cards.scryfall.io/large/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751",
+   "png": "https://cards.scryfall.io/png/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.png?1783911751",
+   "art": "https://cards.scryfall.io/art_crop/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751",
+   "border": "https://cards.scryfall.io/border_crop/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751"
+  },
+  "set": "Outlaws of Thunder Junction",
+  "artist": "Diego Gisbert"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Diego Gisbert",
+   "illustration": "f3fdd025-e907-43ac-a8f9-457b08c5183d",
+   "usd": 3.88,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/334/magda-the-hoardmaster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751",
+     "large": "https://cards.scryfall.io/large/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751",
+     "png": "https://cards.scryfall.io/png/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.png?1783911751",
+     "art": "https://cards.scryfall.io/art_crop/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751",
+     "border": "https://cards.scryfall.io/border_crop/front/a/d/adf42a57-02f0-4a3f-8677-d68ffe3090c0.jpg?1783911751"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Loïc Canavaggia",
+   "illustration": "e37264e3-dd64-47ca-89f4-3e06a842342f",
+   "usd": 0.81,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/otj/374/magda-the-hoardmaster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/8/2834e84e-e932-4052-9dad-2e1c8e76fbbc.jpg?1783911730",
+     "large": "https://cards.scryfall.io/large/front/2/8/2834e84e-e932-4052-9dad-2e1c8e76fbbc.jpg?1783911730",
+     "png": "https://cards.scryfall.io/png/front/2/8/2834e84e-e932-4052-9dad-2e1c8e76fbbc.png?1783911730",
+     "art": "https://cards.scryfall.io/art_crop/front/2/8/2834e84e-e932-4052-9dad-2e1c8e76fbbc.jpg?1783911730",
+     "border": "https://cards.scryfall.io/border_crop/front/2/8/2834e84e-e932-4052-9dad-2e1c8e76fbbc.jpg?1783911730"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Diego Gisbert",
+   "illustration": "f3fdd025-e907-43ac-a8f9-457b08c5183d",
+   "usd": 2.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/133/magda-the-hoardmaster?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819",
+     "large": "https://cards.scryfall.io/large/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819",
+     "png": "https://cards.scryfall.io/png/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.png?1783911819",
+     "art": "https://cards.scryfall.io/art_crop/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819",
+     "border": "https://cards.scryfall.io/border_crop/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Magda lidera um deck mono-vermelho de Dragões que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Magda custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Ganax, Astral Hunter, Scrabbling Claws, Crime Novelist."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Ganax, Astral Hunter",
+   "Scrabbling Claws",
+   "Crime Novelist",
+   "Codex Shredder"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 31 cartas da lista também. O campo enche rápido.",
+    "n": 35
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "13 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 13
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "16 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 16,
+   "removal": 13,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 35,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Mirar oponentes ou o que é deles cria um tesouro por turno. Sacrificando três tesouros, cria um dragão-escorpião 4/4 voador com ímpeto.",
+   "use": "Mire oponentes todo turno para juntar tesouros."
+  }
+ }
+}

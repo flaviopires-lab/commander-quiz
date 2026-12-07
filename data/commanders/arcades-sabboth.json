@@ -1,0 +1,912 @@
+{
+ "name": "Arcades Sabboth",
+ "slug": "arcades-sabboth",
+ "colors": [
+  "G",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 233,
+ "type": "Legendary Creature — Elder Dragon",
+ "cmc": 8,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/7/175695bb-2630-4269-a407-9138c7008e81.jpg?1783918432",
+  "art": "https://cards.scryfall.io/art_crop/front/1/7/175695bb-2630-4269-a407-9138c7008e81.jpg?1783918432",
+  "small": "https://cards.scryfall.io/small/front/1/7/175695bb-2630-4269-a407-9138c7008e81.jpg?1783918432"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 37,
+ "strategies": {
+  "tokens": 0.25,
+  "voltron": 0.25,
+  "stompy": 0.25,
+  "control": 0.63,
+  "theft": 0.25,
+  "reanimator": 0.13
+ },
+ "motors": {
+  "draw": 0.13,
+  "landfall": 0.13,
+  "blink": 0.25,
+  "counters": 0.38,
+  "permanents": 0.38,
+  "lifegain": 0.25
+ },
+ "table": {
+  "aggro": 0.13,
+  "engine": 0.25,
+  "reactive": 0.63,
+  "politics": 0.13
+ },
+ "tribes": {},
+ "topTags": [
+  "Toughness Matters",
+  "Control",
+  "+1/+1 Counters",
+  "Defenders",
+  "Enchantress",
+  "Legends"
+ ],
+ "oracle": "Flying\nAt the beginning of your upkeep, sacrifice Arcades Sabboth unless you pay {G}{W}{U}.\nEach untapped creature you control gets +0/+2 as long as it's not attacking.\n{W}: Arcades Sabboth gets +0/+1 until end of turn.",
+ "manaCost": "{2}{G}{G}{W}{W}{U}{U}",
+ "scryfall": "https://scryfall.com/card/dmr/187/arcades-sabboth?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/arcades-sabboth",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Arcades, the Strategist",
+  "Doran, the Siege Tower",
+  "Pramikon, Sky Rampart",
+  "Treva, the Renewer",
+  "Amareth, the Lustrous",
+  "Chromium"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Galadhrim Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "9df34f21-798f-440d-8b09-ec5b5c0b8c12"
+   },
+   {
+    "name": "Icy Manipulator",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "ac5a54ca-f175-4005-895f-d76effd6178e"
+   },
+   {
+    "name": "Tormod's Crypt",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": 0.52,
+    "id": "752bf493-5839-47e8-95f2-6d8201907428"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Hidden Nursery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.18,
+    "id": "a942939a-c06e-4b90-a404-ae5acfffcff9"
+   },
+   {
+    "name": "Island",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Remote Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "a340af37-c0a7-4f26-974b-95397b5c32f7"
+   },
+   {
+    "name": "Seaside Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "3a2bb545-87c2-4c09-b56d-8f2a2bf9f9e5"
+   },
+   {
+    "name": "Slippery Karst",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "c41073e8-01cc-4d19-acb5-caaf2861bc6a"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Terminal Moraine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "9029f22b-f153-4f9a-a60f-ba2d0b6e0a1d"
+   },
+   {
+    "name": "Angelic Arbiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 4.01,
+    "id": "8637d263-5d7e-45bc-aad3-d97f57e6898e"
+   },
+   {
+    "name": "Angelic Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 3.52,
+    "id": "e058dc51-b200-42ee-a345-a63cfaa397fe"
+   },
+   {
+    "name": "Apprentice Sharpshooter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "f03f0790-cdc9-4bb4-ae54-2c248435b0a4"
+   },
+   {
+    "name": "Aven Fateshaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.18,
+    "id": "e2f9ed6d-2c26-4cb8-8ecf-8c02a534b9eb"
+   },
+   {
+    "name": "Aven Fisher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "92b8cd57-df68-4f6d-9612-21e66b9f0190"
+   },
+   {
+    "name": "Crocanura",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "9de9515a-8845-4eba-922f-438dea46a22a"
+   },
+   {
+    "name": "Dawnbreak Reclaimer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.96,
+    "id": "b6d097f4-4831-4611-81d9-3a09b7926d1a"
+   },
+   {
+    "name": "Deathless Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.43,
+    "id": "049fb314-184c-4411-9035-f04215659056"
+   },
+   {
+    "name": "Elvish Aberration",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "cfd91d0d-bc6c-41a1-aecf-d31465717182"
+   },
+   {
+    "name": "Elvish Spirit Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.61,
+    "id": "50aded92-f934-441f-8e48-d68d471e70d8"
+   },
+   {
+    "name": "Glorious Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c3edda09-b3a6-41b0-b379-2ef61507e461"
+   },
+   {
+    "name": "Glory",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "6b01ebcf-8451-486e-84f6-8e6e1bb9d6e3"
+   },
+   {
+    "name": "Juggernaut",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "f4468fff-cd6f-428c-b7a0-ff89f5bbea2e"
+   },
+   {
+    "name": "Man-o'-War",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "a1ef40d5-c287-4229-8059-3505d9f251ca"
+   },
+   {
+    "name": "Mystic Zealot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.02,
+    "id": "9bc955bd-b998-44b9-918f-84b96cf5e915"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Roc Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "ec497930-0104-4fc7-a1c1-9376b9990444"
+   },
+   {
+    "name": "Savannah Lions",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "9c9ac1bc-cdf3-4fa6-8319-a7ea164e9e47"
+   },
+   {
+    "name": "Serra Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "b8c5e74c-96e7-4a1f-93b7-14d776fe4b2d"
+   },
+   {
+    "name": "Soulmender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "31b83ffd-bd08-48c6-98a3-811abc203f60"
+   },
+   {
+    "name": "Symbiotic Beast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.07,
+    "id": "cf013aa4-76d6-4378-8916-d10f591f225a"
+   },
+   {
+    "name": "Tatyova, Benthic Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eabc978a-0666-472d-bdc6-d4b29d29eca4"
+   },
+   {
+    "name": "Terastodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.37,
+    "id": "63195796-197e-47ec-85f0-d4ec0065f6e6"
+   },
+   {
+    "name": "Tomorrow, Azami's Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.96,
+    "id": "095813f9-d559-40bd-a50f-7c1f6e494e60"
+   },
+   {
+    "name": "Trusted Pegasus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "4ef0fcc8-a7be-4239-9a63-92e0c647de35"
+   },
+   {
+    "name": "Vigean Hydropon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "6373aedc-4385-4608-bfbc-1937d6528d28"
+   },
+   {
+    "name": "Birthing Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 4.16,
+    "id": "4820d223-4ea1-4850-931c-3d2ab5eb003b"
+   },
+   {
+    "name": "Ghostly Possession",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "c11eb854-4c03-4abd-aaf1-9718608a34b3"
+   },
+   {
+    "name": "Hermetic Study",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "b50762ad-494a-46fa-811f-4e472de8cebd"
+   },
+   {
+    "name": "Holy Mantle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "95567596-c5b1-426f-bc2c-43306f7221b0"
+   },
+   {
+    "name": "Murder Investigation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "07d8d6f7-ed22-4e01-9aeb-c6bc0065c89c"
+   },
+   {
+    "name": "Pacifism",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "433eed50-81af-4a59-b624-57b6f5f1bb0f"
+   },
+   {
+    "name": "Seton's Desire",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.04,
+    "id": "72c7f922-c334-4a75-9f5a-e68595049318"
+   },
+   {
+    "name": "Verdant Haven",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "beec869b-fe2c-4f30-ae36-9ce5bdc555e1"
+   },
+   {
+    "name": "Battlefield Promotion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "b82cbb2f-f0b4-4181-a67b-22ff06726313"
+   },
+   {
+    "name": "Choking Fumes",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "1b9af543-5273-4754-ab7d-75d0b632240f"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Crop Rotation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 3.49,
+    "id": "523414cb-f8db-407a-808a-01454e03d8b9"
+   },
+   {
+    "name": "Eerie Interference",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a10ee4ae-5726-47ad-9ad4-8130b56c434c"
+   },
+   {
+    "name": "Emerald Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "b5862e38-b48b-45e1-b0f6-d1d0d1124e50"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Holy Day",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "f3895c0c-0db8-4962-b386-57887fb60701"
+   },
+   {
+    "name": "Illusion // Reality",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.03,
+    "id": "ba6ea373-65ea-45a8-8fed-31c482ba8387"
+   },
+   {
+    "name": "Momentary Blink",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "619c620d-1920-40d1-98d4-df5607f84d26"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Ovinize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "e92204e3-2c98-4834-a838-ddc9f85fdeea"
+   },
+   {
+    "name": "Pause for Reflection",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "3cfcf84c-a30c-4c4f-9f8c-ee807661e499"
+   },
+   {
+    "name": "Primal Boost",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.07,
+    "id": "59f93eb0-cb0c-4ee0-8006-3d3c7515d254"
+   },
+   {
+    "name": "Radiant's Judgment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "5abbdd37-dc24-4bf7-808e-6354af7d7ec6"
+   },
+   {
+    "name": "Remedy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "9700fe0e-bf71-463b-ad7b-34831c7f9e99"
+   },
+   {
+    "name": "Righteousness",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "d2910df2-e288-4fa0-9859-c5ca35da2d55"
+   },
+   {
+    "name": "Sandstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "25fb3d07-a128-455a-a632-c1aba4a4ceb8"
+   },
+   {
+    "name": "Thought Scour",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "4afee6b3-55a4-44e5-b08c-85e0c813cd09"
+   },
+   {
+    "name": "Wax // Wane",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "f93b22de-93f3-4f05-8960-fa6a539ea882"
+   },
+   {
+    "name": "Basri's Aegis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "577657ed-162f-4104-b0af-ee9733e90f20"
+   },
+   {
+    "name": "Sunset Revelry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "61b39ef1-29d4-4c8d-aece-a3f1ce008e2d"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   },
+   {
+    "name": "Travel Preparations",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "41190fb8-f5d5-4a8b-bdc8-a4516e7075b5"
+   }
+  ],
+  "curve": [
+   4,
+   9,
+   13,
+   15,
+   7,
+   5,
+   6,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 37,
+   "Criaturas": 26,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 20,
+   "Feitiços": 4
+  },
+  "usd": 37,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Assault Formation",
+   "id": "40452217-9d8c-48e7-b5b4-2740b97bea2a",
+   "usd": 0.33,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.3,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "High Alert",
+   "id": "ce124f6e-ef0c-4d01-a876-e34d3e445108",
+   "usd": 0.31,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.28,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wall of Blossoms",
+   "id": "df901113-e273-4fe0-a264-8e9e26e70905",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Plant Wall",
+   "synergy": 0.28,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Overgrown Battlement",
+   "id": "680f6308-4469-4565-873e-40fb5aaef27d",
+   "usd": 0.37,
+   "cmc": 2,
+   "type": "Creature — Wall",
+   "synergy": 0.26,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sunscape Familiar",
+   "id": "9621f341-bf85-4b77-bf19-2fb013b4c955",
+   "usd": 2.45,
+   "cmc": 2,
+   "type": "Creature — Wall",
+   "synergy": 0.26,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Arcades, the Strategist",
+   "id": "1e90c638-d4b2-4243-bbc4-1cc10516c40f",
+   "usd": 3.24,
+   "cmc": 4,
+   "type": "Legendary Creature — Elder Dragon",
+   "synergy": 0.28,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Wall of Omens",
+   "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb",
+   "usd": 0.32,
+   "cmc": 2,
+   "type": "Creature — Wall",
+   "synergy": 0.24,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Wall of Denial",
+   "id": "049ce45b-ab07-4bce-bb4a-83f5720b6ee7",
+   "usd": 0.48,
+   "cmc": 3,
+   "type": "Creature — Wall",
+   "synergy": 0.23,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213",
+   "large": "https://cards.scryfall.io/large/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213",
+   "png": "https://cards.scryfall.io/png/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.png?1783920213",
+   "art": "https://cards.scryfall.io/art_crop/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213",
+   "border": "https://cards.scryfall.io/border_crop/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Eshpur"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-11-02",
+   "artist": "Eshpur",
+   "illustration": "e1132049-1a17-4077-8e23-0d9632125ad9",
+   "usd": 4.12,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1067/arcades-sabboth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213",
+     "large": "https://cards.scryfall.io/large/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213",
+     "png": "https://cards.scryfall.io/png/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.png?1783920213",
+     "art": "https://cards.scryfall.io/art_crop/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213",
+     "border": "https://cards.scryfall.io/border_crop/front/8/1/81b99807-cbb9-4d77-b36e-0bc9ccea27a6.jpg?1783920213"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Dominaria Remastered",
+   "setCode": "dmr",
+   "released": "2023-01-13",
+   "artist": "Steven Belledin",
+   "illustration": "3104bba0-12ea-4378-be30-6a5c45acff04",
+   "usd": 0.23,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmr/355/arcades-sabboth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/f/2f75fe15-5499-4dfe-917d-adfeccd6838a.jpg?1787728207",
+     "large": "https://cards.scryfall.io/large/front/2/f/2f75fe15-5499-4dfe-917d-adfeccd6838a.jpg?1787728207",
+     "png": "https://cards.scryfall.io/png/front/2/f/2f75fe15-5499-4dfe-917d-adfeccd6838a.png?1787728207",
+     "art": "https://cards.scryfall.io/art_crop/front/2/f/2f75fe15-5499-4dfe-917d-adfeccd6838a.jpg?1787728207",
+     "border": "https://cards.scryfall.io/border_crop/front/2/f/2f75fe15-5499-4dfe-917d-adfeccd6838a.jpg?1787728207"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Chronicles",
+   "setCode": "chr",
+   "released": "1995-07-01",
+   "artist": "Edward P. Beard, Jr.",
+   "illustration": "11e093b7-fb2a-4bb5-848e-8c3b03420e7c",
+   "usd": 0.55,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/chr/71/arcades-sabboth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/2/d20a0b5a-2a04-4cce-83e4-2d65ef9399df.jpg?1783947361",
+     "large": "https://cards.scryfall.io/large/front/d/2/d20a0b5a-2a04-4cce-83e4-2d65ef9399df.jpg?1783947361",
+     "png": "https://cards.scryfall.io/png/front/d/2/d20a0b5a-2a04-4cce-83e4-2d65ef9399df.png?1783947361",
+     "art": "https://cards.scryfall.io/art_crop/front/d/2/d20a0b5a-2a04-4cce-83e4-2d65ef9399df.jpg?1783947361",
+     "border": "https://cards.scryfall.io/border_crop/front/d/2/d20a0b5a-2a04-4cce-83e4-2d65ef9399df.jpg?1783947361"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria Remastered",
+   "setCode": "dmr",
+   "released": "2023-01-13",
+   "artist": "Steven Belledin",
+   "illustration": "3104bba0-12ea-4378-be30-6a5c45acff04",
+   "usd": 0.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmr/187/arcades-sabboth?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/7/175695bb-2630-4269-a407-9138c7008e81.jpg?1783918432",
+     "large": "https://cards.scryfall.io/large/front/1/7/175695bb-2630-4269-a407-9138c7008e81.jpg?1783918432",
+     "png": "https://cards.scryfall.io/png/front/1/7/175695bb-2630-4269-a407-9138c7008e81.png?1783918432",
+     "art": "https://cards.scryfall.io/art_crop/front/1/7/175695bb-2630-4269-a407-9138c7008e81.jpg?1783918432",
+     "border": "https://cards.scryfall.io/border_crop/front/1/7/175695bb-2630-4269-a407-9138c7008e81.jpg?1783918432"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Arcades Sabboth lidera um deck branco, azul e verde (Bant) que controla a mesa e deixa os outros sem saída, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Arcades Sabboth custa 8 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Fog, Serra Angel, Holy Day."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Fog",
+   "Serra Angel",
+   "Holy Day",
+   "Pacifism"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 6,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 3,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Dragão voador que exige três cores por turno. Criaturas desviradas ganham +0/+2.",
+   "use": "Jogue defensivo e deixe Arcades atacar pelo ar."
+  }
+ }
+}

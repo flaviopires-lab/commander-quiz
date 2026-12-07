@@ -1,0 +1,923 @@
+{
+ "name": "Will, Scion of Peace",
+ "slug": "will-scion-of-peace",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4733,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068",
+  "art": "https://cards.scryfall.io/art_crop/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068",
+  "small": "https://cards.scryfall.io/small/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 46,
+ "strategies": {
+  "tokens": 0.07,
+  "stompy": 0.24,
+  "control": 0.05,
+  "combo": 0.1,
+  "spells": 0.08
+ },
+ "motors": {
+  "draw": 0.06,
+  "lifegain": 1
+ },
+ "table": {
+  "reactive": 0.05
+ },
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "X Spells",
+  "Combo",
+  "Spellslinger",
+  "Tokens",
+  "Big Mana"
+ ],
+ "oracle": "Vigilance\n{T}: Spells you cast this turn that are white and/or blue cost {X} less to cast, where X is the amount of life you gained this turn. Activate only as a sorcery.",
+ "manaCost": "{1}{W}{U}",
+ "scryfall": "https://scryfall.com/card/woe/218/will-scion-of-peace?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/will-scion-of-peace",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Rowan, Scion of War",
+  "Neheb, the Eternal",
+  "Grand Arbiter Augustin IV",
+  "Shanna, Purifying Blade",
+  "Oloro, Ageless Ascetic",
+  "Lathiel, the Bounteous Dawn"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Elixir of Immortality",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.93,
+    "id": "6741ab27-9e1f-4aa5-96b9-b450eda7c5c2"
+   },
+   {
+    "name": "Ivory Tower",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": null,
+    "id": "aaf91af0-0243-4dca-90de-d7580f4f9d38"
+   },
+   {
+    "name": "Pristine Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6b6307f3-bc63-463c-8ffc-a8b8b829e5d7"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Tea, Earl Grey, Hot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "289e8ebe-ab0f-466b-a4e6-d5cf8411e724"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Radiant Fountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.97,
+    "id": "7ee5e77f-ca43-480d-ac37-48336d3bf044"
+   },
+   {
+    "name": "Sejiri Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Angel of Vitality",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "c279947e-168f-4af5-902b-aba724f52b8a"
+   },
+   {
+    "name": "Chakram Retriever",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 4.84,
+    "id": "b57d518c-21bb-4451-8248-9ee838460c09"
+   },
+   {
+    "name": "Cloudblazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a9c966ab-0d92-4fa7-8a91-1f77089d8fc7"
+   },
+   {
+    "name": "Constable Odo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "3df582e4-3bfb-4413-9b39-898f33a5c1fd"
+   },
+   {
+    "name": "Data, New Life",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "96b7e757-c64d-48c8-bd9c-caad5f3c78fb"
+   },
+   {
+    "name": "Daxos, Blessed by the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63"
+   },
+   {
+    "name": "Drogskol Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "c0a4450c-8dfd-4d05-adb9-e84ec6066c7d"
+   },
+   {
+    "name": "Gerrard Capashen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "447c8c98-ac0e-4a12-a99e-f75d82b7a51f"
+   },
+   {
+    "name": "Gold-Forged Thopteryx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "6917d51b-eb61-4e7e-8336-8b4adf8d1e39"
+   },
+   {
+    "name": "Ioreth of the Healing House",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "03ab74cd-978a-49eb-9d38-bc8b472b3cef"
+   },
+   {
+    "name": "Keeper of the Quiet Hour",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "b6331218-dbb8-44a9-8ba5-5fb1ab41c5c0"
+   },
+   {
+    "name": "Kelpie Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0112ebfb-55ad-401c-9dc5-ffd829f5b5bf"
+   },
+   {
+    "name": "Kwain, Itinerant Meddler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "f571fef1-1fd2-4355-b803-5edccb6f4b94"
+   },
+   {
+    "name": "Lakeshore Apothecary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "abfbb255-a39b-4df5-bfb6-5298584e89f0"
+   },
+   {
+    "name": "Martyr of Sands",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "010d4a6b-af72-4d44-a25f-dce8e12da727"
+   },
+   {
+    "name": "Nykthos Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "8885ac9f-5dfd-4a3b-847e-90252a2ef631"
+   },
+   {
+    "name": "Nyx-Fleece Ram",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "771fcea9-1007-4ff6-8000-99017978ac1c"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Shabraz, the Skyshark",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 4.87,
+    "id": "9955d172-0b24-4c61-9dee-c935a1f26da2"
+   },
+   {
+    "name": "Sphinx of the Revelation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.73,
+    "id": "cde649e6-1582-4f77-8cff-dcc477140d67"
+   },
+   {
+    "name": "Ajani's Mantra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "de4da30d-5c72-4323-b305-7277038b4a05"
+   },
+   {
+    "name": "March of the Canonized",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "547581d0-025a-435a-8016-ee7c6b890e53"
+   },
+   {
+    "name": "Plan for All Outcomes",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "c4effc17-0d0e-423a-b5f2-597ea6c71f67"
+   },
+   {
+    "name": "Sunspring Expedition",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.1,
+    "id": "b0811c4c-9e91-4785-b3d2-e4221c5d92d8"
+   },
+   {
+    "name": "Congregate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "1e73f893-b8ab-4c1f-821a-c7dc8de99351"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Heliod's Intervention",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 2.94,
+    "id": "9519bb3a-bed3-48e8-93ae-9e9b2e7d646a"
+   },
+   {
+    "name": "Light of Hope",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "5607e6b2-ae16-4783-9054-71adcde71e2e"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Pull from Tomorrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "74d8d661-a43f-4cee-87d5-1f74433a283e"
+   },
+   {
+    "name": "Reality Spasm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ec85a97d-4f02-4d0d-ab9a-e172e327da0e"
+   },
+   {
+    "name": "Rest for the Weary",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "75eb8537-42c9-41d5-be0a-1186bc8dee0b"
+   },
+   {
+    "name": "Revitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a5ae9732-9332-4f53-8608-52ecea32c5d2"
+   },
+   {
+    "name": "Riot Control",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "d7886607-86db-4221-8752-296104aaaef2"
+   },
+   {
+    "name": "Sanguine Sacrament",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "f9fae153-d86a-42b5-9c1c-6dbd56118ecb"
+   },
+   {
+    "name": "Sphinx's Revelation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "6350b216-4a11-4e33-89ac-ffaf6315ab7d"
+   },
+   {
+    "name": "Stroke of Genius",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "beeb5419-828e-4a84-b4f3-87bc6f4cc594"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Union of the Third Path",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "486a0745-7360-4cc9-9cc2-30c0eda6e00c"
+   },
+   {
+    "name": "War Report",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "6d837262-cd5d-4fc9-96dd-39ed04166883"
+   },
+   {
+    "name": "White Sun's Zenith",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "029e0450-ceb1-484d-8a18-e769defac428"
+   },
+   {
+    "name": "Whitesun's Passage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "a74d1bf3-4630-4be0-af5f-590789d27a0c"
+   },
+   {
+    "name": "Chaplain's Blessing",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "f70ea481-1751-4097-af41-2d13fe79e788"
+   },
+   {
+    "name": "Curse of the Swine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "91eb9067-0bc7-4497-ba9c-c1ea41e5a379"
+   },
+   {
+    "name": "Energize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "24e72db3-a8d9-4553-92fe-ba6e40c4f62e"
+   },
+   {
+    "name": "Finale of Glory",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.79,
+    "id": "1e71b0fb-2d36-4b81-bd5b-c3fd083e3e97"
+   },
+   {
+    "name": "Finale of Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "0a77e063-e8f6-4cb2-954e-74cf41ce73da"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Hexhaven Battalion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.1,
+    "id": "3b6ac80e-c726-4bd0-893a-e666041a04a6"
+   },
+   {
+    "name": "Martial Coup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "41fa0230-e04f-4c10-8afa-a49dcb973e21"
+   },
+   {
+    "name": "Mind Spring",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "e7e7d174-eb7c-41ad-a241-cfbfdc71e3a7"
+   },
+   {
+    "name": "Protege's Awakening",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "a08c7ec2-4c6a-4db2-85a7-41afe8731523"
+   },
+   {
+    "name": "Silver Scrutiny",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "8b650ab6-9c22-424f-99e5-8ef5235a18a3"
+   },
+   {
+    "name": "Storm Herd",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 10,
+    "usd": 1.1,
+    "id": "2345331c-a14f-4b4b-a9a4-88c5beb48242"
+   }
+  ],
+  "curve": [
+   3,
+   8,
+   26,
+   11,
+   4,
+   8,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 35,
+   "Criaturas": 20,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 20,
+   "Feitiços": 12
+  },
+  "usd": 46,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Rhox Faithmender",
+   "id": "c79a8938-aae6-42ff-888c-2783e11a8d4f",
+   "usd": 2.19,
+   "cmc": 4,
+   "type": "Creature — Rhino Monk",
+   "synergy": 0.57,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Soul Warden",
+   "id": "d96266b3-a7cb-40ce-a328-ac13719fe5f0",
+   "usd": 5.1,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.51,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Aetherflux Reservoir",
+   "id": "96b6b2e1-c3e6-464c-8a13-b15deb34e862",
+   "usd": 19.04,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.46,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Drown in Dreams",
+   "id": "af4d5acb-12d6-46d7-aaf9-3ace1520825a",
+   "usd": 1.01,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.44,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Serra Ascendant",
+   "id": "0a22ee47-fc56-436d-8570-88fbff421027",
+   "usd": 30.12,
+   "cmc": 1,
+   "type": "Creature — Human Monk",
+   "synergy": 0.43,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Soul's Attendant",
+   "id": "3223c0ac-cc22-4886-8919-11273b477cc7",
+   "usd": 9.09,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.42,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Venser's Journal",
+   "id": "d2877f52-b46f-4039-a72b-f1fcd024f032",
+   "usd": 4.89,
+   "cmc": 5,
+   "type": "Artifact — Book",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Beacon of Immortality",
+   "id": "f0b9b5da-d3fa-4d70-a71a-a2342dbfd527",
+   "usd": 15.27,
+   "cmc": 6,
+   "type": "Instant",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Appa, Steadfast Guardian",
+    "Will, Scion of Peace",
+    "Aang, Swift Savior // Aang and La, Ocean's Fury"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite creature tokens"
+   ],
+   "id": "698-6867-7043"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044",
+   "large": "https://cards.scryfall.io/large/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044",
+   "png": "https://cards.scryfall.io/png/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.png?1783915044",
+   "art": "https://cards.scryfall.io/art_crop/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044",
+   "border": "https://cards.scryfall.io/border_crop/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044"
+  },
+  "set": "Wilds of Eldraine",
+  "artist": "Matteo Marjoram"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Matteo Marjoram",
+   "illustration": "4fa7bb8d-e18c-41a8-a979-7b79a6ad3673",
+   "usd": 1.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/302/will-scion-of-peace?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044",
+     "large": "https://cards.scryfall.io/large/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044",
+     "png": "https://cards.scryfall.io/png/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.png?1783915044",
+     "art": "https://cards.scryfall.io/art_crop/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044",
+     "border": "https://cards.scryfall.io/border_crop/front/0/f/0f25e3db-19ae-4f89-80ec-bf0ad561be39.jpg?1783915044"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Ryan Pancoast",
+   "illustration": "bd923d1d-31be-41aa-b848-ce323a65281a",
+   "usd": 1.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/218/will-scion-of-peace?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068",
+     "large": "https://cards.scryfall.io/large/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068",
+     "png": "https://cards.scryfall.io/png/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.png?1783915068",
+     "art": "https://cards.scryfall.io/art_crop/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068",
+     "border": "https://cards.scryfall.io/border_crop/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Will lidera um deck branco e azul (Azorius) que coloca em campo monstros que ninguém segura, ganhando vida a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Will custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Finale of Revelation, Drogskol Reaver, Storm Herd."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Finale of Revelation",
+   "Drogskol Reaver",
+   "Storm Herd",
+   "Finale of Glory"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "24 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 24
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "18 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 18,
+   "removal": 3,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 24
+  },
+  "ability": {
+   "does": "Virando Will, suas mágicas brancas e azuis ficam mais baratas no turno, 1 a menos para cada ponto de vida que você ganhou no turno.",
+   "use": "Ganhe vida cedo no turno e depois jogue mágicas: elas saem quase de graça."
+  }
+ }
+}

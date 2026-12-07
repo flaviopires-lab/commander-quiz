@@ -1,0 +1,982 @@
+{
+ "name": "Dihada, Binder of Wills",
+ "slug": "dihada-binder-of-wills",
+ "colors": [
+  "B",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 11388,
+ "type": "Legendary Planeswalker — Dihada",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/d/ddeb54d6-a600-42b9-98df-20f8d58caed8.jpg?1783921477",
+  "art": "https://cards.scryfall.io/art_crop/front/d/d/ddeb54d6-a600-42b9-98df-20f8d58caed8.jpg?1783921477",
+  "small": "https://cards.scryfall.io/small/front/d/d/ddeb54d6-a600-42b9-98df-20f8d58caed8.jpg?1783921477"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 73,
+ "strategies": {
+  "tokens": 0.08,
+  "combo": 0.19,
+  "reanimator": 0.45
+ },
+ "motors": {
+  "permanents": 0.26,
+  "lifegain": 0.08
+ },
+ "table": {
+  "aggro": 0.14,
+  "engine": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Legends",
+  "Reanimator",
+  "Historic",
+  "Combo",
+  "Aggro",
+  "Treasure"
+ ],
+ "oracle": "+2: Up to one target legendary creature gains vigilance, lifelink, and indestructible until your next turn.\n−3: Reveal the top four cards of your library. Put any number of legendary cards from among them into your hand and the rest into your graveyard. Create a Treasure token for each card put into your graveyard this way.\n−11: Gain control of all nonland permanents until end of turn. Untap them. They gain haste until end of turn.\nDihada, Binder of Wills can be your commander.",
+ "manaCost": "{1}{R}{W}{B}",
+ "scryfall": "https://scryfall.com/card/dmc/1/dihada-binder-of-wills?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/dihada-binder-of-wills",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Shanid, Sleepers' Scourge",
+  "Jodah, the Unifier",
+  "Sisay, Weatherlight Captain",
+  "Kethis, the Hidden Hand",
+  "Ratadrabik of Urborg",
+  "Cadric, Soul Kindler"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Hazoret's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.82,
+    "id": "3c862fc4-e2fe-4fad-8bc1-a53f1fecc4de"
+   },
+   {
+    "name": "Hero's Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6f2fa911-5735-4ee2-828f-59dea6927b20"
+   },
+   {
+    "name": "Heroes' Podium",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.57,
+    "id": "1b2bee5c-7ea0-4713-a60b-dccaf89c5d48"
+   },
+   {
+    "name": "Honor-Worn Shaku",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "dd39f563-2ea9-4ddd-8d76-900fa14b480c"
+   },
+   {
+    "name": "Oketra's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.5,
+    "id": "a7f1d5a6-bdf2-4b12-b11e-70f58b59dd80"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sword of the Chosen",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "6de493a9-d1df-4507-b7c3-e775c4c50db9"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dragonskull Summit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "33e29673-5cf3-4b63-b526-0d9865873d64"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Foreboding Ruins",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f"
+   },
+   {
+    "name": "Geier Reach Sanitarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.05,
+    "id": "4b9c92f0-4242-4a3e-9ede-6a4935f5c75d"
+   },
+   {
+    "name": "Mikokoro, Center of the Sea",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 5.24,
+    "id": "d80eb098-5433-4b1e-aad5-0fd31bf598dd"
+   },
+   {
+    "name": "Mountain",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Nomad Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "69cb108d-0ab0-46a4-b4f2-a86988b820d3"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Shivan Gorge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.11,
+    "id": "c1752b65-dace-4c87-b102-23df276b2e41"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Adriana, Captain of the Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "01c2337d-1c3c-4c5e-8b06-dc8a8c56164e"
+   },
+   {
+    "name": "Alesha, Who Smiles at Death",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "7ae9ff8c-1cc8-4b10-9641-2c79648fd6c2"
+   },
+   {
+    "name": "Anafenza, Kin-Tree Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "1717da7b-9e87-4694-873b-abd4e3bcd5e2"
+   },
+   {
+    "name": "Arbaaz Mir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c7187506-4af3-47e9-bad0-4ce8c78ccc10"
+   },
+   {
+    "name": "Arvad the Cursed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "475d3d3a-8df7-42e8-adeb-5810e48ddaa7"
+   },
+   {
+    "name": "Ashling the Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "4c687123-6c34-4aef-8350-70a72b5fb58f"
+   },
+   {
+    "name": "Bladewing, Deathless Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 3.57,
+    "id": "7dcf3b3e-e986-4add-a3c6-4e92a6f72a12"
+   },
+   {
+    "name": "Cadric, Soul Kindler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 10.38,
+    "id": "f82f8cab-5039-4e3a-a2ba-cbf829db80ed"
+   },
+   {
+    "name": "Captain Lannery Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "60a457e2-6cc7-47f0-9a24-df5459395358"
+   },
+   {
+    "name": "Djeru and Hazoret",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "915069ed-7923-41ec-95c8-220c3e2d1faf"
+   },
+   {
+    "name": "Drana, Liberator of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.98,
+    "id": "0850b41d-3589-40cd-ae22-cc5b4ddee1c4"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Garna, the Bloodflame",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "732797d3-59e1-4fff-bcf0-22c2606a7a5f"
+   },
+   {
+    "name": "Glóin, Dwarf Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.41,
+    "id": "868a2aa7-bcaf-409b-8802-d00ee1f2ae77"
+   },
+   {
+    "name": "Jazal Goldmane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "616d54a1-33f7-47c9-852f-4f3a07309f27"
+   },
+   {
+    "name": "Kari Zev, Skyship Raider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "48765efe-bcb5-4a15-acd0-607ead64ae6d"
+   },
+   {
+    "name": "Kothophed, Soul Hoarder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "a1070dd6-944f-44a0-8834-02eae93dabaa"
+   },
+   {
+    "name": "Krenko, Tin Street Kingpin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.1,
+    "id": "0c7d8714-a0ef-4ae8-909b-60f3319c646c"
+   },
+   {
+    "name": "Moira, Urborg Haunt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0a5c9d99-8fbc-4a74-99a5-32ba71eb2b62"
+   },
+   {
+    "name": "Neheb, Dreadhorde Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "a8cbc3ba-f552-43fd-a59b-f3d8e3edd12f"
+   },
+   {
+    "name": "Odric, Lunarch Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78"
+   },
+   {
+    "name": "Ratadrabik of Urborg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.16,
+    "id": "9315812d-03e8-4eb4-a693-e7adf281f7fb"
+   },
+   {
+    "name": "Shanid, Sleepers' Scourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f58b9c30-4ce0-4988-a17b-237e95c75318"
+   },
+   {
+    "name": "Tajic, Blade of the Legion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "eea2cdad-529a-499f-8be7-53f939153b7e"
+   },
+   {
+    "name": "Teshar, Ancestor's Apostle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "6e80198c-cfae-46f9-84cb-584d091014c5"
+   },
+   {
+    "name": "The Peregrine Dynamo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.22,
+    "id": "2e474c23-22d3-4249-b678-254b178ddf6f"
+   },
+   {
+    "name": "Traxos, Scourge of Kroog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "8566e91a-5f2c-4854-aeb3-68b3c4344582"
+   },
+   {
+    "name": "Verrak, Warped Sengir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.56,
+    "id": "8ca7f49a-ab5a-49de-b07b-96c803daaf7d"
+   },
+   {
+    "name": "Zeriam, Golden Wind",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "e7efbb9a-e0b3-412c-9ee7-a90123033999"
+   },
+   {
+    "name": "Zetalpa, Primal Dawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.26,
+    "id": "78c71a23-8e73-406e-bbd0-4474c17c1d04"
+   },
+   {
+    "name": "Day of Destiny",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "56b27e0c-bf8e-43d6-b99d-3e25d4954d34"
+   },
+   {
+    "name": "Rakdos Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "c7154dca-7e10-4c34-aa56-9f200c6277d1"
+   },
+   {
+    "name": "The Kenriths' Royal Funeral",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "4569fb73-3555-4eb8-933a-130770dd56d1"
+   },
+   {
+    "name": "Way of the Mentor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "1a59d5b1-12d6-486b-bd29-ca371359addd"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Hero's Downfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "ad2c01d9-8f54-46c0-9dc9-d4d4764ce1c9"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Wear // Tear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 2.72,
+    "id": "e01cc65a-0e38-4f41-b9ed-796ef0355d0b"
+   },
+   {
+    "name": "Sorin, Vengeful Bloodlord",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.9,
+    "id": "354fe9bd-4ec8-409c-8ce5-b29393f3d169"
+   },
+   {
+    "name": "Ambition's Cost",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "d560c996-ef80-4117-8642-a632ae51c07d"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Kaya's Wrath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "20adee32-2144-44ad-a70c-ebfbda0900ec"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Primevals' Glorious Rebirth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 1.87,
+    "id": "e11471f9-6bf4-4b31-8eb6-f5f9e8abd797"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Urza's Ruinous Blast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.89,
+    "id": "76b10977-64eb-4a50-a481-d67cc2950f56"
+   },
+   {
+    "name": "Yawgmoth's Vile Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.43,
+    "id": "31825ceb-d795-4ad7-81d8-77ab34c272f9"
+   }
+  ],
+  "curve": [
+   8,
+   1,
+   10,
+   18,
+   13,
+   7,
+   2,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 12,
+   "Terrenos": 37,
+   "Criaturas": 30,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 73,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Shizo, Death's Storehouse",
+   "id": "099352e2-38c8-4fb4-a25f-6d928aa20f9e",
+   "usd": 24.75,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.47,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Lotho, Corrupt Shirriff",
+   "id": "ce01ff8f-a037-484f-9148-c847ffaabc5a",
+   "usd": 8.11,
+   "cmc": 2,
+   "type": "Legendary Creature — Halfling Rogue",
+   "synergy": 0.39,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Relic of Legends",
+   "id": "89691cda-e38b-4f53-bee6-4c234186e6ad",
+   "usd": 0.72,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.33,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.25,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Reaver Cleaver",
+   "id": "5bcd1591-b5b9-49fc-9f2a-45f31ed1871e",
+   "usd": 21.97,
+   "cmc": 3,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.3,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Magda, Brazen Outlaw",
+   "id": "079e6263-e54c-4899-a336-5315909b9322",
+   "usd": 6.34,
+   "cmc": 2,
+   "type": "Legendary Creature — Dwarf Berserker",
+   "synergy": 0.3,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Flowering of the White Tree",
+   "id": "cd8375e5-b3ff-457f-bf66-77fbf1c4e164",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.3,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Sevinne's Reclamation",
+   "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0",
+   "usd": 0.45,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.27,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Dihada, Binder of Wills",
+    "Underworld Breach",
+    "Flicker"
+   ],
+   "results": [
+    "Infinite self-mill",
+    "Near-infinite colored mana",
+    "Near-infinite magecraft triggers"
+   ],
+   "id": "1368-3556-5287"
+  },
+  {
+   "cards": [
+    "Dihada, Binder of Wills",
+    "Underworld Breach",
+    "Mayhem Devil"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Infinite self-mill",
+    "Near-infinite storm count"
+   ],
+   "id": "1368-1678-5287"
+  },
+  {
+   "cards": [
+    "Dihada, Binder of Wills",
+    "Underworld Breach",
+    "Heart of Kiran"
+   ],
+   "results": [
+    "Infinite self-mill",
+    "Near-infinite storm count"
+   ],
+   "id": "1238-1368-5287"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Dominaria United Commander",
+   "setCode": "dmc",
+   "released": "2022-09-09",
+   "artist": "Néstor Ossandón Leal",
+   "illustration": "d697ea7a-5883-44b0-9317-1790ff9349ac",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dmc/49/dihada-binder-of-wills?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/e/cea0ea07-6963-4de1-953d-b1ac41d8c6b5.jpg?1783921456",
+     "large": "https://cards.scryfall.io/large/front/c/e/cea0ea07-6963-4de1-953d-b1ac41d8c6b5.jpg?1783921456",
+     "png": "https://cards.scryfall.io/png/front/c/e/cea0ea07-6963-4de1-953d-b1ac41d8c6b5.png?1783921456",
+     "art": "https://cards.scryfall.io/art_crop/front/c/e/cea0ea07-6963-4de1-953d-b1ac41d8c6b5.jpg?1783921456",
+     "border": "https://cards.scryfall.io/border_crop/front/c/e/cea0ea07-6963-4de1-953d-b1ac41d8c6b5.jpg?1783921456"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Dihada lidera um deck branco, preto e vermelho (Mardu) que traz criaturas poderosas de volta do cemitério, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Dihada custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Shanid, Sleepers' Scourge, Primevals' Glorious Rebirth, Urza's Ruinous Blast."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Shanid, Sleepers' Scourge",
+   "Primevals' Glorious Rebirth",
+   "Urza's Ruinous Blast",
+   "Odric, Lunarch Marshal"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "7 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 7
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. O campo enche rápido.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 6,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 7,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 12,
+   "lifegain": 9
+  },
+  "ability": {
+   "does": "Planeswalker que pode ser comandante. Pode proteger uma criatura lendária, revelar 4 cartas pegando as lendárias (as outras viram tesouros) ou, no máximo, roubar tudo dos oponentes por um turno.",
+   "use": "Monte o deck com muitas cartas lendárias. Dihada enche a mão delas e gera mana com o resto."
+  }
+ }
+}

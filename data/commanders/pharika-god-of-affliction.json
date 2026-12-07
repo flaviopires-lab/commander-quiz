@@ -1,0 +1,894 @@
+{
+ "name": "Pharika, God of Affliction",
+ "slug": "pharika-god-of-affliction",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 1354,
+ "type": "Legendary Enchantment Creature — God",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.jpg?1783939402",
+  "art": "https://cards.scryfall.io/art_crop/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.jpg?1783939402",
+  "small": "https://cards.scryfall.io/small/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.jpg?1783939402"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.44,
+  "aristocrats": 0.11,
+  "mill": 0.4,
+  "control": 0.1,
+  "reanimator": 0.35
+ },
+ "motors": {
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.07,
+  "reactive": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Enchantress",
+  "Tokens",
+  "Mill",
+  "Graveyard",
+  "Self-Mill",
+  "Umori Companion"
+ ],
+ "oracle": "Indestructible\nAs long as your devotion to black and green is less than seven, Pharika isn't a creature.\n{B}{G}: Exile target creature card from a graveyard. Its owner creates a 1/1 black and green Snake enchantment creature token with deathtouch.",
+ "manaCost": "{1}{B}{G}",
+ "scryfall": "https://scryfall.com/card/jou/154/pharika-god-of-affliction?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/pharika-god-of-affliction",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Hapatra, Vizier of Poisons",
+  "Meren of Clan Nel Toth",
+  "Varolz, the Scar-Striped",
+  "Izoni, Thousand-Eyed",
+  "Old Rutstein",
+  "Grist, the Hunger Tide"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Golgari Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "95103b4c-d0c0-40fa-9ddd-c7416455ca0c"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Foul Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "1e1bad7b-e102-4dff-b79a-fd755c2b6d49"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "92d4646c-a375-4835-aa58-8bb77d1a5abf"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Swamp",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Acolyte of Affliction",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "a14afed6-ca42-442d-ba86-621179e6957c"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Archetype of Finality",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.23,
+    "id": "f326b9c5-063b-4c53-a696-11cd89fc88d8"
+   },
+   {
+    "name": "Dockside Chef",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "d80100c3-c81e-4084-8dfe-f8610637fd91"
+   },
+   {
+    "name": "Doomwake Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "0be3f848-ba01-4890-a3a1-ed0dfb564632"
+   },
+   {
+    "name": "Eidolon of Blossoms",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.73,
+    "id": "f882aa63-d43c-4359-9de6-77231500a08e"
+   },
+   {
+    "name": "Elvish Archivist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0670dbf0-b150-4e8d-bb40-f768b2f06fe5"
+   },
+   {
+    "name": "Fang, Fearless l'Cie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "f73a5cbb-905f-4b99-8d23-9d1b6bd47ee8"
+   },
+   {
+    "name": "Fynn, the Fangbearer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "699efb9e-2649-432b-8b2d-10775114c314"
+   },
+   {
+    "name": "Gloomshrieker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "a2b50751-7f65-4321-86da-eef735bf8b67"
+   },
+   {
+    "name": "Greater Tanuki",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "65a193bb-22f3-4732-93cd-877cd8c8417c"
+   },
+   {
+    "name": "Grim Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "732b5444-0410-430b-87ca-cf2d9f165bd7"
+   },
+   {
+    "name": "Hapatra, Vizier of Poisons",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "d19e17fc-ae3e-4533-ab94-70d5f2e1b8cd"
+   },
+   {
+    "name": "Hooded Blightfang",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "e419f0fc-cf43-4b7c-ae75-83b125c20da7"
+   },
+   {
+    "name": "Innocuous Researcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "84039704-d7c9-46fd-987e-4b93f812e803"
+   },
+   {
+    "name": "Jubilation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cbcc9897-5411-4be6-b660-af6c81b07fdf"
+   },
+   {
+    "name": "Liliana the Repentant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.11,
+    "id": "1eb25a6c-d6b4-465d-990e-f1ab86b26b69"
+   },
+   {
+    "name": "Lluwen, Imperfect Naturalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "127a30a6-c25a-448a-a242-dc04f273a854"
+   },
+   {
+    "name": "Mindwrack Harpy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "2dabd3ef-eac8-48ed-b2c1-f4ce8adcedf5"
+   },
+   {
+    "name": "Nessian Wanderer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "1a4789a2-f201-4b05-954d-527d169de091"
+   },
+   {
+    "name": "Nyx Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "26c4c471-f79f-4ca4-acc7-852cdc14e726"
+   },
+   {
+    "name": "Pharika's Chosen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "e9d5e8ce-3699-4850-bdb6-4a98d92cc193"
+   },
+   {
+    "name": "Pharika's Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "5deaa491-d95b-481f-aa47-8e7219174cc5"
+   },
+   {
+    "name": "Pia, Aether Ascetic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.82,
+    "id": "ff0bc30f-9d20-458e-808f-bdc2825905a5"
+   },
+   {
+    "name": "Quina, Qu Gourmet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d9ed7c22-12bc-488f-ba93-74b548228613"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Satyr Wayfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e64c5e9b-e73d-4721-8816-eca02eb6b828"
+   },
+   {
+    "name": "Setessan Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.7,
+    "id": "7680a8e1-cd59-43c5-8f06-426b918692c8"
+   },
+   {
+    "name": "Shigeki, Jukai Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "ed8ea0da-c9d4-4158-aaa7-ebe2fe2b1e15"
+   },
+   {
+    "name": "Skeleton Crew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "dd9f52d6-da6d-4f68-aafb-6bd3d022f616"
+   },
+   {
+    "name": "Snarling Gorehound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "93ab3e11-8584-406f-b9ae-9e1df4396cbc"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Thoughtrender Lamia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.36,
+    "id": "69799971-6e24-4b90-ba72-44c6393fc3c4"
+   },
+   {
+    "name": "Trickster's Elk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "812af562-853a-48a3-b428-ad891c54be5c"
+   },
+   {
+    "name": "Binding the Old Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "41802f18-7d46-431a-acb3-dbcc82eb415a"
+   },
+   {
+    "name": "Chalk Outline",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "b3ff56c1-4153-4e15-9ac6-06d93fa2ae50"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Defiled Crypt // Cadaver Lab",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "d94fb4da-0d3f-4d84-966b-914b84b23289"
+   },
+   {
+    "name": "Enchantress's Presence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.47,
+    "id": "3f50538b-f866-4e75-8856-2ad8af635011"
+   },
+   {
+    "name": "Fertile Ground",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "83778d03-6196-4994-8f78-4db6cec823fb"
+   },
+   {
+    "name": "Font of Fertility",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "a8e85cd4-c116-42e2-a94b-2c04b06c4e2b"
+   },
+   {
+    "name": "Grave Venerations",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "7d020f5f-2075-4799-bedf-8caedf8f5193"
+   },
+   {
+    "name": "Insidious Roots",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.96,
+    "id": "0bb91a22-2040-4a37-85f8-5f22de8c5907"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Soul Enervation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "6f22ac67-06ce-47cc-a515-d216d30b9cae"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Grisly Salvage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "12a90f7a-28df-4017-b221-0e9234ff74a7"
+   },
+   {
+    "name": "Lethal Scheme",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "b2d9c467-6e56-401c-ade1-95dad7e4e766"
+   },
+   {
+    "name": "Pharika's Libation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "0307bb5c-0a46-4f6b-b6d5-58cf31987bb5"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Vraska, Swarm's Eminence",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "59ee2974-07e9-4506-903c-457cb7327dd8"
+   },
+   {
+    "name": "Culling Ritual",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "abaad8c5-763d-4276-9b19-623cd19f59b9"
+   },
+   {
+    "name": "Esper Origins",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.9,
+    "id": "0f503360-216a-4629-89b2-d32072850aef"
+   },
+   {
+    "name": "Extinguish All Hope",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "4f41977d-bb32-4509-ade0-94adff44efaa"
+   },
+   {
+    "name": "Gaze of Granite",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "97cf4cd8-9cb5-482e-92ca-da657b410e48"
+   },
+   {
+    "name": "Kruphix's Insight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "d5d7ab7a-fcb2-44c7-8e99-e627d3ced1ea"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Treasured Find",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "9317b616-eabe-461a-bd60-6dd8620becb4"
+   }
+  ],
+  "curve": [
+   6,
+   6,
+   17,
+   13,
+   13,
+   4,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 3,
+   "Terrenos": 37,
+   "Criaturas": 34,
+   "Encantamentos": 12,
+   "Mágicas instantâneas": 5,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 32,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Sanctum Weaver",
+   "id": "3c9ac089-6962-48fd-bf67-f041ece27fa9",
+   "usd": 4.34,
+   "cmc": 2,
+   "type": "Enchantment Creature — Dryad",
+   "synergy": 0.67,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Skull Prophet",
+   "id": "ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126",
+   "usd": 0.58,
+   "cmc": 2,
+   "type": "Creature — Human Druid",
+   "synergy": 0.48,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Wilderness Reclamation",
+   "id": "5e6c0cb4-f17d-48ae-9bbf-9498505a23b0",
+   "usd": 3.64,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.48,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Aftermath Analyst",
+   "id": "66f135b4-8cb3-4a4e-86ae-81a3cf4b7259",
+   "usd": 2.05,
+   "cmc": 2,
+   "type": "Creature — Elf Detective",
+   "synergy": 0.45,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Enduring Vitality",
+   "id": "9d76a30c-0431-4334-892a-9822dda9671a",
+   "usd": 14.82,
+   "cmc": 3,
+   "type": "Enchantment Creature — Elk Glimmer",
+   "synergy": 0.43,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Destiny Spinner",
+   "id": "2cc3804b-3304-4add-81b4-0482bfed8074",
+   "usd": 1.25,
+   "cmc": 2,
+   "type": "Enchantment Creature — Human",
+   "synergy": 0.46,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Utopia Sprawl",
+   "id": "5ea568df-04a1-4012-98ec-ba75e189e0ca",
+   "usd": 1.56,
+   "cmc": 1,
+   "type": "Enchantment — Aura",
+   "synergy": 0.41,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Wight of the Reliquary",
+   "id": "a8c6ee26-fa74-4859-9a94-89b476d218d2",
+   "usd": 0.52,
+   "cmc": 2,
+   "type": "Creature — Zombie Knight",
+   "synergy": 0.36,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Pharika, God of Affliction",
+    "Eternal Scourge",
+    "Ashnod's Altar",
+    "Pitiless Plunderer"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite colorless mana"
+   ],
+   "id": "1806-2034-4871-7413"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361",
+   "large": "https://cards.scryfall.io/large/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361",
+   "png": "https://cards.scryfall.io/png/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.png?1783931361",
+   "art": "https://cards.scryfall.io/art_crop/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361",
+   "border": "https://cards.scryfall.io/border_crop/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Jason A. Engle"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-02-14",
+   "artist": "Jason A. Engle",
+   "illustration": "e0e1b0d6-a68b-45ba-b845-052e263e1afe",
+   "usd": 8.91,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/82/pharika-god-of-affliction?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361",
+     "large": "https://cards.scryfall.io/large/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361",
+     "png": "https://cards.scryfall.io/png/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.png?1783931361",
+     "art": "https://cards.scryfall.io/art_crop/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361",
+     "border": "https://cards.scryfall.io/border_crop/front/1/0/109bfa3d-02e0-4395-bd6e-edaad77f25f7.jpg?1783931361"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Journey into Nyx",
+   "setCode": "jou",
+   "released": "2014-05-02",
+   "artist": "Peter Mohrbacher",
+   "illustration": "54a66ff2-b48e-4e28-aadd-b8fe43460718",
+   "usd": 4.08,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/jou/154/pharika-god-of-affliction?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.jpg?1783939402",
+     "large": "https://cards.scryfall.io/large/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.jpg?1783939402",
+     "png": "https://cards.scryfall.io/png/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.png?1783939402",
+     "art": "https://cards.scryfall.io/art_crop/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.jpg?1783939402",
+     "border": "https://cards.scryfall.io/border_crop/front/7/5/75ec8548-5790-4eac-8780-cdd126438192.jpg?1783939402"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Pharika lidera um deck preto e verde (Golgari) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode esvaziar o grimório dos oponentes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Pharika custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Eidolon of Blossoms, Doomwake Giant, Setessan Champion."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Eidolon of Blossoms",
+   "Doomwake Giant",
+   "Setessan Champion",
+   "Insidious Roots"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "10 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 10
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 5 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 9,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 2,
+   "graveyard": 10,
+   "selfmill": 7,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Indestrutível. Pagando 2, exila uma criatura de um cemitério e o dono cria uma cobra 1/1 com toque mortífero.",
+   "use": "Use no seu cemitério para criar cobras."
+  }
+ }
+}

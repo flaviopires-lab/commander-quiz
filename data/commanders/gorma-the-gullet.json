@@ -1,0 +1,954 @@
+{
+ "name": "Gorma, the Gullet",
+ "slug": "gorma-the-gullet",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 2469,
+ "type": "Legendary Creature — Pest Frog",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+  "art": "https://cards.scryfall.io/art_crop/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+  "small": "https://cards.scryfall.io/small/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "tokens": 0.59,
+  "voltron": 0.05,
+  "aristocrats": 0.98,
+  "combo": 0.62,
+  "reanimator": 0.27
+ },
+ "motors": {
+  "counters": 1,
+  "lifegain": 0.54
+ },
+ "table": {
+  "aggro": 0.05,
+  "engine": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Aristocrats",
+  "Combo",
+  "Tokens",
+  "Lifegain",
+  "Sacrifice"
+ ],
+ "oracle": "Lifelink\nWhenever another creature you control dies, put a +1/+1 counter on Gorma.\nNontoken creatures you control enter with an additional +1/+1 counter on them for each creature that died under your control this turn.",
+ "manaCost": "{1}{B}{G}",
+ "scryfall": "https://scryfall.com/card/soc/3/gorma-the-gullet?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/gorma-the-gullet",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Mazirek, Kraul Death Priest",
+  "Grismold, the Dreadsower",
+  "Reyhan, Last of the Abzan",
+  "Elenda, the Dusk Rose",
+  "Kresh the Bloodbraided",
+  "Grakmaw, Skyclave Ravager"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Cauldron of Essence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.05,
+    "id": "b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Fabled Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1661f505-a459-4fae-9fc0-d9e0ee9aaddb"
+   },
+   {
+    "name": "Festering Thicket",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "f71c87db-54ea-4611-8692-096d9714d854"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Haunted Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "3e041aef-5771-4a3f-af07-e85a66c48979"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Swamp",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Titan's Grave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "a9ab41c8-3ee2-4676-9b8b-20c34d9f5f21"
+   },
+   {
+    "name": "Twilight Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "3cc8186b-b46f-46c0-8dfb-9e423e430048"
+   },
+   {
+    "name": "Vernal Fen",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.43,
+    "id": "0466cf57-bb3e-4359-8fe8-d6cc1288fdc6"
+   },
+   {
+    "name": "Viridescent Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "54d852fc-0f3a-4791-a147-b21ca6964763"
+   },
+   {
+    "name": "Witherbloom Campus",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e5af06c8-86ab-4731-aa4a-2eec2c664488"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.16,
+    "id": "4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8"
+   },
+   {
+    "name": "Beledros Witherbloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "4ce4f18c-d9c6-47cf-8b4d-bc0973fb2033"
+   },
+   {
+    "name": "Blood Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ca71a9fb-f169-4804-8275-985d941bbb97"
+   },
+   {
+    "name": "Bloodghast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.17,
+    "id": "cee85485-598f-4dfc-aa0b-7b1de86c7788"
+   },
+   {
+    "name": "Blossoming Bogbeast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.7,
+    "id": "764054f1-e848-4cee-b623-4861ce15c370"
+   },
+   {
+    "name": "Creakwood Liege",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "9a05c8f9-e810-498d-ab51-632661dd000d"
+   },
+   {
+    "name": "Defiling Daemogoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.5,
+    "id": "2cde79eb-91c3-4a42-a2d3-e733e3b56846"
+   },
+   {
+    "name": "Dina, Essence Brewer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.35,
+    "id": "9fe237b8-c02c-41ea-9fc4-b771b91d2157"
+   },
+   {
+    "name": "Dina, Soul Steeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "6ae992b6-506b-4667-884f-4f7fc075b71e"
+   },
+   {
+    "name": "Eccentric Pestfinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "508e1dd7-edbd-4b76-90bc-ff58c55b58a3"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Haywire Mite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.52,
+    "id": "6f813bc3-6d81-4555-8e4b-6ecd9a6757b7"
+   },
+   {
+    "name": "Jadar, Ghoulcaller of Nephalia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.65,
+    "id": "49d5d62b-72ed-446a-b280-ad04c38bdd0c"
+   },
+   {
+    "name": "Mazirek, Kraul Death Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "940ae3c2-7ac2-412b-afd0-c8b0099bc3aa"
+   },
+   {
+    "name": "Merchant of Venom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "d60cf719-d5ce-46c3-bf92-24682b1c53bd"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Mycoloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "924976cf-9b46-4cbf-ab27-07ca72a21608"
+   },
+   {
+    "name": "Nether Traitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.97,
+    "id": "fae5d1cb-ead9-41e1-84ce-2f06dc8cf6ba"
+   },
+   {
+    "name": "Ophiomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.43,
+    "id": "baf793b6-9612-43f3-9f1b-2e53e81cb89f"
+   },
+   {
+    "name": "Pawn of Ulamog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.76,
+    "id": "c1b0377c-efd6-4fab-89f0-b219ca2c4c22"
+   },
+   {
+    "name": "Pest Rescuer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "1f2a066a-7bcd-4e9d-8e52-0769cd6c8124"
+   },
+   {
+    "name": "Priest of Forgotten Gods",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "363f8761-91a7-47e8-9e15-3b73d59bc020"
+   },
+   {
+    "name": "Puppeteer Clique",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "ffb08d08-9936-4525-bd72-3c2b77783d7d"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Ribtruss Roaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "8217100d-8244-4565-97bd-6c0f38c3e2f0"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Sifter of Skulls",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.61,
+    "id": "be57a5aa-44f1-483f-9274-aa68f5a2bf1f"
+   },
+   {
+    "name": "Smothering Abomination",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "aac33238-e4bd-4c72-aecc-9905232c3ab4"
+   },
+   {
+    "name": "Springbloom Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "17d67b88-3f76-401f-b04a-f2bcaab4aa97"
+   },
+   {
+    "name": "Teacher's Pest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "eaa358ac-761d-4507-aa15-3d4684027207"
+   },
+   {
+    "name": "Tendershoot Dryad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.36,
+    "id": "def3571c-01dd-4eee-8f60-0ac4d1928d33"
+   },
+   {
+    "name": "Umbral Collar Zealot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "98648b8a-2cf0-4c10-ab13-c88b2e03fc15"
+   },
+   {
+    "name": "Veinwitch Coven",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "c5cc7d88-b9d3-425e-bef2-f1e3a85a3e4d"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Wight of the Reliquary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "a8c6ee26-fa74-4859-9a94-89b476d218d2"
+   },
+   {
+    "name": "Witch of the Moors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "d9367aa0-2da2-4ed5-b52a-c52e40a00adf"
+   },
+   {
+    "name": "Woe Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f458ae68-5cda-4c40-a348-47b4196fba02"
+   },
+   {
+    "name": "Yavimaya Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "27dacbde-a646-418c-b569-4a4f11c9faae"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Awakening Zone",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "13724768-83d3-4da2-82d7-35787c4f9877"
+   },
+   {
+    "name": "Blight Mound",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "dc060028-e01c-4bc7-8b52-7d0e2a350061"
+   },
+   {
+    "name": "Fallen Ideal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "f54acc9f-d128-49d4-b1a9-47a7ece13833"
+   },
+   {
+    "name": "Feral Appetite",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "69dda877-c176-456c-8cd8-5a1ea288e4c9"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Assassin's Trophy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.25,
+    "id": "aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Mortality Spear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "f6cdff9b-bb09-45b9-aa3c-16a3136d183c"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Witherbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "254437f7-7a8a-4b11-9cea-e8e7ea23c59e"
+   },
+   {
+    "name": "Culling Ritual",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "abaad8c5-763d-4276-9b19-623cd19f59b9"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Deadly Brew",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "3e5493c3-0be2-467c-82f0-3ee1ca909d0c"
+   },
+   {
+    "name": "Follow the Lumarets",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "f9488480-2b6c-40bc-a93e-29fb1292a2e4"
+   },
+   {
+    "name": "Immoral Bargain",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "fc01f092-80fb-4643-8ada-c2e5aeb68658"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Ominous Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "2271184b-08eb-4d2a-8ebf-a1807d51dd2a"
+   },
+   {
+    "name": "Pest Infestation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "c9b8626d-d3d8-4460-9adf-112f48f173f6"
+   },
+   {
+    "name": "Toxic Deluge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 4.27,
+    "id": "1df2c2a6-94a9-4365-9bd5-dd5f2854c562"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   },
+   {
+    "name": "Witherbloom Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "a1795305-9593-4a8e-bd4f-c954c988af8d"
+   }
+  ],
+  "curve": [
+   7,
+   4,
+   17,
+   20,
+   7,
+   9,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 3,
+   "Terrenos": 35,
+   "Criaturas": 38,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 11
+  },
+  "usd": 45,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Putrid Goblin",
+   "id": "333406d5-abcc-4629-a33b-395d0662ba1b",
+   "usd": 0.39,
+   "cmc": 2,
+   "type": "Creature — Zombie Goblin",
+   "synergy": 0.64,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "High Market",
+   "id": "894aa6b6-0d08-4c43-8734-9cb7b31359c6",
+   "usd": 0.53,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.47,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Rendclaw Trow",
+   "id": "bc293a4b-abd6-47b6-99d1-578bc22580de",
+   "usd": 0.24,
+   "cmc": 3,
+   "type": "Creature — Troll",
+   "synergy": 0.5,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Carrion Feeder",
+   "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53",
+   "usd": 3.08,
+   "cmc": 1,
+   "type": "Creature — Zombie",
+   "synergy": 0.41,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Lesser Masticore",
+   "id": "c4c7cba5-6111-40ce-828a-e811301bb283",
+   "usd": 0.36,
+   "cmc": 2,
+   "type": "Artifact Creature — Masticore",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Yahenni, Undying Partisan",
+   "id": "518b155a-cb84-48d3-9aba-07577f60f091",
+   "usd": 0.32,
+   "cmc": 3,
+   "type": "Legendary Creature — Aetherborn Vampire",
+   "synergy": 0.37,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.29,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Plumb the Forbidden",
+   "id": "79c27df1-0c05-4208-a80c-73185ab35424",
+   "usd": 0.39,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.32,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Viscera Seer",
+    "Gorma, the Gullet"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "2292-7430--5"
+  },
+  {
+   "cards": [
+    "Umbral Collar Zealot",
+    "Gorma, the Gullet"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "6798-7430--5"
+  },
+  {
+   "cards": [
+    "Gorma, the Gullet",
+    "Yahenni, Undying Partisan"
+   ],
+   "results": [
+    "Infinite +1/+1 counters on a creature",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "3967-7430--5"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+   "large": "https://cards.scryfall.io/large/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+   "png": "https://cards.scryfall.io/png/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.png?1783903868",
+   "art": "https://cards.scryfall.io/art_crop/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+   "border": "https://cards.scryfall.io/border_crop/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868"
+  },
+  "set": "Secrets of Strixhaven Commander",
+  "artist": "Brian Valeza"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secrets of Strixhaven Commander",
+   "setCode": "soc",
+   "released": "2026-04-24",
+   "artist": "Brian Valeza",
+   "illustration": "5735d398-f72e-40b2-9d22-1f906c4a74b2",
+   "usd": 1.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/soc/3/gorma-the-gullet?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+     "large": "https://cards.scryfall.io/large/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+     "png": "https://cards.scryfall.io/png/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.png?1783903868",
+     "art": "https://cards.scryfall.io/art_crop/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868",
+     "border": "https://cards.scryfall.io/border_crop/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg?1783903868"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Gorma lidera um deck preto e verde (Golgari) que sacrifica as próprias criaturas pra drenar a vida dos outros, fazendo as criaturas crescerem a cada turno. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Gorma custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Viscera Seer, Umbral Collar Zealot, Blood Artist."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Viscera Seer",
+   "Umbral Collar Zealot",
+   "Blood Artist",
+   "Zulaport Cutthroat"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 15 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 19
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "9 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 9
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "14 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 6,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 1,
+   "graveyard": 9,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 14,
+   "lifegain": 19
+  },
+  "ability": {
+   "does": "Toda criatura sua que morre dá marcador a Gorma. Criaturas não ficha entram com marcadores extras por cada criatura sua que morreu no turno.",
+   "use": "Sacrifique criaturas antes de jogar as grandes."
+  }
+ }
+}

@@ -1,0 +1,903 @@
+{
+ "name": "Athreos, God of Passage",
+ "slug": "athreos-god-of-passage",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 9260,
+ "type": "Legendary Enchantment Creature — God",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/2/52705c53-883e-4b6a-9c08-3fa35f6f17d5.jpg?1783939406",
+  "art": "https://cards.scryfall.io/art_crop/front/5/2/52705c53-883e-4b6a-9c08-3fa35f6f17d5.jpg?1783939406",
+  "small": "https://cards.scryfall.io/small/front/5/2/52705c53-883e-4b6a-9c08-3fa35f6f17d5.jpg?1783939406"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "tokens": 0.09,
+  "aristocrats": 1,
+  "burn": 0.06,
+  "control": 0.12,
+  "combo": 0.16,
+  "reanimator": 0.36
+ },
+ "motors": {
+  "lifegain": 0.33
+ },
+ "table": {
+  "reactive": 0.12
+ },
+ "tribes": {
+  "demons": 0.29,
+  "clerics": 0.19
+ },
+ "topTags": [
+  "Aristocrats",
+  "Shadowborn Apostles",
+  "Reanimator",
+  "Lifegain",
+  "Demons",
+  "Sacrifice"
+ ],
+ "oracle": "Indestructible\nAs long as your devotion to white and black is less than seven, Athreos isn't a creature.\nWhenever another creature you own dies, return it to your hand unless target opponent pays 3 life.",
+ "manaCost": "{1}{W}{B}",
+ "scryfall": "https://scryfall.com/card/jou/146/athreos-god-of-passage?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/athreos-god-of-passage",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Teysa Karlov",
+  "Liesa, Forgotten Archangel",
+  "Teysa, Orzhov Scion",
+  "Elas il-Kor, Sadistic Pilgrim",
+  "Ayli, Eternal Pilgrim",
+  "Krav, the Unredeemed"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Ayli, Eternal Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "06969031-2c13-4b5a-bb4e-86eed025e614"
+   },
+   {
+    "name": "Bartolomé del Presidio",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "690ccdc7-6c43-4902-9d11-2f07b7a36b11"
+   },
+   {
+    "name": "Blood Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ca71a9fb-f169-4804-8275-985d941bbb97"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Carrion Feeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.08,
+    "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Cruel Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.41,
+    "id": "b3f8be99-a398-4664-beb6-3e98d6e62a32"
+   },
+   {
+    "name": "Demon's Disciple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "cc7f2ce1-b442-4051-b1fe-90efde9bc181"
+   },
+   {
+    "name": "Doomed Traveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.09,
+    "id": "8a03d414-bff9-4aba-8b0a-0ed57982251e"
+   },
+   {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.17,
+    "id": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019"
+   },
+   {
+    "name": "Falkenrath Noble",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "2d97757e-f1fb-4ce6-9e14-3deedda7a03a"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Fleshtaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c1e32608-5803-4904-b646-a09742f9f6d9"
+   },
+   {
+    "name": "Gray Merchant of Asphodel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.36,
+    "id": "00d001d0-fd29-4b7c-9d0e-9131b995f910"
+   },
+   {
+    "name": "Greedy Freebooter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.96,
+    "id": "692fe4e8-13b4-4bec-938e-a8073a7fbd71"
+   },
+   {
+    "name": "Grim Haruspex",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.86,
+    "id": "f5c19b87-e114-46d4-9f6c-c02e838a08dd"
+   },
+   {
+    "name": "Infestation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "d40c73de-7a5f-46f2-a70b-449bc8ecfe24"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f70dafc-c638-4ec0-ab5b-62998f752720"
+   },
+   {
+    "name": "Marionette Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.73,
+    "id": "d16f8670-f038-400a-83e7-a53a7f8c47ac"
+   },
+   {
+    "name": "Midnight Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f229b0e6-1ffd-410e-b04b-a0afc179c58c"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Priest of Forgotten Gods",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "363f8761-91a7-47e8-9e15-3b73d59bc020"
+   },
+   {
+    "name": "Ruthless Lawbringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "667352ac-3e3f-468f-8bcd-9442c57b3928"
+   },
+   {
+    "name": "Serrated Scorpion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "78509763-4bb8-4030-b205-76917de75c57"
+   },
+   {
+    "name": "Shriekmaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "ed2d62c2-85c9-4fd4-8a7e-0017640606be"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Suture Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.14,
+    "id": "430b96aa-7bb0-4d2b-b265-9c4987db28a2"
+   },
+   {
+    "name": "Syr Konrad, the Grim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.65,
+    "id": "443a4eac-f972-4027-aed4-552d4edc2ce1"
+   },
+   {
+    "name": "Taborax, Hope's Demise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "505ffef6-511b-4eca-85e1-195a56004611"
+   },
+   {
+    "name": "Teysa Karlov",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7935ab49-5fdd-4e81-aae3-b25da6d007b9"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Woe Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f458ae68-5cda-4c40-a348-47b4196fba02"
+   },
+   {
+    "name": "Yahenni, Undying Partisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "518b155a-cb84-48d3-9aba-07577f60f091"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Hidden Stockpile",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a9119c90-716b-4884-9b1e-471f262c2639"
+   },
+   {
+    "name": "The Sibsig Ceremony",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "5a9f2a62-1c61-4d2e-86d9-18cd84c31748"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Vengeance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "059e3331-43bc-43a8-90e9-86fef37e032a"
+   },
+   {
+    "name": "Altar's Reap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1db55625-25a5-46eb-9d9c-9b3ed219359f"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Ascend from Avernus",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.79,
+    "id": "6b26c05b-f166-40ab-9693-2129b4bf75e9"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Immortal Servitude",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "88366762-4be0-422a-a0ff-ed046d30afe1"
+   },
+   {
+    "name": "Kaya's Wrath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "20adee32-2144-44ad-a70c-ebfbda0900ec"
+   },
+   {
+    "name": "Rite of Oblivion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "a3f5ef77-84c2-46c9-a457-27d2e04bda28"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   7,
+   10,
+   18,
+   18,
+   3,
+   4,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 39,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 6,
+   "Feitiços": 7
+  },
+  "usd": 45,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Shadowborn Apostle",
+   "id": "ae7ba1de-48f9-423b-867a-22bd3f6c06c2",
+   "usd": 1.36,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.47,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Edgewalker",
+   "id": "c8b477c2-2cd5-41f2-8754-d4d5000df58d",
+   "usd": 0.74,
+   "cmc": 3,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.34,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Razaketh, the Foulblooded",
+   "id": "d6bb956d-0df6-4910-9320-55f2c5674d98",
+   "usd": 15.22,
+   "cmc": 8,
+   "type": "Legendary Creature — Demon",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Thrumming Stone",
+   "id": "14adc0af-de61-4872-916c-3cf480dece46",
+   "usd": 18.64,
+   "cmc": 5,
+   "type": "Legendary Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Harvester of Souls",
+   "id": "3e02dd03-cced-43b7-ba8f-cdcf9083252a",
+   "usd": 0.77,
+   "cmc": 6,
+   "type": "Creature — Demon",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rune-Scarred Demon",
+   "id": "1eae3165-554d-4759-8f18-794e2a7d8464",
+   "usd": 1.02,
+   "cmc": 7,
+   "type": "Creature — Demon",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Grave Pact",
+   "id": "69da1c69-9a4e-474b-8f5e-6a3f162a5a86",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Athreos, God of Passage",
+    "Forsaken Miner",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite creature LTB",
+    "Infinite creature ETB",
+    "Infinite creature sacrifice triggers"
+   ],
+   "id": "4050-5544-5749"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362",
+   "large": "https://cards.scryfall.io/large/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362",
+   "png": "https://cards.scryfall.io/png/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.png?1783931362",
+   "art": "https://cards.scryfall.io/art_crop/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362",
+   "border": "https://cards.scryfall.io/border_crop/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Jason A. Engle"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-02-14",
+   "artist": "Jason A. Engle",
+   "illustration": "e3100aa4-e29a-46aa-9811-28b4d57dc5be",
+   "usd": 41.73,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/76/athreos-god-of-passage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362",
+     "large": "https://cards.scryfall.io/large/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362",
+     "png": "https://cards.scryfall.io/png/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.png?1783931362",
+     "art": "https://cards.scryfall.io/art_crop/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362",
+     "border": "https://cards.scryfall.io/border_crop/front/3/3/3380a687-c96b-4e1a-bfd9-3849d085b803.jpg?1783931362"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2019-11-07",
+   "artist": "Ryan Barger",
+   "illustration": "176802c1-0187-4f8a-918d-8a32d9a93760",
+   "usd": 6.31,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/JOU-146/athreos-god-of-passage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/9/a9c87b4d-6e19-4b28-9041-821289f9cd1a.jpg?1783932064",
+     "large": "https://cards.scryfall.io/large/front/a/9/a9c87b4d-6e19-4b28-9041-821289f9cd1a.jpg?1783932064",
+     "png": "https://cards.scryfall.io/png/front/a/9/a9c87b4d-6e19-4b28-9041-821289f9cd1a.png?1783932064",
+     "art": "https://cards.scryfall.io/art_crop/front/a/9/a9c87b4d-6e19-4b28-9041-821289f9cd1a.jpg?1783932064",
+     "border": "https://cards.scryfall.io/border_crop/front/a/9/a9c87b4d-6e19-4b28-9041-821289f9cd1a.jpg?1783932064"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Athreos lidera um deck branco e preto (Orzhov) que sacrifica as próprias criaturas pra drenar a vida dos outros, ganhando vida a cada turno. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Athreos custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Immortal Servitude, Zulaport Cutthroat, Taborax, Hope's Demise."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Immortal Servitude",
+   "Zulaport Cutthroat",
+   "Taborax, Hope's Demise",
+   "Blood Artist"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "12 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 12
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 7,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 12
+  },
+  "ability": {
+   "does": "Quando outra criatura sua morre, volta para a sua mão, a menos que um oponente pague 3 de vida. Athreos é indestrutível.",
+   "use": "Use criaturas com efeitos ao entrar ou morrer. Ou elas voltam para a mão, ou os oponentes perdem vida."
+  }
+ }
+}

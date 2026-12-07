@@ -1,0 +1,786 @@
+{
+ "name": "Jet, Freedom Fighter",
+ "slug": "jet-freedom-fighter",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "avatar",
+ "popularity": 87,
+ "type": "Legendary Creature — Human Rebel Ally",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.jpg?1783904926",
+  "art": "https://cards.scryfall.io/art_crop/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.jpg?1783904926",
+  "small": "https://cards.scryfall.io/small/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.jpg?1783904926"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 14,
+ "strategies": {
+  "tokens": 0.5,
+  "burn": 0.25
+ },
+ "motors": {
+  "blink": 0.25,
+  "counters": 1,
+  "lifegain": 0.25
+ },
+ "table": {
+  "aggro": 0.5
+ },
+ "tribes": {
+  "humans": 0.25,
+  "allies": 0.5
+ },
+ "topTags": [
+  "+1/+1 Counters",
+  "Aggro",
+  "Allies",
+  "Tokens",
+  "Blink",
+  "Burn"
+ ],
+ "oracle": "When Jet enters, he deals damage equal to the number of creatures you control to target creature an opponent controls.\nWhen Jet dies, put a +1/+1 counter on each of up to two target creatures.",
+ "manaCost": "{2}{R/W}{R/W}{R/W}",
+ "scryfall": "https://scryfall.com/card/tla/229/jet-freedom-fighter?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/jet-freedom-fighter",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Munda, Ambush Leader",
+  "Anim Pakal, Thousandth Moon",
+  "Neyali, Suns' Vanguard",
+  "Otharri, Suns' Glory",
+  "Tajic, Blade of the Legion",
+  "Baird, Argivian Recruiter"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Hedgewitch's Mask",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "57e931a6-917b-4492-b936-e0393e57150b"
+   },
+   {
+    "name": "Mobile Homestead",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "d5fa82e4-0b77-498a-bec0-52764d24957a"
+   },
+   {
+    "name": "Silent Dart",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "f59521a1-07c4-47a6-8b2f-8a2d8338a58c"
+   },
+   {
+    "name": "Silver Bolt",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.06,
+    "id": "eb2c05a8-db56-4397-9b6c-5accb2d3f81f"
+   },
+   {
+    "name": "Thunder Lasso",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "73dff5fc-2adf-447a-b35f-e7883e0fd821"
+   },
+   {
+    "name": "Utility Knife",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.06,
+    "id": "1e5c781d-cd89-4671-8fbe-fae82c33357b"
+   },
+   {
+    "name": "Abraded Bluffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "19e96521-b4ce-4a36-a887-200e05ccc804"
+   },
+   {
+    "name": "Inspiring Vantage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.4,
+    "id": "85df6b6a-2dcf-4828-a4a8-e07d52e1fddd"
+   },
+   {
+    "name": "Mountain",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 20,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Sun-Blessed Peak",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "ae04c862-095f-41d2-8aef-21036d5a0cdc"
+   },
+   {
+    "name": "Armored Armadillo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "263232df-69b8-4205-93ad-c724fe57ec11"
+   },
+   {
+    "name": "Bane's Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "2164a728-131f-41ce-9346-8036c86543e2"
+   },
+   {
+    "name": "Bridled Bighorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "fa7bf089-fa9b-4ffc-bf84-45cd51c76463"
+   },
+   {
+    "name": "Burning Prophet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fdc5436b-9655-4fd4-bb1e-9d6a30dfeb81"
+   },
+   {
+    "name": "Clarion Cathars",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "89f8ea28-7de1-4908-8e2d-b1aeff651015"
+   },
+   {
+    "name": "Crystal Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "384ec8b7-472e-4026-9632-349ab9df2b27"
+   },
+   {
+    "name": "Cunning Coyote",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "5b4ac6ea-c67b-4f90-be4f-aa25882f5794"
+   },
+   {
+    "name": "Deadeye Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "e9a50b7a-8741-4520-8d45-8e6b128c2628"
+   },
+   {
+    "name": "Discerning Peddler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "73b359bf-afd8-439d-a4d2-985db1ad368c"
+   },
+   {
+    "name": "Gila Courser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "f568803d-65c0-48d7-916f-671267a9e00e"
+   },
+   {
+    "name": "Holy Cow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "90de84c9-941b-4056-8501-ce8a948b9643"
+   },
+   {
+    "name": "Iron-Fist Pulverizer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "cd7f984a-0b56-45df-958d-6178e4da61ed"
+   },
+   {
+    "name": "Mine Raider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "19cfacff-e884-4954-aa6b-ed56ca942bf2"
+   },
+   {
+    "name": "Mistral Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "97b4c2d1-ba84-4051-a2e2-5b9710a3823e"
+   },
+   {
+    "name": "Outlaw Medic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "2feaa51e-47fb-4849-b420-ee7278f3489a"
+   },
+   {
+    "name": "Pharagax Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.03,
+    "id": "9eef1b9b-58f1-40af-a7c2-06cdaf1ec974"
+   },
+   {
+    "name": "Reckless Lackey",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "912fcd14-5e81-418c-997b-771f2f38f63d"
+   },
+   {
+    "name": "Rodeo Pyromancers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "df877a29-06e1-474d-8600-410bbec674ae"
+   },
+   {
+    "name": "Skyraker Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "5e3fbafb-e915-43eb-8a68-245840ba73ff"
+   },
+   {
+    "name": "Soul-Guide Gryff",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.11,
+    "id": "39388258-cf07-4f29-a379-c743ecac680b"
+   },
+   {
+    "name": "Sterling Keykeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "019d539f-04c2-43f1-8677-6d6fbb0e94f7"
+   },
+   {
+    "name": "Sterling Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.13,
+    "id": "b6000be7-67db-440e-87ba-276df20b803e"
+   },
+   {
+    "name": "Thunder Brute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.07,
+    "id": "c28fa4f8-4b87-41dc-802d-dfd160ccf1a8"
+   },
+   {
+    "name": "Unruly Mob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "5f48622a-abf3-407f-921f-77c29d59ba8e"
+   },
+   {
+    "name": "Vengeful Townsfolk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "2df404af-571a-4867-83f5-bb4163b433ff"
+   },
+   {
+    "name": "Wanted Griffin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "624a176b-fe24-4441-8877-464cf172ccff"
+   },
+   {
+    "name": "Cathar's Call",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "ffa1da29-08bd-431c-ae99-525a071dba23"
+   },
+   {
+    "name": "Faith's Fetters",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "4c943591-3674-444d-bec1-1d7b0dde6077"
+   },
+   {
+    "name": "Ferocification",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "78db4260-6fc8-4500-afd7-2c845ac0d53b"
+   },
+   {
+    "name": "Journey to Nowhere",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "4686b51c-e02b-48c1-bafe-e8d08a5407b9"
+   },
+   {
+    "name": "Lunarch Mantle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "8092b454-4c74-439b-9c74-5d90b29c4e9d"
+   },
+   {
+    "name": "Minimus Containment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "874b3590-932a-46b7-a7aa-e3e864ec22d1"
+   },
+   {
+    "name": "Nahiri's Binding",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "421eac28-d6f2-44f2-b7ca-eb73fbf23887"
+   },
+   {
+    "name": "Outlaws' Merriment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "5d7585ab-a364-471c-8ef1-318e459b4020"
+   },
+   {
+    "name": "Arrester's Zeal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "f501024b-79e8-48f8-8102-38d3e439dc64"
+   },
+   {
+    "name": "Caught in the Crossfire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "3a2fd0c4-509e-49c2-ad57-f772efcbc207"
+   },
+   {
+    "name": "Devouring Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "84c8189c-972e-4768-baf0-b767bfad723b"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Explosive Derailment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "f0e3df9c-0a86-4e6f-a3c7-84a883328a3d"
+   },
+   {
+    "name": "Getaway Glamer",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "69689049-a704-4f16-84ee-4d5d915028ec"
+   },
+   {
+    "name": "Quick Draw",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "56399cd0-1214-42b6-be38-f2cbd770915f"
+   },
+   {
+    "name": "Rally to Battle",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "fe338eb1-d3a9-444d-a7bd-305d9667baaa"
+   },
+   {
+    "name": "Raze the Effigy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "e0dd378c-5050-48c9-9a16-6d91afa62d21"
+   },
+   {
+    "name": "Smite the Monstrous",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "9c103163-31b7-4d25-aa2c-02ca082ee1bf"
+   },
+   {
+    "name": "Steer Clear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "523a4d6e-122b-49b4-bf3d-17d29c0007fb"
+   },
+   {
+    "name": "Sungold Barrage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "ee507688-9890-47c4-bb04-43c51eb48e22"
+   },
+   {
+    "name": "Thraben Exorcism",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.06,
+    "id": "a0700298-30d2-45a6-bd64-4fd7fa4d7d30"
+   },
+   {
+    "name": "Thunder Salvo",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "a0bf0ea9-0929-4d33-815a-6df29c399e7e"
+   },
+   {
+    "name": "Abandon the Post",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "983da138-f0f5-46c4-90c2-d3c34cc37d1f"
+   },
+   {
+    "name": "Deafening Clarion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "1e115a81-001d-4e17-98af-6a63f2b0967f"
+   },
+   {
+    "name": "Eriette's Lullaby",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "184c18b6-40e2-4f7f-a3bb-49bc695b68ec"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Mugging",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.07,
+    "id": "0cce62f3-4a04-4f03-aafe-ccb18eda60c1"
+   },
+   {
+    "name": "Solemn Offering",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "e30d14b8-b431-4764-9b30-f511bd40fd08"
+   }
+  ],
+  "curve": [
+   1,
+   12,
+   18,
+   13,
+   9,
+   5,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 39,
+   "Criaturas": 26,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 14,
+   "Feitiços": 6
+  },
+  "usd": 14,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Treetop Freedom Fighters",
+   "id": "a9394200-7ffc-440f-8b5f-c08b7930133c",
+   "usd": 0.09,
+   "cmc": 3,
+   "type": "Creature — Human Rebel Ally",
+   "synergy": 0.61,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Smellerbee, Rebel Fighter",
+   "id": "5aef6ece-929b-4636-b32e-58f91741b869",
+   "usd": 0.36,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Rebel Ally",
+   "synergy": 0.57,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Freedom Fighter Recruit",
+   "id": "a2d75e36-0824-48db-86ff-ca163be27e2b",
+   "usd": 0.09,
+   "cmc": 2,
+   "type": "Creature — Human Rebel Ally",
+   "synergy": 0.56,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Duke, Rebel Sentry",
+   "id": "cd9d91a8-7315-4355-af99-941f3cf7398c",
+   "usd": 0.27,
+   "cmc": 1,
+   "type": "Legendary Creature — Human Rebel Ally",
+   "synergy": 0.51,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Kyoshi Warriors",
+   "id": "211045e1-85c7-4088-b830-a2afa0fe520b",
+   "usd": 0.16,
+   "cmc": 4,
+   "type": "Creature — Human Warrior Ally",
+   "synergy": 0.48,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Suki, Courageous Rescuer",
+   "id": "33b97433-e16c-422e-a0ca-f6b1e98d8681",
+   "usd": 0.35,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Warrior Ally",
+   "synergy": 0.48,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Avatar Enthusiasts",
+   "id": "7292e5f2-d5a1-4e39-8f75-eba471819f04",
+   "usd": 0.21,
+   "cmc": 3,
+   "type": "Creature — Human Peasant Ally",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Longshot, Rebel Bowman",
+   "id": "b36efbe2-3798-43e5-8640-f003c77440a1",
+   "usd": 10.31,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Rebel Ally",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Avatar: The Last Airbender",
+   "setCode": "tla",
+   "released": "2025-11-21",
+   "artist": "Fahmi Fauzi",
+   "illustration": "5fda5791-5dc2-427e-95a4-e8b1a17e604b",
+   "usd": 0.19,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tla/229/jet-freedom-fighter?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.jpg?1783904926",
+     "large": "https://cards.scryfall.io/large/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.jpg?1783904926",
+     "png": "https://cards.scryfall.io/png/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.png?1783904926",
+     "art": "https://cards.scryfall.io/art_crop/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.jpg?1783904926",
+     "border": "https://cards.scryfall.io/border_crop/front/9/2/9202c044-15e4-4218-a94d-16287ba19d69.jpg?1783904926"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Jet lidera um deck branco e vermelho (Boros) de Aliados que vence com um exército de criaturas, fazendo as criaturas crescerem a cada turno. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Jet custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Getaway Glamer, Disenchant."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Getaway Glamer",
+   "Disenchant"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "14 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 2
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 14,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 2,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Ao entrar, causa dano igual às suas criaturas a uma criatura de oponente. Quando morre, dá marcadores a duas criaturas.",
+   "use": "Jogue com muitas fichas para causar dano grande."
+  }
+ }
+}

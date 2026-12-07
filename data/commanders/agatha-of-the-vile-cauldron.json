@@ -1,0 +1,917 @@
+{
+ "name": "Agatha of the Vile Cauldron",
+ "slug": "agatha-of-the-vile-cauldron",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 4853,
+ "type": "Legendary Creature — Human Warlock",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073",
+  "art": "https://cards.scryfall.io/art_crop/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073",
+  "small": "https://cards.scryfall.io/small/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 27,
+ "strategies": {
+  "voltron": 0.05,
+  "stompy": 0.08,
+  "burn": 0.13,
+  "combo": 0.22
+ },
+ "motors": {
+  "counters": 1
+ },
+ "table": {
+  "aggro": 0.1,
+  "engine": 0.55
+ },
+ "tribes": {},
+ "topTags": [
+  "+1/+1 Counters",
+  "Activated Abilities",
+  "Combo",
+  "Burn",
+  "Aggro",
+  "Ramp"
+ ],
+ "oracle": "Activated abilities of creatures you control cost {X} less to activate, where X is Agatha's power. This effect can't reduce the mana in that cost to less than one mana.\n{4}{R}{G}: Other creatures you control get +1/+1 and gain trample and haste until end of turn.",
+ "manaCost": "{R}{G}",
+ "scryfall": "https://scryfall.com/card/woe/199/agatha-of-the-vile-cauldron?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/agatha-of-the-vile-cauldron",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Zirda, the Dawnwaker",
+  "Halana and Alena, Partners",
+  "Raggadragga, Goreguts Boss",
+  "Xenagos, God of Revels",
+  "Svella, Ice Shaper",
+  "Grand Warlord Radha"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.59,
+    "id": "240448cd-c308-49ae-9e4b-0c35adc59fba"
+   },
+   {
+    "name": "Diviner's Wand",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "277eed87-6b78-456d-91fb-774c72b3ae8c"
+   },
+   {
+    "name": "Hero's Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6f2fa911-5735-4ee2-828f-59dea6927b20"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swashbuckler's Whip",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "24a85c52-e5b5-4d65-931c-eacc0cf0fb31"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Forge of Heroes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "5f11f053-5150-4a76-b2ca-9df3a0629911"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Llanowar Reborn",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "284e165e-9ab6-47fc-9685-0fb03de237df"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Opal Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "912553e7-1e67-4045-84fd-0a791754cf6c"
+   },
+   {
+    "name": "Rootbound Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "42d174e5-b8c2-45eb-8e08-1b94fc27cbee"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Beastrider Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "f4b99a61-49f1-46a2-9eb7-b6c88c236215"
+   },
+   {
+    "name": "Bhaal's Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3fd3e535-8412-4f79-a2b1-dfda9db1c496"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Captivating Crew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "13710c49-496d-41f9-87a4-5794dea9145d"
+   },
+   {
+    "name": "Drillworks Mole",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9803002e-08f8-4533-b645-7e54d18bbc54"
+   },
+   {
+    "name": "Elder of Laurels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "32b82ef0-c974-4357-b21a-4c2a28ec7279"
+   },
+   {
+    "name": "Flamewave Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "d14eb0c1-7709-44da-ba7a-1aa033efb4f8"
+   },
+   {
+    "name": "Forgotten Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479"
+   },
+   {
+    "name": "Frontier Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "2f70f45f-aad0-47d5-9ed1-d5b1d591f775"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Gorilla Shaman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c8f8ee19-3a88-40fa-85d8-386ffe06efd7"
+   },
+   {
+    "name": "Halana and Alena, Partners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "b649f459-c9dc-495d-8703-b685996bb80c"
+   },
+   {
+    "name": "Hound Tamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "28e2119b-ed78-4b98-a956-f2b453d0b164"
+   },
+   {
+    "name": "Hydra Broodmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "5b11bb5a-66e3-4dc6-9df4-e1683c57e488"
+   },
+   {
+    "name": "Jade Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "995140fa-dc1f-4b75-9cea-079ea03c485f"
+   },
+   {
+    "name": "Kiora of Fire and Ashes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "08657053-86f9-4c52-abf0-d9cdd443ae3b"
+   },
+   {
+    "name": "Lavafume Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.04,
+    "id": "8e773b3f-37ef-4e37-8b1e-99b7b6314877"
+   },
+   {
+    "name": "Leafkin Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "7bd3a903-23e0-4b5a-9c7e-390d5ced8371"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Magus of the Candelabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "f50583b8-6953-4094-b420-580d545e827f"
+   },
+   {
+    "name": "Oran-Rief Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "572a2dc4-3f8f-4412-8a40-9e61df33db76"
+   },
+   {
+    "name": "Ornery Tumblewagg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "0020c31b-002a-4121-bc61-2c2c16e9afc8"
+   },
+   {
+    "name": "Radha, Heart of Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "2bbd37b1-49cb-4295-9a1f-fb85368a8f12"
+   },
+   {
+    "name": "Redshift, Rocketeer Chief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "5fba3820-32ba-47e9-9fa8-f985ff471b3f"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Seeker of Sunlight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "ffcdb10f-4bad-4f89-8e7c-daa5c0c69230"
+   },
+   {
+    "name": "Silvanus's Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "f1dd1bb8-013b-4028-becd-e0cb4b84f1ad"
+   },
+   {
+    "name": "Soul of New Phyrexia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.78,
+    "id": "c3b6480a-9b25-42a2-b62c-1f375216b211"
+   },
+   {
+    "name": "Soulbright Flamekin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "945c52c8-a2c3-4f48-a5c3-2db92011e0cc"
+   },
+   {
+    "name": "Steel Hellkite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "548cbc66-d915-4b94-86da-4c909a1ce645"
+   },
+   {
+    "name": "Svella, Ice Shaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "a7054d48-5ed3-43a1-85e5-9f306b081b4f"
+   },
+   {
+    "name": "Towashi Guide-Bot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "da4ccf70-b661-46ea-bea9-4466a3a35562"
+   },
+   {
+    "name": "Treetop Snarespinner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "88e68fa3-159d-49a6-8ac6-afc9bd6f1718"
+   },
+   {
+    "name": "Ulvenwald Oddity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "5fdf5fc4-69c8-4a59-9095-c2feefb64371"
+   },
+   {
+    "name": "Valakut Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "b8000d86-60e7-4edd-b685-14ade08b76f2"
+   },
+   {
+    "name": "Wildheart Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "60f42969-bb5c-4183-8bd3-ba87f008391d"
+   },
+   {
+    "name": "Fight Rigging",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "86fd3454-efe7-4feb-a6ad-069ae2fdbd18"
+   },
+   {
+    "name": "Invigorating Hot Spring",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "59a118d1-30b8-42c0-ac42-6fba0778200a"
+   },
+   {
+    "name": "Lion Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "89d58e9b-b1d9-4174-a30d-426d2e0ace07"
+   },
+   {
+    "name": "Raised by Giants",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.33,
+    "id": "11c93414-935e-462b-ad89-27ca21d01bf9"
+   },
+   {
+    "name": "Rancor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.85,
+    "id": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b"
+   },
+   {
+    "name": "Tavern Brawler",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "b07f8fc3-83a5-4e0a-b87f-ce415292c790"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Gaea's Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "5503186a-46fe-4956-8ae3-5ab3343f8a93"
+   },
+   {
+    "name": "Invigorate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e0899da3-7beb-4161-81a3-e2d694e5b8a5"
+   },
+   {
+    "name": "Royal Treatment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "b6516b8f-ecfb-401e-ba8e-bf561aa2be64"
+   },
+   {
+    "name": "Ruinous Intrusion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "47f8c11f-8171-416a-a4a3-6530ca3ba7a6"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Decimate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "cf0e68bc-8de8-4ff8-a39a-8da95f71d843"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   },
+   {
+    "name": "Witch's Mark",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "55e4efa1-daa3-462a-84a4-472b79e19589"
+   }
+  ],
+  "curve": [
+   4,
+   8,
+   12,
+   20,
+   11,
+   1,
+   5,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 38,
+   "Criaturas": 36,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 6
+  },
+  "usd": 27,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Agatha's Soul Cauldron",
+   "id": "019b51b0-e5c6-4208-922b-7736686dddcd",
+   "usd": 41.16,
+   "cmc": 2,
+   "type": "Legendary Artifact",
+   "synergy": 0.63,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Incubation Druid",
+   "id": "b3d8c95e-09b9-46d6-80e9-95adb2c2ea9d",
+   "usd": 2.35,
+   "cmc": 2,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.57,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kami of Whispered Hopes",
+   "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+   "usd": 4.82,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.54,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Aerid Konstrari",
+   "id": "f17d2792-b075-4c47-ad38-e7a7eaee5f8c",
+   "usd": 2.35,
+   "cmc": 4,
+   "type": "Legendary Creature — Elder Sphinx",
+   "synergy": 0.5,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ozolith, the Shattered Spire",
+   "id": "1d5bab94-362e-45e6-8988-69e2b2c681b1",
+   "usd": 6.48,
+   "cmc": 2,
+   "type": "Legendary Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Rhythm of the Wild",
+   "id": "c2a6453e-a373-44ec-807a-15c0c8b1af57",
+   "usd": 4.42,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.29,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Beast Whisperer",
+   "id": "daf4bcd2-3ae4-4803-9ea1-3bcc3de5ca59",
+   "usd": 9.35,
+   "cmc": 4,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.37,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vorinclex",
+   "id": "e24b5289-d3b5-4b4d-bb37-69bf2c3b48bc",
+   "usd": 6.8,
+   "cmc": 5,
+   "type": "Legendary Creature — Phyrexian Praetor // Enchantment — Saga",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Aerid Konstrari",
+    "Agatha of the Vile Cauldron"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite tapped Heartwood tokens",
+    "Infinite tapped artifact tokens"
+   ],
+   "id": "2092-8162"
+  },
+  {
+   "cards": [
+    "Agatha of the Vile Cauldron",
+    "Magus of the Candelabra",
+    "Umbral Mantle"
+   ],
+   "results": [
+    "Infinite power and toughness for most creatures you control until end of turn",
+    "Infinite mana lands you control can produce",
+    "Infinite untap of creatures you control"
+   ],
+   "id": "2092-2816-4657"
+  },
+  {
+   "cards": [
+    "Silvanus's Invoker",
+    "Agatha of the Vile Cauldron",
+    "Gruul Turf"
+   ],
+   "results": [
+    "Infinite power and toughness for most creatures you control until end of turn",
+    "Infinite mana lands you control can produce",
+    "Infinite red mana"
+   ],
+   "id": "573-2092-4954"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028",
+   "large": "https://cards.scryfall.io/large/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028",
+   "png": "https://cards.scryfall.io/png/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.png?1783915028",
+   "art": "https://cards.scryfall.io/art_crop/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028",
+   "border": "https://cards.scryfall.io/border_crop/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028"
+  },
+  "set": "Wilds of Eldraine",
+  "artist": "Jason A. Engle"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Jason A. Engle",
+   "illustration": "a12832a9-fc99-4333-8fa0-b959a4569446",
+   "usd": 11.86,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/360/agatha-of-the-vile-cauldron?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028",
+     "large": "https://cards.scryfall.io/large/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028",
+     "png": "https://cards.scryfall.io/png/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.png?1783915028",
+     "art": "https://cards.scryfall.io/art_crop/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028",
+     "border": "https://cards.scryfall.io/border_crop/front/c/d/cd5f6c96-698d-4f5c-81ec-91176bd2e6e8.jpg?1783915028"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Wilds of Eldraine",
+   "setCode": "woe",
+   "released": "2023-09-08",
+   "artist": "Jason A. Engle",
+   "illustration": "a12832a9-fc99-4333-8fa0-b959a4569446",
+   "usd": 7.84,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/woe/199/agatha-of-the-vile-cauldron?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073",
+     "large": "https://cards.scryfall.io/large/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073",
+     "png": "https://cards.scryfall.io/png/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.png?1783915073",
+     "art": "https://cards.scryfall.io/art_crop/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073",
+     "border": "https://cards.scryfall.io/border_crop/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Agatha of the Vile Cauldron lidera um deck vermelho e verde (Gruul) que monta uma combinação de cartas que vence de uma vez, fazendo as criaturas crescerem a cada turno. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Agatha of the Vile Cauldron custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Magus of the Candelabra, Bhaal's Invoker, Soulbright Flamekin."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Magus of the Candelabra",
+   "Bhaal's Invoker",
+   "Soulbright Flamekin",
+   "Svella, Ice Shaper"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 5,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Habilidades ativadas das suas criaturas custam menos, de acordo com o poder de Agatha (mínimo de 1). Pagando 6, suas outras criaturas ganham +1/+1, atropelar e ímpeto.",
+   "use": "Use criaturas com habilidades que custam mana, e deixe Agatha grande. Algumas viram motores quase de graça."
+  }
+ }
+}

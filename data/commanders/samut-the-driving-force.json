@@ -1,0 +1,967 @@
+{
+ "name": "Samut, the Driving Force",
+ "slug": "samut-the-driving-force",
+ "colors": [
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 5364,
+ "type": "Legendary Creature — Human Warrior Cleric",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.jpg?1783907852",
+  "art": "https://cards.scryfall.io/art_crop/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.jpg?1783907852",
+  "small": "https://cards.scryfall.io/small/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.jpg?1783907852"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 19,
+ "strategies": {
+  "tokens": 0.63,
+  "stompy": 0.13,
+  "combat": 0.07,
+  "combo": 0.08,
+  "spells": 0.16
+ },
+ "motors": {
+  "counters": 0.12,
+  "permanents": 1
+ },
+ "table": {
+  "aggro": 0.41,
+  "engine": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Vehicles",
+  "Tokens",
+  "Aggro",
+  "Artifacts",
+  "Speed",
+  "Spellslinger"
+ ],
+ "oracle": "First strike, vigilance, haste\nStart your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)\nOther creatures you control get +X/+0, where X is your speed.\nNoncreature spells you cast cost {X} less to cast, where X is your speed.",
+ "manaCost": "{3}{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/dft/222/samut-the-driving-force?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/samut-the-driving-force",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Samut, Voice of Dissent",
+  "Samut, Vizier of Naktamun",
+  "Jetmir, Nexus of Revels",
+  "Gahiji, Honored One",
+  "Marisi, Breaker of the Coil",
+  "Voja, Jaws of the Conclave"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Air Response Unit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "d77c8e29-de24-4664-baf8-959608dd99ca"
+   },
+   {
+    "name": "Alacrian Armory",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "d39f7f98-ad5e-4e5e-9f7b-abe0984ffe17"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Clamorous Ironclad",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "4701da52-b9c8-4ce9-9d57-53e10899f19d"
+   },
+   {
+    "name": "Cloudspire Skycycle",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "881f01a4-a923-4d56-bacb-984a389296fa"
+   },
+   {
+    "name": "Detention Chariot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.15,
+    "id": "75d5e64f-7af2-4cb4-abd1-23992e346bee"
+   },
+   {
+    "name": "Earthrumbler",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "ee386cd0-934a-4b33-9db3-0a9033ab577e"
+   },
+   {
+    "name": "Guidelight Matrix",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "cccf7fb5-c043-4a1f-ad2f-edb280cb5037"
+   },
+   {
+    "name": "Lumbering Worldwagon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.53,
+    "id": "9f989c59-7b2a-4036-9ea2-cd0c7e85c15b"
+   },
+   {
+    "name": "Perilous Snare",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "47f7e468-2196-4960-a612-37ab326e2a17"
+   },
+   {
+    "name": "Racers' Scoreboard",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "50bae2ba-a6a0-4a6a-96e9-0e0372e55108"
+   },
+   {
+    "name": "Rocketeer Boostbuggy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "24732d08-e069-4093-85c3-0d1bb5263c86"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Spire Mechcycle",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "f483debe-9c54-4323-aec5-226587ece2c9"
+   },
+   {
+    "name": "Starting Column",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "0530b343-98c2-440a-b32e-d1566d318c3b"
+   },
+   {
+    "name": "Thunderous Velocipede",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "ad009526-0c4a-4ad2-9822-ccad4c14d59d"
+   },
+   {
+    "name": "Valor's Flagship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 0.47,
+    "id": "8af1dddf-6c95-448b-acc8-df5a99202e9a"
+   },
+   {
+    "name": "Veloheart Bike",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "85edde1a-f05c-4ce8-bedd-88359647aa0d"
+   },
+   {
+    "name": "Amonkhet Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "4f312807-ea2a-4385-8774-4e23b4a5d4a6"
+   },
+   {
+    "name": "Avishkar Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "08a6b378-c7fa-4226-a310-4ee7e550b4d6"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Country Roads",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "897acd91-12ba-4fa8-a26e-c09f009167a8"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Mountain",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Muraganda Raceway",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.52,
+    "id": "5041ae16-29ff-4ad5-8a37-4736e9409294"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rocky Roads",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "6f0d4e8a-aab5-458e-bc0e-2b6b0054646a"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Wild Roads",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "4d3d48d1-a98e-40af-b04c-c40b9d52e9ee"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Balthier and Fran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "afcaed7d-7ea3-4f2a-a7f5-ee3315226369"
+   },
+   {
+    "name": "Burnout Bashtronaut",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.37,
+    "id": "4db66e7b-cb7a-4d86-a563-d570946aeb0d"
+   },
+   {
+    "name": "Canyon Vaulter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "cc0b15da-a45c-42f5-aafc-20ad9e38bf24"
+   },
+   {
+    "name": "Caradora, Heart of Alacria",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b51c4255-adba-4aad-a0b5-3a3946d34cc9"
+   },
+   {
+    "name": "Cloudspire Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "3380d87a-c460-409c-8d47-9b2fc5ddd2ea"
+   },
+   {
+    "name": "Cloudspire Coordinator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "eef16cda-9150-4e7d-8490-d9f287b81b62"
+   },
+   {
+    "name": "Dynamite Diver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "5a4f96f6-dd91-4357-ae19-1c35db2c2bcb"
+   },
+   {
+    "name": "Endrider Catalyzer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "55a5a67b-d969-4ba4-9dcc-32d0c2e5c04a"
+   },
+   {
+    "name": "Endrider Spikespitter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "4e58cb18-f216-4248-8f0d-65b0263c5c28"
+   },
+   {
+    "name": "Goblin Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "e1efffe9-00f8-4177-a9e6-4ad62887d32f"
+   },
+   {
+    "name": "Hazoret, Godseeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.48,
+    "id": "e2f66043-0872-4334-a91f-0e9bbbdddf66"
+   },
+   {
+    "name": "Interface Ace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "fcfd487a-a9e6-44e3-80af-bc384316106f"
+   },
+   {
+    "name": "Kolodin, Triumph Caster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "36bcd476-a236-4434-b191-5c8b6fa7be7b"
+   },
+   {
+    "name": "Lagorin, Soul of Alacria",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "7b04e3f4-103b-4845-b3f0-5417971c7666"
+   },
+   {
+    "name": "Leonin Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "e08e4107-213f-491b-a032-8e3367009ba8"
+   },
+   {
+    "name": "Loxodon Surveyor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "cd1cecb1-6776-4495-be56-b7dde65453f1"
+   },
+   {
+    "name": "Miriam, Herd Whisperer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "bfa7750a-7c32-4413-b762-62e24d992c6b"
+   },
+   {
+    "name": "Nesting Bot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "7829c0ae-f72f-4195-ad43-775d7218565c"
+   },
+   {
+    "name": "Oviya, Automech Artisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.82,
+    "id": "ee5f504c-33fc-4a91-b69b-8ef555987c79"
+   },
+   {
+    "name": "Pride of the Road",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "4172222f-d871-4354-9a02-7af0001d8956"
+   },
+   {
+    "name": "Rip, Spawn Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "5f12e3b3-a260-4913-b13a-7fbb753dd702"
+   },
+   {
+    "name": "Sram, Senior Edificer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.75,
+    "id": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207"
+   },
+   {
+    "name": "Swiftwing Assailant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "72db9bb9-d930-40e5-b144-01ebfd377996"
+   },
+   {
+    "name": "Veteran Beastrider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "cab38f35-b60c-464c-a0b5-9d5f2dc6de7f"
+   },
+   {
+    "name": "Voyager Quickwelder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "f6dcdc8c-fba1-4ea1-bf93-65072d10f0da"
+   },
+   {
+    "name": "Kickoff Celebrations",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "4e5590e1-0ac0-4bdd-815b-136bf24ced03"
+   },
+   {
+    "name": "Lightwheel Enhancements",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "9ab169c1-4e25-4a5d-8961-4f06298c3781"
+   },
+   {
+    "name": "Outpace Oblivion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6b181a92-e9b0-4b71-aadc-a0fd759cd62e"
+   },
+   {
+    "name": "Point the Way",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "8fd4c73d-0e9a-4ffe-8062-f2f4d0e601fe"
+   },
+   {
+    "name": "Roadside Assistance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "8f2a9154-7b43-4b8d-9d81-d11cfda5d597"
+   },
+   {
+    "name": "Broken Wings",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "1d7d5b71-7c1b-4fc2-a5ec-7285e17ffe0f"
+   },
+   {
+    "name": "Defend the Rider",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.69,
+    "id": "59ed23a2-6153-47b2-ab73-062195cafb74"
+   },
+   {
+    "name": "Lightning Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+   },
+   {
+    "name": "Pedal to the Metal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "75d07295-78b7-4f90-82c7-e7a639db9993"
+   },
+   {
+    "name": "Ride's End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "2f96b33b-c952-45ac-9626-40169b2bd4ef"
+   },
+   {
+    "name": "Road Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "fca022de-0c7b-48ea-b3b5-af28987a5070"
+   },
+   {
+    "name": "Run Over",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "642f8fdd-6c58-49a3-904c-27f717cae980"
+   },
+   {
+    "name": "Collision Course",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "6b60da34-b622-42de-a249-79545bcbf30d"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explosive Getaway",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a876edac-b8c8-4994-94f5-548e0fe70fe4"
+   },
+   {
+    "name": "From Father to Son",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "0c730a3b-334e-466b-bb9b-4b41fce2af6d"
+   },
+   {
+    "name": "Push the Limit",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.32,
+    "id": "21de84a2-2654-4e1a-a569-bf385bb43685"
+   },
+   {
+    "name": "Rise from the Wreck",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "43e6ac32-a7a4-4c15-81b0-8485d6a0e7ca"
+   },
+   {
+    "name": "Tune Up",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "f8bddc5f-8f25-4313-b5bb-e5eae2923878"
+   }
+  ],
+  "curve": [
+   6,
+   8,
+   16,
+   15,
+   10,
+   4,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 18,
+   "Terrenos": 37,
+   "Criaturas": 25,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 7
+  },
+  "usd": 19,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Full Throttle",
+   "id": "6383342f-0559-4f03-81e0-294c9741df27",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Parhelion II",
+   "id": "871279e6-9a59-470e-8acc-fd5fe4fda5b3",
+   "usd": 0.7,
+   "cmc": 8,
+   "type": "Legendary Artifact — Vehicle",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Salvation Engine",
+   "id": "32dc0d6c-b9bd-421d-ba8c-fa10ff7e2011",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.32,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Chandra, Spark Hunter",
+   "id": "779083f8-e9b6-44ab-8e8c-755a81e7aff9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.29,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Howlsquad Heavy",
+   "id": "df582f80-7b9a-4f71-95a9-70548ec7d2d7",
+   "usd": 2.74,
+   "cmc": 3,
+   "type": "Creature — Goblin Mercenary",
+   "synergy": 0.29,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Kutzil, Malamet Exemplar",
+   "id": "5f757235-6001-4e2c-b244-0a269d84d350",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.19,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Secure the Wastes",
+   "id": "83a01121-e5cd-45ba-97c2-7bd7d50158e6",
+   "usd": 1.17,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.24,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Skysovereign, Consul Flagship",
+   "id": "4f8075be-8932-49b3-990b-4b365fa27e94",
+   "usd": 1.86,
+   "cmc": 5,
+   "type": "Legendary Artifact — Vehicle",
+   "synergy": 0.24,
+   "inclusion": 0.25,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Samut, the Driving Force",
+    "Sprout Swarm"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite storm count",
+    "Infinite magecraft triggers"
+   ],
+   "id": "3209-6259"
+  },
+  {
+   "cards": [
+    "Samut, the Driving Force",
+    "Storm-Kiln Artist",
+    "Recruit the Worthy"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite creature ETB"
+   ],
+   "id": "2609-5195-6259"
+  },
+  {
+   "cards": [
+    "Samut, the Driving Force",
+    "Storm-Kiln Artist",
+    "Searing Touch"
+   ],
+   "results": [
+    "Infinite artifact ETB",
+    "Infinite artifact LTB",
+    "Infinite damage"
+   ],
+   "id": "2100-5195-6259"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807",
+   "large": "https://cards.scryfall.io/large/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807",
+   "png": "https://cards.scryfall.io/png/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.png?1783907807",
+   "art": "https://cards.scryfall.io/art_crop/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807",
+   "border": "https://cards.scryfall.io/border_crop/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807"
+  },
+  "set": "Aetherdrift",
+  "artist": "Mark Poole"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Mark Poole",
+   "illustration": "c5246bf6-d3b8-496a-8786-e30a4781faa8",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/367/samut-the-driving-force?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807",
+     "large": "https://cards.scryfall.io/large/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807",
+     "png": "https://cards.scryfall.io/png/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.png?1783907807",
+     "art": "https://cards.scryfall.io/art_crop/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807",
+     "border": "https://cards.scryfall.io/border_crop/front/2/2/227036a1-7570-4657-9c0a-635dd6d889e9.jpg?1783907807"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Aetherdrift",
+   "setCode": "dft",
+   "released": "2025-02-14",
+   "artist": "Chris Rallis",
+   "illustration": "8c5e3b12-252a-4b48-baaa-1c6c799e31a5",
+   "usd": 0.25,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/dft/222/samut-the-driving-force?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.jpg?1783907852",
+     "large": "https://cards.scryfall.io/large/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.jpg?1783907852",
+     "png": "https://cards.scryfall.io/png/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.png?1783907852",
+     "art": "https://cards.scryfall.io/art_crop/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.jpg?1783907852",
+     "border": "https://cards.scryfall.io/border_crop/front/8/e/8efd8222-5c37-46d8-a2ec-1d7aae25320b.jpg?1783907852"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Samut lidera um deck branco, vermelho e verde (Naya) que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Samut custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Point the Way, Starting Column, Endrider Catalyzer."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Point the Way",
+   "Starting Column",
+   "Endrider Catalyzer",
+   "Kickoff Celebrations"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Tem velocidade, que sobe quando oponentes perdem vida no seu turno. Suas outras criaturas ganham poder igual à velocidade e mágicas que não são criaturas ficam mais baratas na mesma medida.",
+   "use": "Cause dano cedo para subir a velocidade. Depois o time bate mais forte e as mágicas saem baratas."
+  }
+ }
+}

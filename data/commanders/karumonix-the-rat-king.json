@@ -1,0 +1,842 @@
+{
+ "name": "Karumonix, the Rat King",
+ "slug": "karumonix-the-rat-king",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 7187,
+ "type": "Legendary Creature — Phyrexian Rat",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.jpg?1783918045",
+  "art": "https://cards.scryfall.io/art_crop/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.jpg?1783918045",
+  "small": "https://cards.scryfall.io/small/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.jpg?1783918045"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "tokens": 0.16,
+  "poison": 1
+ },
+ "motors": {
+  "counters": 0.09
+ },
+ "table": {
+  "aggro": 0.15
+ },
+ "tribes": {},
+ "topTags": [
+  "Infect",
+  "Rats",
+  "Rat Colony",
+  "Tokens",
+  "Aggro",
+  "Relentless Rats"
+ ],
+ "oracle": "Toxic 1 (Players dealt combat damage by this creature also get a poison counter.)\nOther Rats you control have toxic 1.\nWhen Karumonix enters, look at the top five cards of your library. You may reveal any number of Rat cards from among them and put the revealed cards into your hand. Put the rest on the bottom of your library in a random order.",
+ "manaCost": "{1}{B}{B}",
+ "scryfall": "https://scryfall.com/card/one/98/karumonix-the-rat-king?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/karumonix-the-rat-king",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Marrow-Gnawer",
+  "Ashcoat of the Shadow Swarm",
+  "Lord Skitter, Sewer King",
+  "Ink-Eyes, Servant of Oni",
+  "Nashi, Moon Sage's Scion",
+  "Patron of the Nezumi"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Contagion Clasp",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "edd7f08a-3baf-4fb0-921e-b0e7b4a1a545"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Phyrexian Atlas",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "b5adb509-6ad3-4838-925d-1cafa926b83a"
+   },
+   {
+    "name": "Prosthetic Injector",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "75a1beec-bafe-4243-b91e-040a88fb0e95"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Mortuary Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae"
+   },
+   {
+    "name": "Mudflat Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "53ec4ad3-9cf0-4f1b-a9db-d63feee594ab"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Swamp",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Blightbelly Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9255cd01-a611-4fec-b9ec-b271687740ba"
+   },
+   {
+    "name": "Burglar Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "de1c8758-ce3d-49cf-8173-c0eb46f5e7bc"
+   },
+   {
+    "name": "Chittering Skitterling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "e0328d43-ae9b-462a-a1e5-8ed408eea1a7"
+   },
+   {
+    "name": "Chittering Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "7e361851-346e-4747-bbce-e2dc19e39b31"
+   },
+   {
+    "name": "Crypt Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.51,
+    "id": "96916db2-5121-4ff1-880c-369744f11ecf"
+   },
+   {
+    "name": "Drainpipe Vermin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "761f2f66-a43b-422e-94b7-3c068314b7ec"
+   },
+   {
+    "name": "Engine Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "949d6137-98d3-4f46-ab1e-08d7492af307"
+   },
+   {
+    "name": "Gnawing Vermin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "2fa2fa48-ddb7-45f0-b183-4186df98f7cc"
+   },
+   {
+    "name": "Ichor Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.58,
+    "id": "2013aed6-7415-4bf0-a3bb-46d6beecbaff"
+   },
+   {
+    "name": "Innocuous Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "94edbbc5-5673-4753-bfad-4432c4b7dca4"
+   },
+   {
+    "name": "Lord Skitter's Butcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "21b31d2b-ef66-4e16-a75e-4e27eb5ebfe9"
+   },
+   {
+    "name": "Mukotai Ambusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "0adf3293-c1e0-447c-8231-26fa9476a262"
+   },
+   {
+    "name": "Nezumi Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "8a9c29bf-a177-40d5-9ade-129221222900"
+   },
+   {
+    "name": "Nezumi Informant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0b29e988-cae2-4e96-b726-7166a94e3a92"
+   },
+   {
+    "name": "Nezumi Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ca911e9a-bd04-4531-a81e-3485e9cbe89e"
+   },
+   {
+    "name": "Ogre Slumlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "76995067-81a3-41c5-bc95-bfa5a953700d"
+   },
+   {
+    "name": "Persistent Marshstalker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "8b900c71-713b-4b7e-b4be-ad9f4aa0c139"
+   },
+   {
+    "name": "Pestilence Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "bff7f6a6-0e90-4eb4-b76e-d98454975fb6"
+   },
+   {
+    "name": "Piper of the Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.52,
+    "id": "b4810704-beb8-499c-a921-26f672fd33b2"
+   },
+   {
+    "name": "Rancid Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "336e0a75-8104-4e88-aad0-af7ac3efc115"
+   },
+   {
+    "name": "Rank Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "4ff6da82-d7dd-4b59-b7e6-30670cea7169"
+   },
+   {
+    "name": "Ravenous Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.66,
+    "id": "f87e5072-525e-4b0b-a5c3-ee5e89a81e1d"
+   },
+   {
+    "name": "Razortooth Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "92750247-eba4-4810-a758-f943cd8a16b1"
+   },
+   {
+    "name": "Ruin Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "91652fe0-2064-4996-b484-a1f88e0023f7"
+   },
+   {
+    "name": "Septic Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "8e7915d9-b941-4675-9a1b-18e579977144"
+   },
+   {
+    "name": "Sinuous Vermin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "e50f5505-fcbb-4a84-bcf6-950362d83201"
+   },
+   {
+    "name": "Stronghold Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "87761f00-bfbc-42dc-b96d-9f4258b43a8b"
+   },
+   {
+    "name": "Tangled Colony",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.75,
+    "id": "77111ce8-6469-4bf7-882a-4ded1e5d7cad"
+   },
+   {
+    "name": "Twisted Sewer-Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "d6e3ddf7-582d-4923-be30-8428e52237e4"
+   },
+   {
+    "name": "Typhoid Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "6c37f680-770b-4d0e-8bf7-44ba3449d419"
+   },
+   {
+    "name": "Undercity Dire Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "274788f4-fbf3-4a15-bdc0-f513a2fde30d"
+   },
+   {
+    "name": "Voracious Vermin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "8059be65-3c73-49bb-a3b6-c346ce2f9fa4"
+   },
+   {
+    "name": "Necrogen Communion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6ac8cd7c-992f-4953-b5bf-42e5a9ff09ad"
+   },
+   {
+    "name": "Oversold Cemetery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 2.38,
+    "id": "06b7312a-c775-4fa8-ba62-c84ff38459e8"
+   },
+   {
+    "name": "Phyresis",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "0059d21b-0725-4806-8691-2451db36787f"
+   },
+   {
+    "name": "Tribute to Horobi",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "54613f38-ca91-4764-b1fe-60cd83707fb4"
+   },
+   {
+    "name": "Anoint with Affliction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "f7dc55a8-290f-4666-90ce-aa632e87c5e7"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Grim Affliction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d8145805-daa8-43c0-9f22-e6829f6ed390"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Raise the Draugr",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "1a67c196-632c-4c7b-a132-de07d894e634"
+   },
+   {
+    "name": "Rat Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "f2c42755-bf91-4c75-95c6-d2a60ba3492a"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Vraska's Fall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0173b7b4-2832-4943-ba45-8ba498d7a056"
+   },
+   {
+    "name": "Whisper of the Dross",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "58d287e8-5297-415a-97d5-02002470c52b"
+   },
+   {
+    "name": "Crippling Fear",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.72,
+    "id": "713a28c0-0d12-4c62-bc91-59c2ddfc9ef8"
+   },
+   {
+    "name": "Drown in Ichor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "bf148ef4-0ed7-4fbe-8ab6-01dd3981c8d3"
+   },
+   {
+    "name": "Feed the Infection",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "9f013a1a-d4b9-4380-9802-c299ee6c4492"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Infectious Inquiry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "0a10f284-b043-4307-bdc7-6dad47cc9221"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Revenge of the Rats",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "1f463c55-39a0-4f2f-aae3-0c5540bde5b7"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Spread the Sickness",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "003bc8f1-f282-491c-984d-1ce7ac027053"
+   },
+   {
+    "name": "Vat Emergence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "3a2aeaeb-7853-4588-8a5e-cfd997ba8515"
+   }
+  ],
+  "curve": [
+   5,
+   9,
+   25,
+   14,
+   5,
+   4,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 32,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 10
+  },
+  "usd": 32,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Marrow-Gnawer",
+   "id": "72e4548b-c171-4f10-b896-af37543dcf0f",
+   "usd": 30.91,
+   "cmc": 5,
+   "type": "Legendary Creature — Rat Rogue",
+   "synergy": 0.71,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Pack Rat",
+   "id": "170693f5-13db-4191-99b1-e527ffb5b88e",
+   "usd": 3.03,
+   "cmc": 2,
+   "type": "Creature — Rat",
+   "synergy": 0.67,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Lord Skitter, Sewer King",
+   "id": "729877be-4894-4ef5-9e60-de8a8fb2bdc0",
+   "usd": 3.98,
+   "cmc": 3,
+   "type": "Legendary Creature — Rat Noble",
+   "synergy": 0.6,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Rat Colony",
+   "id": "4f618e07-f06f-45d2-8512-e6cef88c0434",
+   "usd": 5.35,
+   "cmc": 2,
+   "type": "Creature — Rat",
+   "synergy": 0.52,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Swarmyard",
+   "id": "b89329f2-d386-40a7-9098-6d80beeb8843",
+   "usd": 5.43,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Ashcoat of the Shadow Swarm",
+   "id": "2fce5989-a2a0-4825-b90a-a1f78659b6e0",
+   "usd": 33.85,
+   "cmc": 4,
+   "type": "Legendary Creature — Rat Warlock",
+   "synergy": 0.4,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Herald's Horn",
+   "id": "e8fcf84c-0c2e-42c4-b860-622227e3cde3",
+   "usd": 2,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Gnat Miser",
+   "id": "f1c51ee1-d6f6-42d7-9be6-fe3f982984ba",
+   "usd": 0.38,
+   "cmc": 1,
+   "type": "Creature — Rat Shaman",
+   "synergy": 0.38,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906",
+   "large": "https://cards.scryfall.io/large/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906",
+   "png": "https://cards.scryfall.io/png/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.png?1783917906",
+   "art": "https://cards.scryfall.io/art_crop/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906",
+   "border": "https://cards.scryfall.io/border_crop/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906"
+  },
+  "set": "Phyrexia: All Will Be One",
+  "artist": "Flavio Girón"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Flavio Girón",
+   "illustration": "70aaef61-fc90-47fe-987f-60f6f7061275",
+   "usd": 11.98,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/439/karumonix-the-rat-king?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906",
+     "large": "https://cards.scryfall.io/large/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906",
+     "png": "https://cards.scryfall.io/png/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.png?1783917906",
+     "art": "https://cards.scryfall.io/art_crop/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906",
+     "border": "https://cards.scryfall.io/border_crop/front/0/2/02b3202b-fdfb-422b-8abd-5a319cb34341.jpg?1783917906"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Helge C. Balzer",
+   "illustration": "ee5de53d-adab-4fcd-b4dd-8fb1ff1dac04",
+   "usd": 0.83,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/one/98/karumonix-the-rat-king?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.jpg?1783918045",
+     "large": "https://cards.scryfall.io/large/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.jpg?1783918045",
+     "png": "https://cards.scryfall.io/png/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.png?1783918045",
+     "art": "https://cards.scryfall.io/art_crop/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.jpg?1783918045",
+     "border": "https://cards.scryfall.io/border_crop/front/f/1/f16e282d-8941-46c7-a974-c05b6f73c964.jpg?1783918045"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "one",
+   "released": "2023-02-10",
+   "artist": "Jason A. Engle",
+   "illustration": "64c6368d-82aa-43c2-b68a-833dff8dfeaf",
+   "usd": 0.47,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/one/282/karumonix-the-rat-king?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/8/a8c2d370-982d-4b1b-b9b3-371b08121b1f.jpg?1783917971",
+     "large": "https://cards.scryfall.io/large/front/a/8/a8c2d370-982d-4b1b-b9b3-371b08121b1f.jpg?1783917971",
+     "png": "https://cards.scryfall.io/png/front/a/8/a8c2d370-982d-4b1b-b9b3-371b08121b1f.png?1783917971",
+     "art": "https://cards.scryfall.io/art_crop/front/a/8/a8c2d370-982d-4b1b-b9b3-371b08121b1f.jpg?1783917971",
+     "border": "https://cards.scryfall.io/border_crop/front/a/8/a8c2d370-982d-4b1b-b9b3-371b08121b1f.jpg?1783917971"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Karumonix lidera um deck mono-preto que envenena os oponentes até eles caírem, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Karumonix custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Espalhe marcadores de veneno e use proliferar pra acelerar. Cartas que brilham aqui: Blightbelly Rat, Piper of the Swarm, Ogre Slumlord."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Quem chegar a 10 marcadores de veneno está fora do jogo."
+   }
+  ],
+  "keyCards": [
+   "Blightbelly Rat",
+   "Piper of the Swarm",
+   "Ogre Slumlord",
+   "Ichor Rats"
+  ],
+  "generated": true,
+  "strengths": [],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 7,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 10,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Seus ratos causam veneno ao causar dano (10 marcadores de veneno eliminam). Ao entrar, olha as 5 cartas do topo e pega todos os ratos.",
+   "use": "Jogue muitos ratos e ataque com todos. O veneno se acumula rápido."
+  }
+ }
+}

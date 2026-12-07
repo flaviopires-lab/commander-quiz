@@ -1,0 +1,936 @@
+{
+ "name": "Lazav, Wearer of Faces",
+ "slug": "lazav-wearer-of-faces",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 1422,
+ "type": "Legendary Creature — Shapeshifter Detective",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.jpg?1783912843",
+  "art": "https://cards.scryfall.io/art_crop/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.jpg?1783912843",
+  "small": "https://cards.scryfall.io/small/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.jpg?1783912843"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 21,
+ "strategies": {
+  "tokens": 0.15,
+  "voltron": 0.24,
+  "poison": 0.05,
+  "mill": 0.72,
+  "control": 0.17,
+  "theft": 0.37,
+  "combo": 0.15,
+  "reanimator": 0.67
+ },
+ "motors": {
+  "draw": 0.05,
+  "permanents": 0.31
+ },
+ "table": {
+  "aggro": 0.05,
+  "engine": 0.07,
+  "reactive": 0.17
+ },
+ "tribes": {},
+ "topTags": [
+  "Clues",
+  "Mill",
+  "Reanimator",
+  "Graveyard",
+  "Clones",
+  "Self-Mill"
+ ],
+ "oracle": "Whenever Lazav attacks, exile target card from a graveyard, then investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you sacrifice a Clue, you may have Lazav become a copy of a creature card exiled with it until end of turn.",
+ "manaCost": "{U}{B}",
+ "scryfall": "https://scryfall.com/card/mkm/216/lazav-wearer-of-faces?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/lazav-wearer-of-faces",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Lazav, the Multifarious",
+  "Lazav, Dimir Mastermind",
+  "Eloise, Nephalia Sleuth",
+  "Etrata, Deadly Fugitive",
+  "The Mimeoplasm",
+  "Volrath, the Shapestealer"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Aether Syphon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "d7033739-4cd8-4727-b9b5-099fb597006b"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Candlestick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "5aeae6fb-3834-4891-924e-3d1fb3e19e09"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Five Hundred Year Diary",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "89c1ebc5-6775-47f3-be43-e59b281eba55"
+   },
+   {
+    "name": "Magnifying Glass",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "c606a71f-8fb0-486b-955f-727ebf436946"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Choked Estuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "9add2479-11f6-4f13-8a38-df0426a80ba1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Darkwater Catacombs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "03fbf51d-f622-4629-a228-a03ce7caf500"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.86,
+    "id": "70e8e7e2-e9ea-4358-805e-c5110c8d8443"
+   },
+   {
+    "name": "Temple of Deceit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "e18748ce-e52e-4cd1-89d4-cd2578a0d574"
+   },
+   {
+    "name": "Azula, On the Hunt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "1335a145-248a-4f1e-8760-9a5d531e14e3"
+   },
+   {
+    "name": "Barbed Servitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "1c34e4ae-9bf3-4098-88f1-267e7d6cfa35"
+   },
+   {
+    "name": "Benthic Criminologists",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.03,
+    "id": "283b6b5a-acdf-4255-a294-0964d9c62686"
+   },
+   {
+    "name": "Callous Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "f22610e9-6b14-4914-bb67-bd6723bec9aa"
+   },
+   {
+    "name": "Daring Sleuth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "440f9f10-6999-4cff-ab98-8aed77813b07"
+   },
+   {
+    "name": "Demon of Loathing",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.38,
+    "id": "57564f6f-7c99-4325-8a0e-22342e73767b"
+   },
+   {
+    "name": "Erdwal Illuminator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "5c39fa19-ca75-49f4-8e1e-8b59bc9b664a"
+   },
+   {
+    "name": "Ethereal Investigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "c675428b-2dc4-408d-9632-81c1a700090f"
+   },
+   {
+    "name": "Floodhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "a5b1ac05-bd87-4605-8443-0469276e1e3a"
+   },
+   {
+    "name": "Forecasting Fortune Teller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "023e7ad4-6af0-4f29-a716-27a313974227"
+   },
+   {
+    "name": "Gran-Gran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "fa434b41-e5f7-4989-865a-95db67b05cb1"
+   },
+   {
+    "name": "June, Bounty Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "148bbaab-bc7b-46ab-8e18-ade69d71d847"
+   },
+   {
+    "name": "Knowledge Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "8554e862-f78a-42f5-b876-076aac6c9504"
+   },
+   {
+    "name": "Martha Jones",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "2a9f97c9-825b-43dc-96a5-807d1a15fdce"
+   },
+   {
+    "name": "Memory Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "5d0704a4-8961-43f5-86ed-3f7b43abcf26"
+   },
+   {
+    "name": "Messenger Hawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "6a2946c0-0a40-4cdb-92c8-af2bafecca09"
+   },
+   {
+    "name": "Mindleech Mass",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.54,
+    "id": "88df246f-708b-4fbb-94e4-6df9471e626e"
+   },
+   {
+    "name": "Nyla, Shirshu Sleuth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "e4760b87-b109-496a-98d1-353f67c265b8"
+   },
+   {
+    "name": "Oildeep Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.75,
+    "id": "a5e2d09e-b9f5-4a0d-96d3-984b5c2c387d"
+   },
+   {
+    "name": "Persuasive Interrogators",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "f0713025-581f-451b-97a3-97d891285dcc"
+   },
+   {
+    "name": "Piper Wright, Publick Reporter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "916bf331-455a-4694-93d3-15dcf6971072"
+   },
+   {
+    "name": "Raven Eagle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "2262f24b-db6b-4f86-96d0-47a20fc015ab"
+   },
+   {
+    "name": "Sage of Lat-Nam",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "f7395b77-f7f7-404b-8639-9db6dc28d558"
+   },
+   {
+    "name": "Sam Kirk, Xenoanthropologist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "b2ffe160-1860-41ba-86a5-487211889804"
+   },
+   {
+    "name": "Scotty, Chief Engineer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "aa1d1071-522e-4639-a55c-ef777da49e47"
+   },
+   {
+    "name": "Snarling Gorehound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "93ab3e11-8584-406f-b9ae-9e1df4396cbc"
+   },
+   {
+    "name": "Tangletrove Kelp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "7582d7c0-6cb6-47d1-8026-3d661b5a809f"
+   },
+   {
+    "name": "The Mechanist, Aerial Artisan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "b910851e-9332-4c83-a790-d379667cabfc"
+   },
+   {
+    "name": "Unshakable Tail",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "053183e7-b505-49d2-b614-b704e984cb1a"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Burden of Proof",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4ea29c34-4b55-4170-9120-0a8dda61f2eb"
+   },
+   {
+    "name": "Curious Inquiry",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "5a3603c6-92df-45c7-b402-1f0a552ea398"
+   },
+   {
+    "name": "Fleeting Memories",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "4b9eaf90-2a9e-44a7-bdae-03c26f9d21e7"
+   },
+   {
+    "name": "Obsessive Pursuit",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "76c0043c-5599-4463-9a2f-94ec801c1706"
+   },
+   {
+    "name": "Trail of Evidence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "4b150797-ee8d-42f8-adcb-2f4b1783c074"
+   },
+   {
+    "name": "Behind the Mask",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "e522b043-fbd8-48a4-9f20-39e2a66a35ec"
+   },
+   {
+    "name": "Bitter Triumph",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "cfe118f0-f727-41a6-aaaf-9638fe1dad49"
+   },
+   {
+    "name": "Deduce",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "7cbb17af-e17e-438a-ad72-0c942e6706b6"
+   },
+   {
+    "name": "Drag the Canal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "4dbee6ed-cd56-40f6-8f7c-70df1e0a7a25"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Out Cold",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "aabfada0-3c1b-4237-b06c-573071ccd68d"
+   },
+   {
+    "name": "Refute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": null,
+    "id": "b3ef9271-f16e-4912-9e92-75c3777b4102"
+   },
+   {
+    "name": "Secrets of the Key",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "9b022ba8-07b6-4993-99c8-89c6dcb19e60"
+   },
+   {
+    "name": "Toxin Analysis",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "0eda1aff-c1f4-4171-a800-605396cc8168"
+   },
+   {
+    "name": "Tyrant's Scorn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "b7e2708c-2824-4925-b529-d625deb77924"
+   },
+   {
+    "name": "Deadly Cover-Up",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.65,
+    "id": "3876aa0f-b199-43f5-8a91-c2d620b8ef84"
+   },
+   {
+    "name": "Deadly Precision",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "4661daf6-d960-4278-8946-70948efaf99d"
+   },
+   {
+    "name": "Embrace Oblivion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "c93edc52-ea33-407c-afc5-c8c06373636e"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Foul Play",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "8e8fd73b-942a-44f1-85e3-bb599bccb05b"
+   },
+   {
+    "name": "Ruinous Waterbending",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "53161747-c82b-41e8-90ea-7791ea262a85"
+   },
+   {
+    "name": "Singularity Rupture",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 1.72,
+    "id": "a34012e3-ec7a-4713-a2c2-f8efff49e364"
+   },
+   {
+    "name": "Villainous Wrath",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "d78e36fd-5817-4c4a-8880-dabe6dd4ba81"
+   }
+  ],
+  "curve": [
+   8,
+   11,
+   15,
+   12,
+   7,
+   4,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 8
+  },
+  "usd": 21,
+  "priced": 63
+ },
+ "upgrades": [
+  {
+   "name": "Forensic Gadgeteer",
+   "id": "97d08a15-e61c-4421-a541-c68a4f87cb74",
+   "usd": 2.85,
+   "cmc": 3,
+   "type": "Creature — Vedalken Artificer Detective",
+   "synergy": 0.56,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Buried Alive",
+   "id": "76878b19-2916-4f3f-bee5-20846bc9e2db",
+   "usd": 2.31,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.47,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Key to the City",
+   "id": "f2103bba-f367-45ed-9b2c-bf31bb2926a5",
+   "usd": 0.78,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.46,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Academy Manufactor",
+   "id": "76480f4d-ad6d-4ed6-82c6-fa12abc22557",
+   "usd": 8.21,
+   "cmc": 3,
+   "type": "Artifact Creature — Assembly-Worker",
+   "synergy": 0.45,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tamiyo's Journal",
+   "id": "9602f893-38ad-4a24-be2a-c11c9b6aaf7f",
+   "usd": 2.45,
+   "cmc": 5,
+   "type": "Legendary Artifact — Book",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Likeness Looter",
+   "id": "2957472a-825e-4904-b7e8-62bef1cb432d",
+   "usd": 2.61,
+   "cmc": 2,
+   "type": "Creature — Faerie Shapeshifter",
+   "synergy": 0.39,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Omen Hawker",
+   "id": "d0749c3c-e3f7-4c96-8c5b-4fd2401544c4",
+   "usd": 0.33,
+   "cmc": 1,
+   "type": "Creature — Octopus Advisor",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Phage the Untouchable",
+   "id": "d497a5a3-65fb-4c12-b3f2-8ce4cf4e0f6f",
+   "usd": 15.16,
+   "cmc": 7,
+   "type": "Legendary Creature — Avatar Minion",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802",
+   "large": "https://cards.scryfall.io/large/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802",
+   "png": "https://cards.scryfall.io/png/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.png?1783912802",
+   "art": "https://cards.scryfall.io/art_crop/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802",
+   "border": "https://cards.scryfall.io/border_crop/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802"
+  },
+  "set": "Murders at Karlov Manor",
+  "artist": "Julie Dillon"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Julie Dillon",
+   "illustration": "f7c26cf5-88f2-42fe-8721-98d3d393a7e8",
+   "usd": 0.34,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/318/lazav-wearer-of-faces?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802",
+     "large": "https://cards.scryfall.io/large/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802",
+     "png": "https://cards.scryfall.io/png/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.png?1783912802",
+     "art": "https://cards.scryfall.io/art_crop/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802",
+     "border": "https://cards.scryfall.io/border_crop/front/a/7/a7f43e9f-8a0e-4534-ba4d-14cde33df864.jpg?1783912802"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Tyler Walpole",
+   "illustration": "56f3ddbc-46a2-4611-8271-47692d612d8f",
+   "usd": 0.24,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/366/lazav-wearer-of-faces?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/f/afd1791b-f12f-4e76-8276-cb1905bd2e33.jpg?1783912786",
+     "large": "https://cards.scryfall.io/large/front/a/f/afd1791b-f12f-4e76-8276-cb1905bd2e33.jpg?1783912786",
+     "png": "https://cards.scryfall.io/png/front/a/f/afd1791b-f12f-4e76-8276-cb1905bd2e33.png?1783912786",
+     "art": "https://cards.scryfall.io/art_crop/front/a/f/afd1791b-f12f-4e76-8276-cb1905bd2e33.jpg?1783912786",
+     "border": "https://cards.scryfall.io/border_crop/front/a/f/afd1791b-f12f-4e76-8276-cb1905bd2e33.jpg?1783912786"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Julie Dillon",
+   "illustration": "f7c26cf5-88f2-42fe-8721-98d3d393a7e8",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/318z/lazav-wearer-of-faces?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/2/32a701da-47d6-4c85-a428-adeb4a20678d.jpg?1783912807",
+     "large": "https://cards.scryfall.io/large/front/3/2/32a701da-47d6-4c85-a428-adeb4a20678d.jpg?1783912807",
+     "png": "https://cards.scryfall.io/png/front/3/2/32a701da-47d6-4c85-a428-adeb4a20678d.png?1783912807",
+     "art": "https://cards.scryfall.io/art_crop/front/3/2/32a701da-47d6-4c85-a428-adeb4a20678d.jpg?1783912807",
+     "border": "https://cards.scryfall.io/border_crop/front/3/2/32a701da-47d6-4c85-a428-adeb4a20678d.jpg?1783912807"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Wisnu Tan",
+   "illustration": "f1b71b98-7f86-401e-a50c-994c5f7e35ca",
+   "usd": 0.26,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/216/lazav-wearer-of-faces?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.jpg?1783912843",
+     "large": "https://cards.scryfall.io/large/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.jpg?1783912843",
+     "png": "https://cards.scryfall.io/png/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.png?1783912843",
+     "art": "https://cards.scryfall.io/art_crop/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.jpg?1783912843",
+     "border": "https://cards.scryfall.io/border_crop/front/c/c/cc264d1d-689d-41ac-b624-3fc7bb890e58.jpg?1783912843"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Lazav lidera um deck azul e preto (Dimir) que esvazia o grimório dos oponentes, acumulando artefatos e encantamentos. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Lazav custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Mande cartas do grimório dos oponentes direto pro cemitério. Cartas que brilham aqui: Erdwal Illuminator, Martha Jones, Unshakable Tail."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Quem não tiver carta pra comprar perde o jogo."
+   }
+  ],
+  "keyCards": [
+   "Erdwal Illuminator",
+   "Martha Jones",
+   "Unshakable Tail",
+   "Fleeting Memories"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 31 cartas da lista também. A mão raramente fica vazia.",
+    "n": 35
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 35,
+   "removal": 5,
+   "wipe": 4,
+   "counter": 2,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 4,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Quando ataca, exila uma carta de um cemitério e cria uma pista. Sacrificando pistas, vira cópia de uma criatura exilada.",
+   "use": "Exile criaturas fortes e copie-as."
+  }
+ }
+}

@@ -1,0 +1,893 @@
+{
+ "name": "Selvala, Explorer Returned",
+ "slug": "selvala-explorer-returned",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4948,
+ "type": "Legendary Creature — Elf Scout",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/8/28c1b84a-a21b-4df1-9fc9-5b387fb56810.jpg?1786381273",
+  "art": "https://cards.scryfall.io/art_crop/front/2/8/28c1b84a-a21b-4df1-9fc9-5b387fb56810.jpg?1786381273",
+  "small": "https://cards.scryfall.io/small/front/2/8/28c1b84a-a21b-4df1-9fc9-5b387fb56810.jpg?1786381273"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 39,
+ "strategies": {
+  "tokens": 0.18,
+  "stompy": 0.45,
+  "burn": 0.08,
+  "mill": 0.05,
+  "control": 0.09,
+  "combo": 0.79,
+  "spells": 0.15
+ },
+ "motors": {
+  "draw": 0.2,
+  "counters": 0.27,
+  "permanents": 0.07,
+  "lifegain": 0.7
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.45,
+  "reactive": 0.09,
+  "politics": 1
+ },
+ "tribes": {
+  "elves": 0.29
+ },
+ "topTags": [
+  "Group Hug",
+  "Combo",
+  "Lifegain",
+  "Ramp",
+  "Elves",
+  "+1/+1 Counters"
+ ],
+ "oracle": "Parley — {T}: Each player reveals the top card of their library. For each nonland card revealed this way, add {G} and you gain 1 life. Then each player draws a card. (Activate only as an instant.)",
+ "manaCost": "{1}{G}{W}",
+ "scryfall": "https://scryfall.com/card/mkc/218/selvala-explorer-returned?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/selvala-explorer-returned",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Selvala, Heart of the Wilds",
+  "Gluntch, the Bestower",
+  "Kynaios and Tiro of Meletis",
+  "Kwain, Itinerant Meddler",
+  "Kami of the Crescent Moon",
+  "Braids, Conjurer Adept"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Unity",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 4.55,
+    "id": "89e8443d-daf4-4cef-9080-d7568b5c540e"
+   },
+   {
+    "name": "Blossoming Sands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "0a9df994-e0f4-4919-af99-4f643eb9199c"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Forest",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Graypelt Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "0849b6dd-0330-4b7e-b7da-98e767adb4a0"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Temple of Plenty",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "ee59cd8e-490f-4382-a4e9-c6e2341897f1"
+   },
+   {
+    "name": "Accomplished Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "0d7b7830-b65e-4c53-98e8-152026764e4b"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Arbor Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "4b81165e-f091-4211-8b47-5ea6868b0d4c"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Brawn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.7,
+    "id": "8c05568e-fa50-46e9-aec4-1ba5e814029e"
+   },
+   {
+    "name": "Copperhorn Scout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "fd900b70-0957-4d81-ae25-dfa9343bd174"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Felidar Sovereign",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 5.15,
+    "id": "842884e7-c16f-4e17-86e3-dd60bc6c4149"
+   },
+   {
+    "name": "Gluntch, the Bestower",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "abb6a502-e9ed-4725-ba76-c978364da8de"
+   },
+   {
+    "name": "Good-Fortune Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "eabbe163-2b15-42e3-89ce-7363e6250d3a"
+   },
+   {
+    "name": "Kutzil, Malamet Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5f757235-6001-4e2c-b244-0a269d84d350"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Managorger Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.36,
+    "id": "e9c124d7-b4b1-43cf-9830-1244053cc056"
+   },
+   {
+    "name": "Quirion Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.35,
+    "id": "320fdf89-e158-41c5-b0bf-fee9dec36a75"
+   },
+   {
+    "name": "Rampaging Baloths",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "84aa18de-6acc-46cc-8e28-3046790a6751"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Scavenging Ooze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c504c23-1e9a-411b-9cfe-4180d0c744f6"
+   },
+   {
+    "name": "Scryb Ranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "885c122a-d350-420f-ba7b-4523a28e48a6"
+   },
+   {
+    "name": "Seeker of Skybreak",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.38,
+    "id": "d1f20175-8bfa-417a-912b-d6d472f091ab"
+   },
+   {
+    "name": "Selfless Squire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "8b8f4489-3d07-4e57-9b94-afa52fa984f8"
+   },
+   {
+    "name": "Selvala's Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "000ba9c3-cd88-47c1-966a-00466569a9bf"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Sunscorch Regent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "da6b530c-5a56-4dc1-8d36-6ed8d2c158a9"
+   },
+   {
+    "name": "Trelasarra, Moon Dancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f6a4b54c-a8fa-464e-a3dd-f3f3a08606f5"
+   },
+   {
+    "name": "Veteran Explorer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "1a6c19cc-6469-4958-a547-1d0fe97c70e8"
+   },
+   {
+    "name": "Village Bell-Ringer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "b72b39fd-507d-432b-b5b0-5657e5ed0a47"
+   },
+   {
+    "name": "Windborn Muse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.2,
+    "id": "3ce8b722-7bc0-4053-8627-7846f9d17eda"
+   },
+   {
+    "name": "Wood Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "2476e42b-b209-4207-8ed9-cb668f89b218"
+   },
+   {
+    "name": "Yasharn, Implacable Earth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "12878fbd-dbe5-44bc-9f34-38fd374ec10a"
+   },
+   {
+    "name": "Bioengineered Future",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "800ee479-c1dc-4dd0-9b98-436c78997958"
+   },
+   {
+    "name": "Buried in the Garden",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "7e144609-e1f6-4bdc-8d14-b735ef4140d3"
+   },
+   {
+    "name": "Dawn of Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf2a9e82-8670-4b7f-b5f0-8e10f8aeff1c"
+   },
+   {
+    "name": "Fertile Ground",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "83778d03-6196-4994-8f78-4db6cec823fb"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Instill Energy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": null,
+    "id": "a7d5d27f-759f-4e99-8ac4-e4b40865d557"
+   },
+   {
+    "name": "Sandwurm Convergence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 0.41,
+    "id": "3ad9cb61-4072-449b-9b32-83e2192cb292"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Burst of Strength",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "d1cbd617-9f2e-4882-b8f0-dfc2fced2281"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Holy Day",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "f3895c0c-0db8-4962-b386-57887fb60701"
+   },
+   {
+    "name": "Keep Out",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4ab1601c-634c-4f21-8926-ba3cb92008c1"
+   },
+   {
+    "name": "Leaping Ambush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "2785f716-274c-495c-b4e3-71a72e22f856"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Pillar Launch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "f177e9cc-0c41-417d-9215-5ff23a1a0657"
+   },
+   {
+    "name": "Return to Nature",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7e99f99a-68a1-4f35-853c-794630d313fc"
+   },
+   {
+    "name": "Stony Strength",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "c68038be-cf6b-4fca-8cca-430d41dc83be"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Your Temple Is Under Attack",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.64,
+    "id": "7ad8aa76-b643-4bd2-aaeb-036c1d50db54"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Cut a Deal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "088388a6-1cc3-4782-91af-504e70f40a97"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Promise of Loyalty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "ab7e2cfa-9c5f-4594-bdcd-2dcd2fb3340b"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   },
+   {
+    "name": "Selvala's Charge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "426b63f9-5788-45d2-b934-1579320bc775"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   }
+  ],
+  "curve": [
+   8,
+   16,
+   12,
+   9,
+   8,
+   5,
+   3,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 29,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 9
+  },
+  "usd": 39,
+  "priced": 62
+ },
+ "upgrades": [
+  {
+   "name": "Wirewood Lodge",
+   "id": "15a92571-1409-40c3-84c3-da01d6f1b104",
+   "usd": 12.65,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.5,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Thousand-Year Elixir",
+   "id": "d8dab1c6-e82f-41b1-abd7-178dc265bf9d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Fyndhorn Elves",
+   "id": "450744cf-7eba-491b-97b0-ca80c6368bbb",
+   "usd": 1.68,
+   "cmc": 1,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.39,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Umbral Mantle",
+   "id": "10e35711-aec9-4024-a2a6-9efff8c71df2",
+   "usd": 11.67,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Priest of Titania",
+   "id": "eb11921b-1b28-483f-a707-4de21a6daa31",
+   "usd": 0.86,
+   "cmc": 2,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Wirewood Symbiote",
+   "id": "d237f5cc-2b9b-4929-9697-72078bac4c77",
+   "usd": 0.33,
+   "cmc": 1,
+   "type": "Creature — Insect",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Vitalize",
+   "id": "435a4569-fa62-4e1a-b837-f68159cb270d",
+   "usd": 1.32,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Birds of Paradise",
+   "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
+   "usd": 9.2,
+   "cmc": 1,
+   "type": "Creature — Bird",
+   "synergy": 0.21,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Selvala, Explorer Returned",
+    "Pili-Pala",
+    "Agatha's Soul Cauldron"
+   ],
+   "results": [
+    "Near-infinite lifegain",
+    "Near-infinite lifegain triggers",
+    "Near-infinite colored mana"
+   ],
+   "id": "1247-2711-4613"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928",
+   "large": "https://cards.scryfall.io/large/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928",
+   "png": "https://cards.scryfall.io/png/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.png?1783907928",
+   "art": "https://cards.scryfall.io/art_crop/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928",
+   "border": "https://cards.scryfall.io/border_crop/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Tsubonari"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2025-02-10",
+   "artist": "Tsubonari",
+   "illustration": "d2ff72fc-0da7-4576-bcc2-c9750db48be7",
+   "usd": 22.95,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1914/selvala-explorer-returned?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928",
+     "large": "https://cards.scryfall.io/large/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928",
+     "png": "https://cards.scryfall.io/png/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.png?1783907928",
+     "art": "https://cards.scryfall.io/art_crop/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928",
+     "border": "https://cards.scryfall.io/border_crop/front/5/4/54467e0f-fa50-4fd9-957d-892e567a2a08.jpg?1783907928"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Bloomburrow Commander",
+   "setCode": "blc",
+   "released": "2024-08-02",
+   "artist": "Tyler Jacobson",
+   "illustration": "cf388610-36fc-4c10-a665-dfa8037abad9",
+   "usd": 0.37,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blc/259/selvala-explorer-returned?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/9/69195842-c7ce-477b-a04f-06412aff382a.jpg?1783910653",
+     "large": "https://cards.scryfall.io/large/front/6/9/69195842-c7ce-477b-a04f-06412aff382a.jpg?1783910653",
+     "png": "https://cards.scryfall.io/png/front/6/9/69195842-c7ce-477b-a04f-06412aff382a.png?1783910653",
+     "art": "https://cards.scryfall.io/art_crop/front/6/9/69195842-c7ce-477b-a04f-06412aff382a.jpg?1783910653",
+     "border": "https://cards.scryfall.io/border_crop/front/6/9/69195842-c7ce-477b-a04f-06412aff382a.jpg?1783910653"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Selvala lidera um deck branco e verde (Selesnya) que monta uma combinação de cartas que vence de uma vez, ganhando vida a cada turno. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Selvala custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Quirion Ranger, Seeker of Skybreak, Elvish Mystic."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Quirion Ranger",
+   "Seeker of Skybreak",
+   "Elvish Mystic",
+   "Llanowar Elves"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 6 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 10
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. Você joga coisas grandes antes de todo mundo.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 13,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 10
+  },
+  "ability": {
+   "does": "Virando, cada jogador revela o topo. Para cada carta não terreno revelada, você ganha uma mana verde e 1 de vida. Depois todos compram uma carta.",
+   "use": "Use cartas caras e efeitos que punem os oponentes por comprar. Selvala gera muita mana."
+  }
+ }
+}

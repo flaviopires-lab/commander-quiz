@@ -1,0 +1,863 @@
+{
+ "name": "Delney, Streetwise Lookout",
+ "slug": "delney-streetwise-lookout",
+ "colors": [
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 6477,
+ "type": "Legendary Creature — Human Scout",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925",
+  "art": "https://cards.scryfall.io/art_crop/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925",
+  "small": "https://cards.scryfall.io/small/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 76,
+ "strategies": {
+  "tokens": 1,
+  "control": 0.08,
+  "combo": 0.08,
+  "spells": 0.14
+ },
+ "motors": {
+  "draw": 0.14,
+  "blink": 0.6,
+  "counters": 0.05,
+  "lifegain": 0.38
+ },
+ "table": {
+  "aggro": 0.31,
+  "engine": 0.17,
+  "reactive": 0.08
+ },
+ "tribes": {},
+ "topTags": [
+  "Tokens",
+  "Blink",
+  "Lifegain",
+  "Weenies",
+  "Aggro",
+  "ETB"
+ ],
+ "oracle": "Creatures you control with power 2 or less can't be blocked by creatures with power 3 or greater.\nIf a triggered ability of a creature you control with power 2 or less triggers, that ability triggers an additional time.",
+ "manaCost": "{2}{W}",
+ "scryfall": "https://scryfall.com/card/mkm/12/delney-streetwise-lookout?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/delney-streetwise-lookout",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Elesh Norn, Mother of Machines",
+  "Alesha, Who Smiles at Death",
+  "Bess, Soul Nourisher",
+  "Teysa Karlov",
+  "Preston, the Vanisher",
+  "Teshar, Ancestor's Apostle"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Oketra's Monument",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 3.5,
+    "id": "a7f1d5a6-bdf2-4b12-b11e-70f58b59dd80"
+   },
+   {
+    "name": "Pearl Medallion",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 10.52,
+    "id": "1225264f-b298-4b56-b208-c5da87bd6867"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Castle Ardenvale",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "65e4de2e-47d2-4967-be31-9df0057a9c74"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Plains",
+    "qty": 30,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "War Room",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 3.7,
+    "id": "0775b4be-881c-4832-8954-d961064315b6"
+   },
+   {
+    "name": "Windbrisk Heights",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "df441bae-3b9c-46a9-8287-870c00d58a64"
+   },
+   {
+    "name": "Bygone Bishop",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "cf879fc7-9f84-40a7-a7be-9cc98a720af5"
+   },
+   {
+    "name": "Charming Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "aa7b47e1-7e32-4f2f-aecf-bac7ca197081"
+   },
+   {
+    "name": "Dawnbringer Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "201f06ef-c180-4ce3-afaf-bec3b14c0222"
+   },
+   {
+    "name": "Daxos, Blessed by the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0fd2adb3-a6f4-448e-af2a-15ca92b1de63"
+   },
+   {
+    "name": "Discerning Financier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "9ae1c5f1-6aa7-46b5-bf71-e2d80713970f"
+   },
+   {
+    "name": "Distinguished Conjurer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "5ed5bc3d-4056-40b0-a47a-2841692614b3"
+   },
+   {
+    "name": "Evangel of Heliod",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "ccc00c82-7c2a-4699-8058-e57f690ece96"
+   },
+   {
+    "name": "Fiend Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.81,
+    "id": "2b497736-e502-4e0c-b5dc-6ce5e9e8d4ab"
+   },
+   {
+    "name": "Flickering Hound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "1744ae3c-29b9-4488-9f71-7930034627c6"
+   },
+   {
+    "name": "Fortune, Loyal Steed",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "069294a8-e65a-47af-942f-7e99d18658f2"
+   },
+   {
+    "name": "Helpful Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1b9a0e91-80b5-428f-8f08-931d0631be14"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Knight of the White Orchid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.32,
+    "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d"
+   },
+   {
+    "name": "Kor Cartographer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "6226b346-ca4c-45ea-871c-1a8fb7f9be0d"
+   },
+   {
+    "name": "Loran of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.05,
+    "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de"
+   },
+   {
+    "name": "Lunarch Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "438e3302-daf9-436b-8b08-24b3f33295f6"
+   },
+   {
+    "name": "Mangara, the Diplomat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "49d0d7ec-4bee-47d3-91a6-43510be65402"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Militia Bugler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "5fe9413b-5702-4998-aed7-d3a1102a8d7e"
+   },
+   {
+    "name": "Mirror Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4"
+   },
+   {
+    "name": "Oltec Matterweaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.18,
+    "id": "f4f2a818-9fd1-41db-967e-7d2c9b4e4c2f"
+   },
+   {
+    "name": "Priest of Ancient Lore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "8b6f7b89-1648-4c2b-8d68-88ad43267c6f"
+   },
+   {
+    "name": "Resolute Reinforcements",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "940f3989-77cc-49a9-92e0-095a75d80f0f"
+   },
+   {
+    "name": "Reverent Hoplite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "54153b9c-483e-4e5c-a1ab-b1c8a7a657d4"
+   },
+   {
+    "name": "Rumor Gatherer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5402543-0f0b-4301-8784-473b54aae4b3"
+   },
+   {
+    "name": "Saradoc, Master of Buckland",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "a65a1fb5-cc2c-4556-b109-05c3d966ded9"
+   },
+   {
+    "name": "Skyclave Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e671de25-c47c-48a1-919b-6aa30dab142f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Soul Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 5.1,
+    "id": "d96266b3-a7cb-40ce-a328-ac13719fe5f0"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Splitskin Doll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "0453be94-e59b-48f1-a488-7a9fd96a627e"
+   },
+   {
+    "name": "Suture Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.14,
+    "id": "430b96aa-7bb0-4d2b-b265-9c4987db28a2"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Welcoming Vampire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.74,
+    "id": "35a69bb5-b8e6-4558-9563-10c7a3662f93"
+   },
+   {
+    "name": "Werefox Bodyguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.76,
+    "id": "4494dfa1-1343-417e-b0c5-2b096442dd0e"
+   },
+   {
+    "name": "Witch Enchanter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b2aaf3f4-6d95-457a-a77e-caf061487d33"
+   },
+   {
+    "name": "Assemble the Players",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f5bcb21a-8559-4791-8cd0-482e7b8dcfd2"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "Far Traveler",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "cabc3688-2362-4757-a5be-087e577c4691"
+   },
+   {
+    "name": "Legion Loyalty",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 0.47,
+    "id": "11681eae-f5bd-4e78-a980-5ab58db0d9f3"
+   },
+   {
+    "name": "Tocasia's Welcome",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "a267b031-467b-49bb-b371-31a0a00aeb94"
+   },
+   {
+    "name": "True Conviction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 4.58,
+    "id": "9e5dc58b-f486-4b9f-9138-33efa31a05e4"
+   },
+   {
+    "name": "Cloudshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.44,
+    "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d"
+   },
+   {
+    "name": "Eerie Interlude",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 7.02,
+    "id": "4ba9f15f-00d2-4797-9228-91b320e85705"
+   },
+   {
+    "name": "Ephemerate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "dfde3f35-7993-45cd-9e08-4246cae3885a"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Kabira Takedown",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "366e9845-019d-47cc-adb8-8fbbaad35b6d"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Razorgrass Ambush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "57065dca-f90e-4184-bbc4-95d726a4160b"
+   },
+   {
+    "name": "Stroke of Midnight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d42b9f9e-2df2-491e-b6ac-3b2bac8a8d8e"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Elspeth, Sun's Champion",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "23dd121c-0e00-47a1-a722-a5257e2a6abb"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Expel the Interlopers",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "bbdf088c-3067-4df2-92f7-95fed5b304b8"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Sevinne's Reclamation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0"
+   },
+   {
+    "name": "The Battle of Bywater",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.21,
+    "id": "9bae7a4d-9117-43c5-a048-80a0ddadc034"
+   }
+  ],
+  "curve": [
+   11,
+   5,
+   17,
+   20,
+   4,
+   4,
+   2,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 34,
+   "Criaturas": 37,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 6
+  },
+  "usd": 76,
+  "priced": 59
+ },
+ "upgrades": [
+  {
+   "name": "Enduring Innocence",
+   "id": "08f79439-b8f8-418f-9772-26d81844749e",
+   "usd": 2.87,
+   "cmc": 3,
+   "type": "Enchantment Creature — Sheep Glimmer",
+   "synergy": 0.46,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Raise the Past",
+   "id": "6c6be129-56da-4fe7-a6bd-6a1d402c09e1",
+   "usd": 0.65,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.45,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Hare Apparent",
+   "id": "9fc6f0e9-eb5f-4bc0-b3d7-756644b66d12",
+   "usd": 2.89,
+   "cmc": 2,
+   "type": "Creature — Rabbit Noble",
+   "synergy": 0.43,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Recruiter of the Guard",
+   "id": "8e4c6ba1-1abc-478f-9b7c-97e9e3c92fb0",
+   "usd": 6.61,
+   "cmc": 3,
+   "type": "Creature — Human Soldier",
+   "synergy": 0.3,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.27,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Soul's Attendant",
+   "id": "3223c0ac-cc22-4886-8919-11273b477cc7",
+   "usd": 9.09,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.25,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Esper Sentinel",
+   "id": "f3537373-ef54-4578-9d05-6216420ee349",
+   "usd": 54.7,
+   "cmc": 1,
+   "type": "Artifact Creature — Human Soldier",
+   "synergy": 0.16,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782",
+   "large": "https://cards.scryfall.io/large/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782",
+   "png": "https://cards.scryfall.io/png/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.png?1783912782",
+   "art": "https://cards.scryfall.io/art_crop/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782",
+   "border": "https://cards.scryfall.io/border_crop/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782"
+  },
+  "set": "Murders at Karlov Manor",
+  "artist": "Jack Hughes"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Jack Hughes",
+   "illustration": "60545283-5061-413a-92ec-421ff0cca63a",
+   "usd": 66.77,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/378/delney-streetwise-lookout?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782",
+     "large": "https://cards.scryfall.io/large/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782",
+     "png": "https://cards.scryfall.io/png/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.png?1783912782",
+     "art": "https://cards.scryfall.io/art_crop/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782",
+     "border": "https://cards.scryfall.io/border_crop/front/0/0/0063654b-6e4e-4958-a63c-24cf933e4a40.jpg?1783912782"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Murders at Karlov Manor",
+   "setCode": "mkm",
+   "released": "2024-02-09",
+   "artist": "Darren Tan",
+   "illustration": "805a1ca8-cd59-4c8b-b219-a0d0c46cab0c",
+   "usd": 37.14,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mkm/12/delney-streetwise-lookout?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925",
+     "large": "https://cards.scryfall.io/large/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925",
+     "png": "https://cards.scryfall.io/png/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.png?1783912925",
+     "art": "https://cards.scryfall.io/art_crop/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925",
+     "border": "https://cards.scryfall.io/border_crop/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Delney lidera um deck mono-branco que vence com um exército de criaturas, fazendo criaturas saírem e voltarem do campo. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Delney custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Dusk // Dawn, The Battle of Bywater, Assemble the Players."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Dusk // Dawn",
+   "The Battle of Bywater",
+   "Assemble the Players",
+   "Flickering Hound"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "12 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 12
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 13,
+   "removal": 12,
+   "wipe": 4,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 2,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 12
+  },
+  "ability": {
+   "does": "Suas criaturas com poder 2 ou menos não podem ser bloqueadas por criaturas com poder 3 ou mais. Habilidades dessas criaturas pequenas disparam duas vezes.",
+   "use": "Jogue muitas criaturas pequenas com efeitos ao entrar ou atacar. Tudo vale em dobro e elas passam pelos bloqueadores grandes."
+  }
+ }
+}

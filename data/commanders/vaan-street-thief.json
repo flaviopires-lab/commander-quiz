@@ -1,0 +1,877 @@
+{
+ "name": "Vaan, Street Thief",
+ "slug": "vaan-street-thief",
+ "colors": [
+  "R"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 1402,
+ "type": "Legendary Creature — Human Scout",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.jpg?1783906593",
+  "art": "https://cards.scryfall.io/art_crop/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.jpg?1783906593",
+  "small": "https://cards.scryfall.io/small/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.jpg?1783906593"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 29,
+ "strategies": {
+  "tokens": 0.2,
+  "combat": 0.05,
+  "theft": 1
+ },
+ "motors": {
+  "counters": 0.31,
+  "permanents": 0.44
+ },
+ "table": {
+  "aggro": 0.65
+ },
+ "tribes": {
+  "pirates": 0.6
+ },
+ "topTags": [
+  "Theft",
+  "Aggro",
+  "Treasure",
+  "+1/+1 Counters",
+  "Pirates",
+  "Rogues"
+ ],
+ "oracle": "Whenever one or more Scouts, Pirates, and/or Rogues you control deal combat damage to a player, exile the top card of that player's library. You may cast it. If you don't, create a Treasure token.\nWhenever you cast a spell you don't own, put a +1/+1 counter on each Scout, Pirate, and Rogue you control.",
+ "manaCost": "{2}{R}",
+ "scryfall": "https://scryfall.com/card/fin/168/vaan-street-thief?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/vaan-street-thief",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Grenzo, Havoc Raiser",
+  "Breeches, Brazen Plunderer",
+  "Ragavan, Nimble Pilferer",
+  "Prosper, Tome-Bound",
+  "Don Andres, the Renegade",
+  "Laelia, the Blade Reforged"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Beamtown Beatstick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "2443cb94-b27e-4a96-93cb-ac7880149bcc"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wand of Wonder",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 2.21,
+    "id": "df67ec01-9d4c-4ae1-9c8a-f94d649c81bc"
+   },
+   {
+    "name": "Access Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.47,
+    "id": "4bef5957-71a4-4fe0-b2ce-dff8e8690bd9"
+   },
+   {
+    "name": "Command Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "247670d2-a7cd-4ed7-9c77-704c7962b815"
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "def316dd-0fed-4595-9c8d-23a0123d8d20"
+   },
+   {
+    "name": "Mountain",
+    "qty": 31,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Room of Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.11,
+    "id": "9a467560-6676-4fc2-9400-768a79650aa4"
+   },
+   {
+    "name": "Angrath's Marauders",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.53,
+    "id": "cf0a0bef-ed72-4fdf-9799-6f6430c8a8a7"
+   },
+   {
+    "name": "Brazen Collector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "78b55a58-c669-4dc6-aa63-5d9dff52e613"
+   },
+   {
+    "name": "Breeches, Brazen Plunderer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "fb6dc94e-9b57-4161-a835-15e46c3bb13a"
+   },
+   {
+    "name": "Breeches, Eager Pillager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.77,
+    "id": "aadf5028-8dfe-40d3-89b4-22bd7ed0aae6"
+   },
+   {
+    "name": "Byway Barterer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "f41fc718-641b-4f32-a8c1-3e5591a05bf8"
+   },
+   {
+    "name": "Captain Lannery Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "60a457e2-6cc7-47f0-9a24-df5459395358"
+   },
+   {
+    "name": "Captain Ripley Vance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "d640bc10-51ce-48e9-bceb-c3e69d7eae31"
+   },
+   {
+    "name": "Charming Scoundrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "c8090bcf-e17a-4110-a518-77ccd045b18f"
+   },
+   {
+    "name": "Coastline Marauders",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "7a47e6bc-422a-4627-b21e-5a042193bed0"
+   },
+   {
+    "name": "Coercive Recruiter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "16a1d084-34f1-4278-ae54-d0dac288b1da"
+   },
+   {
+    "name": "Crimson Caravaneer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "3acc522b-6297-455e-8bb5-6187061496d0"
+   },
+   {
+    "name": "Dargo, the Shipwrecker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "5cd87cf8-4d5d-4aba-8dfa-800b1fb3799b"
+   },
+   {
+    "name": "Dire Fleet Daredevil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "9de2ad47-c6d5-4cd8-ae32-66ae167e25a0"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Fathom Fleet Swordjack",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "53c267b7-dbd6-43c5-9741-10f635bff4b1"
+   },
+   {
+    "name": "Goblin Smuggler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.1,
+    "id": "5837ccf1-9bac-4afb-bcc9-82c5f3c0e8e2"
+   },
+   {
+    "name": "Goblin Trailblazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "2acf47ac-3a16-4809-9939-9631ec531f6f"
+   },
+   {
+    "name": "Grenzo, Havoc Raiser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "aba981f9-ebc6-48ac-b768-557f632b82df"
+   },
+   {
+    "name": "Hellspur Posse Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Kari Zev, Skyship Raider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "48765efe-bcb5-4a15-acd0-607ead64ae6d"
+   },
+   {
+    "name": "Kellan, Planar Trailblazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "f46a9329-7b91-441d-8653-50c1152c9120"
+   },
+   {
+    "name": "Mezzio Mugger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "768e84a3-41b9-4f54-ae29-e5c7ae109e9a"
+   },
+   {
+    "name": "Mysterious Stranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "063ca0fa-1947-48da-86f9-76dd00dfb550"
+   },
+   {
+    "name": "Port Razer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 2.36,
+    "id": "eb32429a-7ef9-418f-baf8-fed9aa010c9e"
+   },
+   {
+    "name": "Powder Ganger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "7bb57c73-a454-450d-9db9-67501bf4559d"
+   },
+   {
+    "name": "Prompto Argentum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "4c617bcd-05f8-40c2-bb38-489bc863ce6b"
+   },
+   {
+    "name": "Prosperous Bandit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "6b3a7194-25e8-4639-a490-96e9cfce0f84"
+   },
+   {
+    "name": "Reckless Lackey",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "912fcd14-5e81-418c-997b-771f2f38f63d"
+   },
+   {
+    "name": "Robber of the Rich",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.92,
+    "id": "0ecbe097-ba51-42e5-957c-382eb66c08f0"
+   },
+   {
+    "name": "Savvy Profiteer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "8256376f-011f-4cc8-9be4-47f5121ca75e"
+   },
+   {
+    "name": "Strago and Relm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "a8c971d0-9ac4-4b34-ae19-1152c1c9dac1"
+   },
+   {
+    "name": "Swashbuckler Extraordinaire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "b06604f3-c70c-44d6-b1b9-e915552084e0"
+   },
+   {
+    "name": "Tin Street Dodger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "82be3087-0dcb-4236-90a6-b6d4ab4c0bc4"
+   },
+   {
+    "name": "Treasure Nabber",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e782cc9a-b917-40fc-bb6e-651b7f90b72d"
+   },
+   {
+    "name": "Daring Piracy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "ec6ce176-a4f3-44dd-b66a-a23b6cf512e4"
+   },
+   {
+    "name": "Guild Artisan",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "abe5cc84-db39-4f64-b877-599880a8729a"
+   },
+   {
+    "name": "Sticky Fingers",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3678fa3d-d41f-4b7a-b25e-6fc5f78876c7"
+   },
+   {
+    "name": "Stolen Strategy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "6e37dde2-2ad4-46c6-ab69-8487f8a2bdb6"
+   },
+   {
+    "name": "Triple Triad",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.27,
+    "id": "d9a1de36-7f47-4b28-bb56-38d7e5bed82f"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Crossover Collaboration",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "1d632bef-ee93-4690-9c6d-07f70d18572a"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Haste Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "3af9d100-70ee-4c6c-a762-11a0c4f3ef6f"
+   },
+   {
+    "name": "Laughing Mad",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "cd5b9daf-6325-4eb4-a069-4a8cc7807884"
+   },
+   {
+    "name": "You Find Some Prisoners",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "0f2a95ae-feb2-42c3-99b4-9ea7a491d326"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Chain Reaction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "b829eace-9765-4e9a-939b-25b97baa8b76"
+   },
+   {
+    "name": "Light Up the Stage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "912b94c9-7200-452d-940f-df0a7cceb377"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   },
+   {
+    "name": "Sundering Eruption",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.14,
+    "id": "50686ac7-346c-43d1-bdaa-28d46a12ad93"
+   },
+   {
+    "name": "Suplex",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f61693a2-7042-44e0-85ba-9bf12ab94e7e"
+   },
+   {
+    "name": "Tormenting Voice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "6da46103-a14c-4aa2-92fc-fd758335caf4"
+   }
+  ],
+  "curve": [
+   5,
+   6,
+   18,
+   18,
+   7,
+   4,
+   2,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 35,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 7
+  },
+  "usd": 29,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Generous Plunderer",
+   "id": "4c6cf93a-d073-48ac-88db-c46bf3e10beb",
+   "usd": 19.03,
+   "cmc": 2,
+   "type": "Creature — Human Rogue",
+   "synergy": 0.53,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "id": "a9738cda-adb1-47fb-9f4c-ecd930228c4d",
+   "usd": 39.2,
+   "cmc": 1,
+   "type": "Legendary Creature — Monkey Pirate",
+   "synergy": 0.45,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "id": "17d48e42-dbc7-4253-8279-0f7b85e0a688",
+   "usd": 2.35,
+   "cmc": 3,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.4,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rain of Riches",
+   "id": "d633a188-f533-4d28-b3f0-a19f4d78cc40",
+   "usd": 5.79,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.46,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ensnared by the Mara",
+   "id": "11454c82-3f1d-4456-8857-0dcb01d34298",
+   "usd": 7.85,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Great Train Heist",
+   "id": "357dd9b2-5d2d-49f6-86f0-f5c4d63474dd",
+   "usd": 5.11,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.44,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "The Fire Crystal",
+   "id": "ea430b17-2014-4b8e-b53f-43bcfc06f7cd",
+   "usd": 7.94,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.35,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Xorn",
+   "id": "f042d203-ae34-4f05-9397-913017138884",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.39,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505",
+   "large": "https://cards.scryfall.io/large/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505",
+   "png": "https://cards.scryfall.io/png/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.png?1783906505",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505",
+   "border": "https://cards.scryfall.io/border_crop/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505"
+  },
+  "set": "Final Fantasy",
+  "artist": "Kato Ayaka"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kato Ayaka",
+   "illustration": "1695afd5-ee96-4f52-8440-3b1f91c3ffe5",
+   "usd": 0.85,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/390/vaan-street-thief?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505",
+     "large": "https://cards.scryfall.io/large/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505",
+     "png": "https://cards.scryfall.io/png/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.png?1783906505",
+     "art": "https://cards.scryfall.io/art_crop/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505",
+     "border": "https://cards.scryfall.io/border_crop/front/6/d/6db5c3de-eb63-40f1-a721-9f2de47ea59e.jpg?1783906505"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Jake Murray",
+   "illustration": "4bba3d38-2313-4292-824a-30c6f95fe6b8",
+   "usd": 1.62,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/467/vaan-street-thief?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/d/b/dbd01ef3-0b06-46a3-97f9-eaff2a539a4a.jpg?1783906475",
+     "large": "https://cards.scryfall.io/large/front/d/b/dbd01ef3-0b06-46a3-97f9-eaff2a539a4a.jpg?1783906475",
+     "png": "https://cards.scryfall.io/png/front/d/b/dbd01ef3-0b06-46a3-97f9-eaff2a539a4a.png?1783906475",
+     "art": "https://cards.scryfall.io/art_crop/front/d/b/dbd01ef3-0b06-46a3-97f9-eaff2a539a4a.jpg?1783906475",
+     "border": "https://cards.scryfall.io/border_crop/front/d/b/dbd01ef3-0b06-46a3-97f9-eaff2a539a4a.jpg?1783906475"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Jake Murray",
+   "illustration": "4bba3d38-2313-4292-824a-30c6f95fe6b8",
+   "usd": 0.32,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/168/vaan-street-thief?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.jpg?1783906593",
+     "large": "https://cards.scryfall.io/large/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.jpg?1783906593",
+     "png": "https://cards.scryfall.io/png/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.png?1783906593",
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.jpg?1783906593",
+     "border": "https://cards.scryfall.io/border_crop/front/5/0/50e1ec29-9de3-4f1b-b818-057e030d475b.jpg?1783906593"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Vaan lidera um deck mono-vermelho de Piratas que usa as cartas dos próprios oponentes contra eles, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Vaan custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Captain Lannery Storm, Breeches, Eager Pillager, Grenzo, Havoc Raiser."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Captain Lannery Storm",
+   "Breeches, Eager Pillager",
+   "Grenzo, Havoc Raiser",
+   "Dire Fleet Daredevil"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 18 cartas da lista também. O campo enche rápido.",
+    "n": 22
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 19 cartas da lista também. A mão raramente fica vazia.",
+    "n": 23
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 23,
+   "removal": 4,
+   "wipe": 2,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 0,
+   "stax": 1,
+   "theft": 1,
+   "tokens": 22,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Batedores, piratas e ladinos que causam dano exilam o topo do oponente; você pode conjurar ou criar tesouro. Mágicas dos outros dão marcadores.",
+   "use": "Jogue piratas e ladinos e roube as cartas dos oponentes."
+  }
+ }
+}

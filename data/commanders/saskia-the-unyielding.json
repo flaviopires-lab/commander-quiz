@@ -1,0 +1,979 @@
+{
+ "name": "Saskia the Unyielding",
+ "slug": "saskia-the-unyielding",
+ "colors": [
+  "B",
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 8495,
+ "type": "Legendary Creature — Human Soldier",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083",
+  "art": "https://cards.scryfall.io/art_crop/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083",
+  "small": "https://cards.scryfall.io/small/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "tokens": 0.3,
+  "voltron": 0.1,
+  "stompy": 0.05,
+  "combat": 0.31,
+  "poison": 0.13,
+  "burn": 0.13,
+  "combo": 0.07,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "landfall": 0.05,
+  "counters": 0.22,
+  "permanents": 0.15,
+  "lifegain": 0.07
+ },
+ "table": {
+  "aggro": 1,
+  "engine": 0.16,
+  "politics": 0.22
+ },
+ "tribes": {
+  "humans": 0.28
+ },
+ "topTags": [
+  "Aggro",
+  "Legends",
+  "Extra Combats",
+  "Tokens",
+  "Humans",
+  "Forced Combat"
+ ],
+ "oracle": "Vigilance, haste\nAs Saskia enters, choose a player.\nWhenever a creature you control deals combat damage to a player, it deals that much damage to the chosen player.",
+ "manaCost": "{B}{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/c16/41/saskia-the-unyielding?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/saskia-the-unyielding",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tana, the Bloodsower",
+  "Tymna the Weaver",
+  "Bruse Tarl, Boorish Herder",
+  "Ikra Shidiqi, the Usurper",
+  "Najeela, the Blade-Blossom",
+  "Isshin, Two Heavens as One"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Chromatic Lantern",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "c8443993-4b8e-4f97-aa1a-c884c6e12998"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Nomad Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "69cb108d-0ab0-46a4-b4f2-a86988b820d3"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Sandsteppe Citadel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "e7482def-e87e-4a7f-9c18-7859483b2a66"
+   },
+   {
+    "name": "Savage Lands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "428df1ff-e13e-48a3-bcc9-301bdc9470fb"
+   },
+   {
+    "name": "Shattered Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "21144c3b-b2da-4b18-9bf5-4d30b137bd49"
+   },
+   {
+    "name": "Sheltering Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "0fe070f4-8877-4280-b8fd-869f3ac34ab6"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 4,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Unclaimed Territory",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d3782952-3839-4a94-95bc-716611d3ece6"
+   },
+   {
+    "name": "Alesha, Who Laughs at Fate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ba5466c-6a3f-4daf-9d6e-834ede28ba07"
+   },
+   {
+    "name": "Alesha, Who Smiles at Death",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "7ae9ff8c-1cc8-4b10-9641-2c79648fd6c2"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Blood-Sport Champion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "660cee6d-a942-4595-b6cc-7c2053108944"
+   },
+   {
+    "name": "Champion of Lambholt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.42,
+    "id": "46eff31d-f460-48f2-aab7-8b9b89cd87fe"
+   },
+   {
+    "name": "D'Ghor Bloodletter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "4d7bda8d-cbed-4d3e-93bf-bb05e003df27"
+   },
+   {
+    "name": "Faeburrow Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "145dcac4-2c53-4ae9-9ede-24dc07474b01"
+   },
+   {
+    "name": "Gagh Slinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "fadaa56c-5d59-4c4c-bece-9c407cedd05b"
+   },
+   {
+    "name": "Galvanizing Tenor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "6727d111-d99b-4027-ad5d-81568e366b6e"
+   },
+   {
+    "name": "Garna, Bloodfist of Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e7fe2e22-ce4e-4406-b03c-efc28e561c81"
+   },
+   {
+    "name": "General Kudro of Drannith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "2c3227ae-0c72-478a-a6dd-661aaf718038"
+   },
+   {
+    "name": "General's Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "f6a45d0e-582a-4ec1-b83b-71b6a0ff6249"
+   },
+   {
+    "name": "Imperial Hullbreachers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "90b3d401-5585-4a55-9388-fe5153e290e1"
+   },
+   {
+    "name": "Indelicate Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "39da1e17-d5d1-4252-bdd7-42e6541e6ab6"
+   },
+   {
+    "name": "Isshin, Two Heavens as One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.63,
+    "id": "a062a004-984e-4b62-960c-af7288f7a3e9"
+   },
+   {
+    "name": "Jirina Kudro",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.55,
+    "id": "6e660d42-f5d3-452a-9662-74e18a1ae9e4"
+   },
+   {
+    "name": "Katilda, Dawnhart Prime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "673cd775-d417-4652-a91d-825ad5c89e8a"
+   },
+   {
+    "name": "Kirk, Commanding Officer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "245d0430-0967-44f1-8c59-985104a8db30"
+   },
+   {
+    "name": "Koloth, Tribble Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "33bfbd68-fc0f-41ce-b033-975fe9ba960a"
+   },
+   {
+    "name": "Kor, Cause of Vengeance",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "9e4364a4-6dac-4eea-be75-9f8ce1b3e334"
+   },
+   {
+    "name": "Korok, Liberated Rage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "eb2c613d-2159-4c41-b6f7-0e102fc1a5c5"
+   },
+   {
+    "name": "Kurn, Son of Mogh",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "03fcc84d-45cc-4894-ab35-6d5a799b21ef"
+   },
+   {
+    "name": "Kyler, Sigardian Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.59,
+    "id": "62a78aae-598e-4f2b-a7bc-c3afc1d0d191"
+   },
+   {
+    "name": "Maja, Bretagard Protector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "aa4fafb2-761c-4c41-9ed2-32a1b338b798"
+   },
+   {
+    "name": "Martok, Hero of the Empire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "a82df31f-aa4a-4356-ad20-d9642a76e7c0"
+   },
+   {
+    "name": "Odric, Lunarch Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ac2fc7e1-3e33-4e85-a7b1-376d7364db78"
+   },
+   {
+    "name": "Qo'noS Quartermaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "ba1b5338-f73c-4f59-88bc-4f1ea6331171"
+   },
+   {
+    "name": "Sigarda, Heron's Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "a1de7031-f589-4af5-9c63-06fb7ec7a6b5"
+   },
+   {
+    "name": "Thalia's Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.75,
+    "id": "9c2000ef-3e6b-4f44-8bd6-ed8119336d5a"
+   },
+   {
+    "name": "Torens, Fist of the Angels",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f8566528-ba96-4425-8831-b5d6197da9ae"
+   },
+   {
+    "name": "Worf, Defiant Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.68,
+    "id": "da030114-a4ee-46d7-a6fd-6c0d8e779bcf"
+   },
+   {
+    "name": "Worf, Honor-Bound Warrior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "285c1eae-3685-4f54-96f5-5156cc880da6"
+   },
+   {
+    "name": "Fires of Yavimaya",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "7294e30f-0356-4bcc-a264-4cd46d8f13a6"
+   },
+   {
+    "name": "Garruk's Uprising",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf515830-a2c2-479a-8e64-6afb9a9ba406"
+   },
+   {
+    "name": "Glory to the Empire!",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.28,
+    "id": "3c8cdde8-c05c-41ce-b858-28ba5028738d"
+   },
+   {
+    "name": "Rhythm of the Wild",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 4.42,
+    "id": "c2a6453e-a373-44ec-807a-15c0c8b1af57"
+   },
+   {
+    "name": "Rising of the Day",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "d4fbcac6-8ac9-44a8-9d1a-03d0799ac253"
+   },
+   {
+    "name": "Rite of Ascension",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "03932c24-ffdc-4593-b223-342d68a1533c"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Crackling Doom",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a66e5673-e34b-46e8-a0e4-55f3ee20f99a"
+   },
+   {
+    "name": "Dire Tactics",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "e0e3974e-3753-4f25-8930-6d96b40332ce"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Naya Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "ce1d6f9b-2ca8-48b8-b4a6-46a61c7c3905"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Own the Day",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.79,
+    "id": "558edfb8-eaf1-4d8e-927c-85a43d2a01d7"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Planetary Bombardment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "4d9c39ce-f598-48d1-afa0-22f9513f1483"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   }
+  ],
+  "curve": [
+   11,
+   4,
+   12,
+   23,
+   6,
+   3,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 38,
+   "Criaturas": 32,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 7
+  },
+  "usd": 45,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Gisela, Blade of Goldnight",
+   "id": "900b8908-ba51-472e-ab7a-43bd07f90577",
+   "usd": 6.9,
+   "cmc": 7,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.18,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Aurelia, the Warleader",
+   "id": "bc6ffc1c-575b-4116-83c9-d13b29886c35",
+   "usd": 5.03,
+   "cmc": 6,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.17,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Iroas, God of Victory",
+   "id": "b4036bb7-835d-4690-aca1-1ab566776e9a",
+   "usd": 10.11,
+   "cmc": 4,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.15,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Boros Charm",
+   "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc",
+   "usd": 4.75,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.11,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nature's Lore",
+   "id": "6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d",
+   "usd": 1.87,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.07,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Heroic Intervention",
+   "id": "2ed6abbe-3ec0-48a9-94ad-e62660a63de0",
+   "usd": 8.88,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.08,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sacred Foundry",
+   "id": "a7758cc6-4e18-48a5-8720-5f42b5cd9d31",
+   "usd": 7.37,
+   "cmc": 0,
+   "type": "Land — Mountain Plains",
+   "synergy": 0.01,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Samut, Voice of Dissent",
+   "id": "60f2d8f1-43a9-438a-830c-9d6b5701f950",
+   "usd": 2.24,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Warrior",
+   "synergy": 0.14,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308",
+   "large": "https://cards.scryfall.io/large/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308",
+   "png": "https://cards.scryfall.io/png/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.png?1783931308",
+   "art": "https://cards.scryfall.io/art_crop/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308",
+   "border": "https://cards.scryfall.io/border_crop/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Anna Steinbauer"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-03-08",
+   "artist": "Anna Steinbauer",
+   "illustration": "8f4c4bd4-9eec-4c34-b538-76cc80ae4d76",
+   "usd": 11.82,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/55/saskia-the-unyielding?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308",
+     "large": "https://cards.scryfall.io/large/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308",
+     "png": "https://cards.scryfall.io/png/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.png?1783931308",
+     "art": "https://cards.scryfall.io/art_crop/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308",
+     "border": "https://cards.scryfall.io/border_crop/front/a/b/abcd2c01-fb77-4079-b5cf-bcde816386c9.jpg?1783931308"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2016",
+   "setCode": "c16",
+   "released": "2016-11-11",
+   "artist": "Greg Opalinski",
+   "illustration": "d0fd8834-cc78-4567-a438-e0c368e97cca",
+   "usd": 7.08,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c16/41/saskia-the-unyielding?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083",
+     "large": "https://cards.scryfall.io/large/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083",
+     "png": "https://cards.scryfall.io/png/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.png?1783937083",
+     "art": "https://cards.scryfall.io/art_crop/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083",
+     "border": "https://cards.scryfall.io/border_crop/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg?1783937083"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Saskia the Unyielding lidera um deck de quatro cores (sem azul) que ganha valor a cada ataque e ataca mais de uma vez por turno, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Saskia the Unyielding custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Monte um time que ganha recompensas toda vez que ataca. Cartas que brilham aqui: Rhythm of the Wild, Alesha, Who Laughs at Fate, Isshin, Two Heavens as One."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ganhe fases de combate extras e ataque várias vezes no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Rhythm of the Wild",
+   "Alesha, Who Laughs at Fate",
+   "Isshin, Two Heavens as One",
+   "General's Enforcer"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   },
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "Uma carta dá fases de ataque a mais no mesmo turno.",
+    "n": 1
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 5
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "mana",
+    "title": "Mana mais instável",
+    "text": "Com tantas cores, às vezes falta a cor certa na hora certa."
+   }
+  ],
+  "roles": {
+   "draw": 5,
+   "removal": 9,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 1,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Ao entrar, você escolhe um jogador. Todo dano de combate que suas criaturas causam a qualquer jogador também é causado a ele.",
+   "use": "Escolha o oponente mais perigoso e ataque os outros. Ele leva o dano em dobro sem nem ser atacado."
+  }
+ }
+}

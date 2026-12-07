@@ -1,0 +1,991 @@
+{
+ "name": "Prossh, Skyraider of Kher",
+ "slug": "prossh-skyraider-of-kher",
+ "colors": [
+  "B",
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 7133,
+ "type": "Legendary Creature — Dragon",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/8/889c1a0f-7df2-4497-8058-04358173d7e8.jpg?1783935112",
+  "art": "https://cards.scryfall.io/art_crop/front/8/8/889c1a0f-7df2-4497-8058-04358173d7e8.jpg?1783935112",
+  "small": "https://cards.scryfall.io/small/front/8/8/889c1a0f-7df2-4497-8058-04358173d7e8.jpg?1783935112"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 50,
+ "strategies": {
+  "tokens": 0.84,
+  "voltron": 0.08,
+  "stompy": 0.15,
+  "aristocrats": 1,
+  "burn": 0.17,
+  "combo": 0.43
+ },
+ "motors": {
+  "counters": 0.07
+ },
+ "table": {
+  "aggro": 0.14,
+  "engine": 0.15
+ },
+ "tribes": {},
+ "topTags": [
+  "Aristocrats",
+  "Tokens",
+  "Combo",
+  "Sacrifice",
+  "Burn",
+  "Ramp"
+ ],
+ "oracle": "When you cast this spell, create X 0/1 red Kobold creature tokens named Kobolds of Kher Keep, where X is the amount of mana spent to cast it.\nFlying\nSacrifice another creature: Prossh gets +1/+0 until end of turn.",
+ "manaCost": "{3}{B}{R}{G}",
+ "scryfall": "https://scryfall.com/card/a25/214/prossh-skyraider-of-kher?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/prossh-skyraider-of-kher",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Korvold, Fae-Cursed King",
+  "Ziatora, the Incinerator",
+  "Vaevictis Asmadi, the Dire",
+  "Wasitora, Nekoru Queen",
+  "Sek'Kuar, Deathkeeper",
+  "Shattergang Brothers"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Obelisk of Jund",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "1fe43306-f48f-4812-8d40-1903cc6f19d2"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Khalni Garden",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.21,
+    "id": "3e0f6ae6-b303-405a-8efa-91de9692768e"
+   },
+   {
+    "name": "Kher Keep",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "15ca0b68-33a1-4d25-b622-d3f5ba05b0a5"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Riveteers Overlook",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "65ce9590-87c0-4057-bddb-fadc0de552f6"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Savage Lands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.41,
+    "id": "428df1ff-e13e-48a3-bcc9-301bdc9470fb"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Temple of the False God",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "cd5e9799-00e1-41a9-b5b9-5d5164c71561"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Twisted Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Blood Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ca71a9fb-f169-4804-8275-985d941bbb97"
+   },
+   {
+    "name": "Butcher of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.52,
+    "id": "9d805499-0739-403e-8447-ed2707dc9eb2"
+   },
+   {
+    "name": "Devilish Valet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "45d3fc69-6c5e-4ede-9f8d-c1cee096a78a"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Endrek Sahr, Master Breeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "123490fb-5908-45f2-b376-7959ccdf9c3e"
+   },
+   {
+    "name": "Garna, Bloodfist of Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e7fe2e22-ce4e-4406-b03c-efc28e561c81"
+   },
+   {
+    "name": "Ignoble Hierarch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.18,
+    "id": "e802cfe1-45e0-47cd-8745-363ccc0f2af8"
+   },
+   {
+    "name": "Juri, Master of the Revue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5006eae5-3b77-45ab-a907-f5094b2eaf1f"
+   },
+   {
+    "name": "Korvold, Fae-Cursed King",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.49,
+    "id": "607c1793-8e5a-4ebf-87c6-7f9c99bbd29a"
+   },
+   {
+    "name": "Lagomos, Hand of Hatred",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "1a6bb0c2-1e3c-48cd-8f10-49f047e0514c"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Mahadi, Emporium Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.03,
+    "id": "c3da2b1a-76c5-4d36-bdf8-025b86f61eb5"
+   },
+   {
+    "name": "Mayhem Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "674f3a8a-4552-4289-b92a-06ce158f115c"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Molten Gatekeeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "9f5ba065-2806-4e99-a330-168cfe76250f"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Ogre Battledriver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "49998b89-61ae-4b10-903b-9eb24ce50d4b"
+   },
+   {
+    "name": "Ophiomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.43,
+    "id": "baf793b6-9612-43f3-9f1b-2e53e81cb89f"
+   },
+   {
+    "name": "Poison-Tip Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.42,
+    "id": "1677d49e-3d63-45bd-9849-01b1bdd95ad8"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Rohgahh, Kher Keep Overlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "84e87400-cc3f-4476-b177-2c36a65f277b"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Smothering Abomination",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "aac33238-e4bd-4c72-aecc-9905232c3ab4"
+   },
+   {
+    "name": "Sprouting Thrinax",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "41b05cf1-1bc2-43e1-b383-9cbb69517389"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Witty Roastmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "71d13f19-482b-4a2e-9692-b7d7caf2f9f5"
+   },
+   {
+    "name": "Zulaport Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.59,
+    "id": "c43609fb-3cee-44e0-98d0-3ecaba1d5767"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Deathreap Ritual",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "4980879b-87a4-4e5a-9f29-9136f022d849"
+   },
+   {
+    "name": "Evolutionary Leap",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.77,
+    "id": "4d007d3c-3356-4394-9bcd-2b2c1031c20b"
+   },
+   {
+    "name": "Fecundity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "b979578b-a82f-4d5e-8871-9e45401038a8"
+   },
+   {
+    "name": "Goblin Bombardment",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 4.3,
+    "id": "e262f55e-9239-4a97-a19e-9b08fb34502e"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Shared Animosity",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "b70a4e73-fab1-4ad5-89e9-738f6aaf6a24"
+   },
+   {
+    "name": "Artifact Mutation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.93,
+    "id": "fed09083-a259-4ab5-bb85-aeab9d0b1f7c"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Harrow",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "3e76be46-cf81-4fef-bc5b-f87666cb0413"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Tragic Slip",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "132ccc20-cb42-4474-b747-7e41a661060e"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Explosive Vegetation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "8de3fdf8-d55e-4ffc-8f8b-6314d4d467ce"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Fungal Sprouting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "97413ae3-037e-4786-85a3-e92604acd771"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   },
+   {
+    "name": "Tempt with Vengeance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "44ffb919-7b7c-4b7f-b616-cff8369409f2"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   7,
+   7,
+   13,
+   20,
+   8,
+   5,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 37,
+   "Criaturas": 28,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 11
+  },
+  "usd": 50,
+  "priced": 72
+ },
+ "upgrades": [
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.56,
+   "inclusion": 0.7,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Pitiless Plunderer",
+   "id": "1ac61e84-94d6-4ff7-a00f-29de93f09a38",
+   "usd": 3.53,
+   "cmc": 4,
+   "type": "Creature — Human Pirate",
+   "synergy": 0.45,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Purphoros, God of the Forge",
+   "id": "4736a2c4-c89c-48db-a104-6303e7e2eee8",
+   "usd": 27.68,
+   "cmc": 4,
+   "type": "Legendary Enchantment Creature — God",
+   "synergy": 0.48,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Chatterfang, Squirrel General",
+   "id": "1785cf85-1ac0-4246-9b89-1a8221a8e1b2",
+   "usd": 8.2,
+   "cmc": 3,
+   "type": "Legendary Creature — Squirrel Warrior",
+   "synergy": 0.46,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.45,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Food Chain",
+   "id": "eb912458-e016-4ea2-a2ea-40ac1a57f8fb",
+   "usd": 28.2,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Birds of Paradise",
+   "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
+   "usd": 9.2,
+   "cmc": 1,
+   "type": "Creature — Bird",
+   "synergy": 0.19,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Phyrexian Altar",
+   "id": "95d9f93c-50a8-41a9-be98-d1900bf1c12f",
+   "usd": 57.82,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.28,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Prossh, Skyraider of Kher",
+    "Food Chain"
+   ],
+   "results": [
+    "Infinite colored mana that can only be spent to cast creature spells",
+    "Infinite creature tokens",
+    "Infinite death triggers"
+   ],
+   "id": "1864-3519"
+  },
+  {
+   "cards": [
+    "Prossh, Skyraider of Kher",
+    "Phyrexian Altar",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite colorless mana",
+    "Infinite commander casts"
+   ],
+   "id": "1864-2034-4050"
+  },
+  {
+   "cards": [
+    "Prossh, Skyraider of Kher",
+    "Phyrexian Altar",
+    "Purphoros, God of the Forge"
+   ],
+   "results": [
+    "Near-infinite damage",
+    "Near-infinite death triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "366-1864-4050"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034",
+   "large": "https://cards.scryfall.io/large/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034",
+   "png": "https://cards.scryfall.io/png/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.png?1783911034",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034",
+   "border": "https://cards.scryfall.io/border_crop/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Kathleen Neeley & AndWorld Design"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-06-24",
+   "artist": "Kathleen Neeley & AndWorld Design",
+   "illustration": "39177c88-0e98-4338-aa18-86e5a8048ba2",
+   "usd": 10.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1717/prossh-skyraider-of-kher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034",
+     "large": "https://cards.scryfall.io/large/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034",
+     "png": "https://cards.scryfall.io/png/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.png?1783911034",
+     "art": "https://cards.scryfall.io/art_crop/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034",
+     "border": "https://cards.scryfall.io/border_crop/front/0/e/0ebd0ab9-ac1b-48bd-8304-2c15bdbd7bf5.jpg?1783911034"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2022-09-09",
+   "artist": "Todd Lockwood",
+   "illustration": "b96b45bc-5bc9-4578-8789-4833d820a6b7",
+   "usd": 0.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/A25-214/prossh-skyraider-of-kher?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/5/25260f47-2daa-4177-9950-ee792beffffc.jpg?1783921139",
+     "large": "https://cards.scryfall.io/large/front/2/5/25260f47-2daa-4177-9950-ee792beffffc.jpg?1783921139",
+     "png": "https://cards.scryfall.io/png/front/2/5/25260f47-2daa-4177-9950-ee792beffffc.png?1783921139",
+     "art": "https://cards.scryfall.io/art_crop/front/2/5/25260f47-2daa-4177-9950-ee792beffffc.jpg?1783921139",
+     "border": "https://cards.scryfall.io/border_crop/front/2/5/25260f47-2daa-4177-9950-ee792beffffc.jpg?1783921139"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Prossh lidera um deck preto, vermelho e verde (Jund) que sacrifica as próprias criaturas pra drenar a vida dos outros, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Prossh custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Impact Tremors, Zulaport Cutthroat, Goblin Bombardment."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Impact Tremors",
+   "Zulaport Cutthroat",
+   "Goblin Bombardment",
+   "Fecundity"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 12 cartas da lista também. O campo enche rápido.",
+    "n": 16
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "12 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 12,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 16,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Ao conjurar Prossh, você cria kobolds 0/1 igual à mana gasta. Sacrificando outra criatura, ele ganha +1/+0.",
+   "use": "Use cartas que fazem algo quando criaturas morrem. Os kobolds viram combustível para Prossh ou para outros efeitos."
+  }
+ }
+}

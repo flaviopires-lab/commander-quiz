@@ -1,0 +1,879 @@
+{
+ "name": "Xande, Dark Mage",
+ "slug": "xande-dark-mage",
+ "colors": [
+  "B",
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 423,
+ "type": "Legendary Creature — Human Wizard",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.jpg?1783906432",
+  "art": "https://cards.scryfall.io/art_crop/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.jpg?1783906432",
+  "small": "https://cards.scryfall.io/small/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.jpg?1783906432"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 32,
+ "strategies": {
+  "voltron": 1,
+  "stompy": 0.05,
+  "aristocrats": 0.05,
+  "mill": 0.47,
+  "control": 0.53,
+  "combo": 0.05,
+  "spells": 0.95,
+  "reanimator": 0.37
+ },
+ "motors": {
+  "draw": 0.11,
+  "landfall": 0.05,
+  "counters": 0.05,
+  "permanents": 0.05
+ },
+ "table": {
+  "aggro": 0.05,
+  "engine": 0.05,
+  "reactive": 0.53
+ },
+ "tribes": {},
+ "topTags": [
+  "Voltron",
+  "Spellslinger",
+  "Control",
+  "Mill",
+  "Self-Mill",
+  "Graveyard"
+ ],
+ "oracle": "Menace (This creature can't be blocked except by two or more creatures.)\nXande gets +1/+1 for each noncreature, nonland card in your graveyard.",
+ "manaCost": "{2}{U}{B}",
+ "scryfall": "https://scryfall.com/card/fin/561/xande-dark-mage?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/xande-dark-mage",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Lord of the Nazgûl",
+  "Vohar, Vodalian Desecrator",
+  "Rona, Sheoldred's Faithful",
+  "Nymris, Oona's Trickster",
+  "Dralnu, Lich Lord",
+  "Taigam, Sidisi's Hand"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Omni-Cheese Pizza",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "f2c8397c-2014-4a43-9ed7-41795880011f"
+   },
+   {
+    "name": "Spider-Suit",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "436527ec-5af4-4b6d-a5a0-d21fc466a625"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Halimar Depths",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "63eb18e0-c723-4de4-8498-c5362c75b2b4"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Piranha Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "ea077cff-b5c9-4a40-8e66-8810c37be5cb"
+   },
+   {
+    "name": "Soaring Seacliff",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "651a1a4f-bdaa-44d6-ac45-050894788063"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Thriving Moor",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "5d5eea5f-b9e8-4a10-8e7f-c42493a728cd"
+   },
+   {
+    "name": "Corrupt Court Official",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "4692610e-d64c-438e-b5ad-0cf67fd57f1f"
+   },
+   {
+    "name": "Deathgazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "76502ffc-a26b-4207-a565-044898875f43"
+   },
+   {
+    "name": "Diplomatic Escort",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "9356bdbb-d647-4f51-a7a3-18ecea898a7f"
+   },
+   {
+    "name": "Drudge Skeletons",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "bd6f73bc-3181-40fa-9156-b73e4280e747"
+   },
+   {
+    "name": "Earsplitting Rats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "5dad63b5-ced3-4150-ad84-1ca05a892840"
+   },
+   {
+    "name": "Enatu Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.12,
+    "id": "74b2e63d-61c6-46e4-9a6f-56653c49b2ea"
+   },
+   {
+    "name": "Flying Octobot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "88de34bb-81bb-49b7-af33-3f064b38b9dd"
+   },
+   {
+    "name": "Frostwind Invoker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.06,
+    "id": "66ec9a28-3b36-4b6a-b420-7b4266b64f69"
+   },
+   {
+    "name": "Gravedigger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "883989d7-0efd-4f17-8eaa-cdcf51c09d04"
+   },
+   {
+    "name": "Horrid Shadowspinner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "62b69aaf-0aae-4f6e-a27f-0129882dfe1d"
+   },
+   {
+    "name": "Kezzerdrix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": null,
+    "id": "2744639b-f7fa-435b-9275-026eae1dd0b7"
+   },
+   {
+    "name": "Kitchen Imp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "836ae711-e62f-49ec-850e-d25f6fd2a4d4"
+   },
+   {
+    "name": "Nirkana Cutthroat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "341f4ea1-8101-4e2e-b824-4b0e88ea71f1"
+   },
+   {
+    "name": "Pilgrim's Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48bfc25b-f73c-431c-b173-adcd65c5d491"
+   },
+   {
+    "name": "Primeval Shambler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "e45931d2-3fbf-4509-aa41-13d7839578df"
+   },
+   {
+    "name": "Psychic Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.51,
+    "id": "68924203-c3d9-41ce-8ca8-c6dd491eb3ca"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Shambling Cie'th",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "f02ce338-4fe2-44b0-a896-3ed7e6c874a3"
+   },
+   {
+    "name": "Skeletal Wurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.31,
+    "id": "2feedcf2-c443-4363-80cf-a90579a64342"
+   },
+   {
+    "name": "Tizerus Charger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "2ed4901c-9b1e-4e0e-ae71-81cb10779f07"
+   },
+   {
+    "name": "Tolarian Terror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "2569d4f3-55ed-4f99-9592-34c7df0aab72"
+   },
+   {
+    "name": "Undercity Dire Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "274788f4-fbf3-4a15-bdc0-f513a2fde30d"
+   },
+   {
+    "name": "Wall of Shadows",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "69c6e076-d7bf-435b-ba79-84aa9f073130"
+   },
+   {
+    "name": "Zulaport Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.08,
+    "id": "1975d18a-df3f-4c1f-8fde-d11dabbc4adc"
+   },
+   {
+    "name": "Corrupted Zendikon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "0ce7d93d-3998-4486-b277-e4f91f6e3feb"
+   },
+   {
+    "name": "Eaten by Piranhas",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "475e28bb-1333-45e1-b6fd-83121c2f1ab9"
+   },
+   {
+    "name": "Eel Umbra",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "b4ab47ce-a6dd-4839-ab41-053c5c5de768"
+   },
+   {
+    "name": "Enfeeblement",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "4adaf0bf-b26d-4166-8809-431283690de7"
+   },
+   {
+    "name": "Jaws of Defeat",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d2c24039-522b-4f52-8d18-bf5de43b1137"
+   },
+   {
+    "name": "Lost in Thought",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "f5fb391a-2687-461d-b5ef-a494287ddb5d"
+   },
+   {
+    "name": "Quest for the Gravelord",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "5972edbd-ffe8-46e8-9c3e-5399c7d6879b"
+   },
+   {
+    "name": "Robe of Mirrors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "9948fcc3-6e95-4b39-accd-a4083fff1244"
+   },
+   {
+    "name": "Aether Tradewinds",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "26fe4768-fe18-4698-885d-86f5ad150125"
+   },
+   {
+    "name": "Cancel",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "475bff39-220a-4490-9c2e-d311e306a6db"
+   },
+   {
+    "name": "Dark Ritual",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 10.97,
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8"
+   },
+   {
+    "name": "Dreams of Laguna",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "ba752243-2727-4b8a-8e21-e70becfd4ff3"
+   },
+   {
+    "name": "Fleeting Distraction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "c0b86a7b-4912-43a7-ab89-c3432385baa1"
+   },
+   {
+    "name": "Lethargy Trap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "351aa3f2-864a-4921-a01c-8712560087bb"
+   },
+   {
+    "name": "Needlebite Trap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 7,
+    "usd": 0.24,
+    "id": "8dee4c4e-9505-43e5-88af-db5f9e56a749"
+   },
+   {
+    "name": "Offer Immortality",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "b0aac10a-6d47-4a6c-8a10-2b7c06f3ff32"
+   },
+   {
+    "name": "Opt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "bbc99a51-1501-4525-a3cc-f48249b64bed"
+   },
+   {
+    "name": "Overkill",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ae075e71-d33d-4d6c-b4a5-0b47dd6fd196"
+   },
+   {
+    "name": "Quick Study",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "2d4f0bc7-da7c-4749-a24c-b01f3eb5860c"
+   },
+   {
+    "name": "Reality Spasm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ec85a97d-4f02-4d0d-ab9a-e172e327da0e"
+   },
+   {
+    "name": "Summoner's Bane",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "54a9a782-3479-41cd-9c4f-fa38bfad98c8"
+   },
+   {
+    "name": "Terror",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "a3870eba-4e8f-414d-817c-14ec97f6a93c"
+   },
+   {
+    "name": "Toxic Stench",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "8c4d1f59-0dba-4b83-8386-ae564fb4b771"
+   },
+   {
+    "name": "Twitch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": null,
+    "id": "6c47db5b-7cc4-446f-b96c-e0c69ed9f0b0"
+   },
+   {
+    "name": "Undying Malice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "97b3cf11-e352-4ee1-8c03-13898f576ef9"
+   },
+   {
+    "name": "Unsummon",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "a9e66ec7-5a10-4792-bdfe-340191827ec2"
+   },
+   {
+    "name": "Breakthrough",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "22075f41-3aeb-406d-99b6-88ddae992d0b"
+   },
+   {
+    "name": "Corpsehatch",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "0f8f9dc0-67c3-4ded-bf95-02452d4ee635"
+   },
+   {
+    "name": "Dead Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "ad16a3b8-e99e-47ed-92ce-ef42310f9f46"
+   },
+   {
+    "name": "Deep Analysis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c95b040-90cf-48e7-beaf-e989a9eee1ec"
+   },
+   {
+    "name": "Desecrated Earth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.09,
+    "id": "3f05e478-8712-41de-94af-ecb90432e562"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "d650dd8c-edd8-44e4-ae95-aaaf84557a72"
+   },
+   {
+    "name": "Essence Feed",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.1,
+    "id": "b9cf2116-7ae5-4b6a-830a-919a55235690"
+   },
+   {
+    "name": "Grim Discovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "f6701121-c144-4294-bbeb-66abad198f98"
+   },
+   {
+    "name": "Mind Sludge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "7aaedf6d-171b-4845-8815-debbe06b5b66"
+   },
+   {
+    "name": "Mire's Toll",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "a7e80be6-bc3b-4331-a5f2-1407a0a5dfe7"
+   },
+   {
+    "name": "Rain of Tears",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "5811f4ee-f352-4b41-8f56-da0cb7f3f11b"
+   },
+   {
+    "name": "Rats' Feast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.11,
+    "id": "b243ce02-4fff-444c-acc4-e1a199621a53"
+   },
+   {
+    "name": "Sift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.05,
+    "id": "4f9fb948-86fb-497b-98bf-1f69eac9901e"
+   },
+   {
+    "name": "Sleight of Hand",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "80dea5c0-ada3-488a-9f2b-f895b92c762f"
+   }
+  ],
+  "curve": [
+   3,
+   12,
+   19,
+   13,
+   9,
+   5,
+   2,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 2,
+   "Terrenos": 33,
+   "Criaturas": 24,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 18,
+   "Feitiços": 14
+  },
+  "usd": 32,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Consider",
+   "id": "4f28e706-c488-4525-ad8a-977a5fa77f80",
+   "usd": 0.36,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.41,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Fandaniel, Telophoroi Ascian",
+   "id": "08c9bf6c-fc52-4565-96d1-951a314e59e5",
+   "usd": 0.33,
+   "cmc": 5,
+   "type": "Legendary Creature — Elder Wizard",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Enter the Enigma",
+   "id": "cf5479c7-9e46-4a57-abe7-8cc670de89e4",
+   "usd": 0.35,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.39,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Frantic Search",
+   "id": "4547db5f-f031-4dc1-8a61-532c9be4533a",
+   "usd": 0.47,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.3,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.27,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Haughty Djinn",
+   "id": "8cabaf8a-5e19-4f26-be2b-7627b9c8e324",
+   "usd": 0.39,
+   "cmc": 3,
+   "type": "Creature — Djinn",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Resentful Revelation",
+   "id": "945006ea-c6a1-4ee5-abb2-387c2b6d3123",
+   "usd": 0.18,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.35,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Rogue's Passage",
+   "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+   "usd": 0.4,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.24,
+   "inclusion": 0.51,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452",
+   "large": "https://cards.scryfall.io/large/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452",
+   "png": "https://cards.scryfall.io/png/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.png?1783906452",
+   "art": "https://cards.scryfall.io/art_crop/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452",
+   "border": "https://cards.scryfall.io/border_crop/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452"
+  },
+  "set": "Final Fantasy",
+  "artist": "Joseph Weston"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Joseph Weston",
+   "illustration": "c0374e3d-1e9c-4033-8af5-400e05eec34d",
+   "usd": 1.79,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/516/xande-dark-mage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452",
+     "large": "https://cards.scryfall.io/large/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452",
+     "png": "https://cards.scryfall.io/png/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.png?1783906452",
+     "art": "https://cards.scryfall.io/art_crop/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452",
+     "border": "https://cards.scryfall.io/border_crop/front/e/1/e11df7e8-e154-4fe2-b8d6-a452d0e0d7d5.jpg?1783906452"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Joseph Weston",
+   "illustration": "c0374e3d-1e9c-4033-8af5-400e05eec34d",
+   "usd": 0.19,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/561/xande-dark-mage?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.jpg?1783906432",
+     "large": "https://cards.scryfall.io/large/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.jpg?1783906432",
+     "png": "https://cards.scryfall.io/png/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.png?1783906432",
+     "art": "https://cards.scryfall.io/art_crop/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.jpg?1783906432",
+     "border": "https://cards.scryfall.io/border_crop/front/1/c/1caed9a8-b73b-470e-b9d8-8c3b7cac3eee.jpg?1783906432"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Xande lidera um deck azul e preto (Dimir) que transforma o próprio comandante num campeão imbatível, comprando muitas cartas. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Xande custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Equipe e encante o comandante pra deixá-lo enorme e protegido. Cartas que brilham aqui: Dreams of Laguna, Overkill, Opt."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com 21 pontos de dano de comandante ou atacando sem parar."
+   }
+  ],
+  "keyCards": [
+   "Dreams of Laguna",
+   "Overkill",
+   "Opt",
+   "Deep Analysis"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 5,
+   "tutor": 1,
+   "graveyard": 6,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Ameaça. Ganha +1/+1 por mágica no cemitério.",
+   "use": "Encha o cemitério de mágicas. Xande cresce e ataca com ameaça."
+  }
+ }
+}

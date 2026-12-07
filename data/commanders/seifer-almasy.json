@@ -1,0 +1,868 @@
+{
+ "name": "Seifer Almasy",
+ "slug": "seifer-almasy",
+ "colors": [
+  "R"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 528,
+ "type": "Legendary Creature — Human Knight",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.jpg?1783906597",
+  "art": "https://cards.scryfall.io/art_crop/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.jpg?1783906597",
+  "small": "https://cards.scryfall.io/small/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.jpg?1783906597"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "voltron": 0.76,
+  "combat": 0.16,
+  "burn": 0.63,
+  "combo": 0.1,
+  "spells": 1
+ },
+ "motors": {
+  "permanents": 0.16
+ },
+ "table": {
+  "aggro": 0.45
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "Voltron",
+  "Burn",
+  "Aggro",
+  "Equipment",
+  "Extra Combats"
+ ],
+ "oracle": "Whenever a creature you control attacks alone, it gains double strike until end of turn.\nFire Cross — Whenever Seifer Almasy deals combat damage to a player, you may cast target instant or sorcery card with mana value 3 or less from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.",
+ "manaCost": "{3}{R}",
+ "scryfall": "https://scryfall.com/card/fin/156/seifer-almasy?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/seifer-almasy",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Velomachus Lorehold",
+  "Raiyuu, Storm's Edge",
+  "Feather, the Redeemed",
+  "Neheb, Dreadhorde Champion",
+  "Laelia, the Blade Reforged",
+  "Etali, Primal Storm"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Beamtown Beatstick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "2443cb94-b27e-4a96-93cb-ac7880149bcc"
+   },
+   {
+    "name": "Cobbled Wings",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e8bb16f6-71b2-4338-a546-27f37f50e811"
+   },
+   {
+    "name": "Geistflame Reservoir",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "4b247ce7-9c58-404f-bed1-84abb37575ab"
+   },
+   {
+    "name": "Glamdring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.56,
+    "id": "8296ebf7-45ed-4b38-acf2-b48d9fb3e706"
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Tablet of Discovery",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.94,
+    "id": "13059664-a940-4a66-8100-0c90b884bab4"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Wine of Blood and Iron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "5f6f80dc-72a4-409b-bc92-69fa3885cd6d"
+   },
+   {
+    "name": "Conduit Pylons",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "5ffa48cc-b991-4d47-b7ec-cf678915c758"
+   },
+   {
+    "name": "Dormant Volcano",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.73,
+    "id": "83f90da4-9b01-431d-83b1-f54c132efec1"
+   },
+   {
+    "name": "Mountain",
+    "qty": 32,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Pit of Offerings",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "bc7d3957-b483-4a1f-a244-293c90032f5e"
+   },
+   {
+    "name": "Caldera Pyremaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.04,
+    "id": "f5fab7a4-3612-4b79-b2f5-8a1e52ebe409"
+   },
+   {
+    "name": "Clive, Ifrit's Dominant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.88,
+    "id": "9a069e96-2786-493d-aca8-f70611435dbe"
+   },
+   {
+    "name": "Combustible Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "c80e620e-bece-4c48-9dd6-7bcdacabf521"
+   },
+   {
+    "name": "Conduit of Storms",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "a60c3aa0-9c6b-4fb2-8ece-b9a02c64c1cf"
+   },
+   {
+    "name": "Defiler of Instinct",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "0e76e0cc-caff-4b15-b550-39e2324c8c95"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Firespitter Whelp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ddcc3c1b-b564-4444-9a1a-0f62f8e6b8bb"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Heartfire Immolator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "3ca38f4d-01f5-4a02-9000-01261a440dbf"
+   },
+   {
+    "name": "Jiang Yanggu, Alone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "e8c1ce21-b77d-40bf-9ed1-478604e71f5f"
+   },
+   {
+    "name": "Phoenix Chick",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "76bdc912-61da-428d-b0d7-3a38676a402a"
+   },
+   {
+    "name": "Smoldering Werewolf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "e724d16c-d44b-4b8f-9616-64923e2cdeb2"
+   },
+   {
+    "name": "Spinerock Tyrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.95,
+    "id": "478bbb7a-4b96-4e04-921e-bdf23185de25"
+   },
+   {
+    "name": "Storm-Kiln Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.84,
+    "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5"
+   },
+   {
+    "name": "Summon: G.F. Cerberus",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "d0e5cbd4-401b-4456-80bf-d90beadfd1f8"
+   },
+   {
+    "name": "Thermo-Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "78b194b3-108a-4152-bd37-52c302e25ad6"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Battle Plan",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "2bc1e907-0e77-42ee-9eca-eae632020204"
+   },
+   {
+    "name": "Fiery Inscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "8c321159-43e5-40fc-9f0c-4ecc4f6cfd20"
+   },
+   {
+    "name": "Laccolith Rig",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "4fb92039-03fd-4aee-be74-96997be629d6"
+   },
+   {
+    "name": "Sticky Fingers",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3678fa3d-d41f-4b7a-b25e-6fc5f78876c7"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Brawl",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.5,
+    "id": "3f4e783c-0717-4127-bd7b-885ca617ca29"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Dreadmaw's Ire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "062e00a1-f1dc-4089-b640-800ab781c590"
+   },
+   {
+    "name": "Fiery Annihilation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "54fe00aa-d284-48f9-b5a2-1bd4c5fa8e58"
+   },
+   {
+    "name": "Fists of Flame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "c06d88b3-d882-4c98-8f70-fed67b772386"
+   },
+   {
+    "name": "Flare of Duplication",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.79,
+    "id": "497a10c6-131b-464e-95e4-e47708a24d48"
+   },
+   {
+    "name": "Fulminous Forte",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "19acb2b5-3b3e-43f0-bd81-8426ed3d9c55"
+   },
+   {
+    "name": "Gimli's Fury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "efde011d-8732-49b3-9204-8b114a3d81ba"
+   },
+   {
+    "name": "Haste Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "3af9d100-70ee-4c6c-a762-11a0c4f3ef6f"
+   },
+   {
+    "name": "Lightning Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.78,
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f"
+   },
+   {
+    "name": "Lightning Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+   },
+   {
+    "name": "Monstrous Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "eef5a0ae-5907-42c9-a097-3f973737e392"
+   },
+   {
+    "name": "Raze the Effigy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "e0dd378c-5050-48c9-9a16-6d91afa62d21"
+   },
+   {
+    "name": "Reckless Ransacking",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "24a5b025-4cdb-416d-aad6-0fc7e8da3df2"
+   },
+   {
+    "name": "Return the Favor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.63,
+    "id": "a9cc02d1-799d-42aa-9bc2-4c05452b63b4"
+   },
+   {
+    "name": "Seismic Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "972d0b03-8602-4ada-86b9-4262941bae67"
+   },
+   {
+    "name": "Siege Smash",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "f33e3b25-76f5-4263-a309-9ea97f2d8248"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Thunder Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "9f2b202c-91da-40ec-8324-6b6be7cb3bc8"
+   },
+   {
+    "name": "Unexpected Windfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "bae6a5fb-39f5-4cf8-85f7-661cb4570507"
+   },
+   {
+    "name": "Unsubtle Mockery",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.03,
+    "id": "2b7cb1a3-761e-470e-a164-6e29dd9448cd"
+   },
+   {
+    "name": "Crash Through",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "9eb16918-6363-4849-8d74-e26822a0ddf7"
+   },
+   {
+    "name": "Disaster Radius",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "ba63c385-7eb8-4ddb-ae27-2b5921cd0525"
+   },
+   {
+    "name": "Doublecast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "55a3153e-4259-4e03-bf79-8979d3c0db36"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Fanged Flames",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "fcfac301-55db-49a7-9a0d-918c907703da"
+   },
+   {
+    "name": "Flame Rift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e63ed449-d249-4639-85d2-f8fe75496d5c"
+   },
+   {
+    "name": "Grab the Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "50895202-f1a1-4840-a11a-55b78b8b5929"
+   },
+   {
+    "name": "Past in Flames",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 3.79,
+    "id": "2b7472f4-37b0-439f-b4ac-80706d40d191"
+   },
+   {
+    "name": "Reckless Charge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "1754a8db-060e-470f-94c0-37f12d82978a"
+   },
+   {
+    "name": "Seismic Rupture",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "2519a51a-26a0-4884-9ba8-9db135c9ee49"
+   },
+   {
+    "name": "Suplex",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "f61693a2-7042-44e0-85ba-9bf12ab94e7e"
+   }
+  ],
+  "curve": [
+   3,
+   13,
+   19,
+   15,
+   7,
+   4,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 35,
+   "Criaturas": 17,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 22,
+   "Feitiços": 11
+  },
+  "usd": 35,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Rogue's Passage",
+   "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+   "usd": 0.4,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.46,
+   "inclusion": 0.71,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Seize the Spoils",
+   "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320",
+   "usd": 0.25,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.44,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Bulk Up",
+   "id": "977dcc50-da10-4281-b522-9240c1204f5d",
+   "usd": 0.26,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.45,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Unleash Fury",
+   "id": "e2957a81-f6f8-4515-804c-57a2957f0bc8",
+   "usd": 0.44,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.44,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Demand Answers",
+   "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.34,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Run Amok",
+   "id": "b18e1c55-29bc-434f-85b7-765d7ba71ff3",
+   "usd": null,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.41,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "usd": 1.83,
+   "cmc": 2,
+   "type": "Artifact — Equipment",
+   "synergy": 0.25,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Laughing Mad",
+   "id": "cd5b9daf-6325-4eb4-a069-4a8cc7807884",
+   "usd": 0.19,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.39,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443",
+   "large": "https://cards.scryfall.io/large/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443",
+   "png": "https://cards.scryfall.io/png/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.png?1783906443",
+   "art": "https://cards.scryfall.io/art_crop/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443",
+   "border": "https://cards.scryfall.io/border_crop/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443"
+  },
+  "set": "Final Fantasy",
+  "artist": "Rika Suzuki"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Rika Suzuki",
+   "illustration": "a20e7687-f357-4096-850e-61004333e2ae",
+   "usd": 9.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/534/seifer-almasy?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443",
+     "large": "https://cards.scryfall.io/large/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443",
+     "png": "https://cards.scryfall.io/png/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.png?1783906443",
+     "art": "https://cards.scryfall.io/art_crop/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443",
+     "border": "https://cards.scryfall.io/border_crop/front/0/a/0a38194e-44bb-4f79-9797-03cb733808d0.jpg?1783906443"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kotetsu Kinoshita",
+   "illustration": "0cac6a0e-1e4f-432b-bf17-9c51c1ab09f1",
+   "usd": 1.59,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/466/seifer-almasy?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/0/50467632-dddf-45ef-900e-9718f364cf9b.jpg?1783906475",
+     "large": "https://cards.scryfall.io/large/front/5/0/50467632-dddf-45ef-900e-9718f364cf9b.jpg?1783906475",
+     "png": "https://cards.scryfall.io/png/front/5/0/50467632-dddf-45ef-900e-9718f364cf9b.png?1783906475",
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/50467632-dddf-45ef-900e-9718f364cf9b.jpg?1783906475",
+     "border": "https://cards.scryfall.io/border_crop/front/5/0/50467632-dddf-45ef-900e-9718f364cf9b.jpg?1783906475"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Kotetsu Kinoshita",
+   "illustration": "0cac6a0e-1e4f-432b-bf17-9c51c1ab09f1",
+   "usd": 0.26,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/156/seifer-almasy?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.jpg?1783906597",
+     "large": "https://cards.scryfall.io/large/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.jpg?1783906597",
+     "png": "https://cards.scryfall.io/png/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.png?1783906597",
+     "art": "https://cards.scryfall.io/art_crop/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.jpg?1783906597",
+     "border": "https://cards.scryfall.io/border_crop/front/9/c/9c776984-99ea-4181-ac95-78c41ba9d54f.jpg?1783906597"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Seifer Almasy lidera um deck mono-vermelho que conjura uma tempestade de mágicas, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Seifer Almasy custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Dreadmaw's Ire, Monstrous Rage, Siege Smash."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Dreadmaw's Ire",
+   "Monstrous Rage",
+   "Siege Smash",
+   "Haste Magic"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "15 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 4
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 15,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 4,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 4,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Criaturas atacando sozinhas ganham golpe duplo. Quando causa dano, conjura de graça uma mágica barata do cemitério.",
+   "use": "Ataque com uma criatura forte."
+  }
+ }
+}

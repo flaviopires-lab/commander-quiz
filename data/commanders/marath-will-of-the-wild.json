@@ -1,0 +1,922 @@
+{
+ "name": "Marath, Will of the Wild",
+ "slug": "marath-will-of-the-wild",
+ "colors": [
+  "G",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3701,
+ "type": "Legendary Creature — Elemental Beast",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/7/57afa796-db46-45ff-91bd-f02922e5f33d.jpg?1783939649",
+  "art": "https://cards.scryfall.io/art_crop/front/5/7/57afa796-db46-45ff-91bd-f02922e5f33d.jpg?1783939649",
+  "small": "https://cards.scryfall.io/small/front/5/7/57afa796-db46-45ff-91bd-f02922e5f33d.jpg?1783939649"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "tokens": 0.39,
+  "stompy": 0.09,
+  "burn": 0.08,
+  "control": 0.07,
+  "combo": 0.49
+ },
+ "motors": {
+  "counters": 1
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.11,
+  "reactive": 0.07
+ },
+ "tribes": {
+  "elementals": 0.6
+ },
+ "topTags": [
+  "+1/+1 Counters",
+  "Combo",
+  "Tokens",
+  "Midrange",
+  "Ramp",
+  "Burn"
+ ],
+ "oracle": "Marath enters with a number of +1/+1 counters on it equal to the amount of mana spent to cast it.\n{X}, Remove X +1/+1 counters from Marath: Choose one —\n• Put X +1/+1 counters on target creature. X can't be 0.\n• Marath deals X damage to any target. X can't be 0.\n• Create an X/X green Elemental creature token. X can't be 0.",
+ "manaCost": "{R}{G}{W}",
+ "scryfall": "https://scryfall.com/card/c13/198/marath-will-of-the-wild?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/marath-will-of-the-wild",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Ghave, Guru of Spores",
+  "Ulasht, the Hate Seed",
+  "Shalai and Hallar",
+  "Zacama, Primal Calamity",
+  "Prossh, Skyraider of Kher",
+  "Obuun, Mul Daya Ancestor"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Behemoth Sledge",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "179461b8-0a6b-48c5-9d1f-db8bcfecc6f9"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Medic's Kitesail",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.08,
+    "id": "8b07409a-1dce-461d-95e4-1130521ff4c4"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Jungle Shrine",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "0b1a84b6-4202-4413-80ed-4142c51e619a"
+   },
+   {
+    "name": "Kazandu Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "6ca097f1-eef0-4e18-ab5d-49bb4aeb74e2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Naya Panorama",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "6a546a28-8df5-4080-9f50-af86d84a066f"
+   },
+   {
+    "name": "New Benalia",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "a11a0f9c-2253-468f-a9c0-42e1e38aad96"
+   },
+   {
+    "name": "Opal Palace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "912553e7-1e67-4045-84fd-0a791754cf6c"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Aerid Konstrari",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.35,
+    "id": "f17d2792-b075-4c47-ad38-e7a7eaee5f8c"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Avacyn's Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.53,
+    "id": "a390a7df-b8da-41aa-93e5-2c0db938a27e"
+   },
+   {
+    "name": "Bellowing Aegisaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "f81607f4-d1cc-41a0-97eb-0c23133cfb6c"
+   },
+   {
+    "name": "Bloombrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "6b804503-9c70-4b1f-bb13-a65fb6dd3ef8"
+   },
+   {
+    "name": "Bright-Palm, Soul Awakener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "a485c2c3-c90b-43b4-bb00-c1b811b4b392"
+   },
+   {
+    "name": "Conclave Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.82,
+    "id": "c6d36786-6e36-4a9b-97ad-ad7d9d2b8d92"
+   },
+   {
+    "name": "Craftwork Crusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.17,
+    "id": "03f9839c-aa07-4ee7-847b-091e47ab80c4"
+   },
+   {
+    "name": "Forgotten Ancient",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "f8c9d744-8294-4747-ae7e-99be2b6e7479"
+   },
+   {
+    "name": "Grazing Gladehart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "1bc883ef-b954-4063-813d-baf8644aa0f6"
+   },
+   {
+    "name": "Guiding Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.66,
+    "id": "a53eb840-039d-4c45-b701-d58cb26b1a6c"
+   },
+   {
+    "name": "Herd Baloth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "c1e9cef5-c55f-47d9-9d2f-300dab8fcb0b"
+   },
+   {
+    "name": "Human Torch, Johnny Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "8f8659f6-a793-4edc-8401-d9126840c1c2"
+   },
+   {
+    "name": "Invisible Woman, Sue Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "2f80394b-2f7e-40a7-8203-720bcf39d71b"
+   },
+   {
+    "name": "Ivy Lane Denizen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.56,
+    "id": "4e35b71f-d6a0-45e1-9d0b-a62fb043cd6a"
+   },
+   {
+    "name": "Jiang Yanggu, Alone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "e8c1ce21-b77d-40bf-9ed1-478604e71f5f"
+   },
+   {
+    "name": "Kiora of Fire and Ashes",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.2,
+    "id": "08657053-86f9-4c52-abf0-d9cdd443ae3b"
+   },
+   {
+    "name": "Konstrari Improviser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "42e28bd2-486b-45d4-8840-6e33c19c2d57"
+   },
+   {
+    "name": "Krosan Tusker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "e2a49801-9838-4487-9ec6-cf087e1bb053"
+   },
+   {
+    "name": "Kwia Vigorbloom",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 3.23,
+    "id": "2d6ff182-a853-4898-895b-072c89324ca7"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Pia, Aether Ascetic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.82,
+    "id": "ff0bc30f-9d20-458e-808f-bdc2825905a5"
+   },
+   {
+    "name": "Red Hulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.25,
+    "id": "e25468e2-17c6-47b2-8eb6-fcb8ae6f4c17"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Rosie Cotton of South Lane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "75338f49-1f02-4333-87e4-5779ef14e688"
+   },
+   {
+    "name": "Smaug, the Great Calamity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.13,
+    "id": "419ca9e5-8413-4378-a4ef-eda5a1024218"
+   },
+   {
+    "name": "Tenured Tethermage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "1703306d-6a3d-4ab8-bf58-a9992236ef0f"
+   },
+   {
+    "name": "Urban Daggertooth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "4ab83a39-d90d-403e-b74d-fe99c8b2aacd"
+   },
+   {
+    "name": "Valley Rannet",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.11,
+    "id": "cf92a04d-279a-4843-949f-6a191fff559e"
+   },
+   {
+    "name": "Yoshimaru, Beloved Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "384f3b7d-8d7f-41bf-bebd-64e8babe7fca"
+   },
+   {
+    "name": "Zhur-Taa Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b82d8359-4841-478c-851b-13a1a0f94737"
+   },
+   {
+    "name": "Beorn's Hospitality",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "153ca57e-30f0-4ad7-ae9d-c55cbf0fd4c9"
+   },
+   {
+    "name": "Fires of Yavimaya",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "7294e30f-0356-4bcc-a264-4cd46d8f13a6"
+   },
+   {
+    "name": "Hardened Scales",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.61,
+    "id": "99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55"
+   },
+   {
+    "name": "Hydra's Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.43,
+    "id": "5112ee2a-a6f3-4280-a915-000a97a9cdef"
+   },
+   {
+    "name": "Invigorating Hot Spring",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "59a118d1-30b8-42c0-ac42-6fba0778200a"
+   },
+   {
+    "name": "Recumbent Bliss",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "93ed3155-b96b-4297-8aec-b93d79c607f4"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Condemn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "0c93201b-7664-4bfd-a462-f1c684ebedf6"
+   },
+   {
+    "name": "Destructive Revelry",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "798af7cb-645f-4526-8a19-6e4595b93964"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Konstrari Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "7d29dfa1-9582-47bc-8f42-62b611bdcc4e"
+   },
+   {
+    "name": "Naya Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "ce1d6f9b-2ca8-48b8-b4a6-46a61c7c3905"
+   },
+   {
+    "name": "Smite the Monstrous",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "9c103163-31b7-4d25-aa2c-02ca082ee1bf"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Vigorbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2b198e10-b507-4314-a29c-a219f06e48b7"
+   },
+   {
+    "name": "Jiang Yanggu, Wildcrafter",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "651de9ad-c6e1-4ae3-8fa5-b694e1bfcd1d"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Prey Upon",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "0eb1b036-0856-4cfb-ace5-2731f13696bd"
+   },
+   {
+    "name": "Pyroclasm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "4391b0af-2f26-4a45-9e2a-5bd8e9838107"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Regrowth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "d771fc5d-b9a1-4637-8241-3f54616b64af"
+   },
+   {
+    "name": "Titanic Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 3.77,
+    "id": "a9b86d97-3cfa-4510-a3da-1a85cd8d2ba9"
+   }
+  ],
+  "curve": [
+   2,
+   7,
+   13,
+   17,
+   8,
+   3,
+   6,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 39,
+   "Criaturas": 31,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 7
+  },
+  "usd": 36,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Kami of Whispered Hopes",
+   "id": "0be4e5f6-a1fc-4a91-aafe-f963878cd1b3",
+   "usd": 4.82,
+   "cmc": 3,
+   "type": "Creature — Spirit",
+   "synergy": 0.57,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cryptic Trilobite",
+   "id": "a73c630c-c98d-4f8a-9e6a-2576d5fec4ee",
+   "usd": 1.33,
+   "cmc": 0,
+   "type": "Creature — Trilobite",
+   "synergy": 0.54,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Evolution Witness",
+   "id": "4d89283e-9783-4006-9294-4ae0473d2ce6",
+   "usd": 0.25,
+   "cmc": 3,
+   "type": "Creature — Elf Shaman Mutant",
+   "synergy": 0.43,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Branching Evolution",
+   "id": "c0f1a736-8b12-4f58-a031-bf1733f65c51",
+   "usd": 6.42,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.39,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Basilisk Collar",
+   "id": "7b36fba7-71f7-4b7f-bde5-b3a9752ad21c",
+   "usd": 3.19,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.37,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Terrasymbiosis",
+   "id": "f0b29f17-5ee1-4f55-8b12-31a12774101f",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.35,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Cathars' Crusade",
+   "id": "5296e353-2efc-4d72-a877-7957eff630b9",
+   "usd": 8.51,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ozolith, the Shattered Spire",
+   "id": "1d5bab94-362e-45e6-8988-69e2b2c681b1",
+   "usd": 6.48,
+   "cmc": 2,
+   "type": "Legendary Artifact",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Marath, Will of the Wild",
+    "Cryptic Trilobite",
+    "Hardened Scales"
+   ],
+   "results": [
+    "Infinite colorless mana that can only be spent to activate abilities",
+    "Infinite creature tokens",
+    "Infinite damage"
+   ],
+   "id": "1335-2265-4929"
+  },
+  {
+   "cards": [
+    "Marath, Will of the Wild",
+    "Cryptic Trilobite",
+    "Conclave Mentor"
+   ],
+   "results": [
+    "Infinite colorless mana that can only be spent to activate abilities",
+    "Infinite creature tokens",
+    "Infinite damage"
+   ],
+   "id": "1335-2313-4929"
+  },
+  {
+   "cards": [
+    "Marath, Will of the Wild",
+    "Ashnod's Altar",
+    "Hardened Scales"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "1335-2034-2265"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends",
+   "setCode": "cmr",
+   "released": "2020-11-20",
+   "artist": "Tyler Jacobson",
+   "illustration": "852bf25c-29e8-4fab-a033-35f88cfdc017",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmr/527/marath-will-of-the-wild?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/8/58e1033e-3d7e-451a-8e0f-1ae7f3de925a.jpg?1783928664",
+     "large": "https://cards.scryfall.io/large/front/5/8/58e1033e-3d7e-451a-8e0f-1ae7f3de925a.jpg?1783928664",
+     "png": "https://cards.scryfall.io/png/front/5/8/58e1033e-3d7e-451a-8e0f-1ae7f3de925a.png?1783928664",
+     "art": "https://cards.scryfall.io/art_crop/front/5/8/58e1033e-3d7e-451a-8e0f-1ae7f3de925a.jpg?1783928664",
+     "border": "https://cards.scryfall.io/border_crop/front/5/8/58e1033e-3d7e-451a-8e0f-1ae7f3de925a.jpg?1783928664"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Marath lidera um deck branco, vermelho e verde (Naya) de Elementais que monta uma combinação de cartas que vence de uma vez, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Marath custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Hardened Scales, Conclave Mentor, Ivy Lane Denizen."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Hardened Scales",
+   "Conclave Mentor",
+   "Ivy Lane Denizen",
+   "Forgotten Ancient"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 10 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 14
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. O campo enche rápido.",
+    "n": 13
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 7,
+   "removal": 14,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 1,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 13,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Entra com marcadores +1/+1 iguais à mana gasta. Pagando X e tirando X marcadores: dá X marcadores a uma criatura, causa X de dano ou cria um elemental X/X.",
+   "use": "Jogue Marath com muita mana e use os marcadores como precisar. Cartas que colocam marcadores recarregam tudo."
+  }
+ }
+}

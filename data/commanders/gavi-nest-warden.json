@@ -1,0 +1,955 @@
+{
+ "name": "Gavi, Nest Warden",
+ "slug": "gavi-nest-warden",
+ "colors": [
+  "R",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 4886,
+ "type": "Legendary Creature — Human Shaman",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg?1783931232",
+  "art": "https://cards.scryfall.io/art_crop/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg?1783931232",
+  "small": "https://cards.scryfall.io/small/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg?1783931232"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.38,
+  "control": 0.11
+ },
+ "motors": {
+  "draw": 0.13,
+  "blink": 0.07
+ },
+ "table": {
+  "reactive": 0.11
+ },
+ "tribes": {
+  "dinosaurs": 0.6,
+  "cats": 0.6
+ },
+ "topTags": [
+  "Cycling",
+  "Tokens",
+  "Discard",
+  "Self-Discard",
+  "Card Draw",
+  "Control"
+ ],
+ "oracle": "You may pay {0} rather than pay the cycling cost of the first card you cycle each turn.\nWhenever you draw your second card each turn, create a 2/2 red and white Dinosaur Cat creature token.",
+ "manaCost": "{2}{U}{R}{W}",
+ "scryfall": "https://scryfall.com/card/c20/7/gavi-nest-warden?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/gavi-nest-warden",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Brallin, Skyshark Rider",
+  "Shabraz, the Skyshark",
+  "The Locust God",
+  "Rielle, the Everwise",
+  "Kykar, Wind's Fury",
+  "Akim, the Soaring Wind"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Abandoned Sarcophagus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "23b587f3-5eac-45a7-a048-dd73d2a2b74f"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Fluctuator",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "c06a2fb3-d933-461f-bcf8-5c614bb75d0b"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Raugrin Crystal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "c5bce0fb-53d6-47ee-8c5a-a99e50f67fc9"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Desert of the Fervent",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "af1a1c41-2cdf-4ba9-83ad-989eb8717641"
+   },
+   {
+    "name": "Desert of the Mindful",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "517f71a7-ec5b-46a6-b5ff-8c06abf0a630"
+   },
+   {
+    "name": "Desert of the True",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8d8c5284-7f56-46e5-8226-1e5cedf2aeb9"
+   },
+   {
+    "name": "Drifting Meadow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "8cb024fa-2df1-4414-b0d7-6f700d152c51"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "def316dd-0fed-4595-9c8d-23a0123d8d20"
+   },
+   {
+    "name": "Glittering Massif",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "937f5a2b-2516-47a8-9cdb-4d115f46bc3e"
+   },
+   {
+    "name": "Irrigated Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f94855f6-9aa8-4635-a1c1-8713f9d7aa13"
+   },
+   {
+    "name": "Island",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Lonely Sandbar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "42f8591e-df30-49ec-962c-a75d32e6d9f5"
+   },
+   {
+    "name": "Mountain",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Mystic Monastery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "df73f8dd-5b01-4602-83f2-d336f75871d4"
+   },
+   {
+    "name": "Perilous Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ddc9c1e-55c7-4032-88f4-b573ec789455"
+   },
+   {
+    "name": "Plains",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Remote Isle",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "a340af37-c0a7-4f26-974b-95397b5c32f7"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Smoldering Crater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "cbf82db0-26b9-4b32-832b-18710d1010b3"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Cloud of Faeries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "03aff125-8962-4a0a-a2b4-e5d693b75400"
+   },
+   {
+    "name": "Curator of Mysteries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "98b959ad-8920-4b28-a954-f733bf36bde8"
+   },
+   {
+    "name": "Drannith Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "ff5a821c-eaec-4f69-97c7-8299cdebc2f4"
+   },
+   {
+    "name": "Drannith Stinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "612ee4be-e7a2-423c-a37c-7c6ca97f630e"
+   },
+   {
+    "name": "Eternal Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "0f57fc0c-cab1-4eb0-a58a-0c7a762f1572"
+   },
+   {
+    "name": "Flourishing Fox",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "78b81339-746d-4f71-9943-01c0f6a5683a"
+   },
+   {
+    "name": "Herald of the Forgotten",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.3,
+    "id": "c3dba1c4-ee9a-4ea6-bf66-f639d38711cd"
+   },
+   {
+    "name": "Irencrag Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "9a7b0ead-5629-429d-bede-8154f3fae96d"
+   },
+   {
+    "name": "Magmakin Artillerist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "2ac26341-a100-424d-be84-33fbbf1b4078"
+   },
+   {
+    "name": "Mischievous Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "20d89cec-528b-4b2a-87db-e11ce0000622"
+   },
+   {
+    "name": "Nimble Obstructionist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "832426d7-be22-4092-b614-7fa417af03bd"
+   },
+   {
+    "name": "Psychosis Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89bfac37-0007-4e24-92e2-7a2447d02f67"
+   },
+   {
+    "name": "Rampaging War Mammoth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "dc13dbf0-c0ff-4c76-96c6-d3ee88ab2fce"
+   },
+   {
+    "name": "Rielle, the Everwise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.91,
+    "id": "5f03c944-1929-4cb2-a373-d57eefa29ed1"
+   },
+   {
+    "name": "Rooting Moloch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "cc2fd581-5cf8-4154-90dd-922afddcd556"
+   },
+   {
+    "name": "Savai Thundermane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "73d3925c-cf7d-4546-bc70-33f04d4b7566"
+   },
+   {
+    "name": "Scrounging Skyray",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "d60bece3-6f63-4d9e-bca0-cef2d38f1472"
+   },
+   {
+    "name": "Spellpyre Phoenix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "f492c4f5-27b7-4f09-a3af-2fb1aeac50d5"
+   },
+   {
+    "name": "Splendor Mare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "535ccc75-b24e-4071-b6a0-fc5267a454e3"
+   },
+   {
+    "name": "Valiant Rescuer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "a2b13ff6-67e9-4760-aef4-a8548ea44344"
+   },
+   {
+    "name": "Vizier of Tumbling Sands",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "a9aef509-50f0-4848-87d5-3c169453186f"
+   },
+   {
+    "name": "Yidaro, Wandering Monster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "b540c7c6-5b9e-4606-ac84-e583a62a3647"
+   },
+   {
+    "name": "Astral Drift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "07a2c7fa-7aea-4da4-b7d5-9c24f5024c74"
+   },
+   {
+    "name": "Astral Slide",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": null,
+    "id": "ba089228-135a-421b-b932-26b86e555b78"
+   },
+   {
+    "name": "Cast Out",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "4b491874-4be1-496a-bf04-abe1f5af4482"
+   },
+   {
+    "name": "Crystalline Resonance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "93f20664-c3d0-4dbd-93dc-4f69a0cbff46"
+   },
+   {
+    "name": "Drake Haven",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "e2502a3a-2c1d-490e-b958-969dfc7f875a"
+   },
+   {
+    "name": "Lightning Rift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "d1b731b2-70cb-4e94-8c9a-d694f617a521"
+   },
+   {
+    "name": "New Perspectives",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "286be1fb-8ed2-4228-9df8-0ea413714778"
+   },
+   {
+    "name": "Ominous Seas",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.44,
+    "id": "ce8965f2-756a-4461-a643-db024a11c2de"
+   },
+   {
+    "name": "Reconnaissance Mission",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9fdd83d4-b473-498f-b45e-174f025e1259"
+   },
+   {
+    "name": "Tectonic Reformation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "656c3e32-8928-4b99-b79c-5761c592aa3d"
+   },
+   {
+    "name": "Unpredictable Cyclone",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "3a0462f6-a027-43c0-8e01-c0591d9a45d9"
+   },
+   {
+    "name": "Akroma's Blessing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": null,
+    "id": "be43fdd6-917e-4a49-a9b8-d1673b421dce"
+   },
+   {
+    "name": "Angelsong",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "dfdf70c7-49e2-4f6a-99e2-075aa826de60"
+   },
+   {
+    "name": "Censor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "4cb4e315-1a77-479a-9f15-fb23575de805"
+   },
+   {
+    "name": "Choking Tethers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "36921141-85d5-4f74-849f-b018b1a2645e"
+   },
+   {
+    "name": "Complicate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "33f69670-e494-42b8-9148-fe105ec61aa0"
+   },
+   {
+    "name": "Countervailing Winds",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "de1c0ef3-b32c-403a-93cb-29cf05795711"
+   },
+   {
+    "name": "Forsake the Worldly",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "cca4e95e-f14e-4cfa-918a-cfb15f912293"
+   },
+   {
+    "name": "Hieroglyphic Illumination",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "0bd05638-d621-4967-b7e3-63121c88f18b"
+   },
+   {
+    "name": "Neutralize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "0430da3c-9460-4b62-ae28-2e7e6f4d06a4"
+   },
+   {
+    "name": "Radiant's Judgment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "5abbdd37-dc24-4bf7-808e-6354af7d7ec6"
+   },
+   {
+    "name": "Shredded Sails",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "8b10219a-aa72-4431-9a6a-984109a605c8"
+   },
+   {
+    "name": "Starstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.62,
+    "id": "728b356a-e2ec-4c44-bd0a-bb9a5427a1ad"
+   },
+   {
+    "name": "Zenith Flare",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "0efac1ed-3f01-487c-86be-8239568b4425"
+   },
+   {
+    "name": "Akroma's Vengeance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.41,
+    "id": "e45b4cba-cd60-4491-a334-30976d0990b7"
+   },
+   {
+    "name": "Boon of the Wish-Giver",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "6273a59d-8ae2-4569-b145-517819ff9a7f"
+   },
+   {
+    "name": "Decree of Justice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "21637fbe-d9d3-4d5b-a361-0687385d4738"
+   },
+   {
+    "name": "Dismantling Wave",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "39e7bb05-96df-4e76-90a6-3f3625b7965a"
+   },
+   {
+    "name": "Migratory Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "e8c8f35e-faa8-4537-b320-c84ebe8e71e4"
+   },
+   {
+    "name": "Slice and Dice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "dad077c9-abc7-4296-a5d1-9441aa6c38c0"
+   },
+   {
+    "name": "Spectacular Pileup",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.32,
+    "id": "a24a6309-0e69-45f0-a9ff-44d4997e7e4d"
+   },
+   {
+    "name": "Sweltering Suns",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f11cd406-c6ae-4018-ae45-4e5577aa82ae"
+   }
+  ],
+  "curve": [
+   5,
+   1,
+   17,
+   20,
+   7,
+   5,
+   3,
+   5
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 23,
+   "Encantamentos": 11,
+   "Mágicas instantâneas": 13,
+   "Feitiços": 8
+  },
+  "usd": 28,
+  "priced": 77
+ },
+ "upgrades": [
+  {
+   "name": "Teferi's Ageless Insight",
+   "id": "b4077e58-a497-4c8f-8e58-919c3204ad52",
+   "usd": 5.75,
+   "cmc": 4,
+   "type": "Legendary Enchantment",
+   "synergy": 0.58,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Monument to Endurance",
+   "id": "d21433ba-0a14-42bc-ad0b-a4ef823a3295",
+   "usd": 14.22,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.54,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "The Locust God",
+   "id": "7e599847-8ab0-4fd6-b2c0-cb44a7669aa5",
+   "usd": 6.61,
+   "cmc": 6,
+   "type": "Legendary Creature — God",
+   "synergy": 0.51,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Surly Badgersaur",
+   "id": "7ba507e2-fe5e-4947-aada-20184aa09700",
+   "usd": 15.18,
+   "cmc": 4,
+   "type": "Creature — Badger Dinosaur",
+   "synergy": 0.49,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Brallin, Skyshark Rider",
+   "id": "9b4fdcd5-5346-46a8-b1a4-84ddb74089e0",
+   "usd": 8.94,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Shaman",
+   "synergy": 0.49,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Blasted Landscape",
+   "id": "55776293-fde5-481e-a069-31721866a7d7",
+   "usd": 1.55,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.44,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Shabraz, the Skyshark",
+   "id": "9955d172-0b24-4c61-9dee-c935a1f26da2",
+   "usd": 4.87,
+   "cmc": 5,
+   "type": "Legendary Creature — Shark Bird",
+   "synergy": 0.42,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Decree of Silence",
+   "id": "f2fc46e2-5e19-4999-a4cd-1e84697066c1",
+   "usd": 20.82,
+   "cmc": 8,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2020",
+   "setCode": "c20",
+   "released": "2020-04-17",
+   "artist": "Randy Vargas",
+   "illustration": "c446d6b6-dad9-4713-90e1-db942d56533c",
+   "usd": 0.44,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c20/7/gavi-nest-warden?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg?1783931232",
+     "large": "https://cards.scryfall.io/large/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg?1783931232",
+     "png": "https://cards.scryfall.io/png/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.png?1783931232",
+     "art": "https://cards.scryfall.io/art_crop/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg?1783931232",
+     "border": "https://cards.scryfall.io/border_crop/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg?1783931232"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Gavi lidera um deck branco, azul e vermelho (Jeskai) de Dinossauros que vence com um exército de criaturas, comprando muitas cartas. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Gavi custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Nimble Obstructionist, Astral Drift, Fluctuator."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Nimble Obstructionist",
+   "Astral Drift",
+   "Fluctuator",
+   "Tectonic Reformation"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "6 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 6
+   },
+   {
+    "id": "counter",
+    "title": "Anula mágicas",
+    "text": "5 cartas impedem que as mágicas dos oponentes funcionem.",
+    "n": 5
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "12 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 12
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 6
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 6,
+   "removal": 12,
+   "wipe": 6,
+   "counter": 5,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "O primeiro reciclar de cada turno (descartar uma carta para comprar outra) é de graça. Na segunda carta comprada em cada turno, você cria um dinossauro-gato 2/2.",
+   "use": "Encha o deck de cartas com reciclar. Troque uma por turno de graça e ganhe uma criatura a cada segunda compra."
+  }
+ }
+}

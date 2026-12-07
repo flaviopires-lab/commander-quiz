@@ -1,0 +1,860 @@
+{
+ "name": "Daxos, Blessed by the Sun",
+ "slug": "daxos-blessed-by-the-sun",
+ "colors": [
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 975,
+ "type": "Legendary Enchantment Creature — Demigod",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/f/0fd2adb3-a6f4-448e-af2a-15ca92b1de63.jpg?1783931602",
+  "art": "https://cards.scryfall.io/art_crop/front/0/f/0fd2adb3-a6f4-448e-af2a-15ca92b1de63.jpg?1783931602",
+  "small": "https://cards.scryfall.io/small/front/0/f/0fd2adb3-a6f4-448e-af2a-15ca92b1de63.jpg?1783931602"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 21,
+ "strategies": {
+  "tokens": 0.34
+ },
+ "motors": {
+  "counters": 0.13,
+  "permanents": 0.11,
+  "lifegain": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "Tokens",
+  "+1/+1 Counters",
+  "Enchantress",
+  "Devotion",
+  "Angels"
+ ],
+ "oracle": "Daxos's toughness is equal to your devotion to white. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)\nWhenever another creature you control enters or dies, you gain 1 life.",
+ "manaCost": "{W}{W}",
+ "scryfall": "https://scryfall.com/card/thb/9/daxos-blessed-by-the-sun?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/daxos-blessed-by-the-sun",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Heliod, Sun-Crowned",
+  "Linden, the Steadfast Queen",
+  "Trostani, Selesnya's Voice",
+  "Karlov of the Ghost Council",
+  "Amalia Benavides Aguirre",
+  "Lathiel, the Bounteous Dawn"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Altar of the Pantheon",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "e1f2a587-443d-4626-a6f6-9a26838a42b1"
+   },
+   {
+    "name": "Angel's Feather",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.53,
+    "id": "69cf2f25-dc3e-457d-9d50-22a966a20d5e"
+   },
+   {
+    "name": "Bark of Doran",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "98210276-1b85-4db5-8ab4-ecb08f5d2ee2"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Pristine Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6b6307f3-bc63-463c-8ffc-a8b8b829e5d7"
+   },
+   {
+    "name": "Desert of the True",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8d8c5284-7f56-46e5-8226-1e5cedf2aeb9"
+   },
+   {
+    "name": "Plains",
+    "qty": 33,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Anointed Chorister",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "9c977c67-b0c0-40b0-b129-28de094aaf40"
+   },
+   {
+    "name": "Anointer Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "4f922231-bf41-47d3-8fa3-13b9baf4a0f3"
+   },
+   {
+    "name": "Attended Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "6ca80b5a-3943-41ca-8cd1-8e3db1b2a1c8"
+   },
+   {
+    "name": "Auramancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d0957032-6d98-4cac-889b-890e9bfe1f86"
+   },
+   {
+    "name": "Basri's Acolyte",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "b13835ab-c082-4d93-9ea4-344ef6479710"
+   },
+   {
+    "name": "Celestial Unicorn",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "92663b89-488b-4b8e-82b7-a998ec99256d"
+   },
+   {
+    "name": "Distinguished Conjurer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "5ed5bc3d-4056-40b0-a47a-2841692614b3"
+   },
+   {
+    "name": "Elite Interceptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "2970683e-e69c-42cb-a067-34abd56fb42b"
+   },
+   {
+    "name": "Evangel of Heliod",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "ccc00c82-7c2a-4699-8058-e57f690ece96"
+   },
+   {
+    "name": "Farsight Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "5949bb9a-b4e8-4992-a12d-8e31953aff0d"
+   },
+   {
+    "name": "Gideon's Company",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "a0a64d2e-8b89-4642-84c2-b01dfe11312e"
+   },
+   {
+    "name": "Goldnight Redeemer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "9396d218-35e4-4457-9f3a-18bae368b526"
+   },
+   {
+    "name": "Healer's Flock",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "b93b5429-8512-4ab6-9ecd-fa270e0144f3"
+   },
+   {
+    "name": "Heron of Hope",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "fa7e6933-5c64-4fcd-bb7f-740767a149cb"
+   },
+   {
+    "name": "Hunted Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "8c31b8e5-2349-4119-9dc2-3e41c5364a78"
+   },
+   {
+    "name": "Impassioned Orator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "696d6c4b-69d7-498b-87d4-0a03b16cc971"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Kinscaer Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "333bf101-14e8-4753-99bc-9174f42c4122"
+   },
+   {
+    "name": "Knight of Dawn's Light",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "b7c7a54e-4df6-4745-8bae-aeefda934d82"
+   },
+   {
+    "name": "Kor Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "87c37e46-a961-4739-8893-f783013e2be6"
+   },
+   {
+    "name": "Lifecreed Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "ca543405-5e12-48a0-9a77-082ac9bcb2f2"
+   },
+   {
+    "name": "Lita, Little Orphan Amphibian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "9fbaabb5-e981-4cbf-888c-46449412711f"
+   },
+   {
+    "name": "Lunarch Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "438e3302-daf9-436b-8b08-24b3f33295f6"
+   },
+   {
+    "name": "Mentor of the Meek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 4.64,
+    "id": "05b6a101-4d12-4f50-8f02-5c778e08b149"
+   },
+   {
+    "name": "Nykthos Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "8885ac9f-5dfd-4a3b-847e-90252a2ef631"
+   },
+   {
+    "name": "Restoration Specialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "63682db3-1a56-4d8e-a9b7-04465a577518"
+   },
+   {
+    "name": "Serene Steward",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "702f5dd4-4dc7-4e2c-a30b-9286499433d8"
+   },
+   {
+    "name": "Soulmender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "31b83ffd-bd08-48c6-98a3-811abc203f60"
+   },
+   {
+    "name": "Speakeasy Server",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "64a98130-bfc2-4bf8-9226-f9f495756b2d"
+   },
+   {
+    "name": "Unruly Mob",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "5f48622a-abf3-407f-921f-77c29d59ba8e"
+   },
+   {
+    "name": "Abiding Grace",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "db113c47-c403-4c7f-9fa9-212c977df8d1"
+   },
+   {
+    "name": "Angelic Gift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "84d56684-644f-443b-937d-356d6c648644"
+   },
+   {
+    "name": "Ashes of the Abhorrent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.71,
+    "id": "4e8eb264-dadb-440c-af85-273e755f1db6"
+   },
+   {
+    "name": "Dawn of Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf2a9e82-8670-4b7f-b5f0-8e10f8aeff1c"
+   },
+   {
+    "name": "Griffin Aerie",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6ea1ee60-5644-4f78-913d-32c36065957f"
+   },
+   {
+    "name": "Omen of the Sun",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "157e4f28-d1b1-41e4-a2f1-6613a952bca2"
+   },
+   {
+    "name": "Path of Bravery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6d389a05-2e1a-471d-a865-1c3b68a03e01"
+   },
+   {
+    "name": "Retreat to Emeria",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "9f18221f-e900-48ef-9b8e-e8ee52b31939"
+   },
+   {
+    "name": "Search the Premises",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "c7529863-4a2c-4ce5-a6ae-40fb692a74ce"
+   },
+   {
+    "name": "Stasis Snare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "ce41e348-44c2-47f8-8e7d-da2e4d16d648"
+   },
+   {
+    "name": "Sunbond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "9f14bbff-8a3c-4aa0-a5aa-0dd6cb23b2a3"
+   },
+   {
+    "name": "Awe Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "a5cd231b-7891-42b5-b5de-5112d1230c37"
+   },
+   {
+    "name": "Battlefield Promotion",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "b82cbb2f-f0b4-4181-a67b-22ff06726313"
+   },
+   {
+    "name": "Congregate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "1e73f893-b8ab-4c1f-821a-c7dc8de99351"
+   },
+   {
+    "name": "Dazzling Reflection",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.07,
+    "id": "f77977e8-25d8-4531-a6fc-8c46e6904670"
+   },
+   {
+    "name": "Desperate Lunge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b9e27283-7035-4af0-ab29-63ca6ea96f01"
+   },
+   {
+    "name": "Invoke the Divine",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7213d9e1-e9c6-45d8-bb7f-336c41e7b6f7"
+   },
+   {
+    "name": "Raise the Alarm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "81d3e5c5-6531-48e7-9dd6-2db519dd61b1"
+   },
+   {
+    "name": "Rally for the Throne",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "548d7ff0-70b6-4221-b50b-3ee8547e1b0a"
+   },
+   {
+    "name": "Revitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a5ae9732-9332-4f53-8608-52ecea32c5d2"
+   },
+   {
+    "name": "Riot Control",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "d7886607-86db-4221-8752-296104aaaef2"
+   },
+   {
+    "name": "You're Confronted by Robbers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "f76e5d23-a45f-4100-8638-fce33f290fc6"
+   },
+   {
+    "name": "Captain's Call",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "0c7ed7e0-0e80-44d3-a7af-b4c321239df8"
+   },
+   {
+    "name": "Dawn to Dusk",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "605ad738-1f3e-47c2-b6cb-f79d2f6c16f1"
+   },
+   {
+    "name": "Fumigate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "976f6850-e646-4b51-a103-25240658672d"
+   },
+   {
+    "name": "Gather the Townsfolk",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "81bd1cd0-fa8c-4e93-aebe-dfde70ac002b"
+   },
+   {
+    "name": "Sanctify",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "880e071a-6d6c-41c4-b2eb-c9e6626d0c7f"
+   },
+   {
+    "name": "Sworn Companions",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.06,
+    "id": "2ccfa5c1-69f9-4351-aba3-883fe92c9b98"
+   }
+  ],
+  "curve": [
+   2,
+   6,
+   25,
+   17,
+   10,
+   1,
+   3,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 5,
+   "Terrenos": 35,
+   "Criaturas": 31,
+   "Encantamentos": 11,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 6
+  },
+  "usd": 21,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Soul Warden",
+   "id": "d96266b3-a7cb-40ce-a328-ac13719fe5f0",
+   "usd": 5.1,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.43,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cleric Class",
+   "id": "47ce8b7e-d8e1-489a-a69e-99089eeb8739",
+   "usd": 2.19,
+   "cmc": 1,
+   "type": "Enchantment — Class",
+   "synergy": 0.41,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Soul's Attendant",
+   "id": "3223c0ac-cc22-4886-8919-11273b477cc7",
+   "usd": 9.09,
+   "cmc": 1,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.36,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ajani's Welcome",
+   "id": "c9045fcb-b633-4c35-8058-6234311551ae",
+   "usd": 3.03,
+   "cmc": 1,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Voice of the Blessed",
+   "id": "62534128-2a85-4a36-bc7b-e4f4c51fa1f6",
+   "usd": 2,
+   "cmc": 2,
+   "type": "Creature — Spirit Cleric",
+   "synergy": 0.37,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Linden, the Steadfast Queen",
+   "id": "e0bb07cd-9b74-4ba7-8089-27a565d74197",
+   "usd": 0.48,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Noble",
+   "synergy": 0.36,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Suture Priest",
+   "id": "430b96aa-7bb0-4d2b-b265-9c4987db28a2",
+   "usd": 4.14,
+   "cmc": 2,
+   "type": "Creature — Phyrexian Cleric",
+   "synergy": 0.32,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Angel of Vitality",
+   "id": "c279947e-168f-4af5-902b-aba724f52b8a",
+   "usd": 0.46,
+   "cmc": 3,
+   "type": "Creature — Angel",
+   "synergy": 0.31,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Darien, King of Kjeldor",
+    "Daxos, Blessed by the Sun",
+    "Blasting Station"
+   ],
+   "results": [
+    "Infinite lifegain",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "413-671-1981"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826",
+   "large": "https://cards.scryfall.io/large/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826",
+   "png": "https://cards.scryfall.io/png/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.png?1783916826",
+   "art": "https://cards.scryfall.io/art_crop/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826",
+   "border": "https://cards.scryfall.io/border_crop/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Jason A. Engle"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Jason A. Engle",
+   "illustration": "40954cbf-610b-4d9a-b6d1-7ee7d43284de",
+   "usd": 357.5,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/132z/daxos-blessed-by-the-sun?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826",
+     "large": "https://cards.scryfall.io/large/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826",
+     "png": "https://cards.scryfall.io/png/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.png?1783916826",
+     "art": "https://cards.scryfall.io/art_crop/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826",
+     "border": "https://cards.scryfall.io/border_crop/front/3/5/353a4398-5b8e-48bd-985b-62c8f33110e0.jpg?1783916826"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2021-02-05",
+   "artist": "Jason A. Engle",
+   "illustration": "536efd6d-4d21-4c61-8e34-5cfda7037c42",
+   "usd": 1.2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/THB-258/daxos-blessed-by-the-sun?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/3/03970f12-e849-4312-848e-0b03677e20bc.jpg?1783928097",
+     "large": "https://cards.scryfall.io/large/front/0/3/03970f12-e849-4312-848e-0b03677e20bc.jpg?1783928097",
+     "png": "https://cards.scryfall.io/png/front/0/3/03970f12-e849-4312-848e-0b03677e20bc.png?1783928097",
+     "art": "https://cards.scryfall.io/art_crop/front/0/3/03970f12-e849-4312-848e-0b03677e20bc.jpg?1783928097",
+     "border": "https://cards.scryfall.io/border_crop/front/0/3/03970f12-e849-4312-848e-0b03677e20bc.jpg?1783928097"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "The List",
+   "setCode": "plst",
+   "released": "2024-08-02",
+   "artist": "Lius Lasahido",
+   "illustration": "08942e0a-1a8b-41d1-a039-47fbbf026c6e",
+   "usd": 0.27,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/plst/THB-9/daxos-blessed-by-the-sun?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/d/7d537390-eb24-446d-90b8-3857a90dea40.jpg?1783910468",
+     "large": "https://cards.scryfall.io/large/front/7/d/7d537390-eb24-446d-90b8-3857a90dea40.jpg?1783910468",
+     "png": "https://cards.scryfall.io/png/front/7/d/7d537390-eb24-446d-90b8-3857a90dea40.png?1783910468",
+     "art": "https://cards.scryfall.io/art_crop/front/7/d/7d537390-eb24-446d-90b8-3857a90dea40.jpg?1783910468",
+     "border": "https://cards.scryfall.io/border_crop/front/7/d/7d537390-eb24-446d-90b8-3857a90dea40.jpg?1783910468"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Daxos lidera um deck mono-branco que vence com um exército de criaturas, ganhando vida a cada turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Daxos custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Ajani's Pridemate, Impassioned Orator, Griffin Aerie."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Ajani's Pridemate",
+   "Impassioned Orator",
+   "Griffin Aerie",
+   "Lunarch Veteran"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 35 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 39
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "14 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 14,
+   "lifegain": 39
+  },
+  "ability": {
+   "does": "Resistência igual à devoção ao branco. Criaturas suas que entram ou morrem dão 1 de vida.",
+   "use": "Jogue muitas criaturas e ganhe vida aos poucos."
+  }
+ }
+}

@@ -1,0 +1,953 @@
+{
+ "name": "Faldorn, Dread Wolf Herald",
+ "slug": "faldorn-dread-wolf-herald",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 5510,
+ "type": "Legendary Creature — Human Druid",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.jpg?1783922519",
+  "art": "https://cards.scryfall.io/art_crop/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.jpg?1783922519",
+  "small": "https://cards.scryfall.io/small/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.jpg?1783922519"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 45,
+ "strategies": {
+  "tokens": 0.93,
+  "stompy": 0.21,
+  "burn": 0.14,
+  "combo": 0.12,
+  "spells": 0.13,
+  "chaos": 0.15
+ },
+ "motors": {
+  "draw": 0.3,
+  "landfall": 0.08,
+  "counters": 0.05
+ },
+ "table": {
+  "aggro": 0.27,
+  "engine": 0.21
+ },
+ "tribes": {},
+ "topTags": [
+  "Exile",
+  "Tokens",
+  "Cascade",
+  "Wolves",
+  "Impulse Draw",
+  "Aggro"
+ ],
+ "oracle": "Whenever you cast a spell from exile or a land you control enters from exile, create a 2/2 green Wolf creature token.\n{1}, {T}, Discard a card: Exile the top card of your library. You may play it this turn.",
+ "manaCost": "{1}{R}{G}",
+ "scryfall": "https://scryfall.com/card/clb/647/faldorn-dread-wolf-herald?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/faldorn-dread-wolf-herald",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Prosper, Tome-Bound",
+  "Pia Nalaar, Consul of Revival",
+  "Rocco, Street Chef",
+  "Laelia, the Blade Reforged",
+  "Neyali, Suns' Vanguard",
+  "Rashmi and Ragavan"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Chaos Wand",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "67eb6ab9-d264-4ec6-9dac-3b16ee8c9ec0"
+   },
+   {
+    "name": "Gruul Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "ed1adca8-9386-42b0-ac6b-699394ac7969"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Castle Embereth",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "337f2d97-b317-4c10-b151-7acccf38fca8"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Highland Forest",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "59f64a32-c364-4750-94ed-d4d71c1a3511"
+   },
+   {
+    "name": "Kessig Wolf Run",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "32da0d6c-64dd-4aec-b63e-953e96164603"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mosswort Bridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "fbf2148a-e8d8-453f-9901-2941bf0d15d4"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Rugged Highlands",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "6ae312e8-a90d-4044-a7b3-b821f1ba09eb"
+   },
+   {
+    "name": "Spinerock Knoll",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.69,
+    "id": "11e4ba4b-62d1-43ed-82e8-cd45d7a62c65"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Beanstalk Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.29,
+    "id": "71096773-69dd-4fb7-a088-e0fe096eaf6b"
+   },
+   {
+    "name": "Bloodbraid Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "bb6a56ec-4b16-46d4-a1fc-4688e7a89574"
+   },
+   {
+    "name": "Bonecrusher Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "b5b71cd2-de35-451f-b16e-2e3936169407"
+   },
+   {
+    "name": "Conspiracy Theorist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "dd6797f7-ecc4-4c45-b1e4-26963a1614dc"
+   },
+   {
+    "name": "Containment Construct",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "feb09084-0fdb-4226-b536-56d856354b5a"
+   },
+   {
+    "name": "Durnan of the Yawning Portal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "53f287c1-bd17-43fd-b0e3-b52472b0aa70"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Embereth Shieldbreaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.17,
+    "id": "e2f789b3-3274-4a93-b44b-fabc44c1833c"
+   },
+   {
+    "name": "End-Raze Forerunners",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.76,
+    "id": "47a74813-6d8b-4b11-8a5e-5b83d2d98c34"
+   },
+   {
+    "name": "Etali, Primal Storm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.69,
+    "id": "b6af9894-95b5-4c8e-902f-a9ba70f02e4a"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Green Slime",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.09,
+    "id": "b1beaaae-9406-4beb-8e74-d278822434c7"
+   },
+   {
+    "name": "Heartwood Crafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "910a1f41-17fd-4ab0-9597-7151e79dc760"
+   },
+   {
+    "name": "Hugs, Grisly Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.45,
+    "id": "f09d7f4a-c947-4389-befa-1d547d0d1237"
+   },
+   {
+    "name": "Konstrari Improviser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "42e28bd2-486b-45d4-8840-6e33c19c2d57"
+   },
+   {
+    "name": "Laelia, the Blade Reforged",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.63,
+    "id": "2cb16354-1211-4230-90e2-4858ba68f348"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Master of the Wild Hunt",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.19,
+    "id": "3c56fda1-d286-46b1-9617-4f7c430abb79"
+   },
+   {
+    "name": "Nightpack Ambusher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.15,
+    "id": "2c9b1f70-9861-4c66-a52f-c40002679e75"
+   },
+   {
+    "name": "Party Thrasher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "249e9908-969c-4981-a879-4f8e844785fd"
+   },
+   {
+    "name": "Pyre Rhymer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "2b0ebea0-86de-4da4-9fe8-dacc1e75c161"
+   },
+   {
+    "name": "Runebound Wolf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8e220cc1-e13f-48da-b59b-91a556829ea5"
+   },
+   {
+    "name": "Sarulf's Packmate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "6061113e-7dd8-4739-b4dd-55bb7f9e39a2"
+   },
+   {
+    "name": "Savvy Trader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.87,
+    "id": "118f25cf-faa6-4d60-a156-27bf7aedf7eb"
+   },
+   {
+    "name": "Sweet-Gum Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.44,
+    "id": "2d3c6325-450d-47f3-a69b-cdfc25ae65e6"
+   },
+   {
+    "name": "Tectonic Giant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "4134a2aa-623c-49fc-bd87-26b861860ad5"
+   },
+   {
+    "name": "Tlincalli Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.75,
+    "id": "45b5d677-ff77-47ce-8612-bae70c326e4e"
+   },
+   {
+    "name": "Torgal, A Fine Hound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "0f5725aa-42bb-4dfd-9c15-135b38b33da3"
+   },
+   {
+    "name": "Tovolar, Dire Overlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "f953fad3-0cd1-48aa-8ed9-d7d2e293e6e2"
+   },
+   {
+    "name": "Woodwork Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "7d17f7e3-7b63-4674-9024-4fd1827f40ec"
+   },
+   {
+    "name": "Bigger on the Inside",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.79,
+    "id": "8d1178ac-35b9-4086-8ad4-6c629d976ce2"
+   },
+   {
+    "name": "Howling Moon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.69,
+    "id": "ca50b6a5-2e58-4de3-b0e1-0b33536f69a6"
+   },
+   {
+    "name": "Howlpack Resurgence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "c0dc4c08-ed18-454b-b061-8901c253005c"
+   },
+   {
+    "name": "Journey to the Lost City",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "967b19ce-062d-470c-8716-425a8dec0e18"
+   },
+   {
+    "name": "Outpost Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "a9f75fce-f0a1-4dec-982d-a86925c6e9d4"
+   },
+   {
+    "name": "Stolen Strategy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "6e37dde2-2ad4-46c6-ab69-8487f8a2bdb6"
+   },
+   {
+    "name": "Valakut Exploration",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.82,
+    "id": "18cb7bf6-9c7c-4e62-a678-7b75862e2f64"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Demon Bolt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "3c43bf24-399e-407a-a563-bb04f93a0497"
+   },
+   {
+    "name": "Natural Reclamation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "70c4fc42-e5c6-438b-a4b7-1f77e818597f"
+   },
+   {
+    "name": "Opera Love Song",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0343916d-1b65-4e95-aef1-e72dbcebf0c4"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 2.73,
+    "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146"
+   },
+   {
+    "name": "Xenagos, the Reveler",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 1.54,
+    "id": "edfd90ee-a142-4a80-b383-802bbee2cef1"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Escape to the Wilds",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "889cdc42-fae3-4dda-9cf0-697730ef00e3"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Glimpse the Impossible",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "133ad0dd-5b61-4c38-9264-0b0e75b95d95"
+   },
+   {
+    "name": "Hex Magic",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "259bed47-1950-43ae-8efd-3009537529a8"
+   },
+   {
+    "name": "Ignite the Future",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.48,
+    "id": "58e82d3c-a7ec-4e0d-a17e-51ebd2f3f331"
+   },
+   {
+    "name": "Light Up the Stage",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "912b94c9-7200-452d-940f-df0a7cceb377"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Search for Tomorrow",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "4a0c73a9-38a2-4a3d-938e-b81ba166f0ff"
+   },
+   {
+    "name": "Terramorph",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "1389d46e-956d-4be6-a519-9c8338007715"
+   },
+   {
+    "name": "Throes of Chaos",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "af0fd1ff-3398-45df-b934-07a6b6497998"
+   },
+   {
+    "name": "Venture Forth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "bb4db814-3821-47ea-9e33-0e9f49128a36"
+   },
+   {
+    "name": "Volcanic Torrent",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "bddd4336-ef03-4c4e-9992-02a0548d2d6f"
+   }
+  ],
+  "curve": [
+   4,
+   2,
+   11,
+   18,
+   15,
+   7,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 6,
+   "Planeswalkers": 1,
+   "Feitiços": 14
+  },
+  "usd": 45,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Delayed Blast Fireball",
+   "id": "e59903e3-a344-4218-9d41-8b19a9bc8311",
+   "usd": 14.01,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.73,
+   "inclusion": 0.76,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wild-Magic Sorcerer",
+   "id": "b5de7331-d0c6-46a5-b08d-0e032db63223",
+   "usd": 5.47,
+   "cmc": 4,
+   "type": "Creature — Orc Shaman Sorcerer",
+   "synergy": 0.73,
+   "inclusion": 0.75,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Passionate Archaeologist",
+   "id": "bd5bbfa6-e5f4-413d-b132-ebae32d38657",
+   "usd": 16.31,
+   "cmc": 2,
+   "type": "Legendary Enchantment — Background",
+   "synergy": 0.65,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nalfeshnee",
+   "id": "b7717617-706a-4338-a207-dd8c08feb1c3",
+   "usd": 8.12,
+   "cmc": 6,
+   "type": "Creature — Beast Demon",
+   "synergy": 0.59,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Jeska's Will",
+   "id": "767828bb-5e2d-4bf6-b859-bafe9cb4d4ed",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.51,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nature's Lore",
+   "id": "6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d",
+   "usd": 1.87,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.32,
+   "inclusion": 0.69,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Three Visits",
+   "id": "99bf792f-963e-4509-8d3c-7db129c6a77f",
+   "usd": 5.43,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.35,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Urabrask, Heretic Praetor",
+   "id": "d9a4ec18-1da4-43c6-a79a-03fbd4aef3db",
+   "usd": 1.52,
+   "cmc": 5,
+   "type": "Legendary Creature — Phyrexian Praetor",
+   "synergy": 0.44,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Faldorn, Dread Wolf Herald",
+    "Eternal Scourge",
+    "Ashnod's Altar",
+    "Mimic Vat"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite creature tokens",
+    "Infinite death triggers"
+   ],
+   "id": "1806-2034-2382-3943"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525",
+   "large": "https://cards.scryfall.io/large/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525",
+   "png": "https://cards.scryfall.io/png/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.png?1783922525",
+   "art": "https://cards.scryfall.io/art_crop/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525",
+   "border": "https://cards.scryfall.io/border_crop/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525"
+  },
+  "set": "Commander Legends: Battle for Baldur's Gate",
+  "artist": "Jason A. Engle"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Jason A. Engle",
+   "illustration": "2750ba2b-9ff2-4a52-878c-20c5f711dea1",
+   "usd": 5.73,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/641/faldorn-dread-wolf-herald?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525",
+     "large": "https://cards.scryfall.io/large/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525",
+     "png": "https://cards.scryfall.io/png/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.png?1783922525",
+     "art": "https://cards.scryfall.io/art_crop/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525",
+     "border": "https://cards.scryfall.io/border_crop/front/6/b/6ba78cd7-a3b6-4ef2-b6b7-3416c0ba61f1.jpg?1783922525"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends: Battle for Baldur's Gate",
+   "setCode": "clb",
+   "released": "2022-06-10",
+   "artist": "Jason A. Engle",
+   "illustration": "2750ba2b-9ff2-4a52-878c-20c5f711dea1",
+   "usd": 5,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/clb/647/faldorn-dread-wolf-herald?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.jpg?1783922519",
+     "large": "https://cards.scryfall.io/large/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.jpg?1783922519",
+     "png": "https://cards.scryfall.io/png/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.png?1783922519",
+     "art": "https://cards.scryfall.io/art_crop/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.jpg?1783922519",
+     "border": "https://cards.scryfall.io/border_crop/front/2/1/213e530e-33a9-4358-b43b-4a276a7e7190.jpg?1783922519"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Faldorn lidera um deck vermelho e verde (Gruul) que vence com um exército de criaturas, comprando muitas cartas. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Faldorn custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Laelia, the Blade Reforged, Escape to the Wilds, Light Up the Stage."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Laelia, the Blade Reforged",
+   "Escape to the Wilds",
+   "Light Up the Stage",
+   "Ignite the Future"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 9 cartas da lista também. O campo enche rápido.",
+    "n": 13
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "15 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 15
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 14 cartas da lista também. A mão raramente fica vazia.",
+    "n": 18
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   },
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   },
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 18,
+   "removal": 8,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 15,
+   "tutor": 0,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 13,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Toda vez que você conjura algo do exílio ou um terreno entra vindo do exílio, cria um lobo 2/2. Pagando 1, virando e descartando, exila o topo para jogar no turno.",
+   "use": "Use cartas que jogam do exílio. Cada uma traz um lobo junto."
+  }
+ }
+}

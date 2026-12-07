@@ -1,0 +1,951 @@
+{
+ "name": "Squall, Gunblade Duelist",
+ "slug": "squall-gunblade-duelist",
+ "colors": [
+  "B",
+  "R",
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 2793,
+ "type": "Legendary Creature — Human Mercenary",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+  "art": "https://cards.scryfall.io/art_crop/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+  "small": "https://cards.scryfall.io/small/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 73,
+ "strategies": {
+  "tokens": 0.72,
+  "voltron": 0.23,
+  "combat": 1,
+  "poison": 0.06,
+  "burn": 0.54,
+  "control": 0.05,
+  "chaos": 0.06
+ },
+ "motors": {
+  "permanents": 0.23
+ },
+ "table": {
+  "aggro": 0.46,
+  "reactive": 0.05,
+  "politics": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Forced Combat",
+  "Tokens",
+  "Burn",
+  "Aggro",
+  "Attack Triggers",
+  "Equipment"
+ ],
+ "oracle": "First strike\nAs Squall enters, choose a number.\nWhenever one or more creatures attack one of your opponents, if any of those creatures have power or toughness equal to the chosen number, Squall deals damage equal to its power to defending player.",
+ "manaCost": "{R}{W}{B}",
+ "scryfall": "https://scryfall.com/card/fic/453/squall-gunblade-duelist?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/squall-gunblade-duelist",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Isshin, Two Heavens as One",
+  "Alesha, Who Smiles at Death",
+  "Caesar, Legion's Emperor",
+  "Aurelia, the Law Above",
+  "Commissar Severina Raine",
+  "Kelsien, the Plague"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Chainsaw",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.01,
+    "id": "54e0c2cd-fa5f-427d-8e15-6066f002a8e3"
+   },
+   {
+    "name": "Champion's Helm",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "91485ae9-f2bc-4c6a-8325-cb88632416f8"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Skullclamp",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 4.35,
+    "id": "e1da8b79-249b-439a-a0ad-c8784bd716df"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Talisman of Indulgence",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "7e8c867f-172f-4c17-9ca6-6b4aa853f525"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Dragonskull Summit",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "33e29673-5cf3-4b63-b526-0d9865873d64"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Nomad Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "69cb108d-0ab0-46a4-b4f2-a86988b820d3"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rabanastre, Royal City",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "c44c9bbe-f4c6-41cf-b3c3-b943f4011bc1"
+   },
+   {
+    "name": "Rugged Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "6bd21c9e-de16-4ee9-ae16-6e82b490109d"
+   },
+   {
+    "name": "Shadowblood Ridge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "d7af1d6b-ff13-4886-a212-4a6e09153475"
+   },
+   {
+    "name": "Shattered Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "21144c3b-b2da-4b18-9bf5-4d30b137bd49"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Sunscorched Divide",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "eae999f9-9c58-4609-8ade-aca0acf07519"
+   },
+   {
+    "name": "Swamp",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Vault of the Archangel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.73,
+    "id": "8f203f04-bd73-4d88-bb5e-aab63507dbd1"
+   },
+   {
+    "name": "Ball Lightning",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "5f27dbf0-6818-40ea-832d-10686b4c2900"
+   },
+   {
+    "name": "Breena, the Demagogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.75,
+    "id": "599f87c8-643e-4224-93a5-853c0bd4e497"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Chandra's Spitfire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "02a258e6-aab5-42b1-a595-4783489c43c8"
+   },
+   {
+    "name": "Changeling Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.37,
+    "id": "ab499df5-ed76-43ad-81b3-70afd0487ccd"
+   },
+   {
+    "name": "Combat Celebrant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "ee9d77bb-ed05-49d9-8ced-d956101d3c65"
+   },
+   {
+    "name": "Danitha Capashen, Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "21b78c55-20cf-4a65-b50b-2f8093465646"
+   },
+   {
+    "name": "Disciple of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "01ea8333-38a8-4b7b-9f03-c5534df28353"
+   },
+   {
+    "name": "Falkenrath Aristocrat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "57ac7f19-bf6f-4a87-ad39-6eb2553d2202"
+   },
+   {
+    "name": "Garna, Bloodfist of Keld",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "e7fe2e22-ce4e-4406-b03c-efc28e561c81"
+   },
+   {
+    "name": "Gingerbrute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc"
+   },
+   {
+    "name": "Goblin Spymaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.66,
+    "id": "1687ea64-fcc0-4bd8-aa7e-3c893d4ef2a8"
+   },
+   {
+    "name": "Isshin, Two Heavens as One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.63,
+    "id": "a062a004-984e-4b62-960c-af7288f7a3e9"
+   },
+   {
+    "name": "Kami of False Hope",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.07,
+    "id": "44e4f5e6-935e-429f-89b4-4571376f442e"
+   },
+   {
+    "name": "Kardur, Doomscourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9"
+   },
+   {
+    "name": "Lagomos, Hand of Hatred",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "1a6bb0c2-1e3c-48cd-8f10-49f047e0514c"
+   },
+   {
+    "name": "Lightning Skelemental",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "89a397e8-a2c6-4778-9909-9ccf5ca9daf3"
+   },
+   {
+    "name": "Loran of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.05,
+    "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de"
+   },
+   {
+    "name": "Loyal Apprentice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d4d469ea-824b-4eff-82e8-2a0b9b4c0e2d"
+   },
+   {
+    "name": "Loyal Warhound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.52,
+    "id": "f408c5e4-e18d-4e4d-959a-f41df4c3019c"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nelly Borca, Impulsive Accuser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.58,
+    "id": "2ef59aa9-f5e1-413a-869b-d287db95efd0"
+   },
+   {
+    "name": "Scuttling Butler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.09,
+    "id": "0edbece0-8444-4634-a47b-7c88d1b8325e"
+   },
+   {
+    "name": "Seifer, Balamb Rival",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "837a0a26-e32f-42ff-889b-50f7064c4793"
+   },
+   {
+    "name": "Selfless Savior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "6911759c-7177-402c-a95a-f9f46efaf521"
+   },
+   {
+    "name": "Sister Repentia",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "743c5111-9e94-4f08-9c01-92411e8a2317"
+   },
+   {
+    "name": "Squall, SeeD Mercenary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.07,
+    "id": "cc4e5234-fb41-48f7-91f4-039710542bc3"
+   },
+   {
+    "name": "The Jolly Balloon Man",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b16115c3-d2bb-458a-b768-0a61cd512ad2"
+   },
+   {
+    "name": "Tormented Soul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.56,
+    "id": "63492d71-c891-4c70-b050-ceb361e0844d"
+   },
+   {
+    "name": "Curse of Opulence",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 4.15,
+    "id": "494a6f50-9cd3-4bfc-9382-dce4f7047a81"
+   },
+   {
+    "name": "Duelist's Heritage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "166411ca-cbfb-4636-a422-27b53c1faa76"
+   },
+   {
+    "name": "Impact Tremors",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 3.84,
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07"
+   },
+   {
+    "name": "Phyrexian Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.61,
+    "id": "10c09b68-1d92-42da-8d4d-0d60453a6aa7"
+   },
+   {
+    "name": "Rite of the Raging Storm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 1.42,
+    "id": "8f06e3db-ce55-4535-8557-cc52c5fce637"
+   },
+   {
+    "name": "Windcrag Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "235f5564-0928-411f-ade8-53838890f720"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Crackling Doom",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a66e5673-e34b-46e8-a0e4-55f3ee20f99a"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Duelist's Flame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 5.03,
+    "id": "230e997e-3736-4afd-8571-1cc1b1d6ed96"
+   },
+   {
+    "name": "Legion Leadership",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "7676abd9-0a3d-4721-b17b-778d2e3c2e25"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Silverquill Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "3eb73579-f1c6-4762-81d2-9568ab501fac"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Take the Bait",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 6.38,
+    "id": "97425844-dd1b-4f3c-985c-e198e8b9a16b"
+   },
+   {
+    "name": "Call a Surprise Witness",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f5148def-cf1a-460e-8dfd-856103940892"
+   },
+   {
+    "name": "Disrupt Decorum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "72352edf-72b8-4054-a8d1-d35b304b0db6"
+   },
+   {
+    "name": "Fated Clash",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "1370d8b5-bd31-4943-885e-ae6211990561"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Ruinous Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0"
+   },
+   {
+    "name": "Spectacular Showdown",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.9,
+    "id": "ffee18af-1160-46ad-9640-87eac49a5239"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   }
+  ],
+  "curve": [
+   9,
+   12,
+   16,
+   15,
+   8,
+   2,
+   0,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 8
+  },
+  "usd": 73,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Taunt from the Rampart",
+   "id": "ad79ee29-dd86-484f-bd70-8ecd9d90ef75",
+   "usd": 2.17,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.42,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Life of the Party",
+   "id": "30cfd6c9-9eed-493b-bd1d-113cb7935f61",
+   "usd": 7.64,
+   "cmc": 4,
+   "type": "Creature — Elemental",
+   "synergy": 0.34,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Bastion Protector",
+   "id": "1582488a-ad15-487e-9271-6d9330b46fb4",
+   "usd": 0.35,
+   "cmc": 3,
+   "type": "Creature — Human Soldier",
+   "synergy": 0.33,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rinoa, Angel Wing",
+   "id": "6d3909f0-1bd4-476c-af64-cf346eeaab0c",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Lightning, Army of One",
+   "id": "1103da9c-300c-406b-997d-9e5bb7cd02d6",
+   "usd": 10.35,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Soldier",
+   "synergy": 0.32,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vengeful Ancestor",
+   "id": "bcaa3213-6fc9-43c7-9819-657e16a578f1",
+   "usd": 0.46,
+   "cmc": 4,
+   "type": "Creature — Spirit Dragon",
+   "synergy": 0.31,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Maha, Its Feathers Night",
+   "id": "cf3320ec-c4e8-405a-982d-e009c58c9e21",
+   "usd": 17.79,
+   "cmc": 5,
+   "type": "Legendary Creature — Elemental Bird",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Karazikar, the Eye Tyrant",
+   "id": "da46b47b-0156-4a01-b4b1-28526a6826f4",
+   "usd": 8.11,
+   "cmc": 5,
+   "type": "Legendary Creature — Beholder",
+   "synergy": 0.3,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+   "large": "https://cards.scryfall.io/large/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+   "png": "https://cards.scryfall.io/png/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.png?1783904653",
+   "art": "https://cards.scryfall.io/art_crop/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+   "border": "https://cards.scryfall.io/border_crop/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653"
+  },
+  "set": "Final Fantasy Commander",
+  "artist": "Lius Lasahido"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy Commander",
+   "setCode": "fic",
+   "released": "2025-12-05",
+   "artist": "Lius Lasahido",
+   "illustration": "237fcacf-5a80-4796-a9e1-ee8ef52090f0",
+   "usd": 5.14,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fic/453/squall-gunblade-duelist?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+     "large": "https://cards.scryfall.io/large/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+     "png": "https://cards.scryfall.io/png/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.png?1783904653",
+     "art": "https://cards.scryfall.io/art_crop/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653",
+     "border": "https://cards.scryfall.io/border_crop/front/6/8/682b9f3c-960b-4600-b650-eefd588071d3.jpg?1783904653"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Squall lidera um deck branco, preto e vermelho (Mardu) que ganha valor a cada ataque e ataca mais de uma vez por turno, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Squall custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Monte um time que ganha recompensas toda vez que ataca. Cartas que brilham aqui: Seifer, Balamb Rival, Isshin, Two Heavens as One, Windcrag Siege."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ganhe fases de combate extras e ataque várias vezes no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Seifer, Balamb Rival",
+   "Isshin, Two Heavens as One",
+   "Windcrag Siege",
+   "Kardur, Doomscourge"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "extraCombat",
+    "title": "Combates extras",
+    "text": "2 cartas dão fases de ataque a mais no mesmo turno.",
+    "n": 2
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 5,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 1,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 2,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Ao entrar, escolha um número. Quando criaturas atacam um oponente seu, se alguma tiver poder ou resistência igual a ele, Squall causa dano igual ao poder dele ao defensor.",
+   "use": "Escolha um número comum no seu deck. Cada ataque vira dano extra."
+  }
+ }
+}

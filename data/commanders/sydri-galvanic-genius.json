@@ -1,0 +1,949 @@
+{
+ "name": "Sydri, Galvanic Genius",
+ "slug": "sydri-galvanic-genius",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 3127,
+ "type": "Legendary Creature — Human Artificer",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.jpg?1783937043",
+  "art": "https://cards.scryfall.io/art_crop/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.jpg?1783937043",
+  "small": "https://cards.scryfall.io/small/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.jpg?1783937043"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 60,
+ "strategies": {
+  "tokens": 0.09,
+  "control": 0.1,
+  "combo": 0.17
+ },
+ "motors": {
+  "permanents": 1,
+  "lifegain": 0.06
+ },
+ "table": {
+  "engine": 0.07,
+  "reactive": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Vehicles",
+  "Combo",
+  "Control",
+  "Tokens",
+  "Midrange"
+ ],
+ "oracle": "{U}: Target noncreature artifact becomes an artifact creature with power and toughness each equal to its mana value until end of turn.\n{W}{B}: Target artifact creature gains deathtouch and lifelink until end of turn.",
+ "manaCost": "{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/c16/224/sydri-galvanic-genius?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/sydri-galvanic-genius",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Karn, Silver Golem",
+  "Sharuum the Hegemon",
+  "Breya, Etherium Shaper",
+  "Urza, Chief Artificer",
+  "Alela, Artful Provocateur",
+  "Silas Renn, Seeker Adept"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Aerial Surveyor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.04,
+    "id": "7c474f31-336d-44df-a7da-27aefd220e22"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Colossal Plow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "53b1bbce-db5b-41a5-ab0a-22c3cd4cfd8e"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cultivator's Caravan",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "249aa94c-85ab-4606-aa2c-c902bd83ac21"
+   },
+   {
+    "name": "Darksteel Ingot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f279fcf1-e4f5-4873-9d73-8d62e0343b81"
+   },
+   {
+    "name": "Deluxe Dragster",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 2.09,
+    "id": "4b90313d-9f61-4788-a55e-1f8189bf1ef5"
+   },
+   {
+    "name": "Demonic Junker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "554cd1fd-144d-4b32-a6e9-42e66fd6224d"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Mobilizer Mech",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "cf4bb9de-ba7c-4916-b8ed-e2e644c06b58"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Parhelion II",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 8,
+    "usd": 0.7,
+    "id": "871279e6-9a59-470e-8acc-fd5fe4fda5b3"
+   },
+   {
+    "name": "Peacewalker Colossus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e66a27a1-f15d-46d6-8247-f098603957f1"
+   },
+   {
+    "name": "Prodigy's Prototype",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "be046e0a-6509-450b-b34f-29d5a5e3472e"
+   },
+   {
+    "name": "Rolling Hamsphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 7,
+    "usd": 0.36,
+    "id": "04d6e7f2-fb69-477c-b4f1-8a97485dbf32"
+   },
+   {
+    "name": "Shorikai, Genesis Engine",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 3.61,
+    "id": "969ac7dd-f3aa-4888-9ff0-d16a31b5e7a9"
+   },
+   {
+    "name": "Skysovereign, Consul Flagship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 5,
+    "usd": 1.86,
+    "id": "4f8075be-8932-49b3-990b-4b365fa27e94"
+   },
+   {
+    "name": "Smuggler's Copter",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.7,
+    "id": "2680ed41-da35-475a-9d80-ae2f4686feed"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Surgehacker Mech",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "3c4bf679-01cc-4786-a3bd-89c8ae70fdfa"
+   },
+   {
+    "name": "The Lunar Whale",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "ae875471-346c-4a76-b26f-b7205dad5b80"
+   },
+   {
+    "name": "The Prydwen, Steel Flagship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "9c0a8eda-bfeb-4fd9-9e41-12fce02883d8"
+   },
+   {
+    "name": "Unidentified Hovership",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "bd23f168-9ad0-4b4e-bfff-ae004c163727"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Weatherlight",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.33,
+    "id": "c86cf087-c50a-487a-bc1a-eee5410f14d9"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Contaminated Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "a91fa6ef-3ee8-4de0-ae90-97c3eb2cea6d"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Mech Hangar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "c093984d-38cd-4b49-b179-1e289ab442d1"
+   },
+   {
+    "name": "Plains",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Spire of Industry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "279ab812-7f19-40e5-be14-ef52dea233f3"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Bronze Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 1.18,
+    "id": "8cd5cc66-2ade-4142-9269-7d9905b029e5"
+   },
+   {
+    "name": "Chief of the Foundry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "39e20660-c7f6-4326-928d-cc71cc72a20c"
+   },
+   {
+    "name": "Emry, Lurker of the Loch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.94,
+    "id": "c977d89a-bfd1-4e98-9d95-3e41c53dd188"
+   },
+   {
+    "name": "Etherium Sculptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b"
+   },
+   {
+    "name": "Foundry Inspector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f2c1f7f7-dcab-4b53-b184-9e7e6c7865fa"
+   },
+   {
+    "name": "Greasefang, Okiba Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "56a0d43b-4d38-40a7-be6c-8324ab3bf773"
+   },
+   {
+    "name": "Hanna, Ship's Navigator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "65b41982-6e79-4e04-a0f3-d985da92e8c1"
+   },
+   {
+    "name": "Jhoira's Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.19,
+    "id": "7b89a074-9aca-4f7f-953a-b401199be1cb"
+   },
+   {
+    "name": "Katsumasa, the Animator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "ab4b5ff5-fd6a-4948-9c54-440bf6324bd1"
+   },
+   {
+    "name": "Kotori, Pilot Prodigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "fea6c1c8-eff9-4b66-b96d-e23016f0bb62"
+   },
+   {
+    "name": "Losheel, Clockwork Scholar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.27,
+    "id": "ee6b54de-8e79-4f60-b642-3d259bf74ea0"
+   },
+   {
+    "name": "Master of Etherium",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.58,
+    "id": "3efa70d4-d58c-4a43-bc4e-ffa9a91b0e5e"
+   },
+   {
+    "name": "Padeem, Consul of Innovation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb60b54d-e4b1-4c0a-ae45-b11059934e65"
+   },
+   {
+    "name": "Sai, Master Thopterist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a1091e0e-a179-4241-8be0-ea92d86f4c08"
+   },
+   {
+    "name": "Shimmer Myr",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "4f61479b-05e1-4c89-bf11-b79c06ace5e2"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Sram, Senior Edificer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.75,
+    "id": "8fbd18ce-0ac3-4b52-9cd0-0af7e0244207"
+   },
+   {
+    "name": "Urza, Chief Artificer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 15.77,
+    "id": "ea409050-4296-4b76-a6cd-2896ce1b88e4"
+   },
+   {
+    "name": "Urza, Prince of Kroog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "5a7329cd-95af-4d71-984f-f5f28982520c"
+   },
+   {
+    "name": "Voyager Quickwelder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "f6dcdc8c-fba1-4ea1-bf93-65072d10f0da"
+   },
+   {
+    "name": "Efficient Construction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "af4d2f70-816c-4410-b3a3-9b9a4b69df52"
+   },
+   {
+    "name": "Tempered Steel",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "81d14558-71ff-4945-84e5-e13e04e365ac"
+   },
+   {
+    "name": "Thopter Spy Network",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.44,
+    "id": "babc5799-31f3-452e-a61d-5c11f9f81bf9"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Dispatch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.48,
+    "id": "4dfbe9c3-db44-4f3e-8e8d-82c81c67bc77"
+   },
+   {
+    "name": "Mirrorform",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 1.78,
+    "id": "55d30256-f5d8-4f61-a3f5-878970ced6d1"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Stoic Rebuttal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "e9f8146e-ca33-4fa2-8f39-5a44b0db4bd6"
+   },
+   {
+    "name": "Thirst for Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "34577b57-06d6-4182-b29f-12c00bf22de1"
+   },
+   {
+    "name": "Void Rend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "2daab74d-d66b-4164-aa19-24e8d5536f7d"
+   },
+   {
+    "name": "Tezzeret, Betrayer of Flesh",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "968e7d4e-b93c-4f35-8b8d-32fc32439a1a"
+   },
+   {
+    "name": "Dance of the Manse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.92,
+    "id": "4b32891f-ea17-4543-92ea-54097996a3cb"
+   },
+   {
+    "name": "Moment of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "577d9dc8-7720-4dc9-b650-64b4729b309b"
+   },
+   {
+    "name": "One with the Machine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "17f2aaf5-6c1f-4663-865f-6cdd5640485a"
+   },
+   {
+    "name": "Organic Extinction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 10,
+    "usd": 0.42,
+    "id": "daaa7b7e-76fc-47a0-a58d-1169be1aa335"
+   },
+   {
+    "name": "Thoughtcast",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "cdc3f611-5aaf-4e12-8751-adb815aa23f8"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   7,
+   2,
+   12,
+   20,
+   12,
+   5,
+   3,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 28,
+   "Terrenos": 34,
+   "Criaturas": 20,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 6
+  },
+  "usd": 60,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Seat of the Synod",
+   "id": "57a194b3-2899-4dee-977a-c77df0b94dfe",
+   "usd": 1.43,
+   "cmc": 0,
+   "type": "Artifact Land",
+   "synergy": 0.55,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Unwinding Clock",
+   "id": "0f7e3e63-32f4-451a-9abd-6ba47c7d3ba1",
+   "usd": 10.77,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Master Transmuter",
+   "id": "480eb74f-9e62-41f7-b48a-b4249aab5752",
+   "usd": 4.81,
+   "cmc": 4,
+   "type": "Artifact Creature — Human Artificer",
+   "synergy": 0.44,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mistvault Bridge",
+   "id": "0f8f73a1-a888-48fc-b4ba-0d87c9af389e",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.4,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Caltrops",
+   "id": "8769b55a-a0a1-4b6f-8c80-669385a34425",
+   "usd": 19.29,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.38,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Cyberdrive Awakener",
+   "id": "19bf6b74-b236-42eb-8c88-d715cece6357",
+   "usd": 2.93,
+   "cmc": 6,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Darksteel Forge",
+   "id": "421089c4-c8d3-48c5-b313-fb1741546271",
+   "usd": 40.69,
+   "cmc": 9,
+   "type": "Artifact",
+   "synergy": 0.34,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Fabricate",
+   "id": "44e49332-b1e1-4b88-b508-516b55c67a1d",
+   "usd": 10.91,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.31,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Sydri, Galvanic Genius",
+    "Aetherflux Reservoir"
+   ],
+   "results": [
+    "Infinite damage"
+   ],
+   "id": "1358-4740"
+  },
+  {
+   "cards": [
+    "Voltaic Construct",
+    "Sydri, Galvanic Genius",
+    "Gilded Lotus"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite untap of artifact creatures you control"
+   ],
+   "id": "1358-1978-5116"
+  },
+  {
+   "cards": [
+    "Voltaic Construct",
+    "Sydri, Galvanic Genius",
+    "Thran Dynamo"
+   ],
+   "results": [
+    "Infinite colorless mana",
+    "Infinite untap of artifact creatures you control"
+   ],
+   "id": "1358-1766-1978"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2016",
+   "setCode": "c16",
+   "released": "2016-11-11",
+   "artist": "Terese Nielsen",
+   "illustration": "f74dc623-0cf4-42bd-ba0a-fc48574cc07f",
+   "usd": 0.96,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c16/224/sydri-galvanic-genius?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.jpg?1783937043",
+     "large": "https://cards.scryfall.io/large/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.jpg?1783937043",
+     "png": "https://cards.scryfall.io/png/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.png?1783937043",
+     "art": "https://cards.scryfall.io/art_crop/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.jpg?1783937043",
+     "border": "https://cards.scryfall.io/border_crop/front/7/2/7207c416-dc16-40ab-94a0-836ee0710e24.jpg?1783937043"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Sydri lidera um deck branco, azul e preto (Esper) que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Sydri custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Etherium Sculptor, Padeem, Consul of Innovation, Foundry Inspector."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Etherium Sculptor",
+   "Padeem, Consul of Innovation",
+   "Foundry Inspector",
+   "Dispatch"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 11,
+   "removal": 6,
+   "wipe": 2,
+   "counter": 2,
+   "ramp": 11,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Pagando azul, um artefato que não é criatura vira criatura do tamanho do custo. Pagando 2, uma criatura-artefato ganha toque mortífero e vínculo.",
+   "use": "Use artefatos caros. Eles viram criaturas grandes quando precisar."
+  }
+ }
+}

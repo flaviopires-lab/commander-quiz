@@ -1,0 +1,964 @@
+{
+ "name": "Nevinyrral, Urborg Tyrant",
+ "slug": "nevinyrral-urborg-tyrant",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2168,
+ "type": "Legendary Creature — Zombie Wizard",
+ "cmc": 6,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/3/73255848-3112-4508-a66a-d3101a53057e.jpg?1783928769",
+  "art": "https://cards.scryfall.io/art_crop/front/7/3/73255848-3112-4508-a66a-d3101a53057e.jpg?1783928769",
+  "small": "https://cards.scryfall.io/small/front/7/3/73255848-3112-4508-a66a-d3101a53057e.jpg?1783928769"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 20,
+ "strategies": {
+  "tokens": 0.69,
+  "aristocrats": 0.43,
+  "control": 0.37,
+  "combo": 0.15,
+  "reanimator": 0.48
+ },
+ "motors": {
+  "blink": 0.06
+ },
+ "table": {
+  "engine": 0.06,
+  "reactive": 0.37
+ },
+ "tribes": {
+  "zombies": 1
+ },
+ "topTags": [
+  "Zombies",
+  "Tokens",
+  "Reanimator",
+  "Aristocrats",
+  "Control",
+  "Planeswalkers"
+ ],
+ "oracle": "Hexproof from artifacts, creatures, and enchantments\nWhen Nevinyrral enters, create a tapped 2/2 black Zombie creature token for each creature that died this turn.\nWhen Nevinyrral dies, you may pay {1}. When you do, destroy all artifacts, creatures, and enchantments.",
+ "manaCost": "{3}{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/cmr/287/nevinyrral-urborg-tyrant?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/nevinyrral-urborg-tyrant",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Child of Alara",
+  "Varina, Lich Queen",
+  "Sefris of the Hidden Ways",
+  "Elenda, the Dusk Rose",
+  "Ratadrabik of Urborg",
+  "Teysa Karlov"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Armillary Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "af3ae93e-6094-483d-b2c0-ae117ad01293"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Prophetic Prism",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "746a5203-da46-42ba-9aef-1cd950c13c17"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Traveler's Amulet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "26a7e5f0-0d60-4118-ad10-b27c7382511a"
+   },
+   {
+    "name": "Witch's Cauldron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "51c15046-dd24-41aa-96f3-fb008a6988dd"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Azorius Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f98a7264-0a83-42c8-a94d-05ad4c234242"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Contaminated Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "a91fa6ef-3ee8-4de0-ae90-97c3eb2cea6d"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 5,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Orzhov Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "a917be03-0c17-4454-b044-c4375e5c8085"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 9,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Beskir Shieldmate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "dfc1df84-9c47-444b-9d58-d9c7bed51c66"
+   },
+   {
+    "name": "Cathar's Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "0291a964-1117-4fbd-9193-9719b273c348"
+   },
+   {
+    "name": "Desperate Sentry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "4135c619-fcff-4339-b778-31dd83e68fcb"
+   },
+   {
+    "name": "Diregraf Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "158407ad-35a9-40e1-9762-1c0572b56ecb"
+   },
+   {
+    "name": "Doomed Dissenter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f6a99641-1796-4263-bbbb-b4bac0b07dd4"
+   },
+   {
+    "name": "Doomed Traveler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.09,
+    "id": "8a03d414-bff9-4aba-8b0a-0ed57982251e"
+   },
+   {
+    "name": "Dreadwurm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "339736a8-a00f-4e21-8d92-38486f73dba9"
+   },
+   {
+    "name": "Eyeblight Cullers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.27,
+    "id": "89b47813-9b6c-4e8f-9212-fe37fb50e405"
+   },
+   {
+    "name": "Filigree Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "875df3ef-fab4-455f-bfdb-8f6361b27bf6"
+   },
+   {
+    "name": "Garrison Cat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "e7ff8345-227c-43b4-bed5-af3a34c0a990"
+   },
+   {
+    "name": "Herald of the Dreadhorde",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "d7ae9cb7-a3af-4224-89a5-a72f4d09dacf"
+   },
+   {
+    "name": "Hobbling Zombie",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "68284193-a38e-40d2-8d15-92d223756751"
+   },
+   {
+    "name": "Lampad of Death's Vigil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "e8c9ada9-ea25-4a96-a4be-e4cf8f7a014f"
+   },
+   {
+    "name": "Legion Vanguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "11ea9ea5-acf1-4980-b7e5-083da455adb0"
+   },
+   {
+    "name": "Mausoleum Guard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.23,
+    "id": "849bea7e-74e5-4310-be5a-d517d7b19be6"
+   },
+   {
+    "name": "Nested Shambler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "9851f290-f502-49f8-9b48-67f7966d4e34"
+   },
+   {
+    "name": "Novice Occultist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "a541ac79-a969-42b4-b989-f6e37572ec90"
+   },
+   {
+    "name": "Pilgrim's Eye",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48bfc25b-f73c-431c-b173-adcd65c5d491"
+   },
+   {
+    "name": "Roc Egg",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "a84a12d7-ffb3-4c05-973f-e00fbc2ab6c4"
+   },
+   {
+    "name": "Slum Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "475690db-4934-4c2e-b869-a6499d86a9c5"
+   },
+   {
+    "name": "Treasure Keeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "2ceb7d1b-01b5-4d6a-817d-4776d58f4bab"
+   },
+   {
+    "name": "Vermin Gorger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "d3166b10-5bc3-4db6-bb5b-81045d98e446"
+   },
+   {
+    "name": "Warteye Witch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "637b8138-696b-45c6-822d-d5fd4f128b59"
+   },
+   {
+    "name": "Kaya's Ghostform",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.23,
+    "id": "98f3be88-24e2-433f-9138-f0cb59d09a0f"
+   },
+   {
+    "name": "Minion's Return",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ce763778-0a35-41d2-9286-fdf2302554f5"
+   },
+   {
+    "name": "Unhallowed Pact",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "9dd86d89-22a8-4e27-9991-ef89837d0d83"
+   },
+   {
+    "name": "Unholy Indenture",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "31e22edb-a815-413d-b62d-f32f8932b6e6"
+   },
+   {
+    "name": "Abnormal Endurance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "de2de2bd-9ba7-4b6f-94c2-dafb2011a48e"
+   },
+   {
+    "name": "Altar's Reap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1db55625-25a5-46eb-9d9c-9b3ed219359f"
+   },
+   {
+    "name": "Chemister's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "53a7272d-c809-487e-8e1f-cc77c6875493"
+   },
+   {
+    "name": "Corpse Cobble",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "dfe4f48d-179a-47d7-aed6-9751dd2f7d8c"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Demonic Gifts",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "3f23c487-ac4a-475b-ad5e-ec6f8678e668"
+   },
+   {
+    "name": "Devour Flesh",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "88c42ebd-114a-430d-b3a4-ff2fb3093bf5"
+   },
+   {
+    "name": "Eviscerator's Insight",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "b00573bd-5bbb-4531-a0bb-a40f62b92b88"
+   },
+   {
+    "name": "Fanatical Offering",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.69,
+    "id": "d896dd52-b134-4b55-ab91-ccb05ecc50f4"
+   },
+   {
+    "name": "Final Payment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.05,
+    "id": "49a21a8f-9c7b-4ae8-8635-f2ee2151c8de"
+   },
+   {
+    "name": "Nasty End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "c34f88d7-15a1-434f-88d7-3d4fcf406d54"
+   },
+   {
+    "name": "Sudden Edict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "57cc8aeb-221d-46a1-b03f-df8499bba26d"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Undying Malice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "97b3cf11-e352-4ee1-8c03-13898f576ef9"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Jace, Architect of Thought",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.5,
+    "id": "7051cdfa-509e-4d84-bbae-f77556c861e4"
+   },
+   {
+    "name": "Ob Nixilis Reignited",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.77,
+    "id": "5af237ad-9294-47f5-a338-f9ca4fce3e70"
+   },
+   {
+    "name": "The Wanderer",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "c6ec3686-cecd-4dee-8a68-c3e4baec25ca"
+   },
+   {
+    "name": "Absorb Vis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.25,
+    "id": "e319956e-982b-4bba-829a-67bf4ef79d74"
+   },
+   {
+    "name": "Army of the Damned",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 8,
+    "usd": 0.93,
+    "id": "b46b0818-cd87-41b4-85d2-c474b995d4c0"
+   },
+   {
+    "name": "Blood Divination",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.13,
+    "id": "51278b56-5056-4a37-a1e8-daca45d8e360"
+   },
+   {
+    "name": "Bone Shards",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "b8352bc8-776b-4fa2-a35d-1ff4dfcde44f"
+   },
+   {
+    "name": "Bone Splinters",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "cc364194-7820-411c-b0a2-e9b1fcd98f97"
+   },
+   {
+    "name": "Divination",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "cb3b35b8-f321-46d8-a441-6b9a6efa9021"
+   },
+   {
+    "name": "Migratory Route",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "e8c8f35e-faa8-4537-b320-c84ebe8e71e4"
+   },
+   {
+    "name": "Morbid Curiosity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "03898f46-a26c-4765-8f1e-ea976fc53d7e"
+   },
+   {
+    "name": "Mutual Destruction",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "85ac0b25-80bf-4871-a6f6-5cf4d5b9496e"
+   },
+   {
+    "name": "Spark Harvest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "e4d42177-dd1b-482c-a549-6f563b3f3249"
+   }
+  ],
+  "curve": [
+   8,
+   12,
+   18,
+   12,
+   7,
+   4,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 23,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 16,
+   "Planeswalkers": 3,
+   "Feitiços": 10
+  },
+  "usd": 20,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Rooftop Storm",
+   "id": "31146f03-cb5e-4f33-aad7-ce970b914d90",
+   "usd": 2.4,
+   "cmc": 6,
+   "type": "Enchantment",
+   "synergy": 0.42,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wayward Servant",
+   "id": "e9e00112-8c6c-4551-ad68-389e315fe148",
+   "usd": 0.35,
+   "cmc": 2,
+   "type": "Creature — Zombie",
+   "synergy": 0.42,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ratadrabik of Urborg",
+   "id": "9315812d-03e8-4eb4-a693-e7adf281f7fb",
+   "usd": 2.16,
+   "cmc": 4,
+   "type": "Legendary Creature — Zombie Wizard",
+   "synergy": 0.42,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Gravecrawler",
+   "id": "6987d609-ba0f-42bf-9b61-bdfb943c03b5",
+   "usd": 1.03,
+   "cmc": 1,
+   "type": "Creature — Zombie",
+   "synergy": 0.39,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Death Baron",
+   "id": "34a27142-cf45-4164-9e10-373e5c8bf7c6",
+   "usd": 3.44,
+   "cmc": 3,
+   "type": "Creature — Zombie Wizard",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Wilhelt, the Rotcleaver",
+   "id": "2501a911-d072-436d-ae3b-a5164e3b30aa",
+   "usd": 9.31,
+   "cmc": 4,
+   "type": "Legendary Creature — Zombie Warrior",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Gift of Immortality",
+   "id": "4ae22015-073a-4666-9e3b-15dcf61f50ce",
+   "usd": 0.37,
+   "cmc": 3,
+   "type": "Enchantment — Aura",
+   "synergy": 0.36,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Nevinyrral's Disk",
+   "id": "36fb6ee3-bd54-4e5b-b055-c2c42515c162",
+   "usd": 1.02,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Nevinyrral, Urborg Tyrant",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "2782-4050"
+  },
+  {
+   "cards": [
+    "Ashnod's Altar",
+    "Nim Deathmantle",
+    "Nevinyrral, Urborg Tyrant"
+   ],
+   "results": [
+    "Infinite tapped creature tokens",
+    "Infinite colorless mana",
+    "Infinite death triggers"
+   ],
+   "id": "2034-2782-5003"
+  },
+  {
+   "cards": [
+    "Nevinyrral, Urborg Tyrant",
+    "Phyrexian Altar",
+    "Nim Deathmantle"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "2782-4050-5003"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Legends",
+   "setCode": "cmr",
+   "released": "2020-11-20",
+   "artist": "Yongjae Choi",
+   "illustration": "a60a2c5d-4eac-4941-bb7d-43491e48c545",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmr/607/nevinyrral-urborg-tyrant?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/f/0f7247d7-fa1d-4d40-8630-e1874e41996b.jpg?1783928635",
+     "large": "https://cards.scryfall.io/large/front/0/f/0f7247d7-fa1d-4d40-8630-e1874e41996b.jpg?1783928635",
+     "png": "https://cards.scryfall.io/png/front/0/f/0f7247d7-fa1d-4d40-8630-e1874e41996b.png?1783928635",
+     "art": "https://cards.scryfall.io/art_crop/front/0/f/0f7247d7-fa1d-4d40-8630-e1874e41996b.jpg?1783928635",
+     "border": "https://cards.scryfall.io/border_crop/front/0/f/0f7247d7-fa1d-4d40-8630-e1874e41996b.jpg?1783928635"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Nevinyrral lidera um deck branco, azul e preto (Esper) de Zumbis que vence com um exército de criaturas, fazendo criaturas saírem e voltarem do campo. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Nevinyrral custa 6 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Diregraf Captain, Village Rites, Supernatural Stamina."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Diregraf Captain",
+   "Village Rites",
+   "Supernatural Stamina",
+   "Undying Malice"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "O próprio comandante faz isso. Dá pra recomeçar o jogo quando alguém dispara na frente.",
+    "n": 4
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 14 cartas da lista também. O campo enche rápido.",
+    "n": 18
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 8,
+   "wipe": 4,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 18,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Ao entrar, cria zumbis iguais às criaturas mortas no turno. Quando morre, pagando 1, destrói todos os artefatos, criaturas e encantamentos.",
+   "use": "Use Nevinyrral como destruição em massa de reserva."
+  }
+ }
+}

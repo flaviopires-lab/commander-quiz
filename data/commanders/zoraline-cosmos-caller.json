@@ -1,0 +1,914 @@
+{
+ "name": "Zoraline, Cosmos Caller",
+ "slug": "zoraline-cosmos-caller",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 7841,
+ "type": "Legendary Creature — Bat Cleric",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg?1783910787",
+  "art": "https://cards.scryfall.io/art_crop/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg?1783910787",
+  "small": "https://cards.scryfall.io/small/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg?1783910787"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 38,
+ "strategies": {
+  "tokens": 0.08,
+  "aristocrats": 0.17,
+  "burn": 0.11,
+  "reanimator": 0.23
+ },
+ "motors": {
+  "counters": 0.07,
+  "lifegain": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "Bats",
+  "Flying",
+  "Reanimator",
+  "Lifedrain",
+  "Self-Damage"
+ ],
+ "oracle": "Flying, vigilance\nWhenever a Bat you control attacks, you gain 1 life.\nWhenever Zoraline enters or attacks, you may pay {W}{B} and 2 life. When you do, return target nonland permanent card with mana value 3 or less from your graveyard to the battlefield with a finality counter on it.",
+ "manaCost": "{1}{W}{B}",
+ "scryfall": "https://scryfall.com/card/blb/242/zoraline-cosmos-caller?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zoraline-cosmos-caller",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Lurrus of the Dream-Den",
+  "Carmen, Cruel Skymarcher",
+  "Alesha, Who Smiles at Death",
+  "Orah, Skyclave Hierophant",
+  "Rodolf Duskbringer",
+  "Tayam, Luminous Enigma"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Desecrated Tomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.56,
+    "id": "458ce930-c100-4ef5-b75a-a18051282f8c"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Patchwork Banner",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.29,
+    "id": "537ea7e7-e8e8-4736-bdd9-1085f1a7c259"
+   },
+   {
+    "name": "Sinister Monolith",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "2a15e06c-2608-4e7a-a16c-d35417669d86"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Lupinflower Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d"
+   },
+   {
+    "name": "Mudflat Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "53ec4ad3-9cf0-4f1b-a9db-d63feee594ab"
+   },
+   {
+    "name": "Nesting Grounds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "c25ad164-4076-496d-833c-d607391b1ac8"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Shineshadow Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "6e6147c6-0b51-4e33-a90b-94ed296e665e"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Basilica Screecher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "5b28ac31-7ac0-458d-937c-75ff8ecd92cb"
+   },
+   {
+    "name": "Blind Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "814a5348-988d-480f-806d-9c958f1a10b9"
+   },
+   {
+    "name": "Bloodhunter Bat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "99a14228-3716-4448-a8c3-93928b9b85d6"
+   },
+   {
+    "name": "Courier Bat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "4d9a8dc7-1ee9-4731-bd72-3d02f4e7c6c4"
+   },
+   {
+    "name": "Darkstar Augur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.5,
+    "id": "1c603751-1e2b-4c8e-a8d2-5c0876e7254f"
+   },
+   {
+    "name": "Deep-Cavern Bat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "69c68c95-b788-43b1-9f22-1b22c5a00b25"
+   },
+   {
+    "name": "Dreaded Bat-Cloud",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.13,
+    "id": "67d52db5-597e-46d5-af39-c3a2de107d30"
+   },
+   {
+    "name": "Duskhunter Bat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "6723d783-e2c5-4c01-8adc-fade22e4936e"
+   },
+   {
+    "name": "Essence Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "5aaf7e4c-4d5d-4acc-a834-e6c4a7629408"
+   },
+   {
+    "name": "Ghastly Gloomhunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.09,
+    "id": "f272ac54-fea8-4044-83e2-f8fdc10f467d"
+   },
+   {
+    "name": "Glidedive Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "4831e7ae-54e3-4bd9-b5af-52dc29f81715"
+   },
+   {
+    "name": "Grimclaw Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "132d6ed5-0bbc-465e-bc30-3174c910b435"
+   },
+   {
+    "name": "Gurmag Swiftwing",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "6e068e80-ab5d-41b8-add9-bd49905e4992"
+   },
+   {
+    "name": "Lifecreed Duo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "ca543405-5e12-48a0-9a77-082ac9bcb2f2"
+   },
+   {
+    "name": "Malakir Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "24fe5c92-7da2-47b5-ad13-f95590e93ac2"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f70dafc-c638-4ec0-ab5b-62998f752720"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Moonrise Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "35f2a71f-31e8-4b51-9dd4-51a5336b3b86"
+   },
+   {
+    "name": "Moonstone Eulogist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "13158f3b-9d85-4689-9afa-7d9a8a2d1b09"
+   },
+   {
+    "name": "Moonstone Harbinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "59e4aa8d-1d06-48db-b205-aa2f1392bbcb"
+   },
+   {
+    "name": "Regal Bloodlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.15,
+    "id": "65a75d3a-58cb-4ee0-88d3-52099cb57ac3"
+   },
+   {
+    "name": "Ruin-Lurker Bat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb"
+   },
+   {
+    "name": "Sanguine Evangelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "269ddd84-fdc4-4c94-b183-32ecec56967c"
+   },
+   {
+    "name": "Star Charter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "0e209237-00f7-4bf0-8287-ccde02ce8e8d"
+   },
+   {
+    "name": "Starlit Soothsayer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "184c1eca-2991-438f-b5d2-cd2529b9c9b4"
+   },
+   {
+    "name": "Starscape Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "53a938a7-0154-4350-87cb-00da24ec3824"
+   },
+   {
+    "name": "Starseer Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "6b2f6dc5-9fe8-49c1-b24c-1d99ce1da619"
+   },
+   {
+    "name": "Stirge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "4b1d59fb-c3ff-4995-a695-51f2a4dae404"
+   },
+   {
+    "name": "Valley Questcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.77,
+    "id": "ba629ca8-a368-4282-8a61-9bf6a5c217f0"
+   },
+   {
+    "name": "Wax-Wane Witness",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "d90ea719-5320-46c6-a347-161853a14776"
+   },
+   {
+    "name": "Bandit's Talent",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "485dc8d8-9e44-4a0f-9ff6-fa448e232290"
+   },
+   {
+    "name": "Banishing Light",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1,
+    "id": "d53c7e49-745d-48ba-bc50-240472a4f039"
+   },
+   {
+    "name": "Bat Colony",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "1c02134c-ec9f-4090-820e-8ba7ae4a8c2b"
+   },
+   {
+    "name": "Cleric Class",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 2.19,
+    "id": "47ce8b7e-d8e1-489a-a69e-99089eeb8739"
+   },
+   {
+    "name": "Etchings of the Chosen",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "496e4759-9d6b-42fa-833c-1fff2c9d03f2"
+   },
+   {
+    "name": "Leyline of Hope",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.81,
+    "id": "40960e47-3065-485e-aede-29a62411034e"
+   },
+   {
+    "name": "Lunar Convocation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 1.51,
+    "id": "a9ee50d4-c878-457b-964d-29c039ce9852"
+   },
+   {
+    "name": "Sanguine Bond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.58,
+    "id": "ad4de9f1-7a39-45af-828e-c59234d9e9b9"
+   },
+   {
+    "name": "Crumb and Get It",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "3c7b3b25-d4b3-4451-9f5c-6eb369541175"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Hazel's Nocturne",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "239363df-4de8-4b64-80fc-a1f4b5c36027"
+   },
+   {
+    "name": "Luminous Rebuke",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.14,
+    "id": "621839e1-2756-4cdc-a25c-5f76ea98dd87"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Nocturnal Hunger",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "742c0409-9abd-4559-b52e-932cc90c531a"
+   },
+   {
+    "name": "Repel Calamity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "d068192a-6270-4981-819d-4945fa4a2b83"
+   },
+   {
+    "name": "Savor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "1397f689-dca1-4d35-864b-92c5606afb9a"
+   },
+   {
+    "name": "Sonar Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "a50da179-751f-47a8-a547-8c4a291ed381"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Debt to the Deathless",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "f0d2831e-36b6-448b-9613-37eaf3ad1878"
+   },
+   {
+    "name": "Dewdrop Cure",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "666aefc2-44e0-4c27-88d5-7906f245a71f"
+   },
+   {
+    "name": "Diresight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "144d5261-ee05-4b7f-ba9d-68aefbdab48e"
+   },
+   {
+    "name": "Fell",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c96ac326-de44-470b-a592-a4c2a052c091"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Starfall Invocation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.14,
+    "id": "2aea38e6-ec58-4091-b27c-2761bdd12b13"
+   },
+   {
+    "name": "Stargaze",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "777fc599-8de7-44d2-8fdd-9bddf5948a0c"
+   }
+  ],
+  "curve": [
+   3,
+   5,
+   20,
+   18,
+   9,
+   8,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 36,
+   "Criaturas": 30,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 8
+  },
+  "usd": 38,
+  "priced": 72
+ },
+ "upgrades": [
+  {
+   "name": "Aclazotz, Deepest Betrayal",
+   "id": "627c392c-4d18-4eb2-a4e8-c668f61f5487",
+   "usd": 7.89,
+   "cmc": 5,
+   "type": "Legendary Creature — Bat God // Land",
+   "synergy": 0.63,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Valley Rotcaller",
+   "id": "4da80a9a-b1d5-4fc5-92f7-36946195d0c7",
+   "usd": 2.37,
+   "cmc": 2,
+   "type": "Creature — Squirrel Warlock",
+   "synergy": 0.51,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Momo, Friendly Flier",
+   "id": "c472ef84-a632-4ad7-853c-60588a7a4b12",
+   "usd": 0.58,
+   "cmc": 1,
+   "type": "Legendary Creature — Lemur Bat Ally",
+   "synergy": 0.42,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Batwing Brume",
+   "id": "279450ca-29df-430d-b803-7ce18196260e",
+   "usd": 7.76,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.35,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Bontu's Monument",
+   "id": "171a9a3f-6278-4921-9848-2b8459869d6c",
+   "usd": 4.14,
+   "cmc": 3,
+   "type": "Legendary Artifact",
+   "synergy": 0.28,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Dawn's Truce",
+   "id": "b2705255-2924-4d53-88dd-116bbd625862",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.26,
+   "inclusion": 0.33,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Vito, Thorn of the Dusk Rose",
+   "id": "5deb74ff-15df-4894-b074-9a98731bd2c0",
+   "usd": 11.19,
+   "cmc": 3,
+   "type": "Legendary Creature — Vampire Cleric",
+   "synergy": 0.2,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Phyrexian Arena",
+   "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48",
+   "usd": 3.15,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.15,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Enchantments"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753",
+   "large": "https://cards.scryfall.io/large/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753",
+   "png": "https://cards.scryfall.io/png/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.png?1783910753",
+   "art": "https://cards.scryfall.io/art_crop/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753",
+   "border": "https://cards.scryfall.io/border_crop/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753"
+  },
+  "set": "Bloomburrow",
+  "artist": "Taro Yamazaki"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Taro Yamazaki",
+   "illustration": "70f1546c-9c4c-4c8b-9751-409d5bcda7cf",
+   "usd": 179.85,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/355/zoraline-cosmos-caller?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753",
+     "large": "https://cards.scryfall.io/large/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753",
+     "png": "https://cards.scryfall.io/png/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.png?1783910753",
+     "art": "https://cards.scryfall.io/art_crop/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753",
+     "border": "https://cards.scryfall.io/border_crop/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg?1783910753"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Bloomburrow",
+   "setCode": "blb",
+   "released": "2024-08-02",
+   "artist": "Justin Gerard",
+   "illustration": "228be8da-3487-4bba-9358-b51a4d122b3a",
+   "usd": 0.3,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/blb/242/zoraline-cosmos-caller?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg?1783910787",
+     "large": "https://cards.scryfall.io/large/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg?1783910787",
+     "png": "https://cards.scryfall.io/png/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.png?1783910787",
+     "art": "https://cards.scryfall.io/art_crop/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg?1783910787",
+     "border": "https://cards.scryfall.io/border_crop/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg?1783910787"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zoraline lidera um deck branco e preto (Orzhov) que traz criaturas poderosas de volta do cemitério, ganhando vida a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zoraline custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Lifecreed Duo, Essence Channeler, Moonstone Harbinger."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Lifecreed Duo",
+   "Essence Channeler",
+   "Moonstone Harbinger",
+   "Starscape Cleric"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 15 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 19
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 4 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 8
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 2
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 9,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 2,
+   "tutor": 0,
+   "graveyard": 8,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 7,
+   "lifegain": 19
+  },
+  "ability": {
+   "does": "Morcegos que atacam dão 1 de vida. Quando Zoraline entra ou ataca, pagando 2 e 2 de vida, traz do cemitério uma permanente de custo 3 ou menos.",
+   "use": "Use permanentes baratas com efeitos fortes e morcegos. Cada ataque recupera uma delas do cemitério."
+  }
+ }
+}

@@ -1,0 +1,929 @@
+{
+ "name": "Firja, Judge of Valor",
+ "slug": "firja-judge-of-valor",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1756,
+ "type": "Legendary Creature — Angel Cleric",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/d/f/df87077c-85d8-499e-bce0-27697caada5a.jpg?1783928198",
+  "art": "https://cards.scryfall.io/art_crop/front/d/f/df87077c-85d8-499e-bce0-27697caada5a.jpg?1783928198",
+  "small": "https://cards.scryfall.io/small/front/d/f/df87077c-85d8-499e-bce0-27697caada5a.jpg?1783928198"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 31,
+ "strategies": {
+  "tokens": 0.05,
+  "aristocrats": 0.06,
+  "mill": 0.08,
+  "control": 0.08,
+  "combo": 0.13,
+  "spells": 0.18,
+  "reanimator": 1
+ },
+ "motors": {
+  "draw": 0.05,
+  "lifegain": 0.26
+ },
+ "table": {
+  "reactive": 0.08
+ },
+ "tribes": {
+  "angels": 0.36
+ },
+ "topTags": [
+  "Reanimator",
+  "Angels",
+  "Lifegain",
+  "Spellslinger",
+  "Graveyard",
+  "Self-Mill"
+ ],
+ "oracle": "Flying, lifelink\nWhenever you cast your second spell each turn, look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard.",
+ "manaCost": "{2}{W}{B}{B}",
+ "scryfall": "https://scryfall.com/card/khm/209/firja-judge-of-valor?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/firja-judge-of-valor",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Liesa, Shroud of Dusk",
+  "Liesa, Forgotten Archangel",
+  "Killian, Ink Duelist",
+  "Lurrus of the Dream-Den",
+  "Orah, Skyclave Hierophant",
+  "Ravos, Soultender"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Orzhov Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "a917be03-0c17-4454-b044-c4375e5c8085"
+   },
+   {
+    "name": "Plains",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Field",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "c6eeab6f-a738-4005-91c2-a5f81df5c569"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Umbral Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aed490b7-471c-48ae-bfe0-d07721e26ef8"
+   },
+   {
+    "name": "Ajani's Pridemate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "222c1a68-e34c-4103-b1be-17d4ceaef6ce"
+   },
+   {
+    "name": "Angel of Despair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.78,
+    "id": "a07809b2-dabe-4242-84c3-fd640d7d5998"
+   },
+   {
+    "name": "Angel of the Ruins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "4ad8d899-5901-4fc8-b4f0-adcc0d97fc6e"
+   },
+   {
+    "name": "Archpriest of Shadows",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.9,
+    "id": "f5931746-a55c-4528-9e4a-ee15edab3489"
+   },
+   {
+    "name": "Ashen Rider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.53,
+    "id": "1f2054d9-d10f-4127-aece-71c3f0ef547c"
+   },
+   {
+    "name": "Basilica Screecher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "5b28ac31-7ac0-458d-937c-75ff8ecd92cb"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Clarion Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "86a4c348-1012-4339-960a-c7bc7fd84fbb"
+   },
+   {
+    "name": "Doomed Necromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "c5981913-0e3c-4d1c-ace1-4bbc7c77e50d"
+   },
+   {
+    "name": "Doomskar Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "6dae01c8-15bb-44ad-a2c6-9bcf7a9e8c17"
+   },
+   {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.17,
+    "id": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019"
+   },
+   {
+    "name": "Emeria Shepherd",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 1.63,
+    "id": "a99dd58d-9fed-4d85-9bb5-f9c91834cab8"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Joined Researchers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "1ebaafe0-3a9a-424c-8698-d26e7be45343"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Lunarch Veteran",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "438e3302-daf9-436b-8b08-24b3f33295f6"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f70dafc-c638-4ec0-ab5b-62998f752720"
+   },
+   {
+    "name": "Millikin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "c2073453-4108-4039-a8c2-0f94dd7bf237"
+   },
+   {
+    "name": "Postmortem Professor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "174f5d7e-5d36-4d13-96bf-9b12cd644716"
+   },
+   {
+    "name": "Priest of Fell Rites",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "d116329d-6de7-402c-821d-e9aeba9ad2b1"
+   },
+   {
+    "name": "Shroudstomper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.28,
+    "id": "53f746bf-0642-48db-835e-27a7fe369fef"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Stitcher's Supplier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "2edcde06-b326-476e-884d-770187c785fe"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Sunblast Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "680f7d5c-d518-4ebb-92d5-e835cd9eafe0"
+   },
+   {
+    "name": "Tithe Drinker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "35e22f03-55f1-449a-b8c1-6ad9f92c55ed"
+   },
+   {
+    "name": "Valgavoth's Faithful",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "995194a0-ceb7-48c2-be5d-a208b3971e77"
+   },
+   {
+    "name": "Angelic Renewal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "a03fc1f1-31f6-4e52-87d0-e3d18ea60d3b"
+   },
+   {
+    "name": "Omen of the Dead",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.14,
+    "id": "8023fc44-fb8e-420d-a68c-b45912c4e5bd"
+   },
+   {
+    "name": "Primary Research",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "f6fdb814-45c6-4d14-afff-7f5bd1bd10a1"
+   },
+   {
+    "name": "Rampage of the Valkyries",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 2.36,
+    "id": "1e928b7c-ca30-4e2d-adf7-965f111c8bf1"
+   },
+   {
+    "name": "Scion of Halaster",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "c876f9b3-b4f6-4177-9c43-443ae2a028d0"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Overwhelming Remorse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "202cbfa4-3b3d-47fd-84a6-892692c906d6"
+   },
+   {
+    "name": "Price of Fame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "e9054114-6740-4e2d-ae40-ccfb5e497d67"
+   },
+   {
+    "name": "Revitalize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a5ae9732-9332-4f53-8608-52ecea32c5d2"
+   },
+   {
+    "name": "Shelter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "1f4fedc9-6dd1-4190-a0c9-e9d10fd91315"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Diresight",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "144d5261-ee05-4b7f-ba9d-68aefbdab48e"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Fix What's Broken",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "c0cd1d71-8e4a-4e00-80cd-83aec231fa57"
+   },
+   {
+    "name": "Funeral Rites",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "ecb5fb06-d7b3-4871-a530-9004110596ad"
+   },
+   {
+    "name": "Moment of Reckoning",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "577d9dc8-7720-4dc9-b650-64b4729b309b"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Rite of the Moth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "0e79123f-accd-4193-8c72-b750e0d6f3fa"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Unburial Rites",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "7023aa24-ef49-4973-8978-7d0d3af719d3"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   4,
+   9,
+   22,
+   10,
+   4,
+   6,
+   2,
+   6
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 11
+  },
+  "usd": 31,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.31,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Giada, Font of Hope",
+   "id": "8ae6fc26-cfad-4da8-98d9-49c27c24d293",
+   "usd": 0.44,
+   "cmc": 2,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.3,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Reya Dawnbringer",
+   "id": "44b45bdd-829a-4fc1-ad37-17c2bd57fac8",
+   "usd": 4.1,
+   "cmc": 9,
+   "type": "Legendary Creature — Angel",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Righteous Valkyrie",
+   "id": "7e01a5ab-13ae-41a4-a196-d8bb2317d674",
+   "usd": 3.78,
+   "cmc": 3,
+   "type": "Creature — Angel Cleric",
+   "synergy": 0.27,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dark Ritual",
+   "id": "11e12a84-e7be-4afc-a230-c2e644743fa8",
+   "usd": 10.97,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.17,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Serra Paragon",
+   "id": "8e77a410-a053-4349-950c-d59e76b17923",
+   "usd": 0.65,
+   "cmc": 4,
+   "type": "Creature — Angel",
+   "synergy": 0.27,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.23,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Renegade Reaper",
+   "id": "a5675655-dc9f-45ad-9cd0-ce28fba1f972",
+   "usd": 0.34,
+   "cmc": 3,
+   "type": "Creature — Angel Berserker",
+   "synergy": 0.26,
+   "inclusion": 0.28,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795",
+   "large": "https://cards.scryfall.io/large/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795",
+   "png": "https://cards.scryfall.io/png/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.png?1783916795",
+   "art": "https://cards.scryfall.io/art_crop/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795",
+   "border": "https://cards.scryfall.io/border_crop/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795"
+  },
+  "set": "Multiverse Legends",
+  "artist": "WolfSkullJack"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "WolfSkullJack",
+   "illustration": "d05bd0f9-1f40-4ef6-8814-baea46a77fb3",
+   "usd": 290,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/170z/firja-judge-of-valor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795",
+     "large": "https://cards.scryfall.io/large/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795",
+     "png": "https://cards.scryfall.io/png/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.png?1783916795",
+     "art": "https://cards.scryfall.io/art_crop/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795",
+     "border": "https://cards.scryfall.io/border_crop/front/4/4/44990a9d-8723-4158-9f27-25ee6de3a1a1.jpg?1783916795"
+    }
+   ]
+  },
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Kaldheim",
+   "setCode": "khm",
+   "released": "2021-02-05",
+   "artist": "GodMachine",
+   "illustration": "8554c671-aee8-4527-867b-9eb98d971947",
+   "usd": 0.21,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/khm/322/firja-judge-of-valor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/e/9ec8cdd5-e55b-40e0-a61e-f28890f5628d.jpg?1783928144",
+     "large": "https://cards.scryfall.io/large/front/9/e/9ec8cdd5-e55b-40e0-a61e-f28890f5628d.jpg?1783928144",
+     "png": "https://cards.scryfall.io/png/front/9/e/9ec8cdd5-e55b-40e0-a61e-f28890f5628d.png?1783928144",
+     "art": "https://cards.scryfall.io/art_crop/front/9/e/9ec8cdd5-e55b-40e0-a61e-f28890f5628d.jpg?1783928144",
+     "border": "https://cards.scryfall.io/border_crop/front/9/e/9ec8cdd5-e55b-40e0-a61e-f28890f5628d.jpg?1783928144"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Livia Prima",
+   "illustration": "41680d3c-3b83-4d5a-9fc8-e61a62724781",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/105/firja-judge-of-valor?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/f/3fe76768-be19-4b66-9d3a-711258232532.jpg?1783916838",
+     "large": "https://cards.scryfall.io/large/front/3/f/3fe76768-be19-4b66-9d3a-711258232532.jpg?1783916838",
+     "png": "https://cards.scryfall.io/png/front/3/f/3fe76768-be19-4b66-9d3a-711258232532.png?1783916838",
+     "art": "https://cards.scryfall.io/art_crop/front/3/f/3fe76768-be19-4b66-9d3a-711258232532.jpg?1783916838",
+     "border": "https://cards.scryfall.io/border_crop/front/3/f/3fe76768-be19-4b66-9d3a-711258232532.jpg?1783916838"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Firja lidera um deck branco e preto (Orzhov) que traz criaturas poderosas de volta do cemitério, ganhando vida a cada turno. Também pode conjurar uma tempestade de mágicas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Firja custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Unburial Rites, Priest of Fell Rites, Dread Return."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Unburial Rites",
+   "Priest of Fell Rites",
+   "Dread Return",
+   "Emeria Shepherd"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "16 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 16
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 12
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "11 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 11
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "16 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 16,
+   "removal": 11,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 16,
+   "selfmill": 5,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 12
+  },
+  "ability": {
+   "does": "Voa e tem vínculo. Na segunda mágica do turno, olha três cartas e pega uma; o resto vai ao cemitério.",
+   "use": "Jogue duas mágicas por turno para comprar e encher o cemitério."
+  }
+ }
+}

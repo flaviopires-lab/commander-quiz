@@ -1,0 +1,892 @@
+{
+ "name": "Halfdane",
+ "slug": "halfdane",
+ "colors": [
+  "B",
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 189,
+ "type": "Legendary Creature — Shapeshifter",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/a/cac1e57a-0ef5-442b-a492-059fc6ff3dfc.jpg?1783942203",
+  "art": "https://cards.scryfall.io/art_crop/front/c/a/cac1e57a-0ef5-442b-a492-059fc6ff3dfc.jpg?1783942203",
+  "small": "https://cards.scryfall.io/small/front/c/a/cac1e57a-0ef5-442b-a492-059fc6ff3dfc.jpg?1783942203"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 63,
+ "strategies": {
+  "voltron": 0.56,
+  "stompy": 0.11,
+  "poison": 0.22,
+  "control": 0.44,
+  "theft": 1,
+  "combo": 0.22,
+  "reanimator": 0.22
+ },
+ "motors": {
+  "counters": 0.11,
+  "permanents": 0.33,
+  "lifegain": 0.11
+ },
+ "table": {
+  "engine": 0.11,
+  "reactive": 0.44,
+  "politics": 0.22
+ },
+ "tribes": {},
+ "topTags": [
+  "Clones",
+  "Shapeshifters",
+  "Voltron",
+  "Control",
+  "Equipment",
+  "Combo"
+ ],
+ "oracle": "At the beginning of your upkeep, Halfdane's base power and toughness become equal to the power and toughness of target creature other than Halfdane until the end of your next upkeep.",
+ "manaCost": "{1}{W}{U}{B}",
+ "scryfall": "https://scryfall.com/card/me3/150/halfdane?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/halfdane",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Lazav, the Multifarious",
+  "Lazav, Dimir Mastermind",
+  "Volrath, the Shapestealer",
+  "The Mimeoplasm",
+  "Chromium, the Mutable",
+  "Sakashima of a Thousand Faces"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Assimilation Aegis",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "014bf3c6-e46f-48f8-902f-82deeba260b2"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Mirage Mirror",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.44,
+    "id": "e516bc14-749c-4da6-b5d3-cb5c16316e0c"
+   },
+   {
+    "name": "Multiclass Baldric",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.82,
+    "id": "dbb7927d-c3c4-4464-8ada-bcd8466b2012"
+   },
+   {
+    "name": "Psychic Paper",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "eae12c61-0125-4810-b0e4-139c27b1b08b"
+   },
+   {
+    "name": "Sculpting Steel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.96,
+    "id": "d1958f01-77e9-4976-b7f8-f9b62aa78edc"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Arcane Sanctum",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "23d77f67-11a3-49b1-9594-68461cd08b04"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Drowned Catacomb",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.42,
+    "id": "7f6615d6-4307-43fe-a9a1-d2ef956246d0"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Isolated Chapel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "e992b8e8-1d0c-4c44-b413-10d6596c9b23"
+   },
+   {
+    "name": "Plains",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Shipwreck Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "e3e49af6-0f4a-45cf-bb0b-791710fb4af2"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Thespian's Stage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.44,
+    "id": "269a926d-7788-4668-8bd8-7572dbf5f5eb"
+   },
+   {
+    "name": "Amoeboid Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.68,
+    "id": "068518d2-f061-4061-b208-158e991156b6"
+   },
+   {
+    "name": "Body Double",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "c9952299-9492-4378-a759-f4b47074d338"
+   },
+   {
+    "name": "Cemetery Puca",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.88,
+    "id": "eec3b06b-d8c5-459c-aae5-3e51059cfdf1"
+   },
+   {
+    "name": "Changeling Outcast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 2.37,
+    "id": "ab499df5-ed76-43ad-81b3-70afd0487ccd"
+   },
+   {
+    "name": "Clackbridge Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.52,
+    "id": "85929131-4df6-415c-b592-aefb2943c477"
+   },
+   {
+    "name": "Clone",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.63,
+    "id": "5e648262-3b9b-4c58-8e29-48356e3cb064"
+   },
+   {
+    "name": "Consuming Aberration",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "497fba45-201d-4688-b420-d093beb4e8f4"
+   },
+   {
+    "name": "Duplicant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "9ecb184f-c282-42f3-9576-09781a116352"
+   },
+   {
+    "name": "Embermouth Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "485f75d5-da5b-4605-885a-561ccd999cc6"
+   },
+   {
+    "name": "Evil Twin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "7b1969ce-3bf1-4beb-bbf8-22edfda8e3f8"
+   },
+   {
+    "name": "Gigantoplasm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.93,
+    "id": "27163b43-61e2-495c-b544-55c349eba99c"
+   },
+   {
+    "name": "Graveshifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "dadb02b9-d3a0-4b51-bbc3-53b2316cd70d"
+   },
+   {
+    "name": "Hunted Horror",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.56,
+    "id": "02f74866-d0ea-42ce-bc44-500219fb73d4"
+   },
+   {
+    "name": "Identity Thief",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "a32e1511-2495-454a-9a04-4f3c0d9a75d0"
+   },
+   {
+    "name": "Impostor of the Sixth Pride",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "83298c8a-02c4-4ada-9a41-4b973bb58ac6"
+   },
+   {
+    "name": "Kinjalli's Caller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "625211d4-c89c-4aee-a0b0-4bfabd3509ad"
+   },
+   {
+    "name": "Lazav, Dimir Mastermind",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "003dc436-a3af-4e65-b4f8-387155fbcb85"
+   },
+   {
+    "name": "Mirror Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.07,
+    "id": "f2a3107d-bb96-45c6-97ac-b6c6b84cbad4"
+   },
+   {
+    "name": "Mirror Image",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "5b3ffc69-f21b-410e-8993-8c1b4669fc19"
+   },
+   {
+    "name": "Mocking Doppelganger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7f484027-0d54-4653-b858-6e49a963b1aa"
+   },
+   {
+    "name": "Mothdust Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.02,
+    "id": "18acffb1-c1e8-4729-a350-64823b2f9d29"
+   },
+   {
+    "name": "Seahunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.93,
+    "id": "c375f65a-6d88-4d3c-a7a7-8c7a5cc5807f"
+   },
+   {
+    "name": "Soul of Eternity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.27,
+    "id": "08241f94-8b5e-4f9b-8120-8175e3256e35"
+   },
+   {
+    "name": "Stunt Double",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.66,
+    "id": "7afaaea9-300a-46c8-b9ec-a2579f8a4b7f"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "The Ancient One",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "66dd43d7-76a7-46ea-b431-097fcea417af"
+   },
+   {
+    "name": "The Watcher in the Water",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "ae89ea8b-c8d8-4451-a5c7-4acbea254efd"
+   },
+   {
+    "name": "Transit Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "6727169f-c33a-4ca5-889d-a63bcfc5a3f0"
+   },
+   {
+    "name": "Unsettled Mariner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.97,
+    "id": "eaea2e54-ee50-47b9-a2a5-e3353831248c"
+   },
+   {
+    "name": "Unstable Shapeshifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.07,
+    "id": "84e8cbd4-f49d-420d-a027-3be64ca58989"
+   },
+   {
+    "name": "Valiant Changeling",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.37,
+    "id": "014fbb81-5d54-4f8f-8c91-071521b9cd33"
+   },
+   {
+    "name": "Wall of Stolen Identity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.79,
+    "id": "359cc32c-ba90-43e0-b584-09efd321a672"
+   },
+   {
+    "name": "Aqueous Form",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "c859f7cb-ac12-490e-b769-6f019791f2a5"
+   },
+   {
+    "name": "Case of the Stashed Skeleton",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "4b120cbe-f0af-46c5-863f-03ecadf0435c"
+   },
+   {
+    "name": "Eldrazi Conscription",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 8,
+    "usd": 1.62,
+    "id": "33965c48-a7ce-4a04-8251-8eeb2d908c0b"
+   },
+   {
+    "name": "Followed Footsteps",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 2.65,
+    "id": "fe153c49-da2d-42b0-a6d1-77508b0fe8a9"
+   },
+   {
+    "name": "Liliana's Contract",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 3.15,
+    "id": "750e6246-c28d-46ed-9966-26706f6d3172"
+   },
+   {
+    "name": "On Wings of Gold",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "d5e247d3-8542-4e6c-b256-5ae216eeceb0"
+   },
+   {
+    "name": "Absorb Identity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "aa1c6bcc-2d43-4ea9-a93f-019793616869"
+   },
+   {
+    "name": "Anguished Unmaking",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.62,
+    "id": "8a6357d2-f77c-4df7-90cd-6e416e6405cc"
+   },
+   {
+    "name": "Crib Swap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "8f2fb3c6-af75-47a3-9f97-521872c32890"
+   },
+   {
+    "name": "Deadly Alliance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "007a5c8c-ed0b-4844-9393-a3d25d4ffa1d"
+   },
+   {
+    "name": "Ego Erasure",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "f577831b-2aa2-44a1-bd6b-ef111bc2e211"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "Mirrorweave",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.11,
+    "id": "1c77925b-0944-4b2b-b389-42bf17907b34"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Void Rend",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.74,
+    "id": "2daab74d-d66b-4164-aa19-24e8d5536f7d"
+   },
+   {
+    "name": "Coveted Prize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "5afbc5d3-318f-4545-88d6-fc81e5466238"
+   },
+   {
+    "name": "Sakashima's Will",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "ca9fd318-ffb2-40d0-b1e0-e951d7735f78"
+   },
+   {
+    "name": "Stolen Identity",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.55,
+    "id": "2831fe77-ea98-4334-a78e-01580fb002c0"
+   },
+   {
+    "name": "Supreme Verdict",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.42,
+    "id": "000cdcf7-fb26-4abc-970d-c39086b2eff2"
+   },
+   {
+    "name": "Tempt with Reflections",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 1.98,
+    "id": "ebb0070f-8686-4127-91c3-4f1488e2d995"
+   },
+   {
+    "name": "Vindicate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ae2e7646-5a11-4aef-bd5c-6dc011c3d0b2"
+   }
+  ],
+  "curve": [
+   6,
+   5,
+   10,
+   13,
+   15,
+   6,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 38,
+   "Criaturas": 32,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 6
+  },
+  "usd": 63,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Clever Impersonator",
+   "id": "c0516453-3e6a-4b7f-8df6-72a6e207169a",
+   "usd": 3.68,
+   "cmc": 4,
+   "type": "Creature — Shapeshifter",
+   "synergy": 0.38,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Cryptoplasm",
+   "id": "15a31710-c1d6-45e4-9dbe-a75453a74da0",
+   "usd": 0.61,
+   "cmc": 3,
+   "type": "Creature — Shapeshifter",
+   "synergy": 0.34,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Fractured Identity",
+   "id": "5948b6cc-1b76-4eef-8a13-ba1ba7d8fbde",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Phyrexian Metamorph",
+   "id": "a564c2e8-f49f-4ed7-850f-7c8bc92e4926",
+   "usd": 2.53,
+   "cmc": 4,
+   "type": "Artifact Creature — Phyrexian Shapeshifter",
+   "synergy": 0.28,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Dimir Doppelganger",
+   "id": "61c8b201-1e40-4c52-8fe9-b7fa3562062a",
+   "usd": 0.54,
+   "cmc": 3,
+   "type": "Creature — Shapeshifter",
+   "synergy": 0.31,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Rogue's Passage",
+   "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+   "usd": 0.4,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.26,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Counterspell",
+   "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8",
+   "usd": 3.88,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.09,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Generous Gift",
+   "id": "65366594-69c7-4988-aa5b-0cb187091723",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.2,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Legends",
+   "setCode": "leg",
+   "released": "1994-06-01",
+   "artist": "Melissa A. Benson",
+   "illustration": "adfbbc6c-c358-4afe-ad28-94aeef64b8ba",
+   "usd": 38.03,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/leg/229/halfdane?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/e/2e939761-3542-4044-9038-d1d30c6a38fc.jpg?1783948039",
+     "large": "https://cards.scryfall.io/large/front/2/e/2e939761-3542-4044-9038-d1d30c6a38fc.jpg?1783948039",
+     "png": "https://cards.scryfall.io/png/front/2/e/2e939761-3542-4044-9038-d1d30c6a38fc.png?1783948039",
+     "art": "https://cards.scryfall.io/art_crop/front/2/e/2e939761-3542-4044-9038-d1d30c6a38fc.jpg?1783948039",
+     "border": "https://cards.scryfall.io/border_crop/front/2/e/2e939761-3542-4044-9038-d1d30c6a38fc.jpg?1783948039"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Halfdane lidera um deck branco, azul e preto (Esper) que usa as cartas dos próprios oponentes contra eles, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Halfdane custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Roube ou copie as melhores criaturas e mágicas da mesa. Cartas que brilham aqui: Evil Twin, The Ancient One, Clone."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Vença com as armas dos seus adversários."
+   }
+  ],
+  "keyCards": [
+   "Evil Twin",
+   "The Ancient One",
+   "Clone",
+   "Stunt Double"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tutor",
+    "title": "Busca a carta certa",
+    "text": "3 cartas procuram no deck exatamente o que você precisa.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "draw",
+    "title": "Pouca compra de cartas",
+    "text": "A mão pode acabar cedo: jogue com calma e escolha bem o que baixar.",
+    "n": 4
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 1
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   },
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 4,
+   "removal": 10,
+   "wipe": 1,
+   "counter": 1,
+   "ramp": 1,
+   "tutor": 3,
+   "graveyard": 2,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Todo turno, copia poder e resistência de outra criatura.",
+   "use": "Copie a maior criatura da mesa todo turno."
+  }
+ }
+}

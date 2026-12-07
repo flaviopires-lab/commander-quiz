@@ -1,0 +1,895 @@
+{
+ "name": "Hansk, Slayer Zealot",
+ "slug": "hansk-slayer-zealot",
+ "colors": [
+  "G",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 2006,
+ "type": "Legendary Creature — Human Archer",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.jpg?1783915138",
+  "art": "https://cards.scryfall.io/art_crop/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.jpg?1783915138",
+  "small": "https://cards.scryfall.io/small/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.jpg?1783915138"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 58,
+ "strategies": {
+  "tokens": 0.34,
+  "voltron": 0.08,
+  "stompy": 0.13,
+  "combat": 0.12,
+  "burn": 1,
+  "control": 0.41,
+  "theft": 0.09,
+  "combo": 0.26,
+  "spells": 0.09
+ },
+ "motors": {
+  "draw": 0.19
+ },
+ "table": {
+  "aggro": 0.13,
+  "engine": 0.16,
+  "reactive": 0.41,
+  "politics": 0.12
+ },
+ "tribes": {
+  "zombies": 0.6
+ },
+ "topTags": [
+  "Burn",
+  "Control",
+  "Tokens",
+  "Combo",
+  "Card Draw",
+  "Zombies"
+ ],
+ "oracle": "At the beginning of your upkeep, target opponent creates three Walker tokens. (They're 2/2 black Zombie creatures.)\n{T}: Hansk, Slayer Zealot deals 2 damage to target creature.\nWhenever a Zombie an opponent controls dies, draw a card.",
+ "manaCost": "{2}{R}{G}",
+ "scryfall": "https://scryfall.com/card/slx/22/hansk-slayer-zealot?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/hansk-slayer-zealot",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Grismold, the Dreadsower",
+  "Kibo, Uktabi Prince",
+  "Varchild, Betrayer of Kjeldor",
+  "Pharika, God of Affliction",
+  "Kazuul, Tyrant of the Cliffs",
+  "Thantis, the Warweaver"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Basilisk Collar",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.19,
+    "id": "7b36fba7-71f7-4b7f-bde5-b3a9752ad21c"
+   },
+   {
+    "name": "Chainsaw",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.01,
+    "id": "54e0c2cd-fa5f-427d-8e15-6066f002a8e3"
+   },
+   {
+    "name": "Dingus Staff",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 1.22,
+    "id": "065b4358-5dee-4f13-bff9-8254bdb92069"
+   },
+   {
+    "name": "Hawkeye's Bow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Sting, the Glinting Dagger",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 2.65,
+    "id": "afbec7e7-f5b9-407e-bf96-2e088710e791"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "Cinder Glade",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "ec93087a-5728-40e8-8625-a1d175d5252c"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Game Trail",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "2a84a604-7b05-4716-bcd8-40d2acdb76e8"
+   },
+   {
+    "name": "Gruul Turf",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.39,
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2"
+   },
+   {
+    "name": "Mossfire Valley",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "29208018-8079-44bc-b33b-21cda4709bf2"
+   },
+   {
+    "name": "Mountain",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Reliquary Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.67,
+    "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9"
+   },
+   {
+    "name": "Rockfall Vale",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.05,
+    "id": "e3c8a8b6-23ba-45ad-80d1-8e2dc79897f7"
+   },
+   {
+    "name": "Rootbound Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "42d174e5-b8c2-45eb-8e08-1b94fc27cbee"
+   },
+   {
+    "name": "Sheltered Thicket",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "ad7f87dd-1c43-4b6f-9d68-cc09ef76dbc2"
+   },
+   {
+    "name": "Temple of Abandon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "d2ce0759-6b24-41a6-8a24-16cf44dfc162"
+   },
+   {
+    "name": "Brash Taunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 3.54,
+    "id": "275f8721-a6e5-489b-851f-1676aad5ec39"
+   },
+   {
+    "name": "Cacophodon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "351b213e-b23e-4287-947a-6bd81f1cf751"
+   },
+   {
+    "name": "Elmar, Ulvenwald Informant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "95d197b3-fc56-43a2-981f-b5b905222b5c"
+   },
+   {
+    "name": "Freestrider Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "32370f05-52a2-405f-b2bb-1b8a9b0b69f8"
+   },
+   {
+    "name": "Gimli, Counter of Kills",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "28b41c48-0715-49d9-98e5-e82b706da816"
+   },
+   {
+    "name": "Goblin Anarchomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.84,
+    "id": "633a3423-501d-4b22-95a6-743233be521e"
+   },
+   {
+    "name": "Hawkeye, Young Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "3cebccbb-dde2-41fe-bfdc-0a46ee185749"
+   },
+   {
+    "name": "Irencrag Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "9a7b0ead-5629-429d-bede-8154f3fae96d"
+   },
+   {
+    "name": "Kazuul, Tyrant of the Cliffs",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "721df547-d777-4247-b130-a4e247445b04"
+   },
+   {
+    "name": "Magda, the Hoardmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.31,
+    "id": "4443d112-209b-49ec-bc40-3a11dcdb092e"
+   },
+   {
+    "name": "Pygmy Kavu",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "b31c69ec-feb5-430a-a3e9-3a6f3fb8ee1c"
+   },
+   {
+    "name": "Rampaging Ferocidon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.27,
+    "id": "53c38f4e-81ec-45b3-a6cf-06a65b674978"
+   },
+   {
+    "name": "Ranging Raptors",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.93,
+    "id": "7d4f04bc-30ee-4948-9905-774f532ac811"
+   },
+   {
+    "name": "Red Hulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.25,
+    "id": "e25468e2-17c6-47b2-8eb6-fcb8ae6f4c17"
+   },
+   {
+    "name": "Ripjaw Raptor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.22,
+    "id": "ec01de20-8f78-47dd-8735-5e3981013708"
+   },
+   {
+    "name": "Sakura-Tribe Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "7a8b1c49-8594-426d-b585-41140235bb0e"
+   },
+   {
+    "name": "Saryth, the Viper's Fang",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "efae1856-af9b-4cd8-ac8a-1f1eb469d5db"
+   },
+   {
+    "name": "Seeker of Skybreak",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 4.38,
+    "id": "d1f20175-8bfa-417a-912b-d6d472f091ab"
+   },
+   {
+    "name": "Spiteful Prankster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d59ee7a6-3dfa-44c7-8f00-0183137c4d31"
+   },
+   {
+    "name": "Torbran, Thane of Red Fell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 3.14,
+    "id": "79f591cd-d277-4ba5-b1bf-1c09cac9cb8a"
+   },
+   {
+    "name": "Vrondiss, Rage of Ancients",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.48,
+    "id": "683ca7f0-e9df-459b-a8e3-cf80b39c732d"
+   },
+   {
+    "name": "Aether Flash",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.89,
+    "id": "780f9197-e910-4c7a-bb4b-2c4a94903c39"
+   },
+   {
+    "name": "Compost",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 2.43,
+    "id": "91fc8eca-7549-45b5-b3db-89a58d7d2a4a"
+   },
+   {
+    "name": "Instill Energy",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": null,
+    "id": "a7d5d27f-759f-4e99-8ac4-e4b40865d557"
+   },
+   {
+    "name": "Last Light of Durin's Day",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "df29484b-de4b-4bab-995a-7605745780d9"
+   },
+   {
+    "name": "Mechanized Warfare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.65,
+    "id": "ba2d026f-bdca-4376-9d70-c81c707598e8"
+   },
+   {
+    "name": "Wild Growth",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.75,
+    "id": "47260e7c-29bf-46f1-a029-9da7bbb418b5"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Beast Within",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "1929cf4b-0d18-4f7d-a631-621a378ff015"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Cinderclasm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "5516cf97-805f-4a21-a4c6-2d6e55865336"
+   },
+   {
+    "name": "Fiery Cannonade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "396f1cdf-712b-4518-a0e8-0039303dccdc"
+   },
+   {
+    "name": "Flame Sweep",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "4702a838-8577-49b6-8b7a-f9b6d2929481"
+   },
+   {
+    "name": "Fog",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa"
+   },
+   {
+    "name": "Fuel the Flames",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "624335fb-8a0b-4fa9-aefb-60ac641a7934"
+   },
+   {
+    "name": "Gift of the Viper",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "17fa0b62-d474-4dc7-9631-9d0a9d99e5e2"
+   },
+   {
+    "name": "Reap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.44,
+    "id": "229f8a3d-d1a5-46d7-9b1b-e165397e6579"
+   },
+   {
+    "name": "Vampires' Vengeance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "bdcfd9ee-9553-4080-a25c-d3552ddc7e82"
+   },
+   {
+    "name": "Volcanic Fallout",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6109c345-ce73-44b6-9228-5c4882764fab"
+   },
+   {
+    "name": "Blasphemous Act",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 1.03,
+    "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Earthquake",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.55,
+    "id": "7cf2f3c7-66b2-48f6-97ef-09150903df7e"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Ezuri's Predation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "fb4184ef-88a5-4f89-a9cf-5b14a768d6ba"
+   },
+   {
+    "name": "Farseek",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.49,
+    "id": "dde15e36-ad2d-4438-9b51-78a04bc80779"
+   },
+   {
+    "name": "Fiery Confluence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.43,
+    "id": "85d431c2-e4fa-426d-83cb-ecb782e7e87d"
+   },
+   {
+    "name": "Hull Breach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "815cecbd-b95d-4a24-b940-5b0b2382d3d2"
+   },
+   {
+    "name": "Into the Fire",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "80f649bb-b163-44ae-801f-8884143c407f"
+   },
+   {
+    "name": "Kodama's Reach",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 2.06,
+    "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d"
+   },
+   {
+    "name": "Pyroclasm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "4391b0af-2f26-4a45-9e2a-5bd8e9838107"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Stump Stomp",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "49974246-0a3b-4ec9-b5ea-2a89df9bb0b5"
+   },
+   {
+    "name": "Whipflare",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "81a3f7f3-da33-48d6-89c0-faf42998a08b"
+   }
+  ],
+  "curve": [
+   5,
+   7,
+   18,
+   17,
+   9,
+   3,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 38,
+   "Criaturas": 21,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 14
+  },
+  "usd": 58,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Repercussion",
+   "id": "d0f3c78e-16c0-4fbc-8ef4-fbf610f9d464",
+   "usd": 16.26,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.61,
+   "inclusion": 0.62,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Spiteful Banditry",
+   "id": "e85a82bc-49f3-4694-b688-808a541146db",
+   "usd": 6.36,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.58,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Thornbite Staff",
+   "id": "c1ab3225-64a9-411e-b22b-1869e958b8e5",
+   "usd": 17.85,
+   "cmc": 2,
+   "type": "Kindred Artifact — Shaman Equipment",
+   "synergy": 0.48,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Thought Vessel",
+   "id": "df44b703-e025-480d-9c7b-55873407bdf4",
+   "usd": 1.95,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.37,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Seedborn Muse",
+   "id": "76f58441-5674-4f1e-af9b-94e14ab7e619",
+   "usd": 17.71,
+   "cmc": 5,
+   "type": "Creature — Spirit",
+   "synergy": 0.31,
+   "inclusion": 0.37,
+   "gameChanger": true,
+   "list": "Creatures"
+  },
+  {
+   "name": "Pyrohemia",
+   "id": "ad840567-c3ac-4e14-b398-0d11c88931bc",
+   "usd": 14.25,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.33,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Nature's Lore",
+   "id": "6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d",
+   "usd": 1.87,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.18,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Delayed Blast Fireball",
+   "id": "e59903e3-a344-4218-9d41-8b19a9bc8311",
+   "usd": 14.01,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.31,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Hansk, Slayer Zealot",
+    "Thornbite Staff"
+   ],
+   "results": [
+    "Destroy all creatures opponents control",
+    "Destroy each creature that enters the battlefield under an opponent's control",
+    "Lock"
+   ],
+   "id": "1503-2178"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Universes Within",
+   "setCode": "slx",
+   "released": "2023-09-08",
+   "artist": "Michal Ivan",
+   "illustration": "41c99c24-96b7-44fc-a391-f26b20f0edc2",
+   "usd": 7.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slx/22/hansk-slayer-zealot?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.jpg?1783915138",
+     "large": "https://cards.scryfall.io/large/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.jpg?1783915138",
+     "png": "https://cards.scryfall.io/png/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.png?1783915138",
+     "art": "https://cards.scryfall.io/art_crop/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.jpg?1783915138",
+     "border": "https://cards.scryfall.io/border_crop/front/f/6/f6ea7c19-71ec-44ff-affc-fc76fe3146a7.jpg?1783915138"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2020-10-13",
+   "artist": "Romana Kendelic",
+   "illustration": "fd1f826b-7286-4cef-be80-118e796bc39f",
+   "usd": 11.98,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/144/hansk-slayer-zealot?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/b/0bffb892-e5dc-413d-924e-b9bda7bf7100.jpg?1783929162",
+     "large": "https://cards.scryfall.io/large/front/0/b/0bffb892-e5dc-413d-924e-b9bda7bf7100.jpg?1783929162",
+     "png": "https://cards.scryfall.io/png/front/0/b/0bffb892-e5dc-413d-924e-b9bda7bf7100.png?1783929162",
+     "art": "https://cards.scryfall.io/art_crop/front/0/b/0bffb892-e5dc-413d-924e-b9bda7bf7100.jpg?1783929162",
+     "border": "https://cards.scryfall.io/border_crop/front/0/b/0bffb892-e5dc-413d-924e-b9bda7bf7100.jpg?1783929162"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Hansk lidera um deck vermelho e verde (Gruul) de Zumbis que causa dano a todos os oponentes ao mesmo tempo, comprando muitas cartas. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Hansk custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Pyroclasm, Aether Flash, Volcanic Fallout."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Pyroclasm",
+   "Aether Flash",
+   "Volcanic Fallout",
+   "Dingus Staff"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "9 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 9
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 5 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "noFlyers",
+    "title": "Dificuldade contra voadores",
+    "text": "Verde e vermelho têm poucas formas de bloquear criaturas com voar."
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 9,
+   "wipe": 9,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 4,
+   "lifegain": 1
+  },
+  "ability": {
+   "does": "Todo turno, um oponente cria três zumbis 2/2. Hansk causa 2 de dano a uma criatura. Zumbis de oponentes que morrem compram cartas.",
+   "use": "Mate os zumbis criados para comprar cartas."
+  }
+ }
+}

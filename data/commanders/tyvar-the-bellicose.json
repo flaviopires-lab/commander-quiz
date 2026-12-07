@@ -1,0 +1,920 @@
+{
+ "name": "Tyvar the Bellicose",
+ "slug": "tyvar-the-bellicose",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 3612,
+ "type": "Legendary Creature — Elf Warrior",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.jpg?1783916508",
+  "art": "https://cards.scryfall.io/art_crop/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.jpg?1783916508",
+  "small": "https://cards.scryfall.io/small/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.jpg?1783916508"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 69,
+ "strategies": {
+  "tokens": 0.16,
+  "stompy": 0.33,
+  "poison": 0.06,
+  "combo": 0.09
+ },
+ "motors": {
+  "counters": 0.9
+ },
+ "table": {
+  "aggro": 0.14,
+  "engine": 0.33
+ },
+ "tribes": {
+  "elves": 1
+ },
+ "topTags": [
+  "Elves",
+  "+1/+1 Counters",
+  "Ramp",
+  "Tokens",
+  "Aggro",
+  "Big Mana"
+ ],
+ "oracle": "Whenever one or more Elves you control attack, they gain deathtouch until end of turn.\nEach creature you control has \"Whenever a mana ability of this creature resolves, put a number of +1/+1 counters on it equal to the amount of mana this creature produced. This ability triggers only once each turn.\"",
+ "manaCost": "{2}{B}{G}",
+ "scryfall": "https://scryfall.com/card/mat/48/tyvar-the-bellicose?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/tyvar-the-bellicose",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Lathril, Blade of the Elves",
+  "Abomination of Llanowar",
+  "Harald, King of Skemfar",
+  "Rishkar, Peema Renegade",
+  "Marwyn, the Nurturer",
+  "Numa, Joraga Chieftain"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Lothlórien Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "3f7f1d3b-d6bb-4ddb-81d8-12f7aaaec49e"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Forest",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Haunted Mire",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "3e041aef-5771-4a3f-af07-e85a66c48979"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.5,
+    "id": "4355ba23-de6a-4f18-baf4-82ae47cc2965"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Swamp",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Abomination of Llanowar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.44,
+    "id": "4b68bc46-5591-44dd-becc-eca154066925"
+   },
+   {
+    "name": "Armorcraft Judge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "73ce0c46-689c-41e5-b95c-39e9bcd51100"
+   },
+   {
+    "name": "Canopy Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.25,
+    "id": "3eaf48c9-09bc-4d81-a3a5-432219a71754"
+   },
+   {
+    "name": "Champions of the Perfect",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.7,
+    "id": "4f359211-8be5-4818-b73c-14f24b7ddb21"
+   },
+   {
+    "name": "Devoted Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 1.76,
+    "id": "22589a81-3ea8-4e78-98c9-c015e7539cf9"
+   },
+   {
+    "name": "Dwynen, Gilt-Leaf Daen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "01c00d7b-7fac-4f8c-a1ea-de2cf4d06627"
+   },
+   {
+    "name": "Eclipsed Elf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "9c8579f3-6125-4f22-b1c2-b7a0cfc50eed"
+   },
+   {
+    "name": "Elvish Archdruid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 9.49,
+    "id": "006ff5a3-355b-4a7d-b402-bb3c8d32a585"
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d99ea08e-399f-4941-9aa3-867e56474417"
+   },
+   {
+    "name": "Elvish Warmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 3.34,
+    "id": "58da074a-a776-4e3f-be04-9e7f18320ae1"
+   },
+   {
+    "name": "Fyndhorn Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.68,
+    "id": "450744cf-7eba-491b-97b0-ca80c6368bbb"
+   },
+   {
+    "name": "Gloom Ripper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "e9ee5d4f-05d1-4e3a-b8d6-f22d0fddedf7"
+   },
+   {
+    "name": "Harald, King of Skemfar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "9eac78a2-599f-4dba-aec7-982c5ae3f75a"
+   },
+   {
+    "name": "Immaculate Magistrate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.84,
+    "id": "d9208db8-1ba5-4f9c-90a4-03e377ae6f86"
+   },
+   {
+    "name": "Imperious Perfect",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "83b4a09f-ea53-42b4-a41a-4299192a6fd3"
+   },
+   {
+    "name": "Incubation Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.35,
+    "id": "b3d8c95e-09b9-46d6-80e9-95adb2c2ea9d"
+   },
+   {
+    "name": "Lathril, Blade of the Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.13,
+    "id": "8d4e5480-a287-4a25-b855-a26dae555b1c"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Llanowar Tribe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.09,
+    "id": "407c1b95-dc0c-4154-a441-fe25537df45c"
+   },
+   {
+    "name": "Llanowar Visionary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "c2635b0c-c990-4cce-9ac4-97602a757cf0"
+   },
+   {
+    "name": "Lys Alana Dignitary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "94e8d6a9-7aa3-4e93-8e4d-e50da7ff09d2"
+   },
+   {
+    "name": "Lys Alana Huntmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.93,
+    "id": "0849f67b-da5d-49f7-840f-f87f48518156"
+   },
+   {
+    "name": "Marwyn, the Nurturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 6.43,
+    "id": "4c92e444-2a33-4e67-a8be-8cf5d564e589"
+   },
+   {
+    "name": "Miara, Thorn of the Glade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "7bdb9bfe-5e56-429d-af23-7548532e2406"
+   },
+   {
+    "name": "Morcant's Loyalist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "175c6b1c-8790-41a2-ae15-5031206c410f"
+   },
+   {
+    "name": "Paradise Druid",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "87cb35f0-1703-48cb-9384-f530a9a94ba4"
+   },
+   {
+    "name": "Priest of Titania",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.86,
+    "id": "eb11921b-1b28-483f-a707-4de21a6daa31"
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "944b47ec-2207-46d5-8dd5-2685fcfc324f"
+   },
+   {
+    "name": "Rishkar, Peema Renegade",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "e81eddc2-8311-4618-849d-3717cdf83681"
+   },
+   {
+    "name": "Shaman of the Pack",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.81,
+    "id": "da9705e2-40e5-4ec9-8aef-2eab28d5a66f"
+   },
+   {
+    "name": "Skemfar Avenger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "fad2c6d4-03dd-4dab-861c-77c55bda0db7"
+   },
+   {
+    "name": "Skemfar Shadowsage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "306e67b5-7d00-412a-894d-c9412cb9e4f2"
+   },
+   {
+    "name": "Topiary Lecturer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "4f16a1c2-0a80-45e4-b025-3aa0c0b03812"
+   },
+   {
+    "name": "Viridian Joiner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.46,
+    "id": "b50679df-bf82-4bb2-9fe3-8ebd7a9decde"
+   },
+   {
+    "name": "Virulent Emissary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.46,
+    "id": "0702efed-915e-466a-96bb-ac09af06b21e"
+   },
+   {
+    "name": "Wirewood Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.56,
+    "id": "5670ae47-befb-4aaf-a77a-d7dbd4d8dc08"
+   },
+   {
+    "name": "Binding the Old Gods",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "41802f18-7d46-431a-acb3-dbcc82eb415a"
+   },
+   {
+    "name": "Elderfang Venom",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 4.9,
+    "id": "7d5bbb02-a04e-4add-ae9a-67819cffdb3a"
+   },
+   {
+    "name": "Harald Unites the Elves",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "e7c5f681-0145-45e9-b943-ca9784cfdea0"
+   },
+   {
+    "name": "Leyline of Abundance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "54be19f5-a356-4869-848a-90da9fc9b1a3"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Prowess of the Fair",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 2.06,
+    "id": "b870c742-e799-4276-bb3d-f2c288ce0db8"
+   },
+   {
+    "name": "Elven Ambush",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 4.47,
+    "id": "70479c44-da7c-48c7-8c6a-47210dc03277"
+   },
+   {
+    "name": "Inspiring Call",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "2555ec7b-5cc2-4ffd-9344-6368019feff9"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Putrefy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "0bd75238-f046-4b29-a0ca-fab7997d56cf"
+   },
+   {
+    "name": "Tyvar's Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "cf772a24-350a-4010-aa8f-38a090a03696"
+   },
+   {
+    "name": "Unbury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "b00766db-4109-4225-a62a-fa12fd526970"
+   },
+   {
+    "name": "Windswift Slice",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "f8097193-1d32-4235-afd4-f6839602e4fb"
+   },
+   {
+    "name": "Witherbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "254437f7-7a8a-4b11-9cea-e8e7ea23c59e"
+   },
+   {
+    "name": "Tyvar Kell",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 0,
+    "usd": null,
+    "id": "3112c834-a4f0-453d-bd7a-c692c7124fb4"
+   },
+   {
+    "name": "Casualties of War",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "2467f50a-bf45-4046-9086-1bfcf3438af4"
+   },
+   {
+    "name": "Crippling Fear",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.72,
+    "id": "713a28c0-0d12-4c62-bc91-59c2ddfc9ef8"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Explore",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "ab9dbf0b-2c1d-463c-b675-ff711c282e56"
+   },
+   {
+    "name": "Eyeblight Massacre",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "00652c09-c50c-40da-8f0f-86b5cc3f6c26"
+   },
+   {
+    "name": "Overrun",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "1d8e9cbb-8bf4-4a48-a58e-79deb3abdf7f"
+   },
+   {
+    "name": "Return Upon the Tide",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.28,
+    "id": "470601b0-9598-487f-bb14-4bfec7ca6d61"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 1.76,
+    "id": "b3784eff-ab7b-4fd4-9a07-fbc852d116bf"
+   },
+   {
+    "name": "Trystan's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.32,
+    "id": "ba1d99ca-740a-481a-be89-615e40d56d06"
+   }
+  ],
+  "curve": [
+   10,
+   3,
+   12,
+   18,
+   15,
+   5,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 34,
+   "Criaturas": 36,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 69,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Beast Whisperer",
+   "id": "daf4bcd2-3ae4-4803-9ea1-3bcc3de5ca59",
+   "usd": 9.35,
+   "cmc": 4,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.61,
+   "inclusion": 0.74,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Gyre Sage",
+   "id": "be573ae7-967a-4b98-9058-ec3ff82ff63f",
+   "usd": 1.84,
+   "cmc": 2,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.63,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Leaf-Crowned Visionary",
+   "id": "236bd163-baee-4971-8678-49db750ed294",
+   "usd": 5.58,
+   "cmc": 2,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.59,
+   "inclusion": 0.67,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Circle of Dreams Druid",
+   "id": "cd0c2af9-d11c-4d9d-aad4-d23cedcd657c",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.59,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tyvar, Jubilant Brawler",
+   "id": "66605fe1-9a20-4c95-b53e-1249cedb978b",
+   "usd": 2.66,
+   "cmc": 3,
+   "type": "Legendary Planeswalker — Tyvar",
+   "synergy": 0.57,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Dionus, Elvish Archdruid",
+   "id": "5a3dfd71-9ec0-4842-b99d-c1833679f0c5",
+   "usd": 13.29,
+   "cmc": 4,
+   "type": "Legendary Creature — Elf Druid",
+   "synergy": 0.57,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ezuri, Renegade Leader",
+   "id": "8a448dbf-08a1-4145-a4b2-0265cc9f2e53",
+   "usd": 20.97,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Warrior",
+   "synergy": 0.5,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Elvish Harbinger",
+   "id": "78db70ff-f68c-474a-9785-12a71be4f699",
+   "usd": 6.18,
+   "cmc": 3,
+   "type": "Creature — Elf Druid",
+   "synergy": 0.44,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415",
+   "large": "https://cards.scryfall.io/large/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415",
+   "png": "https://cards.scryfall.io/png/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.png?1783916415",
+   "art": "https://cards.scryfall.io/art_crop/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415",
+   "border": "https://cards.scryfall.io/border_crop/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415"
+  },
+  "set": "March of the Machine: The Aftermath",
+  "artist": "Richard Luong"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Richard Luong",
+   "illustration": "9b2f827f-ee79-4fa3-8346-0652a64ca0fa",
+   "usd": 39.72,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/227/tyvar-the-bellicose?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415",
+     "large": "https://cards.scryfall.io/large/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415",
+     "png": "https://cards.scryfall.io/png/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.png?1783916415",
+     "art": "https://cards.scryfall.io/art_crop/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415",
+     "border": "https://cards.scryfall.io/border_crop/front/6/4/64972370-4b5d-4664-9a5f-c1df947024bd.jpg?1783916415"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Jarel Threat",
+   "illustration": "f633540d-8d3e-4fde-96d8-04185d6d294a",
+   "usd": 16.7,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/183/tyvar-the-bellicose?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/1/d/1d7c1a22-eb7a-454e-bcd2-80ba0dc46ffa.jpg?1783916436",
+     "large": "https://cards.scryfall.io/large/front/1/d/1d7c1a22-eb7a-454e-bcd2-80ba0dc46ffa.jpg?1783916436",
+     "png": "https://cards.scryfall.io/png/front/1/d/1d7c1a22-eb7a-454e-bcd2-80ba0dc46ffa.png?1783916436",
+     "art": "https://cards.scryfall.io/art_crop/front/1/d/1d7c1a22-eb7a-454e-bcd2-80ba0dc46ffa.jpg?1783916436",
+     "border": "https://cards.scryfall.io/border_crop/front/1/d/1d7c1a22-eb7a-454e-bcd2-80ba0dc46ffa.jpg?1783916436"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "March of the Machine: The Aftermath",
+   "setCode": "mat",
+   "released": "2023-05-12",
+   "artist": "Jarel Threat",
+   "illustration": "f633540d-8d3e-4fde-96d8-04185d6d294a",
+   "usd": 10.88,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mat/48/tyvar-the-bellicose?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.jpg?1783916508",
+     "large": "https://cards.scryfall.io/large/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.jpg?1783916508",
+     "png": "https://cards.scryfall.io/png/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.png?1783916508",
+     "art": "https://cards.scryfall.io/art_crop/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.jpg?1783916508",
+     "border": "https://cards.scryfall.io/border_crop/front/0/1/01a543f0-72fe-4a30-a4a0-356971c1c68a.jpg?1783916508"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Tyvar the Bellicose lidera um deck preto e verde (Golgari) de Elfos que coloca em campo monstros que ninguém segura, fazendo as criaturas crescerem a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Tyvar the Bellicose custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Elvish Archdruid, Marwyn, the Nurturer, Priest of Titania."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Elvish Archdruid",
+   "Marwyn, the Nurturer",
+   "Priest of Titania",
+   "Tyvar Kell"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "19 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   }
+  ],
+  "roles": {
+   "draw": 10,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 19,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 1,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 9,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Elfos que atacam ganham toque mortífero. Suas criaturas que geram mana ganham marcadores +1/+1 iguais à mana gerada, uma vez por turno.",
+   "use": "Jogue elfos que geram mana. Eles crescem a cada uso."
+  }
+ }
+}

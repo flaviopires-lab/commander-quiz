@@ -1,0 +1,982 @@
+{
+ "name": "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+ "slug": "nicol-bolas-the-ravager",
+ "colors": [
+  "B",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 0,
+ "type": "Legendary Creature — Elder Dragon // Legendary Planeswalker — Bolas",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+  "art": "https://cards.scryfall.io/art_crop/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+  "small": "https://cards.scryfall.io/small/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 73,
+ "strategies": {
+  "tokens": 0.05,
+  "mill": 0.06,
+  "control": 0.58,
+  "theft": 0.12,
+  "combo": 0.16,
+  "spells": 0.1,
+  "reanimator": 0.22
+ },
+ "motors": {
+  "draw": 0.08,
+  "counters": 0.1,
+  "permanents": 0.06
+ },
+ "table": {
+  "engine": 0.11,
+  "reactive": 0.58
+ },
+ "tribes": {},
+ "topTags": [
+  "Planeswalkers",
+  "Control",
+  "Discard",
+  "Reanimator",
+  "Combo",
+  "Theft"
+ ],
+ "oracle": "Nicol Bolas, the Ravager: Flying\nWhen Nicol Bolas enters, each opponent discards a card.\n{4}{U}{B}{R}: Exile Nicol Bolas, then return him to the battlefield transformed under his owner's control. Activate only as a sorcery.\n\nNicol Bolas, the Arisen: +2: Draw two cards.\n−3: Nicol Bolas deals 10 damage to target creature or planeswalker.\n−4: Put target creature or planeswalker card from a graveyard onto the battlefield under your control.\n−12: Exile all but the bottom card of target player's library.",
+ "manaCost": "{1}{U}{B}{R}",
+ "scryfall": "https://scryfall.com/card/m19/218/nicol-bolas-the-ravager-nicol-bolas-the-arisen?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/nicol-bolas-the-ravager",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Nicol Bolas",
+  "Crosis, the Purger",
+  "Lord Xander, the Collector",
+  "Sauron, the Dark Lord",
+  "Kess, Dissident Mage",
+  "Valki, God of Lies"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Dimir Aqueduct",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f"
+   },
+   {
+    "name": "Dimir Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.14,
+    "id": "f9b8a159-5e58-4432-8ecd-62f39afa96da"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Izzet Boilerworks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "bfac9395-7ca5-48dd-ab83-7c26ada12f61"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Room of Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.11,
+    "id": "9a467560-6676-4fc2-9400-768a79650aa4"
+   },
+   {
+    "name": "Seething Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "661fc907-7003-45c6-820c-9616e9a71c30"
+   },
+   {
+    "name": "Sulfur Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "9ea843a3-3bed-4d34-ab23-967d8ff5b584"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Swiftwater Cliffs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Aether Adept",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "1640b76d-15d6-4b08-a34b-c5432259d570"
+   },
+   {
+    "name": "Augur of Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "934b4a7a-f42f-401b-8411-5ecb26bafe01"
+   },
+   {
+    "name": "Baleful Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 6.23,
+    "id": "be8439e6-f779-49f0-806a-b04995697a6a"
+   },
+   {
+    "name": "Burglar Rat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "de1c8758-ce3d-49cf-8173-c0eb46f5e7bc"
+   },
+   {
+    "name": "Crosis, the Purger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.64,
+    "id": "be667162-cd28-403c-b65f-dadc5459e757"
+   },
+   {
+    "name": "Dreadhorde Twins",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "82017bf6-352f-4e81-8fd5-c1b0daf05b01"
+   },
+   {
+    "name": "Eternal Skylord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "d48d37d2-d776-41b4-9d20-7d2f5c51f814"
+   },
+   {
+    "name": "Gleaming Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "94fa19ef-3e27-43a6-ac19-c4f532dfac8d"
+   },
+   {
+    "name": "Grim Initiate",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "29b6ec9d-3861-48bf-a198-dc7efba5d89c"
+   },
+   {
+    "name": "Lazotep Reaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "594bbe43-a8aa-42aa-bc49-cb4f3bc05cad"
+   },
+   {
+    "name": "Liliana's Specter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.6,
+    "id": "549089f4-1359-49c3-9560-6fe49d1598d0"
+   },
+   {
+    "name": "Mirror Image",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.49,
+    "id": "5b3ffc69-f21b-410e-8993-8c1b4669fc19"
+   },
+   {
+    "name": "Nekrataal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "5b3a4f2a-57ea-4fa0-a76f-3e215a36d1f4"
+   },
+   {
+    "name": "Nicol Bolas",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 1.45,
+    "id": "8e92ba96-372c-418d-b271-45e1bf5c7af5"
+   },
+   {
+    "name": "Nightscape Familiar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "4cf1918f-ad58-4f62-bd8c-649919de0e75"
+   },
+   {
+    "name": "Ravenous Chupacabra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.03,
+    "id": "a4dfbac0-1849-41c5-853a-1fee108d0b01"
+   },
+   {
+    "name": "Sepulchral Primordial",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.35,
+    "id": "2ed2b1d9-3c23-4f2e-b816-6f2bea74b797"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Thief of Sanity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.5,
+    "id": "94946d6c-1edb-46e9-a5ae-0ca2a016a7cd"
+   },
+   {
+    "name": "Vizier of the Scorpion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "2444c7dc-7aa1-4476-8660-19d26607306d"
+   },
+   {
+    "name": "Wiccan, Rising Magician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "5d27ddec-716d-47e5-ac48-365e91b88ff1"
+   },
+   {
+    "name": "Dreadhorde Invasion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.43,
+    "id": "9bbfad2d-a3b5-4119-aea4-0793b7a9da88"
+   },
+   {
+    "name": "In Bolas's Clutches",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.19,
+    "id": "d72bf6b4-ac70-4be0-86de-cb3c47244dbc"
+   },
+   {
+    "name": "Megrim",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.79,
+    "id": "3b04fca4-b4de-4343-ba58-d8aea39edc19"
+   },
+   {
+    "name": "Patient Rebuilding",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.52,
+    "id": "2256e07f-a35a-4393-9744-045564d5770b"
+   },
+   {
+    "name": "Shrieking Affliction",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "dfd08894-2534-4114-9365-40809ba95eb2"
+   },
+   {
+    "name": "The Eldest Reborn",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "4d29351e-5608-40e8-8220-6c9635d48ad4"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Commence the Endgame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "209d70a2-c8c1-4072-ab1f-57804b55a09a"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Countersquall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.79,
+    "id": "f99f864e-a10f-47f4-94c5-4571b5c11b3b"
+   },
+   {
+    "name": "Crosis's Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "b5e1e94d-6876-4351-9c6e-98882e277ccc"
+   },
+   {
+    "name": "Evacuation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "b11037bc-e719-461e-a89e-9c026dfd9fd4"
+   },
+   {
+    "name": "Lazotep Plating",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f03b5405-6016-405b-a504-a454731b9276"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Nicol Bolas, Dragon-God",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 26.06,
+    "id": "c5408607-af8f-48fe-bc40-32828d1976de"
+   },
+   {
+    "name": "Nicol Bolas, Planeswalker",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 8,
+    "usd": 4.67,
+    "id": "9e80f2fc-06d4-4ce9-b23b-3e4af1208fa5"
+   },
+   {
+    "name": "Callous Dismissal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "66cef326-339c-49e5-9905-21a1603a46ae"
+   },
+   {
+    "name": "Cruel Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "f3e7d4b4-d6fe-4f42-ab9e-efb4ee884bbf"
+   },
+   {
+    "name": "Crux of Fate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 3.9,
+    "id": "11721b88-2654-482c-b9d4-80e54efdbf63"
+   },
+   {
+    "name": "Dark Intimations",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "dd8f103c-a688-4f22-ae59-2bce1db9d44a"
+   },
+   {
+    "name": "Deep Analysis",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5c95b040-90cf-48e7-beaf-e989a9eee1ec"
+   },
+   {
+    "name": "Deliver Unto Evil",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "67aa7104-7acc-4827-b763-ac053c99baab"
+   },
+   {
+    "name": "Enter the God-Eternals",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "f67e7070-2266-4c93-8c89-084e12ba7a4e"
+   },
+   {
+    "name": "Hour of Devastation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.42,
+    "id": "d420cc12-cfd7-4007-a0c2-b16c8f63a754"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Slave of Bolas",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.68,
+    "id": "b3947ce7-0a14-41d0-9b8f-ee6d62c460fa"
+   },
+   {
+    "name": "Syphon Mind",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "be3f418b-25c3-4370-a1de-50e8e88c2ef6"
+   },
+   {
+    "name": "The Elderspell",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a3b16625-7faf-4de6-abf7-d397988e32fb"
+   }
+  ],
+  "curve": [
+   5,
+   4,
+   19,
+   12,
+   6,
+   11,
+   3,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 21,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 13,
+   "Planeswalkers": 2,
+   "Feitiços": 12
+  },
+  "usd": 73,
+  "priced": 71
+ },
+ "upgrades": [
+  {
+   "name": "Nicol Bolas, God-Pharaoh",
+   "id": "597ca22d-2f08-47b3-9d93-c4d685cefb5f",
+   "usd": 10.2,
+   "cmc": 7,
+   "type": "Legendary Planeswalker — Bolas",
+   "synergy": 0.74,
+   "inclusion": 0.77,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nicol Bolas, the Deceiver",
+   "id": "74239d78-1608-4b27-b2fd-8c7453f6b86b",
+   "usd": 11.55,
+   "cmc": 8,
+   "type": "Legendary Planeswalker — Bolas",
+   "synergy": 0.49,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Torment of Hailfire",
+   "id": "f69d77d1-5980-436c-bf48-790939b069aa",
+   "usd": 32.99,
+   "cmc": 2,
+   "type": "Sorcery",
+   "synergy": 0.4,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Bolas's Citadel",
+   "id": "d2124603-d20e-40eb-97f0-a66323397ac2",
+   "usd": 15.06,
+   "cmc": 6,
+   "type": "Legendary Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.45,
+   "gameChanger": true,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Deepglow Skate",
+   "id": "6fb36f7b-6d31-413d-8392-ae4f8ca3c0c4",
+   "usd": 0.85,
+   "cmc": 5,
+   "type": "Creature — Fish",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Ichormoon Gauntlet",
+   "id": "2c093ce0-2561-4847-ab58-f6f1650d743e",
+   "usd": 30.62,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "The Chain Veil",
+   "id": "1ca66955-d900-45b6-9a40-38467689a68d",
+   "usd": 18.38,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Flux Channeler",
+   "id": "3c520263-6bad-4521-ba9e-192ca8223b07",
+   "usd": 4.17,
+   "cmc": 3,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.39,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+   "large": "https://cards.scryfall.io/large/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+   "png": "https://cards.scryfall.io/png/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.png?1783916535",
+   "art": "https://cards.scryfall.io/art_crop/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+   "border": "https://cards.scryfall.io/border_crop/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Nana Qi & GodMachine"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2023-05-08",
+   "artist": "Nana Qi & GodMachine",
+   "illustration": "4511ed08-e0fe-417b-b6e5-9e4136f030c3",
+   "usd": 28.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1211/nicol-bolas-the-ravager-nicol-bolas-the-arisen?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+     "large": "https://cards.scryfall.io/large/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+     "png": "https://cards.scryfall.io/png/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.png?1783916535",
+     "art": "https://cards.scryfall.io/art_crop/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+     "border": "https://cards.scryfall.io/border_crop/front/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+     "large": "https://cards.scryfall.io/large/back/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+     "png": "https://cards.scryfall.io/png/back/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.png?1783916535",
+     "art": "https://cards.scryfall.io/art_crop/back/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535",
+     "border": "https://cards.scryfall.io/border_crop/back/3/3/3374707f-c203-4a96-aa0d-eef3eca7c17a.jpg?1783916535"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Core Set 2019",
+   "setCode": "m19",
+   "released": "2018-07-13",
+   "artist": "Svetlin Velinov",
+   "illustration": "54fcf679-5332-4614-999d-7e0dbafbd116",
+   "usd": 17.76,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/m19/218/nicol-bolas-the-ravager-nicol-bolas-the-arisen?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+     "large": "https://cards.scryfall.io/large/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+     "png": "https://cards.scryfall.io/png/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.png?1783934524",
+     "art": "https://cards.scryfall.io/art_crop/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+     "border": "https://cards.scryfall.io/border_crop/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+     "large": "https://cards.scryfall.io/large/back/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+     "png": "https://cards.scryfall.io/png/back/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.png?1783934524",
+     "art": "https://cards.scryfall.io/art_crop/back/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
+     "border": "https://cards.scryfall.io/border_crop/back/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Judge Gift Cards 2021",
+   "setCode": "pj21",
+   "released": "2021-01-01",
+   "artist": "Lie Setiawan",
+   "illustration": "e97348c7-d2f8-43d6-be16-daccbb66728e",
+   "usd": 44.13,
+   "promo": true,
+   "scryfall": "https://scryfall.com/card/pj21/9/nicol-bolas-the-ravager-nicol-bolas-the-arisen?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427",
+     "large": "https://cards.scryfall.io/large/front/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427",
+     "png": "https://cards.scryfall.io/png/front/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.png?1783928427",
+     "art": "https://cards.scryfall.io/art_crop/front/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427",
+     "border": "https://cards.scryfall.io/border_crop/front/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427",
+     "large": "https://cards.scryfall.io/large/back/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427",
+     "png": "https://cards.scryfall.io/png/back/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.png?1783928427",
+     "art": "https://cards.scryfall.io/art_crop/back/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427",
+     "border": "https://cards.scryfall.io/border_crop/back/0/a/0a77fabf-481d-4fff-be8f-faf35af9160b.jpg?1783928427"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Nicol Bolas lidera um deck azul, preto e vermelho (Grixis) que controla a mesa e deixa os outros sem saída, fazendo as criaturas crescerem a cada turno. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Nicol Bolas custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Nicol Bolas, Dragon-God, Nicol Bolas, Planeswalker, The Eldest Reborn."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Nicol Bolas, Dragon-God",
+   "Nicol Bolas, Planeswalker",
+   "The Eldest Reborn",
+   "Deliver Unto Evil"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 2 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 6
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. Ameaças dos oponentes não ficam muito tempo na mesa.",
+    "n": 15
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 13,
+   "removal": 15,
+   "wipe": 3,
+   "counter": 3,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 2,
+   "tokens": 11,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Voa. Ao entrar, oponentes descartam. Pagando 7, vira planeswalker que compra, remove e reanima.",
+   "use": "Transforme Bolas em planeswalker."
+  }
+ }
+}

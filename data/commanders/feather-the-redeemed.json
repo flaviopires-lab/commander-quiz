@@ -1,0 +1,921 @@
+{
+ "name": "Feather, the Redeemed",
+ "slug": "feather-the-redeemed",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 13460,
+ "type": "Legendary Creature — Angel",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.jpg?1783933396",
+  "art": "https://cards.scryfall.io/art_crop/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.jpg?1783933396",
+  "small": "https://cards.scryfall.io/small/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.jpg?1783933396"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 23,
+ "strategies": {
+  "tokens": 0.1,
+  "voltron": 0.5,
+  "burn": 0.15,
+  "spells": 1
+ },
+ "motors": {
+  "draw": 0.17,
+  "blink": 0.07,
+  "counters": 0.08
+ },
+ "table": {
+  "aggro": 0.35
+ },
+ "tribes": {},
+ "topTags": [
+  "Spellslinger",
+  "Voltron",
+  "Aggro",
+  "Sunforger",
+  "Cantrips",
+  "Burn"
+ ],
+ "oracle": "Flying\nWhenever you cast an instant or sorcery spell that targets a creature you control, exile that card instead of putting it into your graveyard as it resolves. If you do, return it to your hand at the beginning of the next end step.",
+ "manaCost": "{R}{W}{W}",
+ "scryfall": "https://scryfall.com/card/war/197/feather-the-redeemed?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/feather-the-redeemed",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Zada, Hedron Grinder",
+  "Anax and Cymede",
+  "Mavinda, Students' Advocate",
+  "Firesong and Sunspeaker",
+  "Killian, Ink Duelist",
+  "Orvar, the All-Form"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Fire Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5a561484-438b-4ce9-911e-97078ac5b0fa"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Akroan Crusader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.29,
+    "id": "b8569043-16b2-480f-b4d0-ba2fe6e19b46"
+   },
+   {
+    "name": "Anax and Cymede",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "63cb977e-bd42-43b1-83d1-124e7a413aca"
+   },
+   {
+    "name": "Electrostatic Infantry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "5ed2d72f-f1cf-45a7-adf7-969f531721ce"
+   },
+   {
+    "name": "Firebrand Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Informed Inkwright",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "5defb2d1-d0fb-4e7f-a5c7-3df99fe675d6"
+   },
+   {
+    "name": "Leonin Lightscribe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f3b5977c-c616-4f9b-98c0-999465bde3dd"
+   },
+   {
+    "name": "Mirrorwing Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "6ba557ab-9d80-4d0a-bddb-ec230cc4437d"
+   },
+   {
+    "name": "Phalanx Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "96d22985-4354-4015-bd74-0ddf4f0cdf17"
+   },
+   {
+    "name": "Stirring Hopesinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "21375667-b318-47f8-a482-9c8c2b5b14c0"
+   },
+   {
+    "name": "Storm-Kiln Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.84,
+    "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5"
+   },
+   {
+    "name": "Tenth District Legionnaire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "cd0c8d75-fb20-49f2-9a03-35411f06c1a7"
+   },
+   {
+    "name": "Thermo-Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "78b194b3-108a-4152-bd37-52c302e25ad6"
+   },
+   {
+    "name": "Vanguard of Brimaz",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "adb38717-97d5-4763-9e6c-46251df704ed"
+   },
+   {
+    "name": "Young Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "c0d74ecd-a595-4012-81b4-083264b40c94"
+   },
+   {
+    "name": "Zada, Hedron Grinder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "d582b933-adbe-4706-a3c9-c19b6c52fd72"
+   },
+   {
+    "name": "Graduation Day",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "db1cea01-123e-4b23-8b98-f94cabce3912"
+   },
+   {
+    "name": "Leyline of Resonance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.63,
+    "id": "92c5f0e3-345a-40a8-9cda-565a62156692"
+   },
+   {
+    "name": "Adamant Will",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "1fd2c9ab-b3dd-4f68-b91f-0f075a045757"
+   },
+   {
+    "name": "Ajani's Presence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "e77e2fd5-5c46-4f6b-ac43-ec23fab57a1a"
+   },
+   {
+    "name": "Ancestors' Aid",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "e90d5b7d-e27d-42d6-ba7a-d4a6b0dd8549"
+   },
+   {
+    "name": "Bandage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": null,
+    "id": "89dbe086-4c03-448f-a346-49bc08d02705"
+   },
+   {
+    "name": "Blacksmith's Skill",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "31506792-d0ab-4c13-9ab8-6fa433220dbf"
+   },
+   {
+    "name": "Blazing Crescendo",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "8414a98c-0c79-4884-bc9b-061a6456b392"
+   },
+   {
+    "name": "Boon of Safety",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "2069310a-9fb6-41b7-bbd5-849e3df05632"
+   },
+   {
+    "name": "Brute Force",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "89db7256-3bd0-4c1d-9c6f-de81f7d3c1a2"
+   },
+   {
+    "name": "Defiant Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "9473c9bc-458e-4879-8abb-9b43be85e4be"
+   },
+   {
+    "name": "Expedite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "b86c0628-0b61-44f2-91cc-1c3c309631ce"
+   },
+   {
+    "name": "Fall of the Hammer",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "6b40108a-c9b6-4364-9d5a-c87a9cc4e94b"
+   },
+   {
+    "name": "Feat of Resistance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "73148b3b-73d3-4f57-8b67-1e91fbe112b9"
+   },
+   {
+    "name": "Fight as One",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "5c62ea13-9bd5-46ce-a861-68cf9a2c6f8c"
+   },
+   {
+    "name": "Fists of Flame",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "c06d88b3-d882-4c98-8f70-fed67b772386"
+   },
+   {
+    "name": "Gods Willing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "138f0e49-71d5-4582-92be-797e753f0f42"
+   },
+   {
+    "name": "Guided Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "9696feed-e8e3-434d-b155-1f5734966b49"
+   },
+   {
+    "name": "Infuriate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "fcf1c8b3-5504-477a-8cf0-5a30dbf54075"
+   },
+   {
+    "name": "Legion Leadership",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.51,
+    "id": "7676abd9-0a3d-4721-b17b-778d2e3c2e25"
+   },
+   {
+    "name": "Loran's Escape",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.28,
+    "id": "3765610d-a0c1-4de9-a81b-ffa3eb06454b"
+   },
+   {
+    "name": "Might of the Meek",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "509bf254-8a2b-4dfa-9ae5-386321b35e8b"
+   },
+   {
+    "name": "Rebellious Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "c9bafe19-3bd6-4da0-b3e5-e0b89262504c"
+   },
+   {
+    "name": "Reckless Ransacking",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "24a5b025-4cdb-416d-aad6-0fc7e8da3df2"
+   },
+   {
+    "name": "Samut's Sprint",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "94bda699-2b5d-4f5b-bee5-792b99d2b64a"
+   },
+   {
+    "name": "Shelter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "1f4fedc9-6dd1-4190-a0c9-e9d10fd91315"
+   },
+   {
+    "name": "Sheltering Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "b0c945c7-6c31-4c4f-9203-3dc2aef50820"
+   },
+   {
+    "name": "Show of Confidence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "65837f39-deb7-4a4b-8b67-125a71cd0d45"
+   },
+   {
+    "name": "Soul's Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "239a9f2e-145b-4f31-8128-4d376af1079d"
+   },
+   {
+    "name": "Sudden Breakthrough",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b011707a-471b-41c2-bc73-376a55d26bee"
+   },
+   {
+    "name": "Take Up the Shield",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.95,
+    "id": "5199d708-8b11-461d-9e91-3e8cd70906f7"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+   },
+   {
+    "name": "Titan's Strength",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "7dd51475-2fdb-4be8-a661-892592eaf190"
+   },
+   {
+    "name": "Unleash Fury",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "e2957a81-f6f8-4515-804c-57a2957f0bc8"
+   },
+   {
+    "name": "Valorous Stance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2565ab55-e89c-49bb-b03d-1e0cd3a0561e"
+   },
+   {
+    "name": "Ancestral Anger",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "6c5a93d6-d4ab-4062-bb3c-1b5330bf15ad"
+   },
+   {
+    "name": "Angelfire Ignition",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.43,
+    "id": "84ec79d8-c8de-46be-9d82-5e6bd5de9cad"
+   },
+   {
+    "name": "Explosive Entry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "7ba639ff-fe82-4ac3-9fb4-eac168bef053"
+   },
+   {
+    "name": "Honor",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.3,
+    "id": "d0b4e925-1d59-41a1-bc06-9982695d778f"
+   },
+   {
+    "name": "Impolite Entrance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "45be88d8-0be1-47a2-a1c1-d6e693fc706f"
+   },
+   {
+    "name": "Renegade Tactics",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "6062f91d-7ef0-4417-b5af-f4ee2105e559"
+   },
+   {
+    "name": "Rile",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.35,
+    "id": "89f51602-0ab8-4acd-9734-16ef05953970"
+   }
+  ],
+  "curve": [
+   3,
+   22,
+   30,
+   5,
+   3,
+   1,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 35,
+   "Criaturas": 16,
+   "Encantamentos": 2,
+   "Mágicas instantâneas": 33,
+   "Feitiços": 7
+  },
+  "usd": 23,
+  "priced": 68
+ },
+ "upgrades": [
+  {
+   "name": "Monastery Mentor",
+   "id": "2343e69d-f30e-4826-953c-fbf31c6079e6",
+   "usd": 1.13,
+   "cmc": 3,
+   "type": "Creature — Human Monk",
+   "synergy": 0.56,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Crimson Wisps",
+   "id": "1e32a5c0-7ad3-453e-8980-7c8e607f47ee",
+   "usd": 0.8,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.55,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Reliquary Tower",
+   "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9",
+   "usd": 2.67,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.46,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Psychotic Fury",
+   "id": "4f626c70-1ede-4b00-bd95-d6ee26371131",
+   "usd": 0.59,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.51,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Sunforger",
+   "id": "dd3e42ee-ab13-460b-90fd-86e677abce4f",
+   "usd": 3.32,
+   "cmc": 3,
+   "type": "Artifact — Equipment",
+   "synergy": 0.42,
+   "inclusion": 0.54,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Thought Vessel",
+   "id": "df44b703-e025-480d-9c7b-55873407bdf4",
+   "usd": 1.95,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.39,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Mavinda, Students' Advocate",
+   "id": "8b3d521f-31cd-4bd2-b6b6-771c79252789",
+   "usd": 0.61,
+   "cmc": 3,
+   "type": "Legendary Creature — Bird Advisor",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "id": "960f45a3-f9cf-41e6-b813-f3dee620a944",
+   "usd": 4.63,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.36,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488",
+   "large": "https://cards.scryfall.io/large/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488",
+   "png": "https://cards.scryfall.io/png/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.png?1783911488",
+   "art": "https://cards.scryfall.io/art_crop/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488",
+   "border": "https://cards.scryfall.io/border_crop/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Yuko Shimizu"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-05-13",
+   "artist": "Yuko Shimizu",
+   "illustration": "977e5c08-e439-42c9-83b4-a322bff0cb65",
+   "usd": 25.87,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1602%E2%98%85/feather-the-redeemed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488",
+     "large": "https://cards.scryfall.io/large/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488",
+     "png": "https://cards.scryfall.io/png/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.png?1783911488",
+     "art": "https://cards.scryfall.io/art_crop/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488",
+     "border": "https://cards.scryfall.io/border_crop/front/3/5/3563fe38-f690-40e9-96a6-6ce333b2cfcc.jpg?1783911488"
+    }
+   ]
+  },
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Time Spiral Remastered",
+   "setCode": "tsr",
+   "released": "2021-03-19",
+   "artist": "Wayne Reynolds",
+   "illustration": "ccc5b15f-7da2-40ab-8f5d-c33b95d81f76",
+   "usd": 1.02,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tsr/377/feather-the-redeemed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/e/be4e8bb8-fa07-4858-aafb-7eab7f01ddae.jpg?1787740185",
+     "large": "https://cards.scryfall.io/large/front/b/e/be4e8bb8-fa07-4858-aafb-7eab7f01ddae.jpg?1787740185",
+     "png": "https://cards.scryfall.io/png/front/b/e/be4e8bb8-fa07-4858-aafb-7eab7f01ddae.png?1787740185",
+     "art": "https://cards.scryfall.io/art_crop/front/b/e/be4e8bb8-fa07-4858-aafb-7eab7f01ddae.jpg?1787740185",
+     "border": "https://cards.scryfall.io/border_crop/front/b/e/be4e8bb8-fa07-4858-aafb-7eab7f01ddae.jpg?1787740185"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "War of the Spark",
+   "setCode": "war",
+   "released": "2019-05-03",
+   "artist": "Wayne Reynolds",
+   "illustration": "ccc5b15f-7da2-40ab-8f5d-c33b95d81f76",
+   "usd": 0.66,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/war/197/feather-the-redeemed?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.jpg?1783933396",
+     "large": "https://cards.scryfall.io/large/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.jpg?1783933396",
+     "png": "https://cards.scryfall.io/png/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.png?1783933396",
+     "art": "https://cards.scryfall.io/art_crop/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.jpg?1783933396",
+     "border": "https://cards.scryfall.io/border_crop/front/e/4/e4a2d2c6-8eaa-4760-b620-921b807baa2e.jpg?1783933396"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Feather lidera um deck branco e vermelho (Boros) que conjura uma tempestade de mágicas, comprando muitas cartas. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Feather custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Defiant Strike, Shelter, Expedite."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Defiant Strike",
+   "Shelter",
+   "Expedite",
+   "Zada, Hedron Grinder"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "removal",
+    "title": "Pouca remoção",
+    "text": "Tem poucas respostas pra uma ameaça específica: às vezes vai depender da ajuda da mesa.",
+    "n": 3
+   },
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "commander",
+    "title": "Depende do comandante",
+    "text": "Grande parte do plano passa por ele: se for removido várias vezes, fica caro trazê-lo de volta."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 3,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 8,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Quando você conjura uma mágica instantânea ou feitiço mirando uma criatura sua, ela volta para a sua mão no fim do turno em vez de ir ao cemitério.",
+   "use": "Use mágicas baratas que protegem ou fortalecem suas criaturas. Você reutiliza as mesmas mágicas todo turno."
+  }
+ }
+}

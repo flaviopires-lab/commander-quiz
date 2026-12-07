@@ -1,0 +1,981 @@
+{
+ "name": "Joshua, Phoenix's Dominant // Phoenix, Warden of Fire",
+ "slug": "joshua-phoenixs-dominant",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 0,
+ "type": "Legendary Creature — Human Noble Wizard // Legendary Enchantment Creature — Saga Phoenix",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+  "art": "https://cards.scryfall.io/art_crop/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+  "small": "https://cards.scryfall.io/small/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "tokens": 0.07,
+  "burn": 0.59,
+  "combo": 0.13,
+  "reanimator": 1
+ },
+ "motors": {
+  "draw": 0.05,
+  "blink": 0.12,
+  "counters": 0.06,
+  "permanents": 0.12,
+  "lifegain": 0.36
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Reanimator",
+  "Burn",
+  "Discard",
+  "Lifegain",
+  "Graveyard",
+  "Combo"
+ ],
+ "oracle": "Joshua, Phoenix's Dominant: When Joshua enters, discard up to two cards, then draw that many cards.\n{3}{R}{W}, {T}: Exile Joshua, then return it to the battlefield transformed under its owner's control. Activate only as a sorcery.\n\nPhoenix, Warden of Fire: (As this Saga enters and after your draw step, add a lore counter.)\nI, II — Rising Flames — Phoenix deals 2 damage to each opponent.\nIII — Flames of Rebirth — Return any number of target creature cards with total mana value 6 or less from your graveyard to the battlefield. Exile Phoenix, then return it to the battlefield (front face up).\nFlying, lifelink",
+ "manaCost": "{1}{R}{W}",
+ "scryfall": "https://scryfall.com/card/fin/229/joshua-phoenixs-dominant-phoenix-warden-of-fire?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/joshua-phoenixs-dominant",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Osgir, the Reconstructor",
+  "Hofri Ghostforge",
+  "Plargg, Dean of Chaos",
+  "Otharri, Suns' Glory",
+  "Mila, Crafty Companion",
+  "Alesha, Who Smiles at Death"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Collector's Vault",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "967a4f27-8cd6-437d-8c05-8aedbc7ddc4b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Dragoon's Lance",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "96630531-8eb7-4e3e-8d63-60c562a5571b"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Phoenix Down",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.17,
+    "id": "62e299b0-9ef6-49d3-aa79-384325fed89e"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "White Auracite",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Furycalm Snarl",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "be47f44a-ff02-40a3-afe4-b57071eb75d6"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Rabanastre, Royal City",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "c44c9bbe-f4c6-41cf-b3c3-b943f4011bc1"
+   },
+   {
+    "name": "Rugged Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "6bd21c9e-de16-4ee9-ae16-6e82b490109d"
+   },
+   {
+    "name": "Sacred Peaks",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.22,
+    "id": "ee2d6798-b19d-4628-bb57-05663ab4af68"
+   },
+   {
+    "name": "Sunscorched Divide",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "eae999f9-9c58-4609-8ade-aca0acf07519"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Aerith Gainsborough",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.82,
+    "id": "e86328b6-ded2-41df-8b6e-4a770e7b171e"
+   },
+   {
+    "name": "Anger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "e886a604-e3ce-4c6a-b63e-2c7f910a177a"
+   },
+   {
+    "name": "Banon, the Returners' Leader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "63e84ece-b129-457d-84ed-b4280120f08b"
+   },
+   {
+    "name": "Cathar Commando",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "7cd21530-ca72-4986-a0f2-142b9f23c413"
+   },
+   {
+    "name": "Charming Scoundrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "c8090bcf-e17a-4110-a518-77ccd045b18f"
+   },
+   {
+    "name": "Clive, Ifrit's Dominant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 2.88,
+    "id": "9a069e96-2786-493d-aca8-f70611435dbe"
+   },
+   {
+    "name": "Colossus of the Blood Age",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "bfa7f0a4-6b65-4e53-ba00-848df260d8e3"
+   },
+   {
+    "name": "Combustible Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "c80e620e-bece-4c48-9dd6-7bcdacabf521"
+   },
+   {
+    "name": "Dion, Bahamut's Dominant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "44b650a3-49ad-43a9-9da9-e34bbe384a0e"
+   },
+   {
+    "name": "Feldon of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.38,
+    "id": "0360f1ff-15c9-48e3-89eb-fbc4bf140c55"
+   },
+   {
+    "name": "Flamewake Phoenix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "a94f008e-48a0-406b-83fa-99cd396831f8"
+   },
+   {
+    "name": "Flayer of the Hatebound",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "620e8ec3-aeea-498b-a54a-acd922c4bb60"
+   },
+   {
+    "name": "Freya Crescent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "9921f646-e893-44db-ac89-0633c1009788"
+   },
+   {
+    "name": "Garrison Excavator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "f11d2846-f181-4751-82ac-1e1ced6f46c7"
+   },
+   {
+    "name": "Hardened Academic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "042ee4fa-2d0c-441a-bfb4-b03bf1405812"
+   },
+   {
+    "name": "Inti, Seneschal of the Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b1e225fd-e26e-4ad9-a304-6ecd24bd9588"
+   },
+   {
+    "name": "Karmic Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "b26d50dd-54a1-43ce-9884-3999f698d97b"
+   },
+   {
+    "name": "Kirol, History Buff",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "676ba521-66e4-42cf-a315-70d03cb7334e"
+   },
+   {
+    "name": "Magus of the Wheel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.17,
+    "id": "0e952dd9-ef09-40f0-993f-eb3a1516616a"
+   },
+   {
+    "name": "Metastatic Evangel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "774e115a-c0dc-4901-9a1f-87754304e378"
+   },
+   {
+    "name": "Mog, Moogle Warrior",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "e9cb8ac9-64a0-455d-a8dd-1579ee321bbd"
+   },
+   {
+    "name": "Pyre Rhymer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "2b0ebea0-86de-4da4-9fe8-dacc1e75c161"
+   },
+   {
+    "name": "Rekindling Phoenix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "1a9945ec-0996-434e-b177-97203eabaf24"
+   },
+   {
+    "name": "Relic Retriever",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "a016463d-a0aa-44a5-97ca-17ff70c4eb95"
+   },
+   {
+    "name": "Selfless Spirit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.6,
+    "id": "9cd16dac-3bf9-4a71-a906-0cfbf98cdca5"
+   },
+   {
+    "name": "Summon: G.F. Ifrit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "c6c73092-5195-4bdc-b039-a699f6e297b2"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Zack Fair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "f21f9161-5945-40da-8da0-446f6a4a1c23"
+   },
+   {
+    "name": "Zirda, the Dawnwaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.4,
+    "id": "1bd8e61c-2ee8-4243-a848-7008810db8a0"
+   },
+   {
+    "name": "Bitter Reunion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.9,
+    "id": "4ef0b4dc-5a15-4de6-9c27-0e21148c0797"
+   },
+   {
+    "name": "Primary Research",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.2,
+    "id": "f6fdb814-45c6-4d14-afff-7f5bd1bd10a1"
+   },
+   {
+    "name": "Sunbird's Invocation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 0.35,
+    "id": "75c1eb6a-2183-4f60-b075-f7289df35be7"
+   },
+   {
+    "name": "Warstorm Surge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.21,
+    "id": "dbe1bfe0-0be7-496d-94db-e8028d4d9493"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Demand Answers",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "95e38f50-3fd8-47ed-be01-9df43ba133e9"
+   },
+   {
+    "name": "Electric Revelation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d06023c5-8cb8-4d67-bba6-8dd5201a25dd"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Laughing Mad",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "cd5b9daf-6325-4eb4-a069-4a8cc7807884"
+   },
+   {
+    "name": "Moogles' Valor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.76,
+    "id": "caa838a7-60a9-4791-af5b-194f7574c4c8"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Restoration Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 2.53,
+    "id": "494e68e9-ecba-4482-82bc-207ad59144c1"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Borrowed Knowledge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "a3226e14-554d-47c9-b8b6-dfeb53cc41ba"
+   },
+   {
+    "name": "Cathartic Reunion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "3b76c53f-f88c-4f7f-9710-6d0effb80249"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Practiced Offense",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.42,
+    "id": "79c7cf94-c0a1-432d-90d7-7f0599c2e7a8"
+   },
+   {
+    "name": "Pursue the Past",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5926af99-efd4-4872-8b5f-8e730d76f91e"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   },
+   {
+    "name": "Sevinne's Reclamation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0"
+   },
+   {
+    "name": "Thrilling Discovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1278b2ef-6c11-4892-9388-833f67bcc858"
+   }
+  ],
+  "curve": [
+   11,
+   8,
+   15,
+   14,
+   6,
+   3,
+   7,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 11,
+   "Terrenos": 35,
+   "Criaturas": 29,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 8
+  },
+  "usd": 35,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Monument to Endurance",
+   "id": "d21433ba-0a14-42bc-ad0b-a4ef823a3295",
+   "usd": 14.22,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "The Fire Crystal",
+   "id": "ea430b17-2014-4b8e-b53f-43bcfc06f7cd",
+   "usd": 7.94,
+   "cmc": 4,
+   "type": "Legendary Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Angel of Indemnity",
+   "id": "41163f43-7357-4bbc-a1e7-9c8070135c93",
+   "usd": 0.39,
+   "cmc": 6,
+   "type": "Creature — Angel Warrior",
+   "synergy": 0.36,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.32,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Impact Tremors",
+   "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07",
+   "usd": 3.84,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.25,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Ark of Hunger",
+   "id": "79d01c19-162b-4a12-9e27-18366d95eaa0",
+   "usd": 0.33,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.28,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Blasphemous Act",
+   "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
+   "usd": 1.03,
+   "cmc": 9,
+   "type": "Sorcery",
+   "synergy": 0.16,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Phlage, Titan of Fire's Fury",
+   "id": "2bd7035d-ec40-4596-8f97-7462ae3ba238",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+   "large": "https://cards.scryfall.io/large/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+   "png": "https://cards.scryfall.io/png/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.png?1783906508",
+   "art": "https://cards.scryfall.io/art_crop/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+   "border": "https://cards.scryfall.io/border_crop/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508"
+  },
+  "set": "Final Fantasy",
+  "artist": "Susumu Kuroi"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Susumu Kuroi",
+   "illustration": "f9b77dbc-da16-41aa-bc44-6d73bd06b14c",
+   "usd": 5.06,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/397/joshua-phoenixs-dominant-phoenix-warden-of-fire?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+     "large": "https://cards.scryfall.io/large/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+     "png": "https://cards.scryfall.io/png/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.png?1783906508",
+     "art": "https://cards.scryfall.io/art_crop/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+     "border": "https://cards.scryfall.io/border_crop/front/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+     "large": "https://cards.scryfall.io/large/back/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+     "png": "https://cards.scryfall.io/png/back/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.png?1783906508",
+     "art": "https://cards.scryfall.io/art_crop/back/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508",
+     "border": "https://cards.scryfall.io/border_crop/back/0/4/04dd9ad9-eab2-447c-b065-078a0b184519.jpg?1783906508"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Lius Lasahido",
+   "illustration": "d0c7d90b-1f0e-492a-8731-1e4781e0ee02",
+   "usd": 3.26,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/494/joshua-phoenixs-dominant-phoenix-warden-of-fire?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467",
+     "large": "https://cards.scryfall.io/large/front/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467",
+     "png": "https://cards.scryfall.io/png/front/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.png?1783906467",
+     "art": "https://cards.scryfall.io/art_crop/front/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467",
+     "border": "https://cards.scryfall.io/border_crop/front/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467",
+     "large": "https://cards.scryfall.io/large/back/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467",
+     "png": "https://cards.scryfall.io/png/back/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.png?1783906467",
+     "art": "https://cards.scryfall.io/art_crop/back/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467",
+     "border": "https://cards.scryfall.io/border_crop/back/8/d/8d5aaba7-1d36-4a0f-ad3e-70dca5944c53.jpg?1783906467"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Lius Lasahido",
+   "illustration": "d0c7d90b-1f0e-492a-8731-1e4781e0ee02",
+   "usd": 1.2,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/229/joshua-phoenixs-dominant-phoenix-warden-of-fire?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+     "large": "https://cards.scryfall.io/large/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+     "png": "https://cards.scryfall.io/png/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.png?1783906574",
+     "art": "https://cards.scryfall.io/art_crop/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+     "border": "https://cards.scryfall.io/border_crop/front/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574"
+    },
+    {
+     "normal": "https://cards.scryfall.io/normal/back/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+     "large": "https://cards.scryfall.io/large/back/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+     "png": "https://cards.scryfall.io/png/back/4/5/457fdbb9-5439-460f-8e37-176f8919362c.png?1783906574",
+     "art": "https://cards.scryfall.io/art_crop/back/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574",
+     "border": "https://cards.scryfall.io/border_crop/back/4/5/457fdbb9-5439-460f-8e37-176f8919362c.jpg?1783906574"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Joshua lidera um deck branco e vermelho (Boros) que traz criaturas poderosas de volta do cemitério, ganhando vida a cada turno. Também pode causar dano a todos ao mesmo tempo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Joshua custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha o cemitério com criaturas grandes de propósito. Cartas que brilham aqui: Anger, Clive, Ifrit's Dominant, Faithless Looting."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ressuscite ameaças enormes repetidamente."
+   }
+  ],
+  "keyCards": [
+   "Anger",
+   "Clive, Ifrit's Dominant",
+   "Faithless Looting",
+   "Sun Titan"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 11 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 15
+   },
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "4 cartas deixam seu time difícil de destruir.",
+    "n": 4
+   },
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "O próprio comandante faz isso, e mais 7 cartas da lista também. Dá fôlego contra decks agressivos.",
+    "n": 11
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "O próprio comandante faz isso, e mais 16 cartas da lista também. A mão raramente fica vazia.",
+    "n": 20
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 20,
+   "removal": 6,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 8,
+   "tutor": 0,
+   "graveyard": 15,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 4,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 10,
+   "lifegain": 11
+  },
+  "ability": {
+   "does": "Ao entrar, troca até duas cartas. Pagando 5, transforma em saga que causa dano e reanima criaturas.",
+   "use": "Transforme Joshua e reanime criaturas."
+  }
+ }
+}

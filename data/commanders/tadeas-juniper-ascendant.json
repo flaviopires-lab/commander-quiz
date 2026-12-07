@@ -1,0 +1,875 @@
+{
+ "name": "Tadeas, Juniper Ascendant",
+ "slug": "tadeas-juniper-ascendant",
+ "colors": [
+  "G",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2570,
+ "type": "Legendary Creature — Human Monk",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.jpg?1783917774",
+  "art": "https://cards.scryfall.io/art_crop/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.jpg?1783917774",
+  "small": "https://cards.scryfall.io/small/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.jpg?1783917774"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 36,
+ "strategies": {
+  "stompy": 0.07,
+  "poison": 0.06,
+  "control": 0.1
+ },
+ "motors": {
+  "draw": 0.21,
+  "counters": 0.09
+ },
+ "table": {
+  "aggro": 0.32,
+  "engine": 0.12,
+  "reactive": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Reach",
+  "Toughness Matters",
+  "Aggro",
+  "Spiders",
+  "Card Draw",
+  "Unblockable"
+ ],
+ "oracle": "Reach\nTadeas has hexproof unless it's attacking.\nWhenever a creature you control with reach attacks, untap it and it can't be blocked by creatures with greater power this combat.\nWhenever one or more creatures you control deal combat damage to a player, draw a card.",
+ "manaCost": "{2}{G}{W}",
+ "scryfall": "https://scryfall.com/card/slx/16/tadeas-juniper-ascendant?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/tadeas-juniper-ascendant",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Dhalsim, Pliable Pacifist",
+  "Sidar Kondo of Jamuraa",
+  "Rigo, Streetwise Mentor",
+  "Mirri, Weatherlight Duelist",
+  "Toski, Bearer of Secrets",
+  "Edric, Spymaster of Trest"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Selesnya Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "43b5b24f-316a-406d-b30a-0f6252f6590d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Brushland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.69,
+    "id": "18d236ce-3b78-403a-b5f9-4fb44123d85b"
+   },
+   {
+    "name": "Canopy Vista",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Forest",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Fortified Village",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "b0a062a6-fec2-48f8-9e13-f2126791c768"
+   },
+   {
+    "name": "Krosan Verge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "19fc5bec-f877-430c-8e83-e6c5fe97f3c4"
+   },
+   {
+    "name": "Plains",
+    "qty": 11,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Selesnya Sanctuary",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7"
+   },
+   {
+    "name": "Stirring Wildwood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "22f40dfc-a35d-4094-9805-0de8b7f61cb0"
+   },
+   {
+    "name": "Sungrass Prairie",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "841f369e-6532-469c-8565-78094b33a3d9"
+   },
+   {
+    "name": "Sunpetal Grove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "10133c76-755c-413d-a515-f1c31c053eae"
+   },
+   {
+    "name": "Arasta of the Endless Web",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "95a87b4e-f0ea-457c-9517-4acf313c4ca6"
+   },
+   {
+    "name": "Arboreal Grazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "9eb7b2ae-a364-485b-ae75-10dbb0af5541"
+   },
+   {
+    "name": "Atzocan Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "3e214e0d-bd3d-467b-83fb-d8a232e166e4"
+   },
+   {
+    "name": "Baldin, Century Herdmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.34,
+    "id": "fc018483-69a7-4c4c-adfe-44071f53a7de"
+   },
+   {
+    "name": "Bedrock Tortoise",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.98,
+    "id": "701bd623-3100-44dc-adec-53fa3a95ab19"
+   },
+   {
+    "name": "Bugenhagen, Wise Elder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "99155fae-507a-4eab-918a-bdee021e2262"
+   },
+   {
+    "name": "Canopy Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "0ae7fabb-dcb6-4c21-87ee-2893b63814be"
+   },
+   {
+    "name": "Chainweb Aracnir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.22,
+    "id": "874afaad-546a-4cb2-ad01-2b4a4862b219"
+   },
+   {
+    "name": "Clifftop Lookout",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "662d3bcc-65f3-4c69-8ea1-446870a1193d"
+   },
+   {
+    "name": "Deadly Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "d432d17e-052b-4a81-bad8-14babf6e593f"
+   },
+   {
+    "name": "Dragon Sniper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.2,
+    "id": "074b1e00-45bb-4436-8f5e-058512b2d08a"
+   },
+   {
+    "name": "Ezuri's Archers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "f909f002-f419-4292-ad92-05c4fd71749d"
+   },
+   {
+    "name": "Fecund Greenshell",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.73,
+    "id": "80b3e815-0e2e-4325-b1d5-5531b7b92da6"
+   },
+   {
+    "name": "Ghalta the Immovable",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "a9f3aa55-908f-42db-8135-4201433df850"
+   },
+   {
+    "name": "Hitchclaw Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "fe349432-8726-49cf-ad07-6f8add8f78c8"
+   },
+   {
+    "name": "Intrepid Stablemaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "4d6cdf2a-026a-41ba-87d9-8fcd8a67f06e"
+   },
+   {
+    "name": "Jaspera Sentinel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.31,
+    "id": "1a68615d-9808-479d-aa80-50651246954e"
+   },
+   {
+    "name": "Juvenile Gloomwidow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "d7f323d5-f26c-46e9-9d6a-be5c254fe8b6"
+   },
+   {
+    "name": "Legolas Greenleaf",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "130237e7-6f45-4b92-b49d-12f10db29bb8"
+   },
+   {
+    "name": "Legolas, Master Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a9405577-c1dc-48e0-b2aa-6237c569d02e"
+   },
+   {
+    "name": "Nyxborn Hydra",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "902a969e-9f22-4e92-93eb-9d4536ca82e5"
+   },
+   {
+    "name": "Oran-Rief Recluse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "50032356-0eb1-4044-9843-d9b5d664b20e"
+   },
+   {
+    "name": "Poison Dart Frog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "62c1f09a-9d17-415c-8afa-cd0b62abe48d"
+   },
+   {
+    "name": "Rasaad yn Bashir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "f6597ec7-0fc8-4aa5-a8a6-ea5f95f4ce15"
+   },
+   {
+    "name": "Sidar Kondo of Jamuraa",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.36,
+    "id": "755cf134-e91e-4aa4-be44-b7a53a7f9e20"
+   },
+   {
+    "name": "Silhana Starfletcher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "fa9c7e09-8384-4866-af92-ba56bd307d9c"
+   },
+   {
+    "name": "Silklash Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.88,
+    "id": "0edd614b-f85f-476c-bf55-ad2db5c30cd7"
+   },
+   {
+    "name": "Snarespinner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0b51c3b5-db70-4976-986d-ed3fc8584d1a"
+   },
+   {
+    "name": "Sporecap Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "7bc33252-145f-45c0-bb70-23183c698f66"
+   },
+   {
+    "name": "Sporeweb Weaver",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "e6ab63c8-0adc-4d74-aee5-a58ce5c0dad8"
+   },
+   {
+    "name": "Tapestry Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "17843894-9ea9-4cfa-8565-36b291b1a505"
+   },
+   {
+    "name": "Thornweald Archer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "189f6199-f2fe-49a5-89ca-3c4cb39fbf2b"
+   },
+   {
+    "name": "Tower Worker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "f31bd134-22c8-4031-8f85-ac0855914d11"
+   },
+   {
+    "name": "Twin-Silk Spider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "7cf3188c-879b-4b18-88b4-6237d7162271"
+   },
+   {
+    "name": "Webspinner Cuff",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "e73cc6a7-0a18-488c-b52a-787da95a2e6b"
+   },
+   {
+    "name": "Assault Formation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "40452217-9d8c-48e7-b5b4-2740b97bea2a"
+   },
+   {
+    "name": "Builder's Blessing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "2ad27af1-b482-40d5-9dbb-11201ffa0410"
+   },
+   {
+    "name": "Castle",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "ffe82e29-e781-48bf-8673-7954553f7cf0"
+   },
+   {
+    "name": "Curse of Clinging Webs",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.04,
+    "id": "5e2d349e-fe5f-4627-84b7-2f01982603d2"
+   },
+   {
+    "name": "Grasp of Fate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "43787574-7700-47ab-b57c-98ef968cce71"
+   },
+   {
+    "name": "Stoneskin",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "16b9fdaa-9da9-48ff-b271-e6a41aabf073"
+   },
+   {
+    "name": "Arachnogenesis",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 4.51,
+    "id": "f5f18431-64c0-4ae5-bdc1-1e953313f086"
+   },
+   {
+    "name": "Bar the Door",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "b593f544-2d82-4237-b9a9-88503b5036cc"
+   },
+   {
+    "name": "Divine Resilience",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "f3a08245-a535-4d24-b8c0-78759bb9c4b0"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Restoration Magic",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 2.53,
+    "id": "494e68e9-ecba-4482-82bc-207ad59144c1"
+   },
+   {
+    "name": "Solidarity",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "7810eec1-9bb4-480f-9074-712ad9eb8fba"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Tower Defense",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "adacc68a-0bc5-49ee-b5f8-d61024952ce9"
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.72,
+    "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6"
+   },
+   {
+    "name": "Huatli, the Sun's Heart",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "d709742c-82a2-457e-9991-85e98d78029d"
+   },
+   {
+    "name": "Adventure Awaits",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "9e0da1fe-1e92-4372-a4fe-eeb7ed9d1cba"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Dusk // Dawn",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 9,
+    "usd": 0.3,
+    "id": "5f2facfb-dfde-4e5b-8f6d-4fabb4c85519"
+   },
+   {
+    "name": "Fell the Mighty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "5a3e8132-6576-456c-8777-9e8cb52595fc"
+   },
+   {
+    "name": "Harmonize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "4e9c9e24-7f41-402c-b346-e553cee90c58"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Requisition Raid",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "154e9ba9-0d0e-4b0e-acf2-f66a993cf3a2"
+   },
+   {
+    "name": "Slaughter the Strong",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "9b4a42d9-4568-414d-8caf-9a7c33073059"
+   }
+  ],
+  "curve": [
+   3,
+   11,
+   14,
+   22,
+   7,
+   3,
+   1,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 4,
+   "Terrenos": 36,
+   "Criaturas": 35,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Planeswalkers": 1,
+   "Feitiços": 8
+  },
+  "usd": 36,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Ohran Frostfang",
+   "id": "55fb93e6-d057-4b70-ad12-e98291fd4a2c",
+   "usd": 6.93,
+   "cmc": 5,
+   "type": "Snow Creature — Snake",
+   "synergy": 0.62,
+   "inclusion": 0.68,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tower Winder",
+   "id": "97bf6a6a-e377-4f42-84dd-baf6055c0fb1",
+   "usd": 6.78,
+   "cmc": 2,
+   "type": "Creature — Snake",
+   "synergy": 0.59,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Toski, Bearer of Secrets",
+   "id": "e82e61d1-488d-4627-a54c-d8496a967814",
+   "usd": 6.58,
+   "cmc": 4,
+   "type": "Legendary Creature — Squirrel",
+   "synergy": 0.53,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ruins Recluse",
+   "id": "c0c0fdf5-2f56-4480-9ccb-84471b3e5331",
+   "usd": 3.25,
+   "cmc": 2,
+   "type": "Creature — Spider",
+   "synergy": 0.42,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Nature's Will",
+   "id": "75a291a0-db0d-4ccc-b7ae-240cafa41883",
+   "usd": 8.22,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.4,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Druids' Repository",
+   "id": "57e6fb62-7ee3-444d-8fd4-c1f44014a05c",
+   "usd": 2.15,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Champion of Lambholt",
+   "id": "46eff31d-f460-48f2-aab7-8b9b89cd87fe",
+   "usd": 3.42,
+   "cmc": 3,
+   "type": "Creature — Human Warrior",
+   "synergy": 0.28,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Twitching Doll",
+   "id": "416c025b-e40e-4d95-a774-ba3961f43808",
+   "usd": 2.08,
+   "cmc": 2,
+   "type": "Artifact Creature — Spider Toy",
+   "synergy": 0.31,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Universes Within",
+   "setCode": "slx",
+   "released": "2023-02-10",
+   "artist": "Alexander Mokhov",
+   "illustration": "16d592c2-5369-4448-a22e-94ee7c174ea9",
+   "usd": 0.79,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/slx/16/tadeas-juniper-ascendant?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.jpg?1783917774",
+     "large": "https://cards.scryfall.io/large/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.jpg?1783917774",
+     "png": "https://cards.scryfall.io/png/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.png?1783917774",
+     "art": "https://cards.scryfall.io/art_crop/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.jpg?1783917774",
+     "border": "https://cards.scryfall.io/border_crop/front/e/b/eb79f973-2384-4de4-81fb-14ba5a0e5556.jpg?1783917774"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-02-18",
+   "artist": "Victor Adame Minguez",
+   "illustration": "772c6a22-ffe6-4062-ba4c-96853865436f",
+   "usd": 5.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/433/tadeas-juniper-ascendant?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/0/b0f32937-ca7e-407c-aa23-117b1eae9798.jpg?1783924008",
+     "large": "https://cards.scryfall.io/large/front/b/0/b0f32937-ca7e-407c-aa23-117b1eae9798.jpg?1783924008",
+     "png": "https://cards.scryfall.io/png/front/b/0/b0f32937-ca7e-407c-aa23-117b1eae9798.png?1783924008",
+     "art": "https://cards.scryfall.io/art_crop/front/b/0/b0f32937-ca7e-407c-aa23-117b1eae9798.jpg?1783924008",
+     "border": "https://cards.scryfall.io/border_crop/front/b/0/b0f32937-ca7e-407c-aa23-117b1eae9798.jpg?1783924008"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Tadeas lidera um deck branco e verde (Selesnya) que controla a mesa e deixa os outros sem saída, comprando muitas cartas. Também pode passar por cima da mesa com monstros enormes.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Tadeas custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Arasta of the Endless Web, Assault Formation, Deadly Recluse."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Arasta of the Endless Web",
+   "Assault Formation",
+   "Deadly Recluse",
+   "Baldin, Century Herdmaster"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "4 cartas deixam seu time difícil de destruir.",
+    "n": 4
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "11 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 9,
+   "removal": 6,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 11,
+   "tutor": 0,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 4,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 3
+  },
+  "ability": {
+   "does": "Criaturas com alcance que atacam desviram e não podem ser bloqueadas por criaturas maiores. Quando suas criaturas causam dano a um jogador, você compra uma carta.",
+   "use": "Jogue criaturas com alcance. Elas atacam e defendem e compram cartas."
+  }
+ }
+}

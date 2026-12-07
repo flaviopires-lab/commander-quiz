@@ -1,0 +1,983 @@
+{
+ "name": "Marchesa, Dealer of Death",
+ "slug": "marchesa-dealer-of-death",
+ "colors": [
+  "B",
+  "R",
+  "U"
+ ],
+ "universe": "magic",
+ "popularity": 6911,
+ "type": "Legendary Creature — Human Rogue",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.jpg?1783911789",
+  "art": "https://cards.scryfall.io/art_crop/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.jpg?1783911789",
+  "small": "https://cards.scryfall.io/small/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.jpg?1783911789"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 26,
+ "strategies": {
+  "tokens": 0.08,
+  "combat": 0.17,
+  "burn": 0.16,
+  "mill": 0.16,
+  "control": 1,
+  "theft": 0.2,
+  "combo": 0.34,
+  "spells": 0.81,
+  "reanimator": 0.96
+ },
+ "motors": {
+  "draw": 0.05,
+  "permanents": 0.09
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.2,
+  "reactive": 1,
+  "politics": 0.17
+ },
+ "tribes": {},
+ "topTags": [
+  "Control",
+  "Reanimator",
+  "Crime",
+  "Spellslinger",
+  "Combo",
+  "Graveyard"
+ ],
+ "oracle": "Whenever you commit a crime, you may pay {1}. If you do, look at the top two cards of your library. Put one of them into your hand and the other into your graveyard. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+ "manaCost": "{U}{B}{R}",
+ "scryfall": "https://scryfall.com/card/otj/220/marchesa-dealer-of-death?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/marchesa-dealer-of-death",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kess, Dissident Mage",
+  "Cormela, Glamour Thief",
+  "Jeleva, Nephalia's Scourge",
+  "Laughing Jasper Flint",
+  "Kaervek, the Punisher",
+  "Gisa, the Hellraiser"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bandit's Haul",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "68b2e74b-933b-4285-963b-dda3a986a914"
+   },
+   {
+    "name": "Bloodthirsty Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "bcdf583e-25f8-4227-96e9-e70ec8a36b09"
+   },
+   {
+    "name": "Dimir Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99"
+   },
+   {
+    "name": "Izzet Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "d5e141ad-5cb8-416b-9acf-bce1baeb6b6b"
+   },
+   {
+    "name": "Scrabbling Claws",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.13,
+    "id": "67b06cb5-5e74-456f-81b1-fced1346cc47"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Crumbling Necropolis",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "d28542af-936f-44e5-a4e3-119f23c9f0d6"
+   },
+   {
+    "name": "Dismal Backwater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.19,
+    "id": "082b52c9-c46e-44d3-b723-546ba528e07b"
+   },
+   {
+    "name": "Eroded Canyon",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "5c9d080f-28d7-41d6-a4e0-5b3e3a5ed770"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Island",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Jagged Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "5d809f5b-d965-4cb1-a9f8-2048f8534373"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Seething Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "661fc907-7003-45c6-820c-9616e9a71c30"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Soured Springs",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "67daa31c-d9c4-4c22-b29c-1b8a17d577e5"
+   },
+   {
+    "name": "Sulfur Falls",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "9ea843a3-3bed-4d34-ab23-967d8ff5b584"
+   },
+   {
+    "name": "Sunken Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "af0eb74d-c203-42ea-a24f-c70429b3e4c3"
+   },
+   {
+    "name": "Swamp",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Blood Hustler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "1016a750-2a18-4443-a600-957eb4026d3a"
+   },
+   {
+    "name": "Deadeye Duelist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "e9a50b7a-8741-4520-8d45-8e6b128c2628"
+   },
+   {
+    "name": "Deepmuck Desperado",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "f95ee726-7465-40f8-a954-19b19e636c12"
+   },
+   {
+    "name": "Duelist of the Mind",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2b58e47b-c165-4a58-aa2a-033a35645adc"
+   },
+   {
+    "name": "Forsaken Miner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.2,
+    "id": "1679f74d-00f8-436c-9f8c-aa3f843a546c"
+   },
+   {
+    "name": "Harrier Strix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "70ca61a9-8938-41bf-bd14-5759f4de6521"
+   },
+   {
+    "name": "Hellspur Brute",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.23,
+    "id": "3b99db5b-cd13-4e69-98b7-753e72c781f8"
+   },
+   {
+    "name": "Hellspur Posse Boss",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412"
+   },
+   {
+    "name": "Kaervek, the Punisher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "7f3affc1-be42-48c7-89ff-b59550ff278c"
+   },
+   {
+    "name": "Laughing Jasper Flint",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "af0b3a41-ba99-41e8-bcfb-5796500c17c7"
+   },
+   {
+    "name": "Lazav, Familiar Stranger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "00293326-3eb2-492c-b565-7abafa037d8c"
+   },
+   {
+    "name": "Magda, the Hoardmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.31,
+    "id": "4443d112-209b-49ec-bc40-3a11dcdb092e"
+   },
+   {
+    "name": "Marauding Sphinx",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.19,
+    "id": "34071884-c5b6-42c0-9eb3-9f32910c29d8"
+   },
+   {
+    "name": "Nimble Brigand",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.22,
+    "id": "73c74d48-362d-4c3b-9ff7-39bdd19657a6"
+   },
+   {
+    "name": "Rattleback Apothecary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "9a88e233-f09c-49e7-b1e3-386fba851fdf"
+   },
+   {
+    "name": "Raven of Fell Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "e2df3cb4-1658-450a-912a-df336706acdc"
+   },
+   {
+    "name": "Red Death, Shipwrecker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "edf616fa-b9a0-4f7a-b7ee-32ce3a08d466"
+   },
+   {
+    "name": "Rodeo Pyromancers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "df877a29-06e1-474d-8600-410bbec674ae"
+   },
+   {
+    "name": "Rooftop Assassin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.11,
+    "id": "e4e4311a-8583-4cf0-8126-508dbfbcddb6"
+   },
+   {
+    "name": "Servant of the Stinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "b5c98650-b195-4071-8e02-4df35fddddc7"
+   },
+   {
+    "name": "Slickshot Lockpicker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "109a9464-ce30-4747-874e-3bbf75913081"
+   },
+   {
+    "name": "Vadmir, New Blood",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "828b5855-af5a-46a6-8fd4-0a2e28f3bb01"
+   },
+   {
+    "name": "Vial Smasher, Gleeful Grenadier",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "3afce4e6-ac59-4fba-b63a-8fed96bbdc4a"
+   },
+   {
+    "name": "At Knifepoint",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "897d594d-b5b0-43dc-b877-b483942416ce"
+   },
+   {
+    "name": "Intimidation Campaign",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "596fb7a2-bb79-44b7-ad84-414c8139ec13"
+   },
+   {
+    "name": "Rakdos Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "c7154dca-7e10-4c34-aa56-9f200c6277d1"
+   },
+   {
+    "name": "Rakish Crew",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "70f64358-58db-40ab-90e8-6137c3bd0a29"
+   },
+   {
+    "name": "Tinybones Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 1.11,
+    "id": "5724a15f-0ba0-421a-9cd4-a2b701e6141f"
+   },
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b"
+   },
+   {
+    "name": "Bedevil",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "985b9779-b8f6-4d7e-9490-5d2b91ee8db2"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Explosive Derailment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "f0e3df9c-0a86-4e6f-a3c7-84a883328a3d"
+   },
+   {
+    "name": "Infernal Grasp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "f67b323d-0dda-45f8-84b7-d883ce5045a8"
+   },
+   {
+    "name": "Metamorphic Blast",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "bd38d922-cfc1-43a8-82d8-5de441c71076"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Reality Shift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "01e96c04-c424-4a7d-97bb-cd53ecdc59ab"
+   },
+   {
+    "name": "Repulse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "4dc7777b-6e9e-4889-91da-fb5283340fa1"
+   },
+   {
+    "name": "Shoot the Sheriff",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.47,
+    "id": "180d6528-c524-4bb8-8a72-b3775cd2c177"
+   },
+   {
+    "name": "Skulduggery",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "03709166-164a-4075-ad0d-ea3b516ab771"
+   },
+   {
+    "name": "Slick Sequence",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "f1f7636c-214b-40d7-bf18-8e7fbaec5705"
+   },
+   {
+    "name": "Take the Fall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "9fea80c4-923c-40a1-9363-bfa4c267a024"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Tyrant's Scorn",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "b7e2708c-2824-4925-b529-d625deb77924"
+   },
+   {
+    "name": "Geyadrone Dihada",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 4,
+    "usd": 0.8,
+    "id": "3d228005-91f1-451e-ab6f-1f86316708a7"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Jailbreak Scheme",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.18,
+    "id": "a4be8e47-9006-4770-8d99-68a684064a43"
+   },
+   {
+    "name": "Lively Dirge",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 4.18,
+    "id": "0c35a0d3-12f7-46f3-a6b3-02a490d45ca0"
+   },
+   {
+    "name": "Mourner's Surprise",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "980b0b68-7218-49c6-b6bf-022218f3abf4"
+   },
+   {
+    "name": "Rush of Dread",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "721c7122-91b6-45ea-ba28-de0246a2fc1b"
+   },
+   {
+    "name": "Scorching Shot",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "f93d8357-83bd-4157-a389-68e4aa4985c8"
+   },
+   {
+    "name": "Seize the Secrets",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "1bdbdfa8-aa28-4b3d-95e7-3d0e7e37f982"
+   },
+   {
+    "name": "Shifting Grift",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "20b8313b-a680-4dca-959a-1a7fa5cb4b1b"
+   },
+   {
+    "name": "Take for a Ride",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.16,
+    "id": "c8e2ff9c-0e98-46f9-a33c-739388c5f3d0"
+   }
+  ],
+  "curve": [
+   6,
+   9,
+   23,
+   17,
+   4,
+   3,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 7,
+   "Terrenos": 37,
+   "Criaturas": 23,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 17,
+   "Planeswalkers": 1,
+   "Feitiços": 9
+  },
+  "usd": 26,
+  "priced": 70
+ },
+ "upgrades": [
+  {
+   "name": "Gisa, the Hellraiser",
+   "id": "db7c07b2-02b2-4e62-bf1b-4848e06eec28",
+   "usd": 6.72,
+   "cmc": 5,
+   "type": "Legendary Creature — Human Warlock",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Reanimate",
+   "id": "368b6903-5fc4-43e7-bd44-46b8107c8bb4",
+   "usd": 11.38,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.28,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Glasses of Urza",
+   "id": "4bd9f45f-30b3-4bff-9fd3-9a71137ac741",
+   "usd": null,
+   "cmc": 1,
+   "type": "Artifact",
+   "synergy": 0.36,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Gitaxian Probe",
+   "id": "995486ce-58bb-4753-a812-0ca73ef1a235",
+   "usd": 2.88,
+   "cmc": 1,
+   "type": "Sorcery",
+   "synergy": 0.32,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "An Offer You Can't Refuse",
+   "id": "a829747f-cf9b-4d81-ba66-9f0630ed4565",
+   "usd": 3.71,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.17,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Animate Dead",
+   "id": "cc0c2bab-4392-4e7b-9d14-2901f4ffbae8",
+   "usd": 7.4,
+   "cmc": 2,
+   "type": "Enchantment — Aura",
+   "synergy": 0.26,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Bojuka Bog",
+   "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a",
+   "usd": 2.18,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.19,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Snap",
+   "id": "f13406c6-f208-402a-94d3-a94a24f03563",
+   "usd": 2.81,
+   "cmc": 2,
+   "type": "Instant",
+   "synergy": 0.25,
+   "inclusion": 0.34,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Marchesa, Dealer of Death",
+    "Mind Over Matter",
+    "Bone Miser",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Near-infinite looting",
+    "Near-infinite self-discard triggers"
+   ],
+   "id": "717-2034-4067-5458"
+  },
+  {
+   "cards": [
+    "Marchesa, Dealer of Death",
+    "Mind Over Matter",
+    "Bone Miser",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Near-infinite looting",
+    "Near-infinite self-discard triggers"
+   ],
+   "id": "717-4050-4067-5458"
+  },
+  {
+   "cards": [
+    "Marchesa, Dealer of Death",
+    "Mind Over Matter",
+    "Bone Miser",
+    "Thermopod"
+   ],
+   "results": [
+    "Near-infinite looting",
+    "Near-infinite self-discard triggers"
+   ],
+   "id": "717-4067-5231-5458"
+  }
+ ],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737",
+   "large": "https://cards.scryfall.io/large/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737",
+   "png": "https://cards.scryfall.io/png/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.png?1783911737",
+   "art": "https://cards.scryfall.io/art_crop/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737",
+   "border": "https://cards.scryfall.io/border_crop/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737"
+  },
+  "set": "Outlaws of Thunder Junction",
+  "artist": "Ryan Pancoast"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Ryan Pancoast",
+   "illustration": "b4849197-642b-45fa-a521-d7ce9d366e70",
+   "usd": 0.39,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/357/marchesa-dealer-of-death?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737",
+     "large": "https://cards.scryfall.io/large/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737",
+     "png": "https://cards.scryfall.io/png/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.png?1783911737",
+     "art": "https://cards.scryfall.io/art_crop/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737",
+     "border": "https://cards.scryfall.io/border_crop/front/7/2/724309cd-fb05-4632-a7be-33a9ba024e4a.jpg?1783911737"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Outlaws of Thunder Junction",
+   "setCode": "otj",
+   "released": "2024-04-19",
+   "artist": "Ryan Pancoast",
+   "illustration": "b4849197-642b-45fa-a521-d7ce9d366e70",
+   "usd": 0.24,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otj/220/marchesa-dealer-of-death?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.jpg?1783911789",
+     "large": "https://cards.scryfall.io/large/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.jpg?1783911789",
+     "png": "https://cards.scryfall.io/png/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.png?1783911789",
+     "art": "https://cards.scryfall.io/art_crop/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.jpg?1783911789",
+     "border": "https://cards.scryfall.io/border_crop/front/e/e/ee29b59c-d57c-4a03-bae7-e9dfa57d6bb1.jpg?1783911789"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Marchesa lidera um deck azul, preto e vermelho (Grixis) que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode trazer criaturas poderosas de volta do cemitério.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Marchesa custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Magda, the Hoardmaster, Lazav, Familiar Stranger, Kaervek, the Punisher."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Magda, the Hoardmaster",
+   "Lazav, Familiar Stranger",
+   "Kaervek, the Punisher",
+   "At Knifepoint"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "11 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 11
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "graveyardHate",
+    "title": "Vulnerável a quem mexe no cemitério",
+    "text": "Cartas que exilam cemitérios desmontam boa parte do plano."
+   }
+  ],
+  "roles": {
+   "draw": 11,
+   "removal": 11,
+   "wipe": 0,
+   "counter": 1,
+   "ramp": 5,
+   "tutor": 2,
+   "graveyard": 5,
+   "selfmill": 2,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 2,
+   "tokens": 5,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Toda vez que você comete um crime (mirar um oponente ou algo dele), pode pagar 1 para olhar 2 cartas do topo, pegar uma e mandar a outra para o cemitério.",
+   "use": "Use remoções, dano direto e efeitos que miram os oponentes. Cada um vira uma carta a mais."
+  }
+ }
+}

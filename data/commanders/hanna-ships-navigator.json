@@ -1,0 +1,913 @@
+{
+ "name": "Hanna, Ship's Navigator",
+ "slug": "hanna-ships-navigator",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 693,
+ "type": "Legendary Creature — Human Artificer",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/6/5/65b41982-6e79-4e04-a0f3-d985da92e8c1.jpg?1783915615",
+  "art": "https://cards.scryfall.io/art_crop/front/6/5/65b41982-6e79-4e04-a0f3-d985da92e8c1.jpg?1783915615",
+  "small": "https://cards.scryfall.io/small/front/6/5/65b41982-6e79-4e04-a0f3-d985da92e8c1.jpg?1783915615"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 30,
+ "strategies": {
+  "tokens": 0.13,
+  "voltron": 0.11,
+  "control": 0.64,
+  "theft": 0.07,
+  "combo": 0.44,
+  "reanimator": 0.09
+ },
+ "motors": {
+  "blink": 0.07,
+  "permanents": 1
+ },
+ "table": {
+  "engine": 0.13,
+  "reactive": 0.64,
+  "politics": 0.07
+ },
+ "tribes": {},
+ "topTags": [
+  "Artifacts",
+  "Enchantress",
+  "Control",
+  "Combo",
+  "Unnatural",
+  "Stax"
+ ],
+ "oracle": "{1}{W}{U}, {T}: Return target artifact or enchantment card from your graveyard to your hand.",
+ "manaCost": "{1}{W}{U}",
+ "scryfall": "https://scryfall.com/card/cmm/340/hanna-ships-navigator?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/hanna-ships-navigator",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tameshi, Reality Architect",
+  "Bruna, Light of Alabaster",
+  "Emry, Lurker of the Loch",
+  "Sharuum the Hegemon",
+  "Silas Renn, Seeker Adept",
+  "Teshar, Ancestor's Apostle"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Adventurer's Airship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "0a1d6dcd-bd41-4f57-a35b-6613811fe4d4"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Cargo Ship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "932b865c-bfe7-4bb7-82e9-2403cf0e0522"
+   },
+   {
+    "name": "Extinguisher Battleship",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 8,
+    "usd": 1.46,
+    "id": "5541cdd2-84a6-4667-83eb-fffbe5b3cd3d"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sky Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d47abfb2-9bcf-485c-9bd4-2c09b714eb32"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Glacial Fortress",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "d306154a-7adb-4b35-b0cf-9c8d2fc1f72f"
+   },
+   {
+    "name": "Irrigated Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f94855f6-9aa8-4635-a1c1-8713f9d7aa13"
+   },
+   {
+    "name": "Island",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Sejiri Refuge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06"
+   },
+   {
+    "name": "Archetype of Imagination",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.9,
+    "id": "204972f7-8111-4e7d-97c4-53bcdc222230"
+   },
+   {
+    "name": "Archon of Sun's Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "0d3af89d-d22c-45e8-9fec-170ac9bb0a34"
+   },
+   {
+    "name": "Astelli Reclaimer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "4fb36405-cd28-432f-b0a4-e74ff8be928d"
+   },
+   {
+    "name": "Auramancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "d0957032-6d98-4cac-889b-890e9bfe1f86"
+   },
+   {
+    "name": "Bard the Bowman",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "0b84e232-428c-424a-848c-ef95debc6e50"
+   },
+   {
+    "name": "Boromir, Gondor's Hope",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "3c9b154f-808f-4338-ad95-a0a478460ad8"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Entity Tracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "ae54d697-6d06-4af1-a617-8a47a6ab9c01"
+   },
+   {
+    "name": "Faramir, Steward of Gondor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "579c8b67-6ac2-4676-b2d2-115e5f854d3f"
+   },
+   {
+    "name": "Ghostly Dancers",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "ab38adb5-8f16-4a4a-8dbc-f6ec14ca6c9f"
+   },
+   {
+    "name": "Giant Koi",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.14,
+    "id": "3938ec1f-979c-48e5-bb13-bebace006a8f"
+   },
+   {
+    "name": "Gremlin Tamer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "3593a222-21c5-4f91-bde1-763ea08071da"
+   },
+   {
+    "name": "Inquisitive Glimmer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "f1f66e3e-9f1f-4601-aa30-30b66805a5a8"
+   },
+   {
+    "name": "Juggernaut",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.08,
+    "id": "f4468fff-cd6f-428c-b7a0-ff89f5bbea2e"
+   },
+   {
+    "name": "Lady Octopus, Inspired Inventor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "8c5f360b-f9a0-46e0-9e8b-58e5b4b0389e"
+   },
+   {
+    "name": "Prince Imrahil the Fair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "7d486def-7c3f-41e9-bb28-4582450a7b9e"
+   },
+   {
+    "name": "Rayne, Academy Chancellor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.53,
+    "id": "8ee6480c-7697-47e2-893b-ca88c0ab3376"
+   },
+   {
+    "name": "Shang-Chi and the Ten Rings",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "8d6288b7-c959-437b-9a3f-eb85c306c9f2"
+   },
+   {
+    "name": "Starfield Mystic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "e8f2fcb4-8d06-49ac-9c70-9c54d77c6d86"
+   },
+   {
+    "name": "Zack Fair",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "f21f9161-5945-40da-8da0-446f6a4a1c23"
+   },
+   {
+    "name": "Angelic Renewal",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "a03fc1f1-31f6-4e52-87d0-e3d18ea60d3b"
+   },
+   {
+    "name": "Control Magic",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.65,
+    "id": "84992800-9bad-4598-afd4-f1e59d2e0956"
+   },
+   {
+    "name": "Frogify",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "d89be5f5-75d4-42a0-81e9-5da5bf868e73"
+   },
+   {
+    "name": "Grasp of Fate",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "43787574-7700-47ab-b57c-98ef968cce71"
+   },
+   {
+    "name": "Hero's Resolve",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "71a0f233-895e-4072-8339-c9448110d3e8"
+   },
+   {
+    "name": "Illusory Gains",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "747dfb21-a00c-46ba-9da3-739f570e1246"
+   },
+   {
+    "name": "Imprisoned in the Moon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "0d150547-09f5-45ce-a825-89944b066bd4"
+   },
+   {
+    "name": "In Too Deep",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.7,
+    "id": "74654ccb-c81c-4677-8c3d-cc5857ef0732"
+   },
+   {
+    "name": "Journey to Nowhere",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "4686b51c-e02b-48c1-bafe-e8d08a5407b9"
+   },
+   {
+    "name": "Monastery Siege",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.67,
+    "id": "32d2a1ad-210c-444d-9cb7-b78b493db7ea"
+   },
+   {
+    "name": "Old Fat Spider Can't See Me",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "4a865cea-f947-4736-8ace-ba478fceeb22"
+   },
+   {
+    "name": "Pariah",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 3.27,
+    "id": "51b2136c-392c-436d-9263-b3236adc4a10"
+   },
+   {
+    "name": "Righteous Authority",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.39,
+    "id": "8fd3341d-38e4-4dc0-9e95-34cb1f796e7e"
+   },
+   {
+    "name": "Seal of Cleansing",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "22a6673b-1528-4e0f-b316-bd482c7ed8aa"
+   },
+   {
+    "name": "Sigil of the Empty Throne",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.47,
+    "id": "6875be24-1515-488f-a899-929c8e480dfd"
+   },
+   {
+    "name": "Solitary Confinement",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.61,
+    "id": "b9031a7f-8821-443c-9c9d-552fb25b2101"
+   },
+   {
+    "name": "Soul Snare",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "18f3a850-b2e1-4970-9971-5f662fb3df31"
+   },
+   {
+    "name": "Spirit Link",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.32,
+    "id": "fc046a97-4699-438d-8da4-022560a18564"
+   },
+   {
+    "name": "Staggering Insight",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "125b8be1-76b9-434e-a505-5099d950767c"
+   },
+   {
+    "name": "Brainsurge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "2dc20172-4cf0-4ada-a4f3-4ef951cb8207"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Not on My Watch",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "700294fc-7c16-4f7d-bce0-7452d8e9c401"
+   },
+   {
+    "name": "Piercing Light",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "54cc4e2b-1497-4788-afb4-9e42b7683b5a"
+   },
+   {
+    "name": "Scour for Scrap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "517d1b00-7ec4-489a-ac52-657da24a6379"
+   },
+   {
+    "name": "Thirst for Meaning",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "b91bd773-b36b-4a7a-a9e4-3a07cff90646"
+   },
+   {
+    "name": "Turn Aside",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.16,
+    "id": "3b7573c2-484c-4b4e-9c26-0f005bd1daee"
+   },
+   {
+    "name": "Beyond the Quiet",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "ce503869-8130-4afe-9691-4e90376b4bc4"
+   },
+   {
+    "name": "Brilliant Restoration",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "4e11f17a-2e95-4068-b2ea-5091eccb1ff3"
+   },
+   {
+    "name": "Concentrate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "c2ce12b6-2a6e-4179-9056-3eae7e5e7aab"
+   },
+   {
+    "name": "Sygg's Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "8bc13fc2-e254-4db5-ad4d-f92711a1a6ca"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   3,
+   6,
+   20,
+   16,
+   6,
+   7,
+   2,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 10,
+   "Terrenos": 38,
+   "Criaturas": 20,
+   "Encantamentos": 19,
+   "Mágicas instantâneas": 7,
+   "Feitiços": 5
+  },
+  "usd": 30,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Propaganda",
+   "id": "ac943e31-26bc-4b54-b73f-460e6e402d86",
+   "usd": 3.01,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.2,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Aura of Silence",
+   "id": "8223756e-6e63-455d-9e86-5608863b7643",
+   "usd": 9.45,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.26,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Mirrormade",
+   "id": "a26cbfbe-fbb8-4804-b065-ab2c42ddad9b",
+   "usd": 2.85,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.26,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Sphere of Safety",
+   "id": "5c4e3031-ffc2-4d4d-a9f9-e85820059315",
+   "usd": 4.64,
+   "cmc": 5,
+   "type": "Enchantment",
+   "synergy": 0.25,
+   "inclusion": 0.31,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Enlightened Tutor",
+   "id": "1c9675fb-1a89-420f-aea8-50e0642f549c",
+   "usd": 39.26,
+   "cmc": 1,
+   "type": "Instant",
+   "synergy": 0.19,
+   "inclusion": 0.36,
+   "gameChanger": true,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Hall of Heliod's Generosity",
+   "id": "f08dfd99-59fa-4a6c-bd69-c647f639de4d",
+   "usd": 9.91,
+   "cmc": 0,
+   "type": "Legendary Land",
+   "synergy": 0.23,
+   "inclusion": 0.3,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Mesa Enchantress",
+   "id": "c4f9e9fc-8b89-40ee-9b20-10e4a23e6333",
+   "usd": 0.87,
+   "cmc": 3,
+   "type": "Creature — Human Druid",
+   "synergy": 0.24,
+   "inclusion": 0.26,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ghostly Prison",
+   "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e",
+   "usd": 7.27,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.14,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Second Chance",
+    "Hanna, Ship's Navigator"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "395-1530"
+  },
+  {
+   "cards": [
+    "Hanna, Ship's Navigator",
+    "Coretapper",
+    "Magistrate's Scepter"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "395-3492-3609"
+  },
+  {
+   "cards": [
+    "Hanna, Ship's Navigator",
+    "Myr Battlesphere",
+    "Dross Scorpion",
+    "Mycosynth Lattice",
+    "Ashnod's Altar"
+   ],
+   "results": [
+    "Infinite colored mana",
+    "Infinite mana permanents you control can produce",
+    "Infinite untap of permanents you control"
+   ],
+   "id": "395-2034-3263-4840-4853"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "retro",
+   "label": "Moldura retrô",
+   "set": "Invasion",
+   "setCode": "inv",
+   "released": "2000-10-02",
+   "artist": "Dave Dorman",
+   "illustration": "224860b6-101f-4010-98d9-f9731b73ab29",
+   "usd": 2.41,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/inv/249/hanna-ships-navigator?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/8/3/83a4e48d-6452-4245-bdad-63fe3263550e.jpg?1783945662",
+     "large": "https://cards.scryfall.io/large/front/8/3/83a4e48d-6452-4245-bdad-63fe3263550e.jpg?1783945662",
+     "png": "https://cards.scryfall.io/png/front/8/3/83a4e48d-6452-4245-bdad-63fe3263550e.png?1783945662",
+     "art": "https://cards.scryfall.io/art_crop/front/8/3/83a4e48d-6452-4245-bdad-63fe3263550e.jpg?1783945662",
+     "border": "https://cards.scryfall.io/border_crop/front/8/3/83a4e48d-6452-4245-bdad-63fe3263550e.jpg?1783945662"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Chris Rallis",
+   "illustration": "e3e567ce-8d67-4c0d-a559-18781550fc29",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/580/hanna-ships-navigator?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/d/4dbe7958-0647-4c89-bbb3-939124423c19.jpg?1783915533",
+     "large": "https://cards.scryfall.io/large/front/4/d/4dbe7958-0647-4c89-bbb3-939124423c19.jpg?1783915533",
+     "png": "https://cards.scryfall.io/png/front/4/d/4dbe7958-0647-4c89-bbb3-939124423c19.png?1783915533",
+     "art": "https://cards.scryfall.io/art_crop/front/4/d/4dbe7958-0647-4c89-bbb3-939124423c19.jpg?1783915533",
+     "border": "https://cards.scryfall.io/border_crop/front/4/d/4dbe7958-0647-4c89-bbb3-939124423c19.jpg?1783915533"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Masters 25",
+   "setCode": "a25",
+   "released": "2018-03-16",
+   "artist": "Terese Nielsen",
+   "illustration": "ec4ea17c-d925-4509-9746-818420cd6394",
+   "usd": 0.51,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/a25/206/hanna-ships-navigator?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/e/feed9d83-cbf4-4ebe-af20-915752233fc9.jpg?1783935118",
+     "large": "https://cards.scryfall.io/large/front/f/e/feed9d83-cbf4-4ebe-af20-915752233fc9.jpg?1783935118",
+     "png": "https://cards.scryfall.io/png/front/f/e/feed9d83-cbf4-4ebe-af20-915752233fc9.png?1783935118",
+     "art": "https://cards.scryfall.io/art_crop/front/f/e/feed9d83-cbf4-4ebe-af20-915752233fc9.jpg?1783935118",
+     "border": "https://cards.scryfall.io/border_crop/front/f/e/feed9d83-cbf4-4ebe-af20-915752233fc9.jpg?1783935118"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Hanna lidera um deck branco e azul (Azorius) que controla a mesa e deixa os outros sem saída, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Hanna custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Seal of Cleansing, Sigil of the Empty Throne, Solitary Confinement."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Seal of Cleansing",
+   "Sigil of the Empty Throne",
+   "Solitary Confinement",
+   "Inquisitive Glimmer"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "O próprio comandante faz isso, e mais 4 cartas da lista também. O que morre ou é usado volta a ser útil.",
+    "n": 8
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 14,
+   "removal": 6,
+   "wipe": 3,
+   "counter": 2,
+   "ramp": 9,
+   "tutor": 1,
+   "graveyard": 8,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 2,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Pagando 3 e virando, devolve um artefato ou encantamento do cemitério à mão.",
+   "use": "Reutilize artefatos e encantamentos."
+  }
+ }
+}

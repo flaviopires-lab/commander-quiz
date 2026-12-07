@@ -1,0 +1,872 @@
+{
+ "name": "Velomachus Lorehold",
+ "slug": "velomachus-lorehold",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 1464,
+ "type": "Legendary Creature — Elder Dragon",
+ "cmc": 7,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.jpg?1783907017",
+  "art": "https://cards.scryfall.io/art_crop/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.jpg?1783907017",
+  "small": "https://cards.scryfall.io/small/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.jpg?1783907017"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 21,
+ "strategies": {
+  "tokens": 0.07,
+  "voltron": 0.15,
+  "combat": 0.91,
+  "burn": 0.31,
+  "control": 0.17,
+  "combo": 0.08,
+  "spells": 1,
+  "reanimator": 0.1,
+  "chaos": 0.06
+ },
+ "motors": {
+  "draw": 0.07,
+  "permanents": 0.07
+ },
+ "table": {
+  "aggro": 0.27,
+  "engine": 0.08,
+  "reactive": 0.11
+ },
+ "tribes": {
+  "dragons": 0.28
+ },
+ "topTags": [
+  "Spellslinger",
+  "Extra Combats",
+  "Dragon's Approach",
+  "Burn",
+  "Dragons",
+  "Aggro"
+ ],
+ "oracle": "Flying, vigilance, haste\nWhenever Velomachus Lorehold attacks, look at the top seven cards of your library. You may cast an instant or sorcery spell with mana value less than or equal to Velomachus Lorehold's power from among them without paying its mana cost. Put the rest on the bottom of your library in a random order.",
+ "manaCost": "{5}{R}{W}",
+ "scryfall": "https://scryfall.com/card/tdc/309/velomachus-lorehold?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/velomachus-lorehold",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Narset, Enlightened Master",
+  "Zur the Enchanter",
+  "Ilharg, the Raze-Boar",
+  "Brago, King Eternal",
+  "Intet, the Dreamer",
+  "Alesha, Who Smiles at Death"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Marble Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "0930f71c-c3c8-4bdd-8468-6a61349cc8ca"
+   },
+   {
+    "name": "Ragged Short Spear",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "7bf81a8b-52ad-49f5-a3d4-22613cad3a3d"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "The Black Arrow",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "ab181190-d53d-4972-8cd5-8e54b45f2276"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Fields of Strife",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.15,
+    "id": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
+   },
+   {
+    "name": "Hobbit Hole",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "0365c439-30bf-4d32-a791-166751bdb996"
+   },
+   {
+    "name": "Iron Hills",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "78045c43-5cbe-48ff-837d-e7c6baac2937"
+   },
+   {
+    "name": "Lorehold Campus",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "b6ad08da-c9e8-4061-a4a6-032d6957a403"
+   },
+   {
+    "name": "Mountain",
+    "qty": 16,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Ardent Dustspeaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.05,
+    "id": "7ff4832a-26c0-4da5-abbb-1941e7084e72"
+   },
+   {
+    "name": "Balin, Loremaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "42d7ca7b-c983-40fd-ad57-59f6972bb375"
+   },
+   {
+    "name": "Bofur, Reliable Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.27,
+    "id": "6b8e6435-7de4-41d5-bc7d-8e24c11897d0"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Colossus of the Blood Age",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.17,
+    "id": "bfa7f0a4-6b65-4e53-ba00-848df260d8e3"
+   },
+   {
+    "name": "Fuming Effigy",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.19,
+    "id": "7ce76a38-fc5f-4e29-ba24-4a877179a62c"
+   },
+   {
+    "name": "Glóin the Mighty",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.26,
+    "id": "5793b8eb-2fc5-454d-8fa2-20346fef167a"
+   },
+   {
+    "name": "Guttersnipe",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f"
+   },
+   {
+    "name": "Iron Hills Stalwart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.18,
+    "id": "46daa9ac-0ac7-4df9-b9d2-e03ab5b56c72"
+   },
+   {
+    "name": "Kíli the Resourceful",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.98,
+    "id": "1805532f-6d99-47d0-9529-5f5831a7fdc8"
+   },
+   {
+    "name": "Lake-town Toymaker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.06,
+    "id": "67304269-c595-4cf0-8dbf-fcb2e9e01fe2"
+   },
+   {
+    "name": "Old Thrush",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "3ad02b56-13ec-46ef-92bd-ae078b8bb517"
+   },
+   {
+    "name": "Pillardrop Warden",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.16,
+    "id": "7d509f73-cd62-4116-9652-0ed801ed8b36"
+   },
+   {
+    "name": "Practiced Scrollsmith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "40075e3f-58b3-47fd-8fbe-4b301e9ce7a1"
+   },
+   {
+    "name": "Quintorius, Loremaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "fc7fd206-579d-4296-9fe0-4a561fda3c03"
+   },
+   {
+    "name": "Radiant Scrollwielder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.3,
+    "id": "c8152ab0-c6fc-4568-b837-4e84129e7b57"
+   },
+   {
+    "name": "Returned Pastcaller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.06,
+    "id": "7aa0e762-0fec-4f6b-b3d7-ad8295bf557d"
+   },
+   {
+    "name": "Stonebound Mentor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "9c64e954-adfc-40a2-a3b2-85f1b4626976"
+   },
+   {
+    "name": "Storm-Kiln Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.84,
+    "id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5"
+   },
+   {
+    "name": "Stormshriek Feral",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "0ec92c44-7cf0-48a5-a3ca-bc633496d887"
+   },
+   {
+    "name": "Summon: G.F. Ifrit",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "c6c73092-5195-4bdc-b039-a699f6e297b2"
+   },
+   {
+    "name": "Thorin Oakenshield",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "c7e18609-d1ed-4829-be11-f2ce2cfcbc49"
+   },
+   {
+    "name": "Troop of Ponies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+   },
+   {
+    "name": "Breaching Dragonstorm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "e2c2a069-7553-4879-abfb-b2aa3349e4b8"
+   },
+   {
+    "name": "Celebrate the Mountain-king",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.25,
+    "id": "42fbd61d-e1a6-465d-b1a3-f5ee0869d3af"
+   },
+   {
+    "name": "The Misty Mountains Cold",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "3d5f35ff-4146-4844-9da5-031461cc8c05"
+   },
+   {
+    "name": "Big Score",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "3383a939-4ab3-4546-9995-6c65cd3f4441"
+   },
+   {
+    "name": "Bilbo's Gambit",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.37,
+    "id": "45ad01f0-cda8-4931-82bb-cb4949e56ae9"
+   },
+   {
+    "name": "Enthusiastic Study",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "543c64ff-2c51-4a63-a940-dc8645717c85"
+   },
+   {
+    "name": "First Day of Class",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "091eb13d-9318-4b12-9f94-6276b11981d1"
+   },
+   {
+    "name": "Heated Debate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "f40c88e2-28ed-4e5b-bcb3-4397d6a15a6f"
+   },
+   {
+    "name": "Magnificent End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.1,
+    "id": "430c8916-1167-400b-9cad-d301f59d5e5d"
+   },
+   {
+    "name": "Make Your Mark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "7a324d7c-bc89-42fe-ac9f-61167921dcdd"
+   },
+   {
+    "name": "Osseous Exhale",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "2300da2f-2297-4c2f-90c1-11ce2b42d91f"
+   },
+   {
+    "name": "Pinecone Strike",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "ea174cea-40e5-424e-9734-e39aae6c6b17"
+   },
+   {
+    "name": "Sejiri Shelter",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.93,
+    "id": "f25d56f9-aa54-4657-9ac9-e93fbba3e715"
+   },
+   {
+    "name": "Sudden Breakthrough",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "b011707a-471b-41c2-bc73-376a55d26bee"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Thorin's Last Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "127367b6-9cfe-4516-9bfd-5b951468a25c"
+   },
+   {
+    "name": "Thrill of Possibility",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "8f90a8c4-a67e-4e64-8bd0-094aaef71116"
+   },
+   {
+    "name": "Valorous Stance",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "2565ab55-e89c-49bb-b03d-1e0cd3a0561e"
+   },
+   {
+    "name": "Vow to Erebor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.12,
+    "id": "8d4f3eb5-fedf-45d6-8bd8-aacbe0ce33b2"
+   },
+   {
+    "name": "Cathartic Reunion",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "3b76c53f-f88c-4f7f-9710-6d0effb80249"
+   },
+   {
+    "name": "Ceaseless Conflict",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.29,
+    "id": "a0e18f74-7fa6-4e3a-bc80-390a25055205"
+   },
+   {
+    "name": "Desolation of Smaug",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.58,
+    "id": "2462358b-52c8-49b2-8d97-d65a9188f8f7"
+   },
+   {
+    "name": "Dragon's Desire",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d881ecb7-9a8b-4855-a76f-377108d2fedc"
+   },
+   {
+    "name": "Faithless Looting",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c"
+   },
+   {
+    "name": "Molten Note",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "506f69aa-7dc4-4dd7-990a-7371fc1762c0"
+   },
+   {
+    "name": "Pursue the Past",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "5926af99-efd4-4872-8b5f-8e730d76f91e"
+   },
+   {
+    "name": "Reconstruct History",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "3e565e38-43d5-482e-a911-ce525dfee74f"
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065"
+   },
+   {
+    "name": "Steal the Show",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "7ac6649f-980e-4404-9c05-458c30578ecc"
+   },
+   {
+    "name": "Thrilling Discovery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1278b2ef-6c11-4892-9388-833f67bcc858"
+   },
+   {
+    "name": "Tragic Arrogance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "956d4728-e7a3-43f4-a350-86eca1b95d06"
+   }
+  ],
+  "curve": [
+   9,
+   4,
+   18,
+   10,
+   11,
+   8,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 23,
+   "Encantamentos": 3,
+   "Mágicas instantâneas": 16,
+   "Feitiços": 12
+  },
+  "usd": 21,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "World at War",
+   "id": "a16cc7c1-733c-479a-83d7-67152191ca8b",
+   "usd": 1.09,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.48,
+   "inclusion": 0.5,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Invoke Calamity",
+   "id": "fe666c86-6734-4c47-9244-bcd26b54068d",
+   "usd": 0.3,
+   "cmc": 5,
+   "type": "Instant",
+   "synergy": 0.47,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Unexpected Windfall",
+   "id": "bae6a5fb-39f5-4cf8-85f7-661cb4570507",
+   "usd": 1.92,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.43,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Savage Beating",
+   "id": "3c979cab-3ae6-43b1-b067-1e5abfc2e2ed",
+   "usd": 9.67,
+   "cmc": 5,
+   "type": "Instant",
+   "synergy": 0.46,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Mizzix's Mastery",
+   "id": "4fa2d7f2-05b3-468f-9f2c-a61b46bad88e",
+   "usd": 7.12,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.39,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Seize the Day",
+   "id": "9cb5d064-f474-4db9-b349-b9f71c587742",
+   "usd": 1.32,
+   "cmc": 4,
+   "type": "Sorcery",
+   "synergy": 0.38,
+   "inclusion": 0.43,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Single Combat",
+   "id": "ce0e7c6a-e628-4327-a16f-2062c5a662df",
+   "usd": 0.48,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.38,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Slash the Ranks",
+   "id": "0913a5e8-7f77-44f2-a7cf-c8c0d6270a86",
+   "usd": 0.55,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.35,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Sorceries"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264",
+   "large": "https://cards.scryfall.io/large/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264",
+   "png": "https://cards.scryfall.io/png/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.png?1783927264",
+   "art": "https://cards.scryfall.io/art_crop/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264",
+   "border": "https://cards.scryfall.io/border_crop/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264"
+  },
+  "set": "Strixhaven: School of Mages",
+  "artist": "Karl Kopinski"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Strixhaven: School of Mages",
+   "setCode": "stx",
+   "released": "2021-04-23",
+   "artist": "Karl Kopinski",
+   "illustration": "20db7650-0ed5-4b3a-a2ca-c36a9e12b2d6",
+   "usd": 4.14,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/stx/283/velomachus-lorehold?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264",
+     "large": "https://cards.scryfall.io/large/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264",
+     "png": "https://cards.scryfall.io/png/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.png?1783927264",
+     "art": "https://cards.scryfall.io/art_crop/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264",
+     "border": "https://cards.scryfall.io/border_crop/front/b/7/b7151c4b-4d42-44c1-a6f4-8be29ace1df3.jpg?1783927264"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Tarkir: Dragonstorm Commander",
+   "setCode": "tdc",
+   "released": "2025-04-11",
+   "artist": "Raymond Swanland",
+   "illustration": "e3d438e1-d851-4ed6-9844-7303e67251a2",
+   "usd": 0.36,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/tdc/309/velomachus-lorehold?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.jpg?1783907017",
+     "large": "https://cards.scryfall.io/large/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.jpg?1783907017",
+     "png": "https://cards.scryfall.io/png/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.png?1783907017",
+     "art": "https://cards.scryfall.io/art_crop/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.jpg?1783907017",
+     "border": "https://cards.scryfall.io/border_crop/front/5/2/523d8fe6-1efd-4278-82fe-ea4517e6665c.jpg?1783907017"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Velomachus Lorehold lidera um deck branco e vermelho (Boros) que conjura uma tempestade de mágicas, comprando muitas cartas. Também pode atacar mais de uma vez por turno.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Velomachus Lorehold custa 7 de mana: use os primeiros turnos acelerando a mana pra chegar nele cedo."
+   },
+   {
+    "title": "Meio",
+    "text": "Conjure muitas mágicas baratas e copie as melhores. Cartas que brilham aqui: Big Score, Storm-Kiln Artist, Faithless Looting."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encadeie mágicas num turno explosivo."
+   }
+  ],
+  "keyCards": [
+   "Big Score",
+   "Storm-Kiln Artist",
+   "Faithless Looting",
+   "Thrilling Discovery"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "9 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 9
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 11,
+   "removal": 9,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 9,
+   "tutor": 0,
+   "graveyard": 4,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 1,
+   "theft": 0,
+   "tokens": 5,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Voa, vigilância e ímpeto. Quando ataca, olha sete cartas e conjura de graça uma mágica de custo até o poder dele.",
+   "use": "Encha o deck de mágicas fortes. Cada ataque traz uma grátis."
+  }
+ }
+}

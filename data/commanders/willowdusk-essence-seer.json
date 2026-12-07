@@ -1,0 +1,921 @@
+{
+ "name": "Willowdusk, Essence Seer",
+ "slug": "willowdusk-essence-seer",
+ "colors": [
+  "B",
+  "G"
+ ],
+ "universe": "magic",
+ "popularity": 1834,
+ "type": "Legendary Creature — Dryad Druid",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg?1783927612",
+  "art": "https://cards.scryfall.io/art_crop/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg?1783927612",
+  "small": "https://cards.scryfall.io/small/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg?1783927612"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 47,
+ "strategies": {
+  "aristocrats": 0.09,
+  "burn": 0.37,
+  "combo": 0.08
+ },
+ "motors": {
+  "counters": 0.6,
+  "lifegain": 1
+ },
+ "table": {},
+ "tribes": {},
+ "topTags": [
+  "Lifegain",
+  "+1/+1 Counters",
+  "Self-Damage",
+  "Lifedrain",
+  "Combo",
+  "Aggro"
+ ],
+ "oracle": "{1}, {T}: Choose another target creature. Put a number of +1/+1 counters on it equal to the amount of life you gained this turn or the amount of life you lost this turn, whichever is greater. Activate only as a sorcery.",
+ "manaCost": "{1}{B}{G}",
+ "scryfall": "https://scryfall.com/card/c21/6/willowdusk-essence-seer?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/willowdusk-essence-seer",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Dina, Soul Steeper",
+  "Valentin, Dean of the Vein",
+  "Beledros Witherbloom",
+  "Gyome, Master Chef",
+  "Ikra Shidiqi, the Usurper",
+  "Sapling of Colfenor"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Druidic Satchel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.37,
+    "id": "ccc796ae-360f-4a3f-83d3-610ff3162b9a"
+   },
+   {
+    "name": "Elixir of Immortality",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.93,
+    "id": "6741ab27-9e1f-4aa5-96b9-b450eda7c5c2"
+   },
+   {
+    "name": "Loxodon Warhammer",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 2.32,
+    "id": "13eeff85-9e4a-46c9-841f-f3b1c556ef18"
+   },
+   {
+    "name": "Pristine Talisman",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "6b6307f3-bc63-463c-8ffc-a8b8b829e5d7"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "eff598b0-0b32-41d0-b980-584576e58626"
+   },
+   {
+    "name": "Well of Lost Dreams",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 5.2,
+    "id": "a8c10535-c77e-4a40-b19f-23f7cb691230"
+   },
+   {
+    "name": "Blighted Woodland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "94e0ad38-31b3-46ba-9999-9b6ff57906ae"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Forest",
+    "qty": 10,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "099ad22d-9f3d-41bf-9eb5-b47516d18183"
+   },
+   {
+    "name": "Gingerbread Cabin",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.46,
+    "id": "3b583cc8-95e6-4772-afe3-d405b65836e0"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.38,
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8"
+   },
+   {
+    "name": "Jungle Hollow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "ea13440b-3f7b-4182-9541-27c1fa3121e5"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.81,
+    "id": "266316d3-3bbc-4283-aab8-69629855909f"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Radiant Fountain",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 1.97,
+    "id": "7ee5e77f-ca43-480d-ac37-48336d3bf044"
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.4,
+    "id": "c84f49bb-3780-4f92-8db2-b27605ceefed"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Tainted Wood",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "3da7ab6b-b10a-4786-b1eb-92de7e66690e"
+   },
+   {
+    "name": "Temple of Malady",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "1ca36218-db87-4e44-8606-2a516504ed20"
+   },
+   {
+    "name": "Witherbloom Campus",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e5af06c8-86ab-4731-aa4a-2eec2c664488"
+   },
+   {
+    "name": "Accomplished Alchemist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "0d7b7830-b65e-4c53-98e8-152026764e4b"
+   },
+   {
+    "name": "Ageless Entity",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "8fefd7d1-8c70-4d54-be0a-f45833340670"
+   },
+   {
+    "name": "Bloodthirsty Aerialist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "156fce8f-1a7e-49eb-a9dd-6402373ab63e"
+   },
+   {
+    "name": "Bloodtracker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.31,
+    "id": "d654462f-5346-454f-9905-41218cf6b29e"
+   },
+   {
+    "name": "Blossoming Bogbeast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.7,
+    "id": "764054f1-e848-4cee-b623-4861ce15c370"
+   },
+   {
+    "name": "Corpsejack Menace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.86,
+    "id": "29538ff4-e28f-44d9-af23-6796edd56268"
+   },
+   {
+    "name": "Defiant Bloodlord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.46,
+    "id": "4e7ae077-52c7-49a1-a61a-61e50b494616"
+   },
+   {
+    "name": "Desolation Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "63c87009-ff1b-44b9-88b1-e26219094c67"
+   },
+   {
+    "name": "Dina, Soul Steeper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "6ae992b6-506b-4667-884f-4f7fc075b71e"
+   },
+   {
+    "name": "Epicure of Blood",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "b22b4703-7fb4-40f5-b554-edb7977ba3e2"
+   },
+   {
+    "name": "Ezzaroot Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 1.05,
+    "id": "a7fd9ede-cc6e-4a96-934b-d91d4aa7fa0a"
+   },
+   {
+    "name": "Gluttonous Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "56c560ee-ae26-4d52-a5b3-18f247ffcb15"
+   },
+   {
+    "name": "Gyome, Master Chef",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.88,
+    "id": "8279d421-dd86-49d1-93f7-65f6046c542d"
+   },
+   {
+    "name": "Honor Troll",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "a9c6a6b9-f00c-46a5-8dab-796483e3a262"
+   },
+   {
+    "name": "Leyline Prowler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "c5d9286d-449b-4959-98ae-bd6a35be221d"
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.34,
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd"
+   },
+   {
+    "name": "Marshland Bloodcaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "4db8bd3e-2554-40eb-8e6d-d2eb589d9344"
+   },
+   {
+    "name": "Noxious Gearhulk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.46,
+    "id": "289c11b7-a460-4a2f-b11a-e1ba54bd1f34"
+   },
+   {
+    "name": "Sangromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.84,
+    "id": "63472b56-cbf0-4474-b8c2-c3a3d9ec242a"
+   },
+   {
+    "name": "Sapling of Colfenor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 4.61,
+    "id": "33c19062-9e1c-4cae-bb97-7ca9e4523593"
+   },
+   {
+    "name": "Silversmote Ghoul",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "c50a8053-7e79-4e0f-8e72-8df089377cd1"
+   },
+   {
+    "name": "Sproutback Trudge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.41,
+    "id": "dbf26e54-bdfe-4da8-acbb-4f1a98faba49"
+   },
+   {
+    "name": "Tivash, Gloom Summoner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.51,
+    "id": "e3b2a152-7bb9-495d-ac84-516097754137"
+   },
+   {
+    "name": "Valentin, Dean of the Vein",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b8f4ccb2-b7ec-4e03-91d5-45b02622c0fd"
+   },
+   {
+    "name": "Vampire Nighthawk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "7aff07f9-9528-4149-9af0-f4e3c66c9dc5"
+   },
+   {
+    "name": "Veinwitch Coven",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "c5cc7d88-b9d3-425e-bef2-f1e3a85a3e4d"
+   },
+   {
+    "name": "Verdant Sun's Avatar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.4,
+    "id": "e8fce06a-56f7-4d0c-b094-ff147fec8256"
+   },
+   {
+    "name": "Yavimaya Bloomsage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "fc962e45-ab71-47e2-b736-644901ffe7d6"
+   },
+   {
+    "name": "Yedora, Grave Gardener",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "7b852b55-bee1-46fc-87e4-5c01b90bbd43"
+   },
+   {
+    "name": "Blight Mound",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.41,
+    "id": "dc060028-e01c-4bc7-8b52-7d0e2a350061"
+   },
+   {
+    "name": "Gift of Paradise",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "48273e83-139a-43a4-9bb8-171d3620da60"
+   },
+   {
+    "name": "Greed",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "851f8d1f-163c-4c4f-beee-431b64ec8a99"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.34,
+    "id": "f3e93085-ffcb-4f48-8649-3fcbc5e97699"
+   },
+   {
+    "name": "Sanguine Bond",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 5.58,
+    "id": "ad4de9f1-7a39-45af-828e-c59234d9e9b9"
+   },
+   {
+    "name": "Trudge Garden",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.3,
+    "id": "80dd8180-668a-41e4-a4e9-ebdd71345841"
+   },
+   {
+    "name": "Lumaret's Favor",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "c5e7c856-8b71-44e6-8998-0b0b3ff0ef99"
+   },
+   {
+    "name": "Mortality Spear",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.28,
+    "id": "f6cdff9b-bb09-45b9-aa3c-16a3136d183c"
+   },
+   {
+    "name": "Predator's Rapport",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.11,
+    "id": "47324ab7-df78-4859-be0b-2eef5d4f8082"
+   },
+   {
+    "name": "Pulse of Murasa",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a4b9f8f4-d704-4f16-8495-cf8185285859"
+   },
+   {
+    "name": "Reckless Spite",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "2c39aec6-5186-4329-80a1-52778f1d4fea"
+   },
+   {
+    "name": "Suffer the Past",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.24,
+    "id": "40696611-b5eb-4d69-9614-c694f3422523"
+   },
+   {
+    "name": "Witherbloom Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "254437f7-7a8a-4b11-9cea-e8e7ea23c59e"
+   },
+   {
+    "name": "Ob Nixilis Reignited",
+    "qty": 1,
+    "cat": "Planeswalkers",
+    "cmc": 5,
+    "usd": 0.77,
+    "id": "5af237ad-9294-47f5-a338-f9ca4fce3e70"
+   },
+   {
+    "name": "Ancient Craving",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "f9b3ad9c-ef51-4ba6-a126-ec25d8f25b78"
+   },
+   {
+    "name": "Cultivate",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.38,
+    "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba"
+   },
+   {
+    "name": "Damnable Pact",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 1.05,
+    "id": "17fa6dc2-5a2e-4758-9ca4-e020eb032d74"
+   },
+   {
+    "name": "Deadly Tempest",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.93,
+    "id": "5f673d4a-76fa-4e9d-b7f6-299d80c55cb5"
+   },
+   {
+    "name": "Essence Pulse",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "e3e32d1b-e580-4d09-b285-c8d6c5297896"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Gaze of Granite",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "97cf4cd8-9cb5-482e-92ca-da657b410e48"
+   },
+   {
+    "name": "Healing Technique",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.41,
+    "id": "33897125-a1df-4d7a-a45a-9c049cb662f6"
+   },
+   {
+    "name": "Nissa's Renewal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.31,
+    "id": "9474a32d-d846-41c9-9ef4-b4caf981cf12"
+   },
+   {
+    "name": "Pest Infestation",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.47,
+    "id": "c9b8626d-d3d8-4460-9adf-112f48f173f6"
+   },
+   {
+    "name": "Rampant Growth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "099c081d-06ae-4ca5-ab3b-f70d01509258"
+   },
+   {
+    "name": "Revival Experiment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.26,
+    "id": "cd50007c-5883-4f0c-80c3-41f13f463908"
+   }
+  ],
+  "curve": [
+   4,
+   4,
+   7,
+   18,
+   12,
+   10,
+   5,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 7,
+   "Planeswalkers": 1,
+   "Feitiços": 12
+  },
+  "usd": 47,
+  "priced": 73
+ },
+ "upgrades": [
+  {
+   "name": "Alhammarret's Archive",
+   "id": "abe6d2a2-3bc7-4998-bd46-50af74344b5d",
+   "usd": 2.48,
+   "cmc": 5,
+   "type": "Legendary Artifact",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Vito, Thorn of the Dusk Rose",
+   "id": "5deb74ff-15df-4894-b074-9a98731bd2c0",
+   "usd": 11.19,
+   "cmc": 3,
+   "type": "Legendary Creature — Vampire Cleric",
+   "synergy": 0.5,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Nighthawk Scavenger",
+   "id": "3246089d-9540-433b-b845-5bc7c3798f65",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.38,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "K'rrik, Son of Yawgmoth",
+   "id": "4f087b1c-97e0-4379-a94d-beac53685314",
+   "usd": 1.22,
+   "cmc": 7,
+   "type": "Legendary Creature — Phyrexian Horror Minion",
+   "synergy": 0.38,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Unspeakable Symbol",
+   "id": "2cc4601b-5f34-4733-8c32-9779de4c502c",
+   "usd": 3.25,
+   "cmc": 3,
+   "type": "Enchantment",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Vault Skirge",
+   "id": "f254239c-c07a-4c41-98f7-8f4de539c73e",
+   "usd": 0.35,
+   "cmc": 2,
+   "type": "Artifact Creature — Phyrexian Imp",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Spike Feeder",
+   "id": "090a5f1f-9a1a-4e93-8c33-a0204c2917d5",
+   "usd": null,
+   "cmc": 3,
+   "type": "Creature — Spike",
+   "synergy": 0.36,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Venser's Journal",
+   "id": "d2877f52-b46f-4039-a72b-f1fcd024f032",
+   "usd": 4.89,
+   "cmc": 5,
+   "type": "Artifact — Book",
+   "synergy": 0.35,
+   "inclusion": 0.35,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "extended",
+  "label": "Arte estendida",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477",
+   "large": "https://cards.scryfall.io/large/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477",
+   "png": "https://cards.scryfall.io/png/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.png?1783927477",
+   "art": "https://cards.scryfall.io/art_crop/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477",
+   "border": "https://cards.scryfall.io/border_crop/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477"
+  },
+  "set": "Commander 2021",
+  "artist": "Jesper Ejsing"
+ },
+ "printings": [
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Jesper Ejsing",
+   "illustration": "ad1f235b-2e19-4a01-894f-70f0f0054796",
+   "usd": 6.14,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/333/willowdusk-essence-seer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477",
+     "large": "https://cards.scryfall.io/large/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477",
+     "png": "https://cards.scryfall.io/png/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.png?1783927477",
+     "art": "https://cards.scryfall.io/art_crop/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477",
+     "border": "https://cards.scryfall.io/border_crop/front/3/f/3fafd34a-bbb1-4c02-908e-244089d956db.jpg?1783927477"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander 2021",
+   "setCode": "c21",
+   "released": "2021-04-23",
+   "artist": "Jesper Ejsing",
+   "illustration": "ad1f235b-2e19-4a01-894f-70f0f0054796",
+   "usd": 1.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/c21/6/willowdusk-essence-seer?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg?1783927612",
+     "large": "https://cards.scryfall.io/large/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg?1783927612",
+     "png": "https://cards.scryfall.io/png/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.png?1783927612",
+     "art": "https://cards.scryfall.io/art_crop/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg?1783927612",
+     "border": "https://cards.scryfall.io/border_crop/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg?1783927612"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Willowdusk lidera um deck preto e verde (Golgari) que causa dano a todos os oponentes ao mesmo tempo, ganhando vida a cada turno. Também pode drenar a vida dos outros sacrificando criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Willowdusk custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Cause dano a todos aos poucos, sem precisar atacar. Cartas que brilham aqui: Vampire Nighthawk, Feed the Swarm, Leyline Prowler."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Termine com dano direto que atinge a mesa toda de uma vez."
+   }
+  ],
+  "keyCards": [
+   "Vampire Nighthawk",
+   "Feed the Swarm",
+   "Leyline Prowler",
+   "Bloodtracker"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "lifegain",
+    "title": "Ganha muita vida",
+    "text": "24 cartas fazem você ganhar vida, o que dá fôlego contra decks agressivos.",
+    "n": 24
+   },
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "3 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 3
+   },
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "slow",
+    "title": "Começa devagar",
+    "text": "As cartas custam caro em média: os primeiros turnos são mais lentos que os dos outros."
+   }
+  ],
+  "roles": {
+   "draw": 9,
+   "removal": 4,
+   "wipe": 3,
+   "counter": 0,
+   "ramp": 10,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 6,
+   "lifegain": 24
+  },
+  "ability": {
+   "does": "Pagando 1 e virando, dá marcadores a uma criatura iguais à vida ganha ou perdida no turno.",
+   "use": "Ganhe ou perca muita vida. Willowdusk transforma em marcadores."
+  }
+ }
+}

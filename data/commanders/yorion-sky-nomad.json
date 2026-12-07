@@ -1,0 +1,882 @@
+{
+ "name": "Yorion, Sky Nomad",
+ "slug": "yorion-sky-nomad",
+ "colors": [
+  "U",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2677,
+ "type": "Legendary Creature — Bird Serpent",
+ "cmc": 5,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/7/275426c4-c14e-47d0-a9d4-24da7f6f6911.jpg?1783931007",
+  "art": "https://cards.scryfall.io/art_crop/front/2/7/275426c4-c14e-47d0-a9d4-24da7f6f6911.jpg?1783931007",
+  "small": "https://cards.scryfall.io/small/front/2/7/275426c4-c14e-47d0-a9d4-24da7f6f6911.jpg?1783931007"
+ },
+ "complexity": 3,
+ "salt": null,
+ "budgetUSD": 35,
+ "strategies": {
+  "tokens": 0.1,
+  "control": 0.31,
+  "combo": 0.18
+ },
+ "motors": {
+  "blink": 1
+ },
+ "table": {
+  "reactive": 0.31
+ },
+ "tribes": {},
+ "topTags": [
+  "Blink",
+  "Control",
+  "Combo",
+  "ETB",
+  "Tokens",
+  "Stax"
+ ],
+ "oracle": "Companion — Your starting deck contains at least twenty cards more than the minimum deck size. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nFlying\nWhen Yorion enters, exile any number of other nonland permanents you own and control. Return those cards to the battlefield at the beginning of the next end step.",
+ "manaCost": "{3}{W/U}{W/U}",
+ "scryfall": "https://scryfall.com/card/iko/232/yorion-sky-nomad?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/yorion-sky-nomad",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Brago, King Eternal",
+  "Oji, the Exquisite Blade",
+  "Ranar the Ever-Watchful",
+  "Thassa, Deep-Dwelling",
+  "Aminatou, the Fateshifter",
+  "Roon of the Hidden Realm"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Azorius Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Cursed Windbreaker",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "f651e216-f9da-4696-8a1d-6d674e9044c0"
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.26,
+    "id": "3ef87948-0ad9-4757-a692-2262c8e24367"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Progress",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "5fd601c4-44a9-45d0-a2a4-03a2eca700c7"
+   },
+   {
+    "name": "Azorius Chancery",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Irrigated Farmland",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f94855f6-9aa8-4635-a1c1-8713f9d7aa13"
+   },
+   {
+    "name": "Island",
+    "qty": 14,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Plains",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Port Town",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "33cdd576-d115-48c0-a903-dcd0ed8ee5ab"
+   },
+   {
+    "name": "Prairie Stream",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "dd3d841f-9bac-4b4d-bf21-2dfadd1397fc"
+   },
+   {
+    "name": "Skycloud Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "d4985fcd-d9d4-418c-a7ca-20233fcfa2b5"
+   },
+   {
+    "name": "Temple of Enlightenment",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "f8509382-b2f1-4b1d-98e5-4f622bebd9a4"
+   },
+   {
+    "name": "Tranquil Cove",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.13,
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05"
+   },
+   {
+    "name": "Abuelo, Ancestral Echo",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "40eee689-2514-421a-8056-eb7668be66ff"
+   },
+   {
+    "name": "Aether Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d5859a42-5a82-47db-9f1d-ffe3f2b61a02"
+   },
+   {
+    "name": "Archaeomancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63"
+   },
+   {
+    "name": "Charming Prince",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "aa7b47e1-7e32-4f2f-aecf-bac7ca197081"
+   },
+   {
+    "name": "Circuit Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "defaeb68-3f8a-4740-b13f-8c71c7e9c8b4"
+   },
+   {
+    "name": "Cloud of Faeries",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "03aff125-8962-4a0a-a2b4-e5d693b75400"
+   },
+   {
+    "name": "Cloudblazer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a9c966ab-0d92-4fa7-8a91-1f77089d8fc7"
+   },
+   {
+    "name": "Dawnbringer Cleric",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "201f06ef-c180-4ce3-afaf-bec3b14c0222"
+   },
+   {
+    "name": "Elite Guardmage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "d2e40b14-48a2-4b9e-b767-e914cab04b30"
+   },
+   {
+    "name": "Felidar Guardian",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.53,
+    "id": "44bdbed8-5d21-4bf5-8a32-9623b1139c85"
+   },
+   {
+    "name": "Flickerwisp",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.19,
+    "id": "f6cccf30-2025-49bb-9b1e-240bbef03f27"
+   },
+   {
+    "name": "Guardian of Ghirapur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.45,
+    "id": "9503a1e6-f0bf-44d0-a28b-56fbfcff1ff2"
+   },
+   {
+    "name": "Helpful Hunter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "1b9a0e91-80b5-428f-8f08-931d0631be14"
+   },
+   {
+    "name": "Icewind Stalwart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.2,
+    "id": "aeb153e2-345d-4993-9f2d-f0d0ddfbc8a7"
+   },
+   {
+    "name": "Inspiring Overseer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.24,
+    "id": "79016cf3-6eea-4b21-9ff3-f187d606e19a"
+   },
+   {
+    "name": "Kor Cartographer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "6226b346-ca4c-45ea-871c-1a8fb7f9be0d"
+   },
+   {
+    "name": "Lavinia of the Tenth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "58907d3b-9deb-4485-8ae2-c4e97c519212"
+   },
+   {
+    "name": "Meteor Golem",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.3,
+    "id": "a1a1cfec-72ca-499b-b621-fa2d8502ea20"
+   },
+   {
+    "name": "Mnemonic Wall",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "a3e6784b-78e8-4f0b-8d27-d49c7cea9252"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Priest of Ancient Lore",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "8b6f7b89-1648-4c2b-8d68-88ad43267c6f"
+   },
+   {
+    "name": "Reflector Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "9473fe01-83f6-4432-ab01-f7953d2ca904"
+   },
+   {
+    "name": "Restoration Angel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.39,
+    "id": "f17f85d3-58e5-4128-90c5-98b524256af8"
+   },
+   {
+    "name": "Sailor of Means",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "212e9011-a9b7-4a60-bb47-ce5c3c147280"
+   },
+   {
+    "name": "Sea Gate Oracle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.13,
+    "id": "498743ce-0ca5-488a-ae5e-d348b274bf3b"
+   },
+   {
+    "name": "Skyclave Apparition",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "e671de25-c47c-48a1-919b-6aa30dab142f"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Soulherder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.89,
+    "id": "50bc0f5b-7421-45b9-af85-86dd9821b7d8"
+   },
+   {
+    "name": "Spirited Companion",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "99c27e8e-1a9b-4175-a7fb-c8224bc08e68"
+   },
+   {
+    "name": "Stonehorn Dignitary",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.37,
+    "id": "c3797f7f-489d-4735-af56-6359e0fa0a6b"
+   },
+   {
+    "name": "Sun Titan",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.3,
+    "id": "f03f6cab-3800-4b90-921a-01f384cef35f"
+   },
+   {
+    "name": "Wall of Omens",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "3d134bb2-17ec-4e65-976e-f06fa983f3fb"
+   },
+   {
+    "name": "Candlekeep Sage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6f706ac3-0ad8-44ac-a99e-21c04075951d"
+   },
+   {
+    "name": "Confounding Conundrum",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "95e37936-913e-4b16-a5a8-8aed733d702d"
+   },
+   {
+    "name": "Elspeth Conquers Death",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.52,
+    "id": "ea20208b-1939-4c69-8cfd-c0a42f9dc427"
+   },
+   {
+    "name": "Omen of the Sea",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "e7175448-d126-4402-96db-5392f95138b4"
+   },
+   {
+    "name": "Reality Acid",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "a8510381-e05c-4cc4-98aa-c9327e18ec02"
+   },
+   {
+    "name": "Touch the Spirit Realm",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.57,
+    "id": "e16ab44e-4257-4c0c-b705-8ac1e9c1d835"
+   },
+   {
+    "name": "Cloudshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.44,
+    "id": "6dc0c976-26d2-40c9-a571-c370e9139d1d"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Displace",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "8ab850c5-6f5e-41b7-ab52-094579caca12"
+   },
+   {
+    "name": "Essence Flux",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "c94b37df-aaa5-4981-be3b-c934a7971123"
+   },
+   {
+    "name": "Flicker of Fate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "59e19bac-176c-4e37-bfc8-27c00de7c37f"
+   },
+   {
+    "name": "Ghostly Flicker",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 1.35,
+    "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082"
+   },
+   {
+    "name": "Justiciar's Portal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.23,
+    "id": "1df611df-3490-4b07-8034-6da9a0122a81"
+   },
+   {
+    "name": "Momentary Blink",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.13,
+    "id": "619c620d-1920-40d1-98d4-df5607f84d26"
+   },
+   {
+    "name": "Negate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.32,
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00"
+   },
+   {
+    "name": "Scrollshift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "6fc278d1-2ea4-4fbc-95cd-a9cd48c3c630"
+   },
+   {
+    "name": "Semester's End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 1.44,
+    "id": "db2bb091-ac6d-4c99-bdf6-70ffb6291ef0"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Another Round",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "4f8dc511-e307-4412-bb79-375a6077312d"
+   },
+   {
+    "name": "Austere Command",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "465d3fcb-3ba0-4752-a88b-75aa8b5b8416"
+   },
+   {
+    "name": "Time Wipe",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.26,
+    "id": "eb4b75e6-3080-412b-bf40-b6029ea8bbfe"
+   }
+  ],
+  "curve": [
+   4,
+   3,
+   17,
+   20,
+   9,
+   7,
+   1,
+   1
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 33,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 12,
+   "Feitiços": 3
+  },
+  "usd": 35,
+  "priced": 67
+ },
+ "upgrades": [
+  {
+   "name": "Ephemerate",
+   "id": "dfde3f35-7993-45cd-9e08-4246cae3885a",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.59,
+   "inclusion": 0.73,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Panharmonicon",
+   "id": "998d0cc8-ca2a-41c3-ab65-d05c26ab8278",
+   "usd": 6.28,
+   "cmc": 4,
+   "type": "Artifact",
+   "synergy": 0.42,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Cryogen Relic",
+   "id": "7bfb33b6-e2bf-498f-8c58-ae21a840cf75",
+   "usd": 0.37,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.43,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Venser, Shaper Savant",
+   "id": "61c1b191-e471-479b-96a8-6d0325965767",
+   "usd": 0.39,
+   "cmc": 4,
+   "type": "Legendary Creature — Human Wizard",
+   "synergy": 0.4,
+   "inclusion": 0.46,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Starfield Vocalist",
+   "id": "deca0b2a-e7f3-444a-883d-7c41dd62c9cc",
+   "usd": 3.21,
+   "cmc": 4,
+   "type": "Creature — Human Bard",
+   "synergy": 0.32,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Agent of Treachery",
+   "id": "cc6686e6-4535-49be-b0b3-e76464656cd2",
+   "usd": 6.36,
+   "cmc": 7,
+   "type": "Creature — Human Rogue",
+   "synergy": 0.33,
+   "inclusion": 0.36,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Eerie Interlude",
+   "id": "4ba9f15f-00d2-4797-9228-91b320e85705",
+   "usd": 7.02,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.3,
+   "inclusion": 0.39,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Dour Port-Mage",
+   "id": "6402133e-eed1-4a46-9667-8b7a310362c1",
+   "usd": 2.87,
+   "cmc": 2,
+   "type": "Creature — Frog Wizard",
+   "synergy": 0.3,
+   "inclusion": 0.38,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+   "large": "https://cards.scryfall.io/large/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+   "png": "https://cards.scryfall.io/png/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.png?1783916854",
+   "art": "https://cards.scryfall.io/art_crop/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+   "border": "https://cards.scryfall.io/border_crop/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Justine Mara Andersen"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Justine Mara Andersen",
+   "illustration": "17fe8cbf-09b2-44dc-84e8-c5cd01de06a8",
+   "usd": 0.48,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/64/yorion-sky-nomad?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+     "large": "https://cards.scryfall.io/large/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+     "png": "https://cards.scryfall.io/png/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.png?1783916854",
+     "art": "https://cards.scryfall.io/art_crop/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+     "border": "https://cards.scryfall.io/border_crop/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Ikoria: Lair of Behemoths",
+   "setCode": "iko",
+   "released": "2020-04-24",
+   "artist": "Steven Belledin",
+   "illustration": "b91fb435-3541-44fa-99a8-eabf59376ee5",
+   "usd": 1.11,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/iko/359/yorion-sky-nomad?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/7/7/77b05368-1661-42de-9319-bbe987d27327.jpg?1783930961",
+     "large": "https://cards.scryfall.io/large/front/7/7/77b05368-1661-42de-9319-bbe987d27327.jpg?1783930961",
+     "png": "https://cards.scryfall.io/png/front/7/7/77b05368-1661-42de-9319-bbe987d27327.png?1783930961",
+     "art": "https://cards.scryfall.io/art_crop/front/7/7/77b05368-1661-42de-9319-bbe987d27327.jpg?1783930961",
+     "border": "https://cards.scryfall.io/border_crop/front/7/7/77b05368-1661-42de-9319-bbe987d27327.jpg?1783930961"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Mystery Booster 2",
+   "setCode": "mb2",
+   "released": "2024-08-02",
+   "artist": "Steven Belledin",
+   "illustration": "b91fb435-3541-44fa-99a8-eabf59376ee5",
+   "usd": 0.33,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mb2/94/yorion-sky-nomad?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/2/a245bb3b-9126-4361-824b-2b27fbba9696.jpg?1783910592",
+     "large": "https://cards.scryfall.io/large/front/a/2/a245bb3b-9126-4361-824b-2b27fbba9696.jpg?1783910592",
+     "png": "https://cards.scryfall.io/png/front/a/2/a245bb3b-9126-4361-824b-2b27fbba9696.png?1783910592",
+     "art": "https://cards.scryfall.io/art_crop/front/a/2/a245bb3b-9126-4361-824b-2b27fbba9696.jpg?1783910592",
+     "border": "https://cards.scryfall.io/border_crop/front/a/2/a245bb3b-9126-4361-824b-2b27fbba9696.jpg?1783910592"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Yorion lidera um deck branco e azul (Azorius) que controla a mesa e deixa os outros sem saída, fazendo criaturas saírem e voltarem do campo. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Yorion custa 5 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Responda às ameaças e tire recursos de quem está na frente. Cartas que brilham aqui: Charming Prince, Restoration Angel, Aether Channeler."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Feche o jogo quando ninguém mais tiver como reagir."
+   }
+  ],
+  "keyCards": [
+   "Charming Prince",
+   "Restoration Angel",
+   "Aether Channeler",
+   "Felidar Guardian"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "18 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 18
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "16 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [],
+  "roles": {
+   "draw": 16,
+   "removal": 18,
+   "wipe": 1,
+   "counter": 2,
+   "ramp": 6,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 3,
+   "theft": 0,
+   "tokens": 2,
+   "lifegain": 7
+  },
+  "ability": {
+   "does": "Ao entrar, exila quantas permanentes suas quiser; elas voltam no fim do turno.",
+   "use": "Use permanentes com efeitos ao entrar. Yorion repete todos de uma vez."
+  }
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "name": "Fumulus, the Infestation",
+ "slug": "fumulus-the-infestation",
+ "colors": [
+  "B"
+ ],
+ "universe": "magic",
+ "popularity": 2530,
+ "type": "Legendary Creature — Vampire Insect",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.jpg?1783908857",
+  "art": "https://cards.scryfall.io/art_crop/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.jpg?1783908857",
+  "small": "https://cards.scryfall.io/small/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.jpg?1783908857"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 30,
+ "strategies": {
+  "tokens": 0.27,
+  "aristocrats": 1,
+  "control": 0.06,
+  "reanimator": 0.09
+ },
+ "motors": {
+  "lifegain": 0.11
+ },
+ "table": {
+  "reactive": 0.06
+ },
+ "tribes": {},
+ "topTags": [
+  "Aristocrats",
+  "Sacrifice",
+  "Tokens",
+  "Insects",
+  "Lifegain",
+  "Reanimator"
+ ],
+ "oracle": "Flying, deathtouch\nWhenever a player sacrifices a nontoken creature, create a 1/1 black Insect creature token with flying.\nWhenever an Insect, Leech, Slug, or Worm you control attacks, defending player loses 1 life and you gain 1 life.",
+ "manaCost": "{3}{B}",
+ "scryfall": "https://scryfall.com/card/j25/42/fumulus-the-infestation?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/fumulus-the-infestation",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Grist, the Hunger Tide",
+  "Zask, Skittering Swarmlord",
+  "Mazirek, Kraul Death Priest",
+  "Izoni, Thousand-Eyed",
+  "Ayara, First of Locthwain",
+  "Syr Konrad, the Grim"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Charcoal Diamond",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.29,
+    "id": "f0475c79-bc7f-4de8-a020-226bc658d303"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Transmogrant Altar",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "ca28d210-a35d-491e-beda-76b95d09dc2d"
+   },
+   {
+    "name": "Vat of Rebirth",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "20a961ea-0639-4f5d-8cf4-f909c59a4ae1"
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.18,
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Swamp",
+    "qty": 34,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Battlefly Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "3c6b4a2d-0bc0-4a54-9c78-712b48ad6be1"
+   },
+   {
+    "name": "Bilious Skulldweller",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "dfb81cb1-ac56-4803-a962-359854a447df"
+   },
+   {
+    "name": "Blightbeetle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.61,
+    "id": "bd43d44b-de27-4139-9cb8-b1f4c04fb87e"
+   },
+   {
+    "name": "Brood of Cockroaches",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "30b6150e-7d0c-4361-b99b-79de96dfc53a"
+   },
+   {
+    "name": "Butcher of Malakir",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.52,
+    "id": "9d805499-0739-403e-8447-ed2707dc9eb2"
+   },
+   {
+    "name": "Chain Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "63c20d96-11fe-427b-9edf-77affe4ea1c0"
+   },
+   {
+    "name": "Circuit Mender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "defaeb68-3f8a-4740-b13f-8c71c7e9c8b4"
+   },
+   {
+    "name": "Demon's Disciple",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.35,
+    "id": "cc7f2ce1-b442-4051-b1fe-90efde9bc181"
+   },
+   {
+    "name": "Devouring Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "97ffedff-476b-4d99-a180-109a8dca316c"
+   },
+   {
+    "name": "Endless Cockroaches",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "f25ec109-0ed3-4e25-b76c-a558e2ad577b"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Gaius van Baelsar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.29,
+    "id": "a4ee8ba5-6a79-4652-b2a4-a3dae804bc28"
+   },
+   {
+    "name": "Gravelighter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "532c5b14-75cf-4e4c-9b80-2d56a86e2844"
+   },
+   {
+    "name": "Great Fierce Bee",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "9d9ef88f-d208-4788-9553-cd672b3be1fe"
+   },
+   {
+    "name": "Huskburster Swarm",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.27,
+    "id": "ed2f61d7-4eb0-41c5-8a34-a0793c2abc51"
+   },
+   {
+    "name": "Infestation Sage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "d40c73de-7a5f-46f2-a70b-449bc8ecfe24"
+   },
+   {
+    "name": "Insatiable Skittermaw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "e9d30cca-ea33-418f-bba3-5103f1dbd751"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "5f70dafc-c638-4ec0-ab5b-62998f752720"
+   },
+   {
+    "name": "Merciless Executioner",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.85,
+    "id": "7b135177-4786-4ebe-98cd-c1db9444e577"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Mortician Beetle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "978f2a31-1c89-43cb-92f2-195026c9311a"
+   },
+   {
+    "name": "Nantuko Husk",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "7af34e0a-24e7-47e5-aa9a-29b838bfbe42"
+   },
+   {
+    "name": "Plaguecrafter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.52,
+    "id": "97505837-e0e2-4f7b-8581-01942e886bb8"
+   },
+   {
+    "name": "Primordial Gnawer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.22,
+    "id": "a18f5ad0-e9c1-4e45-b245-2946e29baecb"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Squelching Leeches",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "694a0e92-8e5c-404e-a8bb-52139884e41a"
+   },
+   {
+    "name": "Stinging Cave Crawler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "6a230208-84ae-4f48-afbd-a0d50596ad27"
+   },
+   {
+    "name": "Stirge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "4b1d59fb-c3ff-4995-a695-51f2a4dae404"
+   },
+   {
+    "name": "Swarm Culler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.1,
+    "id": "2a8f583c-88b6-4797-b93e-3086845fc326"
+   },
+   {
+    "name": "Swarm of Bloodflies",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.36,
+    "id": "3aad42e3-296a-4642-8b8d-a5dbbd391fda"
+   },
+   {
+    "name": "Virus Beetle",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "e96c986c-684c-4546-a9c9-b6b903bda101"
+   },
+   {
+    "name": "Wriggling Grub",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "e02aa086-13b2-42cf-acf4-086ba406e886"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "6fe6ccad-e303-48f9-9dfa-0db7c1878031"
+   },
+   {
+    "name": "Malevolent Awakening",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "35d94052-aae3-4ced-9309-fc4a0d1f159d"
+   },
+   {
+    "name": "Oversold Cemetery",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 2.38,
+    "id": "06b7312a-c775-4fa8-ba62-c84ff38459e8"
+   },
+   {
+    "name": "The Eldest Reborn",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "4d29351e-5608-40e8-8220-6c9635d48ad4"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Consumed by Greed",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "e50acc41-3517-42db-b1d3-1bdfd7294d84"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Diabolic Edict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "4eabbed2-1399-4cf1-9eba-b53c56caced4"
+   },
+   {
+    "name": "Liliana's Triumph",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "84803db8-fdb0-462b-92f6-33d591593d2d"
+   },
+   {
+    "name": "Sheoldred's Edict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 1.31,
+    "id": "a9225cc3-90f0-448f-a8d9-7c6c2796d077"
+   },
+   {
+    "name": "Sudden Edict",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "57cc8aeb-221d-46a1-b03f-df8499bba26d"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Decode Transmissions",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.14,
+    "id": "cecb4936-14ca-49f9-b209-6519cab54b30"
+   },
+   {
+    "name": "Dread Return",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "d338d691-5ad1-4737-a5fa-0b83f4f6f8d6"
+   },
+   {
+    "name": "Eaten Alive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "143d278d-d99b-42da-9fbd-9ab70526d53a"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Innocent Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.51,
+    "id": "29184c64-03f3-4a50-ac18-e34b6c89635e"
+   },
+   {
+    "name": "Mire in Misery",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.8,
+    "id": "37b2cc43-307c-429f-a4f7-ac339a97e0bb"
+   },
+   {
+    "name": "Night's Whisper",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea"
+   },
+   {
+    "name": "Severed Strands",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "84b6b9f4-23ce-44e7-8251-68b687cd7221"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   5,
+   11,
+   18,
+   20,
+   4,
+   3,
+   0,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 6,
+   "Terrenos": 36,
+   "Criaturas": 34,
+   "Encantamentos": 5,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 9
+  },
+  "usd": 30,
+  "priced": 61
+ },
+ "upgrades": [
+  {
+   "name": "Swarmyard",
+   "id": "b89329f2-d386-40a7-9098-6d80beeb8843",
+   "usd": 5.43,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.52,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Utility Lands"
+  },
+  {
+   "name": "Flare of Malice",
+   "id": "19efb9ce-62eb-4cbf-b01e-979f3fd09ba6",
+   "usd": 5.8,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.48,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Braids, Arisen Nightmare",
+   "id": "f96223d0-04c4-40c2-87a9-0c6bc74adddb",
+   "usd": 4.22,
+   "cmc": 3,
+   "type": "Legendary Creature — Nightmare",
+   "synergy": 0.43,
+   "inclusion": 0.63,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ayara, First of Locthwain",
+   "id": "ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1",
+   "usd": 5.18,
+   "cmc": 3,
+   "type": "Legendary Creature — Elf Noble",
+   "synergy": 0.38,
+   "inclusion": 0.64,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Blasphemous Edict",
+   "id": "0320c0df-74c8-402c-9781-7405b42afc1e",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.42,
+   "inclusion": 0.58,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Skullclamp",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "usd": 4.35,
+   "cmc": 1,
+   "type": "Artifact — Equipment",
+   "synergy": 0.38,
+   "inclusion": 0.61,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Priest of Forgotten Gods",
+   "id": "363f8761-91a7-47e8-9e15-3b73d59bc020",
+   "usd": 0.64,
+   "cmc": 2,
+   "type": "Creature — Human Cleric",
+   "synergy": 0.44,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Soul Shatter",
+   "id": "2c2fb07b-0f70-403b-be8b-b5217f12e671",
+   "usd": 3.73,
+   "cmc": 3,
+   "type": "Instant",
+   "synergy": 0.42,
+   "inclusion": 0.53,
+   "gameChanger": false,
+   "list": "Instants"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Yawgmoth, Thran Physician",
+    "Blood Artist",
+    "Fumulus, the Infestation"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "2842-4279-6112--216"
+  },
+  {
+   "cards": [
+    "Yawgmoth, Thran Physician",
+    "Zulaport Cutthroat",
+    "Fumulus, the Infestation"
+   ],
+   "results": [
+    "Infinite card draw",
+    "Infinite draw triggers",
+    "Near-infinite creature ETB"
+   ],
+   "id": "1385-4279-6112--216"
+  },
+  {
+   "cards": [
+    "Viscera Seer",
+    "Reassembling Skeleton",
+    "Pitiless Plunderer",
+    "Fumulus, the Infestation"
+   ],
+   "results": [
+    "Infinite creature ETB",
+    "Infinite creature LTB",
+    "Infinite death triggers"
+   ],
+   "id": "1580-2292-4871-6112"
+  }
+ ],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Foundations Jumpstart",
+   "setCode": "j25",
+   "released": "2024-11-15",
+   "artist": "Takotto",
+   "illustration": "ebf83360-5873-40a6-be79-320bb1a019a4",
+   "usd": 4.93,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/j25/42/fumulus-the-infestation?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.jpg?1783908857",
+     "large": "https://cards.scryfall.io/large/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.jpg?1783908857",
+     "png": "https://cards.scryfall.io/png/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.png?1783908857",
+     "art": "https://cards.scryfall.io/art_crop/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.jpg?1783908857",
+     "border": "https://cards.scryfall.io/border_crop/front/e/e/ee5e47c2-7648-4218-b42c-ed9650e12914.jpg?1783908857"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Fumulus lidera um deck mono-preto que sacrifica as próprias criaturas pra drenar a vida dos outros, ganhando vida a cada turno. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Fumulus custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Endless Cockroaches, Mortician Beetle, Wriggling Grub."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Endless Cockroaches",
+   "Mortician Beetle",
+   "Wriggling Grub",
+   "Innocent Blood"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "graveyard",
+    "title": "Usa o cemitério",
+    "text": "6 cartas trazem de volta o que já foi usado ou destruído.",
+    "n": 6
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "14 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 14
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 3
+   },
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 14,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 3,
+   "tutor": 0,
+   "graveyard": 6,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 9,
+   "lifegain": 8
+  },
+  "ability": {
+   "does": "Sempre que qualquer jogador sacrifica uma criatura não ficha, você cria um inseto 1/1 voador. Insetos que atacam drenam 1 de vida.",
+   "use": "Use sacrifícios. Os insetos drenam vida a cada ataque."
+  }
+ }
+}

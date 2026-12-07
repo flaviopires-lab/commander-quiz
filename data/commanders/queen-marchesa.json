@@ -1,0 +1,992 @@
+{
+ "name": "Queen Marchesa",
+ "slug": "queen-marchesa",
+ "colors": [
+  "B",
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 21784,
+ "type": "Legendary Creature — Human Assassin",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896",
+  "art": "https://cards.scryfall.io/art_crop/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896",
+  "small": "https://cards.scryfall.io/small/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 48,
+ "strategies": {
+  "tokens": 0.19,
+  "combat": 0.42,
+  "aristocrats": 0.06,
+  "burn": 0.08,
+  "control": 0.38
+ },
+ "motors": {
+  "permanents": 0.06
+ },
+ "table": {
+  "engine": 0.09,
+  "reactive": 0.38,
+  "politics": 1
+ },
+ "tribes": {},
+ "topTags": [
+  "Monarch",
+  "Aikido",
+  "Forced Combat",
+  "Pillow Fort",
+  "Control",
+  "Politics"
+ ],
+ "oracle": "Deathtouch, haste\nWhen Queen Marchesa enters, you become the monarch.\nAt the beginning of your upkeep, if an opponent is the monarch, create a 1/1 black Assassin creature token with deathtouch and haste.",
+ "manaCost": "{1}{R}{W}{B}",
+ "scryfall": "https://scryfall.com/card/otc/239/queen-marchesa?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/queen-marchesa",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Mathas, Fiend Seeker",
+  "Marchesa, the Black Rose",
+  "Jared Carthalion, True Heir",
+  "Breena, the Demagogue",
+  "Karazikar, the Eye Tyrant",
+  "Alesha, Who Smiles at Death"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bloodthirsty Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.46,
+    "id": "bcdf583e-25f8-4227-96e9-e70ec8a36b09"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Talisman of Hierarchy",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "66490fc8-3378-4283-a107-f631787133ea"
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Caves of Koilos",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "ca814c7c-9908-4727-b556-3f85bfd653ca"
+   },
+   {
+    "name": "Clifftop Retreat",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.24,
+    "id": "f70e40ea-2cec-4896-bc22-3281aadcffe3"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Exotic Orchard",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "0a4a51a3-fb8b-4611-8f94-fbcab547423c"
+   },
+   {
+    "name": "Mountain",
+    "qty": 6,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Nomad Outpost",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "69cb108d-0ab0-46a4-b4f2-a86988b820d3"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 8,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Shattered Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.25,
+    "id": "21144c3b-b2da-4b18-9bf5-4d30b137bd49"
+   },
+   {
+    "name": "Smoldering Marsh",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 7,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Temple of Malice",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511"
+   },
+   {
+    "name": "Temple of Silence",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.26,
+    "id": "f7d3770f-cde6-4e29-8cbf-fe841634a5d7"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Alexios, Deimos of Kosmos",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.67,
+    "id": "e81b94b2-4052-4686-a788-9baf0fa0f81a"
+   },
+   {
+    "name": "Archon of Coronation",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.55,
+    "id": "2c306cf7-da52-4cc4-9272-bd7d78f1175d"
+   },
+   {
+    "name": "Baird, Steward of Argive",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.32,
+    "id": "91bbe20b-0d39-46fc-a09a-fc8c676f1fe7"
+   },
+   {
+    "name": "Breena, the Demagogue",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.75,
+    "id": "599f87c8-643e-4224-93a5-853c0bd4e497"
+   },
+   {
+    "name": "Champions of Minas Tirith",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.37,
+    "id": "34301efe-7085-476b-90e6-7ecd778b2970"
+   },
+   {
+    "name": "Custodi Lich",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.4,
+    "id": "5d77f50f-f63d-47bd-8bf9-01febee315fd"
+   },
+   {
+    "name": "Emberwilde Captain",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.54,
+    "id": "362850cd-d33c-4f61-9b3a-5de748adee7c"
+   },
+   {
+    "name": "Garrulous Sycophant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "7e38aafe-d89f-412d-b7b5-1060bff51c6e"
+   },
+   {
+    "name": "General's Enforcer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "f6a45d0e-582a-4ec1-b83b-71b6a0ff6249"
+   },
+   {
+    "name": "Humble Defector",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "d17c10a1-12fe-4a58-81ed-03a8bdd06686"
+   },
+   {
+    "name": "Kardur, Doomscourge",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 2.32,
+    "id": "7c0f7712-7bbf-471b-8107-3a49cf922ad9"
+   },
+   {
+    "name": "Kazuul, Tyrant of the Cliffs",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "721df547-d777-4247-b130-a4e247445b04"
+   },
+   {
+    "name": "Keeper of the Accord",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.64,
+    "id": "08788504-17b9-47b1-b928-f395d0057eed"
+   },
+   {
+    "name": "Knights of the Black Rose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "ffd1bf4b-3ab0-4ab3-b351-01cc2e857bb6"
+   },
+   {
+    "name": "Mangara, the Diplomat",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.38,
+    "id": "49d0d7ec-4bee-47d3-91a6-43510be65402"
+   },
+   {
+    "name": "Mathas, Fiend Seeker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.66,
+    "id": "921b65b1-18bf-4b02-a35d-7eaee1846611"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Nelly Borca, Impulsive Accuser",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.58,
+    "id": "2ef59aa9-f5e1-413a-869b-d287db95efd0"
+   },
+   {
+    "name": "Orzhov Advokist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "a30947a1-b25a-4570-b36c-75c4e9689abd"
+   },
+   {
+    "name": "Palace Jailer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.17,
+    "id": "3a8c2a84-e0f2-4611-af3d-42f4578ad4e3"
+   },
+   {
+    "name": "Royal Assassin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "67ef9842-7142-4c63-8aea-fa73f02722a5"
+   },
+   {
+    "name": "Selfless Squire",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.4,
+    "id": "8b8f4489-3d07-4e57-9b94-afa52fa984f8"
+   },
+   {
+    "name": "Skyline Despot",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.4,
+    "id": "4e080dc5-361e-4e0b-b0d6-9ca060edceed"
+   },
+   {
+    "name": "Teysa, Envoy of Ghosts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.7,
+    "id": "abb21cf7-c5e6-4be5-8da5-9d29e95e2208"
+   },
+   {
+    "name": "Thorn of the Black Rose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "b4b266e2-1cad-40df-bc0e-3e1464b299b3"
+   },
+   {
+    "name": "Windborn Muse",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.2,
+    "id": "3ce8b722-7bc0-4053-8627-7846f9d17eda"
+   },
+   {
+    "name": "Xantcha, Sleeper Agent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.46,
+    "id": "91316746-ec2b-4c1a-b9c4-a870d6318c33"
+   },
+   {
+    "name": "Assemble the Legion",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.44,
+    "id": "10ce686a-eecd-4b32-a882-9a6ca3274ae6"
+   },
+   {
+    "name": "Court of Grace",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 2.68,
+    "id": "02f0be1b-554e-4b61-b495-6e2a7369cdb1"
+   },
+   {
+    "name": "Court of Ire",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "73ca0dcc-7a87-49da-8011-8c11a8835df2"
+   },
+   {
+    "name": "Duelist's Heritage",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.48,
+    "id": "166411ca-cbfb-4636-a422-27b53c1faa76"
+   },
+   {
+    "name": "Ghostly Prison",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 7.27,
+    "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e"
+   },
+   {
+    "name": "Marchesa's Decree",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 2,
+    "id": "413bec4e-e2ce-46f1-b038-6e359cd78b53"
+   },
+   {
+    "name": "Shiny Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "cc36705f-9b1a-42fe-bebd-f23c7af8a368"
+   },
+   {
+    "name": "Tenuous Truce",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.39,
+    "id": "f511555a-09aa-41f8-b240-c21f911a57b4"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Crackling Doom",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "a66e5673-e34b-46e8-a0e4-55f3ee20f99a"
+   },
+   {
+    "name": "Deflecting Palm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.24,
+    "id": "c5bda1a7-537f-4a80-95a0-c45eb127969b"
+   },
+   {
+    "name": "Despark",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.33,
+    "id": "2c09f45f-54a5-47b5-afd7-9ac7c05438e7"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "65366594-69c7-4988-aa5b-0cb187091723"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Path to Exile",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.79,
+    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca"
+   },
+   {
+    "name": "Rakdos Charm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211"
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.42,
+    "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Cut a Deal",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "088388a6-1cc3-4782-91af-504e70f40a97"
+   },
+   {
+    "name": "Disrupt Decorum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.68,
+    "id": "72352edf-72b8-4054-a8d1-d35b304b0db6"
+   },
+   {
+    "name": "Mythos of Snapdax",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "2712a1a3-dd28-44c8-a661-5bcf68d3acaa"
+   },
+   {
+    "name": "Painful Truths",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "66376402-2b5b-4568-a507-e2f1dc367a54"
+   },
+   {
+    "name": "Promise of Loyalty",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "ab7e2cfa-9c5f-4594-bdcd-2dcd2fb3340b"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Ruinous Ultimatum",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 7,
+    "usd": 0.33,
+    "id": "e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0"
+   },
+   {
+    "name": "Secret Rendezvous",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "9be712b3-14ed-4a73-b3d3-5b76b2c5db64"
+   }
+  ],
+  "curve": [
+   4,
+   2,
+   13,
+   17,
+   15,
+   6,
+   2,
+   3
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 37,
+   "Criaturas": 27,
+   "Encantamentos": 8,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 8
+  },
+  "usd": 48,
+  "priced": 74
+ },
+ "upgrades": [
+  {
+   "name": "Inkshield",
+   "id": "3362ade8-d585-40be-8486-382cad6efaf8",
+   "usd": 5.18,
+   "cmc": 5,
+   "type": "Instant",
+   "synergy": 0.49,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Court of Ambition",
+   "id": "5deb0185-62b3-474b-83a1-25473fdae4fa",
+   "usd": 4.64,
+   "cmc": 4,
+   "type": "Enchantment",
+   "synergy": 0.42,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Kambal, Consul of Allocation",
+   "id": "b3e47d49-e5b5-487b-a1ec-373dbf89b2ec",
+   "usd": 6.76,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Advisor",
+   "synergy": 0.38,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Comeuppance",
+   "id": "b63d828d-4f62-424b-969a-00dcc4651b56",
+   "usd": 6.33,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Taunt from the Rampart",
+   "id": "ad79ee29-dd86-484f-bd70-8ecd9d90ef75",
+   "usd": 2.17,
+   "cmc": 5,
+   "type": "Sorcery",
+   "synergy": 0.37,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Sorceries"
+  },
+  {
+   "name": "Take the Bait",
+   "id": "97425844-dd1b-4f3c-985c-e198e8b9a16b",
+   "usd": 6.38,
+   "cmc": 4,
+   "type": "Instant",
+   "synergy": 0.37,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Loran of the Third Path",
+   "id": "e58c2b2c-4206-4e9c-97c4-4b58baa554de",
+   "usd": 1.05,
+   "cmc": 3,
+   "type": "Legendary Creature — Human Artificer",
+   "synergy": 0.32,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Brash Taunter",
+   "id": "275f8721-a6e5-489b-851f-1676aad5ec39",
+   "usd": 3.54,
+   "cmc": 5,
+   "type": "Creature — Goblin",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395",
+   "large": "https://cards.scryfall.io/large/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395",
+   "png": "https://cards.scryfall.io/png/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.png?1783903395",
+   "art": "https://cards.scryfall.io/art_crop/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395",
+   "border": "https://cards.scryfall.io/border_crop/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395"
+  },
+  "set": "Secret Lair Drop",
+  "artist": "Vanessa Stockard"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2026-06-15",
+   "artist": "Vanessa Stockard",
+   "illustration": "71d04882-4f12-42e6-b402-c0572ff1a2e4",
+   "usd": 46.4,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/2688/queen-marchesa?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395",
+     "large": "https://cards.scryfall.io/large/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395",
+     "png": "https://cards.scryfall.io/png/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.png?1783903395",
+     "art": "https://cards.scryfall.io/art_crop/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395",
+     "border": "https://cards.scryfall.io/border_crop/front/2/5/25929dd3-f4d5-4888-ba2f-389950960f86.jpg?1783903395"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2024-06-24",
+   "artist": "Narendra Bintara Adi",
+   "illustration": "354970a5-c0e8-4ebb-ba62-6072945dbc6d",
+   "usd": 16.86,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/1559/queen-marchesa?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/9/3/93b04456-c692-47e1-90d7-53bba320bbda.jpg?1783911046",
+     "large": "https://cards.scryfall.io/large/front/9/3/93b04456-c692-47e1-90d7-53bba320bbda.jpg?1783911046",
+     "png": "https://cards.scryfall.io/png/front/9/3/93b04456-c692-47e1-90d7-53bba320bbda.png?1783911046",
+     "art": "https://cards.scryfall.io/art_crop/front/9/3/93b04456-c692-47e1-90d7-53bba320bbda.jpg?1783911046",
+     "border": "https://cards.scryfall.io/border_crop/front/9/3/93b04456-c692-47e1-90d7-53bba320bbda.jpg?1783911046"
+    }
+   ]
+  },
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Secret Lair Drop",
+   "setCode": "sld",
+   "released": "2022-06-13",
+   "artist": "Peter Diamond",
+   "illustration": "622c21af-8ba1-451f-bb66-d483b2ebc1f0",
+   "usd": 8.18,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/sld/499/queen-marchesa?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/a/1/a15bebe2-ae6a-48b4-b203-5ab78996b86f.jpg?1783922244",
+     "large": "https://cards.scryfall.io/large/front/a/1/a15bebe2-ae6a-48b4-b203-5ab78996b86f.jpg?1783922244",
+     "png": "https://cards.scryfall.io/png/front/a/1/a15bebe2-ae6a-48b4-b203-5ab78996b86f.png?1783922244",
+     "art": "https://cards.scryfall.io/art_crop/front/a/1/a15bebe2-ae6a-48b4-b203-5ab78996b86f.jpg?1783922244",
+     "border": "https://cards.scryfall.io/border_crop/front/a/1/a15bebe2-ae6a-48b4-b203-5ab78996b86f.jpg?1783922244"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Outlaws of Thunder Junction Commander",
+   "setCode": "otc",
+   "released": "2024-04-19",
+   "artist": "Kieran Yanner",
+   "illustration": "4dd3219b-2923-425d-9dc8-c346a89d7d66",
+   "usd": 2.42,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/otc/239/queen-marchesa?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896",
+     "large": "https://cards.scryfall.io/large/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896",
+     "png": "https://cards.scryfall.io/png/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.png?1783911896",
+     "art": "https://cards.scryfall.io/art_crop/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896",
+     "border": "https://cards.scryfall.io/border_crop/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Queen Marchesa lidera um deck branco, preto e vermelho (Mardu) que ganha valor a cada ataque e ataca mais de uma vez por turno, acumulando artefatos e encantamentos. Também pode controlar a mesa.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Queen Marchesa custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Monte um time que ganha recompensas toda vez que ataca. Cartas que brilham aqui: Deflecting Palm, Ghostly Prison, Court of Grace."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Ganhe fases de combate extras e ataque várias vezes no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Deflecting Palm",
+   "Ghostly Prison",
+   "Court of Grace",
+   "Mangara, the Diplomat"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "stax",
+    "title": "Trava os oponentes",
+    "text": "8 cartas limitam o que os outros podem fazer no turno deles.",
+    "n": 8
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 8 cartas da lista também. O campo enche rápido.",
+    "n": 12
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "10 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 10
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "target",
+    "title": "Atrai atenção",
+    "text": "Travar ou roubar os outros deixa a mesa irritada: espere ser o alvo preferido."
+   }
+  ],
+  "roles": {
+   "draw": 12,
+   "removal": 10,
+   "wipe": 1,
+   "counter": 0,
+   "ramp": 6,
+   "tutor": 0,
+   "graveyard": 0,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 8,
+   "theft": 0,
+   "tokens": 12,
+   "lifegain": 4
+  },
+  "ability": {
+   "does": "Ao entrar, você vira o monarca: compra uma carta extra no fim de cada turno, mas quem causar dano de combate a você rouba o título. Se um oponente for o monarca, você cria um assassino 1/1 com toque mortífero e ímpeto todo turno.",
+   "use": "Proteja-se pra manter o título de monarca e as cartas extras. Se perder, os assassinos que surgem todo turno ajudam a recuperar."
+  }
+ }
+}

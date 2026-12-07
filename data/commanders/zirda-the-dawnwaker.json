@@ -1,0 +1,938 @@
+{
+ "name": "Zirda, the Dawnwaker",
+ "slug": "zirda-the-dawnwaker",
+ "colors": [
+  "R",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 2866,
+ "type": "Legendary Creature — Elemental Fox",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/1/b/1bd8e61c-2ee8-4243-a848-7008810db8a0.jpg?1783931007",
+  "art": "https://cards.scryfall.io/art_crop/front/1/b/1bd8e61c-2ee8-4243-a848-7008810db8a0.jpg?1783931007",
+  "small": "https://cards.scryfall.io/small/front/1/b/1bd8e61c-2ee8-4243-a848-7008810db8a0.jpg?1783931007"
+ },
+ "complexity": 4,
+ "salt": null,
+ "budgetUSD": 37,
+ "strategies": {
+  "tokens": 0.1,
+  "voltron": 0.2,
+  "burn": 0.11,
+  "control": 0.15,
+  "combo": 1
+ },
+ "motors": {
+  "landfall": 0.05,
+  "permanents": 0.82
+ },
+ "table": {
+  "aggro": 0.08,
+  "engine": 0.27,
+  "reactive": 0.15
+ },
+ "tribes": {},
+ "topTags": [
+  "Combo",
+  "Artifacts",
+  "Activated Abilities",
+  "Cycling",
+  "Equipment",
+  "Stax"
+ ],
+ "oracle": "Companion — Each permanent card in your starting deck has an activated ability. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nAbilities you activate that aren't mana abilities cost {2} less to activate. This effect can't reduce the mana in that cost to less than one mana.\n{1}, {T}: Target creature can't block this turn.",
+ "manaCost": "{1}{R/W}{R/W}",
+ "scryfall": "https://scryfall.com/card/iko/233/zirda-the-dawnwaker?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/zirda-the-dawnwaker",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Agrus Kos, Eternal Soldier",
+  "Dynaheir, Invoker Adept",
+  "Tazri, Stalwart Survivor",
+  "Osgir, the Reconstructor",
+  "Kurkesh, Onakke Ancient",
+  "Tawnos, Urza's Apprentice"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Abandoned Sarcophagus",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "23b587f3-5eac-45a7-a048-dd73d2a2b74f"
+   },
+   {
+    "name": "Arcane Encyclopedia",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.26,
+    "id": "00ff4cb8-a0e0-4527-a77d-03394065ffe0"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Bag of Holding",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4dca2c3d-69da-4dbd-bf0e-52d631e9eea4"
+   },
+   {
+    "name": "Bonder's Ornament",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.54,
+    "id": "89486719-4aba-4465-986b-fecbe4d409a1"
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.74,
+    "id": "49c37c0e-d363-4033-a069-710241cd9923"
+   },
+   {
+    "name": "Elixir of Immortality",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.93,
+    "id": "6741ab27-9e1f-4aa5-96b9-b450eda7c5c2"
+   },
+   {
+    "name": "Fluctuator",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.64,
+    "id": "c06a2fb3-d933-461f-bcf8-5c614bb75d0b"
+   },
+   {
+    "name": "Magnifying Glass",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.15,
+    "id": "c606a71f-8fb0-486b-955f-727ebf436946"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Stalactite Dagger",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "6954df09-95f3-46cf-9ba8-2a1aea653d8f"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.36,
+    "id": "cf6b1079-0e1e-4060-89d0-b089dc315791"
+   },
+   {
+    "name": "Ash Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48"
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.23,
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Desert of the Fervent",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "af1a1c41-2cdf-4ba9-83ad-989eb8717641"
+   },
+   {
+    "name": "Desert of the True",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "8d8c5284-7f56-46e5-8226-1e5cedf2aeb9"
+   },
+   {
+    "name": "Drifting Meadow",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.27,
+    "id": "8cb024fa-2df1-4414-b0d7-6f700d152c51"
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.36,
+    "id": "def316dd-0fed-4595-9c8d-23a0123d8d20"
+   },
+   {
+    "name": "Mountain",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Plains",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f"
+   },
+   {
+    "name": "Smoldering Crater",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.16,
+    "id": "cbf82db0-26b9-4b32-832b-18710d1010b3"
+   },
+   {
+    "name": "Temple of Triumph",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "d0e763f7-25b8-444f-8722-614297d0663f"
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Captivating Crew",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "13710c49-496d-41f9-87a4-5794dea9145d"
+   },
+   {
+    "name": "Drannith Healer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "ff5a821c-eaec-4f69-97c7-8299cdebc2f4"
+   },
+   {
+    "name": "Drannith Stinger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "612ee4be-e7a2-423c-a37c-7c6ca97f630e"
+   },
+   {
+    "name": "Eternal Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.45,
+    "id": "0f57fc0c-cab1-4eb0-a58a-0c7a762f1572"
+   },
+   {
+    "name": "Extremis Elite",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "102840eb-2fc2-4e93-ac60-035160b4a182"
+   },
+   {
+    "name": "Feldon of the Third Path",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.38,
+    "id": "0360f1ff-15c9-48e3-89eb-fbc4bf140c55"
+   },
+   {
+    "name": "Flourishing Fox",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.19,
+    "id": "78b81339-746d-4f71-9943-01c0f6a5683a"
+   },
+   {
+    "name": "Glory",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.41,
+    "id": "6b01ebcf-8451-486e-84f6-8e6e1bb9d6e3"
+   },
+   {
+    "name": "Herald of the Forgotten",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 0.3,
+    "id": "c3dba1c4-ee9a-4ea6-bf66-f639d38711cd"
+   },
+   {
+    "name": "Imposing Vantasaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.21,
+    "id": "b6fa5feb-f5e9-4079-acc9-84e458044769"
+   },
+   {
+    "name": "Irencrag Pyromancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "9a7b0ead-5629-429d-bede-8154f3fae96d"
+   },
+   {
+    "name": "Lava Serpent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.18,
+    "id": "00ebd57f-7f7c-41b0-aa56-511c1816bc14"
+   },
+   {
+    "name": "Mad Ratter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.22,
+    "id": "9a4cabcc-fb29-4bf2-b5ba-32b8c96aefd6"
+   },
+   {
+    "name": "Molly Hayes, Runaway",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "c0251b8f-e848-47ad-a22c-9594e08f0f5c"
+   },
+   {
+    "name": "Oketra's Attendant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "6074fe64-8a2d-411e-8d33-97b1c60633e4"
+   },
+   {
+    "name": "Oread of Mountain's Blaze",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "0f9bb73a-5b4e-4c9b-b0a6-8e531dc27394"
+   },
+   {
+    "name": "Queen Kayla bin-Kroog",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "85b126d6-e56e-4453-982a-f79647f1b2e5"
+   },
+   {
+    "name": "Rooting Moloch",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.21,
+    "id": "cc2fd581-5cf8-4154-90dd-922afddcd556"
+   },
+   {
+    "name": "Sanctuary Smasher",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.22,
+    "id": "cc634c10-42c5-4bdc-bc22-f862ae285492"
+   },
+   {
+    "name": "Savai Thundermane",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "73d3925c-cf7d-4546-bc70-33f04d4b7566"
+   },
+   {
+    "name": "Snare Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.12,
+    "id": "5f640e0c-298d-4a5f-94d0-d839cf06ca86"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Soulbright Flamekin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "945c52c8-a2c3-4f48-a5c3-2db92011e0cc"
+   },
+   {
+    "name": "Spellpyre Phoenix",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.33,
+    "id": "f492c4f5-27b7-4f09-a3af-2fb1aeac50d5"
+   },
+   {
+    "name": "Splendor Mare",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "535ccc75-b24e-4071-b6a0-fc5267a454e3"
+   },
+   {
+    "name": "Surly Badgersaur",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 15.18,
+    "id": "7ba507e2-fe5e-4947-aada-20184aa09700"
+   },
+   {
+    "name": "Timeless Dragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.31,
+    "id": "96fe8889-0ec8-421a-83a4-5d00ab4804db"
+   },
+   {
+    "name": "Valiant Rescuer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "a2b13ff6-67e9-4760-aef4-a8548ea44344"
+   },
+   {
+    "name": "Astral Drift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "07a2c7fa-7aea-4da4-b7d5-9c24f5024c74"
+   },
+   {
+    "name": "Astral Slide",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": null,
+    "id": "ba089228-135a-421b-b932-26b86e555b78"
+   },
+   {
+    "name": "Footfall Crater",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "f1b75aac-54e3-4181-bac5-5a142757ec05"
+   },
+   {
+    "name": "Hoofprints of the Stag",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "af609bbd-2ed0-4a2b-b3e3-7120e86da9ce"
+   },
+   {
+    "name": "Lightning Rift",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "d1b731b2-70cb-4e94-8c9a-d694f617a521"
+   },
+   {
+    "name": "Tectonic Reformation",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "656c3e32-8928-4b99-b79c-5761c592aa3d"
+   },
+   {
+    "name": "Unpredictable Cyclone",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.16,
+    "id": "3a0462f6-a027-43c0-8e01-c0591d9a45d9"
+   },
+   {
+    "name": "Angelsong",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.81,
+    "id": "dfdf70c7-49e2-4f6a-99e2-075aa826de60"
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1"
+   },
+   {
+    "name": "Deem Worthy",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.12,
+    "id": "99a2ed5f-62b8-4308-a656-f273f62f6ab8"
+   },
+   {
+    "name": "Radiant's Judgment",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "5abbdd37-dc24-4bf7-808e-6354af7d7ec6"
+   },
+   {
+    "name": "Raking Claws",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "6eb0d9a2-f9bb-4d8e-a1ca-896c42f8ad56"
+   },
+   {
+    "name": "Shredded Sails",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "8b10219a-aa72-4431-9a6a-984109a605c8"
+   },
+   {
+    "name": "Starstorm",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.62,
+    "id": "728b356a-e2ec-4c44-bd0a-bb9a5427a1ad"
+   },
+   {
+    "name": "Zenith Flare",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "0efac1ed-3f01-487c-86be-8239568b4425"
+   },
+   {
+    "name": "Akroma's Vengeance",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.41,
+    "id": "e45b4cba-cd60-4491-a334-30976d0990b7"
+   },
+   {
+    "name": "Decree of Justice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "21637fbe-d9d3-4d5b-a361-0687385d4738"
+   },
+   {
+    "name": "Dismantling Wave",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.28,
+    "id": "39e7bb05-96df-4e76-90a6-3f3625b7965a"
+   },
+   {
+    "name": "Go for Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.26,
+    "id": "67315df9-99a1-45ba-8ade-ddc476368a86"
+   },
+   {
+    "name": "Reconstruct History",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.21,
+    "id": "3e565e38-43d5-482e-a911-ce525dfee74f"
+   },
+   {
+    "name": "Slice and Dice",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 6,
+    "usd": 0.23,
+    "id": "dad077c9-abc7-4296-a5d1-9441aa6c38c0"
+   }
+  ],
+  "curve": [
+   4,
+   3,
+   19,
+   15,
+   7,
+   7,
+   5,
+   2
+  ],
+  "typeCounts": {
+   "Artefatos": 12,
+   "Terrenos": 37,
+   "Criaturas": 29,
+   "Encantamentos": 7,
+   "Mágicas instantâneas": 8,
+   "Feitiços": 6
+  },
+  "usd": 37,
+  "priced": 69
+ },
+ "upgrades": [
+  {
+   "name": "Basalt Monolith",
+   "id": "f79de5e7-1545-420c-bfe1-ee2444fca85b",
+   "usd": 5.44,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.7,
+   "inclusion": 0.72,
+   "gameChanger": false,
+   "list": "Mana Artifacts"
+  },
+  {
+   "name": "Staff of Domination",
+   "id": "fde838c8-2f32-4e7d-a236-0bc42dd7abd9",
+   "usd": 8.93,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.64,
+   "inclusion": 0.66,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Walking Ballista",
+   "id": "5272436e-74f0-44c4-a291-ea8ebc3f1525",
+   "usd": 7.42,
+   "cmc": 0,
+   "type": "Artifact Creature — Construct",
+   "synergy": 0.58,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Moonsilver Key",
+   "id": "87778e37-af92-402e-b037-5fbd6112b682",
+   "usd": 0.81,
+   "cmc": 2,
+   "type": "Artifact",
+   "synergy": 0.57,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Sevinne's Reclamation",
+   "id": "8deab1ef-4219-4767-a3c4-b61250d0ebe0",
+   "usd": 0.45,
+   "cmc": 3,
+   "type": "Sorcery",
+   "synergy": 0.46,
+   "inclusion": 0.6,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Goblin Engineer",
+   "id": "a55c4d47-5252-40af-961d-c08bc688028a",
+   "usd": 8.69,
+   "cmc": 2,
+   "type": "Creature — Goblin Artificer",
+   "synergy": 0.5,
+   "inclusion": 0.55,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Oswald Fiddlebender",
+   "id": "bba1650f-eddf-49a9-820e-489cb8d5b6fa",
+   "usd": 2.53,
+   "cmc": 2,
+   "type": "Legendary Creature — Gnome Artificer",
+   "synergy": 0.48,
+   "inclusion": 0.52,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Gleaming Splendor",
+   "id": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+   "usd": 33.2,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.44,
+   "inclusion": 0.57,
+   "gameChanger": false,
+   "list": "Top Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Zirda, the Dawnwaker",
+    "Basalt Monolith"
+   ],
+   "results": [
+    "Infinite colorless mana"
+   ],
+   "id": "2713-4131"
+  },
+  {
+   "cards": [
+    "Zirda, the Dawnwaker",
+    "Grim Monolith"
+   ],
+   "results": [
+    "Infinite colorless mana"
+   ],
+   "id": "2585-2713"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776",
+   "large": "https://cards.scryfall.io/large/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776",
+   "png": "https://cards.scryfall.io/png/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.png?1783916776",
+   "art": "https://cards.scryfall.io/art_crop/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776",
+   "border": "https://cards.scryfall.io/border_crop/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Justine Mara Andersen"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Justine Mara Andersen",
+   "illustration": "f32a9b24-c5c0-4f1b-ba94-7e3fe0e4afcf",
+   "usd": 689.99,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/195z/zirda-the-dawnwaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776",
+     "large": "https://cards.scryfall.io/large/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776",
+     "png": "https://cards.scryfall.io/png/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.png?1783916776",
+     "art": "https://cards.scryfall.io/art_crop/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776",
+     "border": "https://cards.scryfall.io/border_crop/front/5/a/5a8df264-e89e-43a6-a4a1-9cf4f038172a.jpg?1783916776"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Ikoria: Lair of Behemoths",
+   "setCode": "iko",
+   "released": "2020-04-24",
+   "artist": "Jesper Ejsing",
+   "illustration": "0261c04a-8c21-4b5c-a33d-7b158da20cc9",
+   "usd": 3.97,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/iko/360/zirda-the-dawnwaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/f/f/ff7301bd-05db-436b-8a49-5840c4cb9995.jpg?1783930959",
+     "large": "https://cards.scryfall.io/large/front/f/f/ff7301bd-05db-436b-8a49-5840c4cb9995.jpg?1783930959",
+     "png": "https://cards.scryfall.io/png/front/f/f/ff7301bd-05db-436b-8a49-5840c4cb9995.png?1783930959",
+     "art": "https://cards.scryfall.io/art_crop/front/f/f/ff7301bd-05db-436b-8a49-5840c4cb9995.jpg?1783930959",
+     "border": "https://cards.scryfall.io/border_crop/front/f/f/ff7301bd-05db-436b-8a49-5840c4cb9995.jpg?1783930959"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Jesper Ejsing",
+   "illustration": "0261c04a-8c21-4b5c-a33d-7b158da20cc9",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/130/zirda-the-dawnwaker?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/4/7/4722cf09-7de9-4ed3-a3aa-983358905cb4.jpg?1783916827",
+     "large": "https://cards.scryfall.io/large/front/4/7/4722cf09-7de9-4ed3-a3aa-983358905cb4.jpg?1783916827",
+     "png": "https://cards.scryfall.io/png/front/4/7/4722cf09-7de9-4ed3-a3aa-983358905cb4.png?1783916827",
+     "art": "https://cards.scryfall.io/art_crop/front/4/7/4722cf09-7de9-4ed3-a3aa-983358905cb4.jpg?1783916827",
+     "border": "https://cards.scryfall.io/border_crop/front/4/7/4722cf09-7de9-4ed3-a3aa-983358905cb4.jpg?1783916827"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Zirda lidera um deck branco e vermelho (Boros) que monta uma combinação de cartas que vence de uma vez, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Zirda custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Procure as peças do combo enquanto se protege. Cartas que brilham aqui: Soulbright Flamekin, Burnished Hart, Arcane Encyclopedia."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Encaixe a sequência infinita e vença no mesmo turno."
+   }
+  ],
+  "keyCards": [
+   "Soulbright Flamekin",
+   "Burnished Hart",
+   "Arcane Encyclopedia",
+   "Queen Kayla bin-Kroog"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "wipe",
+    "title": "Pode limpar a mesa",
+    "text": "4 cartas varrem o campo de uma vez quando alguém dispara na frente.",
+    "n": 4
+   },
+   {
+    "id": "removal",
+    "title": "Remove ameaças com facilidade",
+    "text": "13 cartas destroem, exilam ou tiram do caminho o que os oponentes jogam.",
+    "n": 13
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 8,
+   "removal": 13,
+   "wipe": 4,
+   "counter": 0,
+   "ramp": 7,
+   "tutor": 0,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 1,
+   "stax": 0,
+   "theft": 1,
+   "tokens": 7,
+   "lifegain": 5
+  },
+  "ability": {
+   "does": "Habilidades ativadas (que não sejam de mana) custam 2 a menos, mínimo 1. Pagando 1 e virando, uma criatura não pode bloquear.",
+   "use": "Use artefatos e criaturas com habilidades que custam mana. Elas saem quase de graça."
+  }
+ }
+}

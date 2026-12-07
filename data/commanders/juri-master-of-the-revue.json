@@ -1,0 +1,927 @@
+{
+ "name": "Juri, Master of the Revue",
+ "slug": "juri-master-of-the-revue",
+ "colors": [
+  "B",
+  "R"
+ ],
+ "universe": "magic",
+ "popularity": 7056,
+ "type": "Legendary Creature — Human Shaman",
+ "cmc": 2,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029",
+  "art": "https://cards.scryfall.io/art_crop/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029",
+  "small": "https://cards.scryfall.io/small/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 28,
+ "strategies": {
+  "tokens": 0.53,
+  "voltron": 0.11,
+  "aristocrats": 1,
+  "burn": 0.35,
+  "combo": 0.2,
+  "reanimator": 0.09
+ },
+ "motors": {
+  "counters": 0.7,
+  "permanents": 0.73
+ },
+ "table": {
+  "aggro": 0.1
+ },
+ "tribes": {},
+ "topTags": [
+  "Aristocrats",
+  "Sacrifice",
+  "Treasure",
+  "+1/+1 Counters",
+  "Tokens",
+  "Burn"
+ ],
+ "oracle": "Whenever you sacrifice a permanent, put a +1/+1 counter on Juri.\nWhen Juri dies, it deals damage equal to its power to any target.",
+ "manaCost": "{B}{R}",
+ "scryfall": "https://scryfall.com/card/eoc/119/juri-master-of-the-revue?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/juri-master-of-the-revue",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Judith, the Scourge Diva",
+  "Korvold, Fae-Cursed King",
+  "Ziatora, the Incinerator",
+  "Mahadi, Emporium Master",
+  "Garna, Bloodfist of Keld",
+  "Lagomos, Hand of Hatred"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Beamtown Beatstick",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.38,
+    "id": "2443cb94-b27e-4a96-93cb-ac7880149bcc"
+   },
+   {
+    "name": "Commander's Sphere",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "15acd4ce-e2ce-46be-9212-727b67a1ac90"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Rakdos Locket",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "ae74a4a0-b95b-4ddd-80df-cbec1c469025"
+   },
+   {
+    "name": "Rakdos Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.5,
+    "id": "a263e71d-953f-4648-b326-33133cfa7e00"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Tea, Earl Grey, Hot",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "289e8ebe-ab0f-466b-a4e6-d5cf8411e724"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bloodfell Caves",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "30e92f24-6593-4756-a21b-60befff589f9"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Hobbit Hole",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "0365c439-30bf-4d32-a791-166751bdb996"
+   },
+   {
+    "name": "Mountain",
+    "qty": 12,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Qo'noS",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.21,
+    "id": "f1558d93-8a8a-45e0-bcdc-e6cd42f716dc"
+   },
+   {
+    "name": "Rakdos Carnarium",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.34,
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41"
+   },
+   {
+    "name": "Rakdos Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "e1f01964-c610-4d0f-a2b4-f52e46dc50d2"
+   },
+   {
+    "name": "Swamp",
+    "qty": 15,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Accursed Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "5da14d86-0780-4821-a799-96f64b377df4"
+   },
+   {
+    "name": "Blood Aspirant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "075947cd-2e06-486a-83a7-97321445a679"
+   },
+   {
+    "name": "Body Dropper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "0fcb6d47-dccb-4b69-aed4-7a6215857606"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Callous Sell-Sword",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "770ee3da-d33e-466f-9a2e-ad2d08ef5012"
+   },
+   {
+    "name": "Carrion Feeder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 3.08,
+    "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53"
+   },
+   {
+    "name": "Dockside Chef",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "d80100c3-c81e-4084-8dfe-f8610637fd91"
+   },
+   {
+    "name": "Fain, the Broker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 2.11,
+    "id": "7f1ff9e5-3d69-43a9-965c-2d87951cfd2b"
+   },
+   {
+    "name": "Fleshbag Marauder",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "fce2baa4-2976-4bbd-b6c5-a5a3c6a901be"
+   },
+   {
+    "name": "Gixian Infiltrator",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "c94a3317-7d1f-4f29-8353-180f1ab48d18"
+   },
+   {
+    "name": "Greedy Freebooter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.96,
+    "id": "692fe4e8-13b4-4bec-938e-a8073a7fbd71"
+   },
+   {
+    "name": "Hoarding Ogre",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "746fec80-5ddb-42b8-bc54-728bcd3863b3"
+   },
+   {
+    "name": "Impulsive Pilferer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.49,
+    "id": "0f020359-5ad1-43c4-8588-172be635cccc"
+   },
+   {
+    "name": "Judith, the Scourge Diva",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "d6fb929c-1b8d-4d1d-aa69-ac6189cd7ebf"
+   },
+   {
+    "name": "Lagomos, Hand of Hatred",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "1a6bb0c2-1e3c-48cd-8f10-49f047e0514c"
+   },
+   {
+    "name": "Mahadi, Emporium Master",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 1.03,
+    "id": "c3da2b1a-76c5-4d36-bdf8-025b86f61eb5"
+   },
+   {
+    "name": "Mayhem Devil",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "674f3a8a-4552-4289-b92a-06ce158f115c"
+   },
+   {
+    "name": "Mirkwood Bats",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 1.92,
+    "id": "15f035df-784a-4dc8-b7f5-77139a4e6e99"
+   },
+   {
+    "name": "Morbid Opportunist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "08838865-a9b6-4323-96a2-0d3a7aba9d3d"
+   },
+   {
+    "name": "Patron of the Arts",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "10b2b8ca-7433-4bfe-abab-e19128e46a1d"
+   },
+   {
+    "name": "Persistent Specimen",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "acf75284-5568-45c5-b2a5-3fece06171e4"
+   },
+   {
+    "name": "Reassembling Skeleton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.34,
+    "id": "4d431445-d7db-4ce1-b422-41494d9be1b4"
+   },
+   {
+    "name": "Sawblade Skinripper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "cbe51964-50d2-49b0-9c3c-81751dcbeade"
+   },
+   {
+    "name": "Shambling Ghast",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.41,
+    "id": "856e95de-792d-478a-91cf-fe0df549abdb"
+   },
+   {
+    "name": "Skullport Merchant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.17,
+    "id": "3362080e-57e9-4da1-9065-d28932869fe5"
+   },
+   {
+    "name": "Stormclaw Rager",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "3b00c6e1-dfda-4c47-b1d8-4c114a921477"
+   },
+   {
+    "name": "Undercity Scrounger",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "b939b6be-ebca-47e4-833b-096cf9e5720d"
+   },
+   {
+    "name": "Viscera Seer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.62,
+    "id": "f511830b-1c1f-4d30-aa5d-4314726d142e"
+   },
+   {
+    "name": "Woe Strider",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "f458ae68-5cda-4c40-a348-47b4196fba02"
+   },
+   {
+    "name": "Rakdos Joins Up",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.46,
+    "id": "c7154dca-7e10-4c34-aa56-9f200c6277d1"
+   },
+   {
+    "name": "Shiny Impetus",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "cc36705f-9b1a-42fe-bebd-f23c7af8a368"
+   },
+   {
+    "name": "Sticky Fingers",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.26,
+    "id": "3678fa3d-d41f-4b7a-b25e-6fc5f78876c7"
+   },
+   {
+    "name": "Vampiric Rites",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 0.25,
+    "id": "9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd"
+   },
+   {
+    "name": "Altar's Reap",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.42,
+    "id": "1db55625-25a5-46eb-9d9c-9b3ed219359f"
+   },
+   {
+    "name": "Corrupted Conviction",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.4,
+    "id": "8046f892-3317-4ef7-9cf7-97b9060540c8"
+   },
+   {
+    "name": "Costly Plunder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "598405fd-02d2-4bf8-b241-7a2ae6338913"
+   },
+   {
+    "name": "Deadly Dispute",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.38,
+    "id": "d86fa72c-25c1-43ef-9cb0-fe76f7568ed3"
+   },
+   {
+    "name": "Fake Your Own Death",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "693635a6-df50-44c5-9598-0c79b45d4df4"
+   },
+   {
+    "name": "Fling",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a8beb929-b502-4ed5-940a-d6de233c09a6"
+   },
+   {
+    "name": "Nasty End",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "c34f88d7-15a1-434f-88d7-3d4fcf406d54"
+   },
+   {
+    "name": "Soul's Fire",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "239a9f2e-145b-4f31-8128-4d376af1079d"
+   },
+   {
+    "name": "Supernatural Stamina",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.2,
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23"
+   },
+   {
+    "name": "Terminate",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.35,
+    "id": "a3666439-e859-417b-b39e-5f14dbef81d8"
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.4,
+    "id": "42ed35e9-51cd-468a-86a9-9412553cf50d"
+   },
+   {
+    "name": "Act of Treason",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "a1a9d323-fb40-411b-a0e7-64024bc6ba58"
+   },
+   {
+    "name": "Bone Splinters",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "cc364194-7820-411c-b0a2-e9b1fcd98f97"
+   },
+   {
+    "name": "Eaten Alive",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.21,
+    "id": "143d278d-d99b-42da-9fbd-9ab70526d53a"
+   },
+   {
+    "name": "Feed the Swarm",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 0,
+    "usd": null,
+    "id": "87e38f01-7815-4a84-b385-19c0ee5cae4c"
+   },
+   {
+    "name": "Involuntary Employment",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.15,
+    "id": "f3ad3d62-2f24-4562-b3fa-809213dbc4a4"
+   },
+   {
+    "name": "Seize the Spoils",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.25,
+    "id": "4ddf4e34-a1f9-4636-942d-0a08e9f94320"
+   },
+   {
+    "name": "Stir Up Trouble",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.12,
+    "id": "fd145e3a-c889-4390-accb-863dbcc845ce"
+   },
+   {
+    "name": "Thud",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.54,
+    "id": "11bed78a-c579-424a-8fcc-322ce2630dbc"
+   },
+   {
+    "name": "Unearth",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 1,
+    "usd": 0.39,
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+   },
+   {
+    "name": "Victimize",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 1.01,
+    "id": "ee008d81-df28-49a8-917d-44f66527e469"
+   }
+  ],
+  "curve": [
+   6,
+   18,
+   16,
+   19,
+   3,
+   1,
+   0,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 9,
+   "Terrenos": 36,
+   "Criaturas": 29,
+   "Encantamentos": 4,
+   "Mágicas instantâneas": 11,
+   "Feitiços": 10
+  },
+  "usd": 28,
+  "priced": 64
+ },
+ "upgrades": [
+  {
+   "name": "Pitiless Plunderer",
+   "id": "1ac61e84-94d6-4ff7-a00f-29de93f09a38",
+   "usd": 3.53,
+   "cmc": 4,
+   "type": "Creature — Human Pirate",
+   "synergy": 0.52,
+   "inclusion": 0.65,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+   "usd": 16.46,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.39,
+   "inclusion": 0.49,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Kazuul's Fury",
+   "id": "75240bbc-adc7-48ff-9523-c79776d710d3",
+   "usd": 0.68,
+   "cmc": 3,
+   "type": "Instant // Land",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Instants"
+  },
+  {
+   "name": "Ophiomancer",
+   "id": "baf793b6-9612-43f3-9f1b-2e53e81cb89f",
+   "usd": 1.43,
+   "cmc": 3,
+   "type": "Creature — Human Shaman",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Goblin Bombardment",
+   "id": "e262f55e-9239-4a97-a19e-9b08fb34502e",
+   "usd": 4.3,
+   "cmc": 2,
+   "type": "Enchantment",
+   "synergy": 0.34,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Enchantments"
+  },
+  {
+   "name": "Braids, Arisen Nightmare",
+   "id": "f96223d0-04c4-40c2-87a9-0c6bc74adddb",
+   "usd": 4.22,
+   "cmc": 3,
+   "type": "Legendary Creature — Nightmare",
+   "synergy": 0.33,
+   "inclusion": 0.4,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Ruthless Technomancer",
+   "id": "5a9832da-b790-47a7-b19a-360e5f90dc25",
+   "usd": 2.52,
+   "cmc": 4,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Tarrian's Soulcleaver",
+   "id": "99413817-1218-4947-b12f-9a952b095a89",
+   "usd": 3.76,
+   "cmc": 1,
+   "type": "Legendary Artifact — Equipment",
+   "synergy": 0.34,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Animation Module",
+    "Ashnod's Altar",
+    "Juri, Master of the Revue"
+   ],
+   "results": [
+    "Infinite artifact tokens",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "2034-3490-3597"
+  },
+  {
+   "cards": [
+    "Animation Module",
+    "Juri, Master of the Revue",
+    "Phyrexian Altar"
+   ],
+   "results": [
+    "Infinite death triggers",
+    "Infinite creature ETB",
+    "Infinite creature LTB"
+   ],
+   "id": "3490-3597-4050"
+  },
+  {
+   "cards": [
+    "Animation Module",
+    "Krark-Clan Ironworks",
+    "Juri, Master of the Revue"
+   ],
+   "results": [
+    "Infinite artifact tokens",
+    "Infinite death triggers",
+    "Infinite creature ETB"
+   ],
+   "id": "3490-3597-4659"
+  }
+ ],
+ "featured": {
+  "kind": "showcase",
+  "label": "Showcase",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790",
+   "large": "https://cards.scryfall.io/large/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790",
+   "png": "https://cards.scryfall.io/png/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.png?1783916790",
+   "art": "https://cards.scryfall.io/art_crop/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790",
+   "border": "https://cards.scryfall.io/border_crop/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790"
+  },
+  "set": "Multiverse Legends",
+  "artist": "Julie Dillon"
+ },
+ "printings": [
+  {
+   "kind": "showcase",
+   "label": "Showcase",
+   "set": "Multiverse Legends",
+   "setCode": "mul",
+   "released": "2023-04-21",
+   "artist": "Julie Dillon",
+   "illustration": "ad944d1b-cf17-4de1-a676-392dbc77026f",
+   "usd": null,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/mul/176z/juri-master-of-the-revue?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790",
+     "large": "https://cards.scryfall.io/large/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790",
+     "png": "https://cards.scryfall.io/png/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.png?1783916790",
+     "art": "https://cards.scryfall.io/art_crop/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790",
+     "border": "https://cards.scryfall.io/border_crop/front/5/5/556ea272-d9a9-4246-936b-428c1d0dcefa.jpg?1783916790"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Edge of Eternities Commander",
+   "setCode": "eoc",
+   "released": "2025-08-01",
+   "artist": "Dmitry Burmak",
+   "illustration": "ba2e79a6-8983-473d-a69c-2c2f3a636efc",
+   "usd": 0.29,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/eoc/119/juri-master-of-the-revue?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029",
+     "large": "https://cards.scryfall.io/large/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029",
+     "png": "https://cards.scryfall.io/png/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.png?1783906029",
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029",
+     "border": "https://cards.scryfall.io/border_crop/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Juri lidera um deck preto e vermelho (Rakdos) que sacrifica as próprias criaturas pra drenar a vida dos outros, acumulando artefatos e encantamentos. Também pode vencer com um exército de criaturas.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Juri custa 2 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Gere criaturas descartáveis e sacrifique-as pra ganhar valor. Cartas que brilham aqui: Fling, Lagomos, Hand of Hatred, Mahadi, Emporium Master."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Cada morte drena a vida dos oponentes até zerar a mesa."
+   }
+  ],
+  "keyCards": [
+   "Fling",
+   "Lagomos, Hand of Hatred",
+   "Mahadi, Emporium Master",
+   "Mayhem Devil"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "17 cartas criam fichas de criatura, então o campo enche rápido.",
+    "n": 17
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "16 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 16
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wideWipe",
+    "title": "Sofre com limpezas de mesa",
+    "text": "Muitas criaturas no campo significa perder muito de uma vez quando alguém limpa a mesa."
+   }
+  ],
+  "roles": {
+   "draw": 16,
+   "removal": 7,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 5,
+   "tutor": 1,
+   "graveyard": 5,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 2,
+   "tokens": 17,
+   "lifegain": 2
+  },
+  "ability": {
+   "does": "Toda permanente que você sacrifica dá um marcador +1/+1 a Juri. Quando ele morre, causa dano igual ao poder dele a qualquer alvo.",
+   "use": "Sacrifique fichas, tesouros e comidas. Juri cresce sem parar e até a morte dele é útil."
+  }
+ }
+}

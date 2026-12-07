@@ -1,0 +1,837 @@
+{
+ "name": "Aryel, Knight of Windgrace",
+ "slug": "aryel-knight-of-windgrace",
+ "colors": [
+  "B",
+  "W"
+ ],
+ "universe": "magic",
+ "popularity": 877,
+ "type": "Legendary Creature — Human Knight",
+ "cmc": 4,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.jpg?1783915617",
+  "art": "https://cards.scryfall.io/art_crop/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.jpg?1783915617",
+  "small": "https://cards.scryfall.io/small/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.jpg?1783915617"
+ },
+ "complexity": 1,
+ "salt": null,
+ "budgetUSD": 27,
+ "strategies": {
+  "tokens": 0.35,
+  "voltron": 0.08,
+  "reanimator": 0.06
+ },
+ "motors": {
+  "permanents": 0.08,
+  "lifegain": 0.08
+ },
+ "table": {
+  "aggro": 0.15,
+  "engine": 0.11
+ },
+ "tribes": {
+  "knights": 1
+ },
+ "topTags": [
+  "Knights",
+  "Tokens",
+  "Aggro",
+  "Midrange",
+  "Equipment",
+  "Lifegain"
+ ],
+ "oracle": "Vigilance\n{2}{W}, {T}: Create a 2/2 white Knight creature token with vigilance.\n{B}, {T}, Tap X untapped Knights you control: Destroy target creature with power X or less.",
+ "manaCost": "{2}{W}{B}",
+ "scryfall": "https://scryfall.com/card/cmm/336/aryel-knight-of-windgrace?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/aryel-knight-of-windgrace",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Kongming, \"Sleeping Dragon\"",
+  "Reya Dawnbringer",
+  "Gerrard Capashen",
+  "Pia Nalaar, Consul of Revival",
+  "Slinn Voda, the Rising Deep",
+  "Teysa, Orzhov Scion"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Heirloom Blade",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "49fe8b13-3f83-4a35-aa2d-2292b96f3d3e"
+   },
+   {
+    "name": "Orzhov Cluestone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "338ee065-a4a6-4120-b0bd-3e940f458294"
+   },
+   {
+    "name": "Orzhov Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.41,
+    "id": "90894726-1940-4291-a05c-b85cefbfa344"
+   },
+   {
+    "name": "Shining Armor",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.14,
+    "id": "7791f46e-f772-4d3f-824e-52b4fc721b58"
+   },
+   {
+    "name": "Sigiled Sword of Valeron",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 0.42,
+    "id": "4ce8022a-40f7-4f9d-8d2f-057e21798114"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "The Circle of Loyalty",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 6,
+    "usd": 0.6,
+    "id": "81910ade-a742-4ed7-ab15-bca95850f8b5"
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "4071292e-7330-48cc-9eb2-69a41c3c2cfc"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Orzhov Basilica",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.37,
+    "id": "9c7c08fc-b6ee-498c-8ab6-fd6be27c9d97"
+   },
+   {
+    "name": "Orzhov Guildgate",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.17,
+    "id": "a917be03-0c17-4454-b044-c4375e5c8085"
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14"
+   },
+   {
+    "name": "Plains",
+    "qty": 17,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13"
+   },
+   {
+    "name": "Scoured Barrens",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.2,
+    "id": "b4b47b80-69ed-44b0-afa0-ca90206dc16d"
+   },
+   {
+    "name": "Swamp",
+    "qty": 13,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "24498442-4908-4d24-8123-89c1d1883ba4"
+   },
+   {
+    "name": "Umbral Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "aed490b7-471c-48ae-bfe0-d07721e26ef8"
+   },
+   {
+    "name": "Acclaimed Contender",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "a508ffbe-aa58-4dae-b366-fea688b60755"
+   },
+   {
+    "name": "Ardenvale Tactician",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.04,
+    "id": "c7d5e394-8e41-442e-ae97-a478a61e1b9d"
+   },
+   {
+    "name": "Attended Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.08,
+    "id": "eac22a3b-4536-4372-a854-bc7f0919830b"
+   },
+   {
+    "name": "Basri's Lieutenant",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.34,
+    "id": "d38f37d7-4aa7-43bf-ad15-9a8a31d42594"
+   },
+   {
+    "name": "Belle of the Brawl",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.2,
+    "id": "2c3c992a-70b5-4d3c-9a96-93c3365691ac"
+   },
+   {
+    "name": "Benalish Marshal",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.69,
+    "id": "fc395215-a2ec-49e1-9b1b-f8fcfe73e361"
+   },
+   {
+    "name": "Blacklance Paragon",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.27,
+    "id": "fe0a63bb-dd94-429f-aa9b-21f3d1c53ae5"
+   },
+   {
+    "name": "Corpse Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.55,
+    "id": "7aa3f166-c5d1-40f0-9b23-352424b8e13a"
+   },
+   {
+    "name": "Dauntless Bodyguard",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.28,
+    "id": "a3f82012-5c33-47bc-a3c8-56ae2eea1fb9"
+   },
+   {
+    "name": "Foulmire Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "4676c019-886c-4b0d-9849-c044c0e03da3"
+   },
+   {
+    "name": "Gallant Cavalry",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.12,
+    "id": "e388c433-3a37-45f6-825a-d13d2223b6f7"
+   },
+   {
+    "name": "Josu Vess, Lich Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.27,
+    "id": "30553f61-6edf-4e7b-b60f-b8f62ca2bcad"
+   },
+   {
+    "name": "Judge Magister Gabranth",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "f9e64cb6-48f7-41d3-99e7-4b0bc3b33fd7"
+   },
+   {
+    "name": "Knight Exemplar",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 3.78,
+    "id": "8400f1a7-ebf0-49b2-a51d-3b2056c05b61"
+   },
+   {
+    "name": "Knight of Dusk's Shadow",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.25,
+    "id": "33dfd2fe-e0e0-465c-b730-a30e6f5c271c"
+   },
+   {
+    "name": "Knight of Grace",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "4efb8633-0a70-4ddc-80af-42508ec75cff"
+   },
+   {
+    "name": "Knight of Malice",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.18,
+    "id": "bb678e10-e5a4-4143-8e49-7b523118674e"
+   },
+   {
+    "name": "Knights of the Black Rose",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.38,
+    "id": "ffd1bf4b-3ab0-4ab3-b351-01cc2e857bb6"
+   },
+   {
+    "name": "Locthwain Lancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.37,
+    "id": "7417067d-de28-404c-981e-e62b05d2bdf1"
+   },
+   {
+    "name": "Locthwain Paladin",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.07,
+    "id": "da6f21a8-3dd0-42af-8a93-84f98968c781"
+   },
+   {
+    "name": "Midnight Reaper",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.23,
+    "id": "f229b0e6-1ffd-410e-b04b-a0afc179c58c"
+   },
+   {
+    "name": "Mirran Crusader",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.39,
+    "id": "f7c34f5d-0430-4036-a633-1a68a0d2fc65"
+   },
+   {
+    "name": "Oathsworn Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "9173ffda-1d3b-4dab-8dcb-de44717de464"
+   },
+   {
+    "name": "Order of Midnight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "84c63c27-6095-4fbc-9064-0ef602e1ced8"
+   },
+   {
+    "name": "Silverwing Squadron",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.4,
+    "id": "4f674d39-e437-4efb-843b-30b18b567e98"
+   },
+   {
+    "name": "Smitten Swordmaster",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.31,
+    "id": "1cd477f5-53e9-446a-b717-5796d87672ba"
+   },
+   {
+    "name": "Syr Alin, the Lion's Claw",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.17,
+    "id": "5d42be5f-a6a7-4699-abf7-9632de6daede"
+   },
+   {
+    "name": "Valiant Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.46,
+    "id": "5a85b8d6-36f7-4bde-a5f5-12509adac68f"
+   },
+   {
+    "name": "Venerable Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "0001f1ef-b957-4a55-b47f-14839cdbab6f"
+   },
+   {
+    "name": "Wintermoor Commander",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "414a25b5-2b4f-4935-8564-4b507db12dbc"
+   },
+   {
+    "name": "Worthy Knight",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.4,
+    "id": "bdbfe895-f806-4490-9ae6-b39b28ea4e28"
+   },
+   {
+    "name": "Zhalfirin Lancer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.18,
+    "id": "277e5b49-c53f-4bf7-aac0-950d8708b957"
+   },
+   {
+    "name": "Call the Bloodline",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.2,
+    "id": "3ec85cca-ac2c-4b1b-850b-6a762df72bd0"
+   },
+   {
+    "name": "Etchings of the Chosen",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "496e4759-9d6b-42fa-833c-1fff2c9d03f2"
+   },
+   {
+    "name": "History of Benalia",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.87,
+    "id": "d134385d-b01c-41c7-bb2d-30722b44dc5a"
+   },
+   {
+    "name": "Knightly Valor",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 5,
+    "usd": 0.24,
+    "id": "c0f20ca6-1a92-4be5-a84a-e7f8f0b7f648"
+   },
+   {
+    "name": "Knights' Charge",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.85,
+    "id": "53d74710-7396-4984-afd8-fe47059e3d12"
+   },
+   {
+    "name": "Pacifism",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 2,
+    "usd": 0.15,
+    "id": "433eed50-81af-4a59-b624-57b6f5f1bb0f"
+   },
+   {
+    "name": "Bladebrand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.11,
+    "id": "ae6f6255-865a-45fa-811d-ce477df730f2"
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "7ac43e16-8b14-46f2-877a-600ea918766b"
+   },
+   {
+    "name": "Gods Willing",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.15,
+    "id": "138f0e49-71d5-4582-92be-797e753f0f42"
+   },
+   {
+    "name": "Hero's Downfall",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.27,
+    "id": "ad2c01d9-8f54-46c0-9dc9-d4d4764ce1c9"
+   },
+   {
+    "name": "Make a Stand",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.68,
+    "id": "9c26415d-9e98-480b-9e30-b3aed00d5f3d"
+   },
+   {
+    "name": "Mortify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "88e85619-3a7d-48c2-b9b0-20718c913696"
+   },
+   {
+    "name": "Murder",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "508872a5-36e4-4818-b17a-caf34cc2fc49"
+   },
+   {
+    "name": "Raise the Draugr",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.22,
+    "id": "1a67c196-632c-4c7b-a132-de07d894e634"
+   },
+   {
+    "name": "Return to Dust",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 0,
+    "usd": null,
+    "id": "624ee214-6dd2-4857-bd1e-3ad971b74ae6"
+   },
+   {
+    "name": "Allied Reinforcements",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.09,
+    "id": "fd7d7c93-5622-45ca-9359-110685d9162c"
+   },
+   {
+    "name": "Call the Cavalry",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.18,
+    "id": "5ffd9de5-c0b9-4d41-ab11-c77ce6f67c60"
+   },
+   {
+    "name": "Crippling Fear",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 2.72,
+    "id": "713a28c0-0d12-4c62-bc91-59c2ddfc9ef8"
+   },
+   {
+    "name": "Read the Bones",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "f411a143-2580-4358-b46e-d390cdba965f"
+   },
+   {
+    "name": "Righteous Confluence",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "89c2faf6-e65b-4962-82d4-0294912c2ddb"
+   },
+   {
+    "name": "Sign in Blood",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 2.02,
+    "id": "b89d9372-8682-4a61-a003-8bccfbb6cbb4"
+   },
+   {
+    "name": "Silverflame Ritual",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.14,
+    "id": "cad7efd1-5f53-4466-9a02-c474c265298a"
+   }
+  ],
+  "curve": [
+   4,
+   4,
+   18,
+   20,
+   9,
+   5,
+   2,
+   0
+  ],
+  "typeCounts": {
+   "Artefatos": 8,
+   "Terrenos": 37,
+   "Criaturas": 32,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 9,
+   "Feitiços": 7
+  },
+  "usd": 27,
+  "priced": 65
+ },
+ "upgrades": [
+  {
+   "name": "Kinsbaile Cavalier",
+   "id": "bcda21e6-f423-4dd9-a4a3-bacfa83612d0",
+   "usd": 12.02,
+   "cmc": 4,
+   "type": "Creature — Kithkin Knight",
+   "synergy": 0.55,
+   "inclusion": 0.56,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Knight of the White Orchid",
+   "id": "f332cd21-46ed-4fff-9fd9-d5975bf0004d",
+   "usd": 3.32,
+   "cmc": 2,
+   "type": "Creature — Human Knight",
+   "synergy": 0.52,
+   "inclusion": 0.59,
+   "gameChanger": false,
+   "list": "Top Cards"
+  },
+  {
+   "name": "Exsanguinator Cavalry",
+   "id": "efbd35cd-8f5c-4698-b4e2-f6b1f61cd653",
+   "usd": 3.01,
+   "cmc": 3,
+   "type": "Creature — Vampire Knight",
+   "synergy": 0.47,
+   "inclusion": 0.47,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Dion, Bahamut's Dominant",
+   "id": "44b650a3-49ad-43a9-9da9-e34bbe384a0e",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.43,
+   "inclusion": 0.44,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Herald's Horn",
+   "id": "e8fcf84c-0c2e-42c4-b860-622227e3cde3",
+   "usd": 2,
+   "cmc": 3,
+   "type": "Artifact",
+   "synergy": 0.41,
+   "inclusion": 0.45,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Murderous Rider",
+   "id": "80fffad3-2486-4350-8dff-54a215ebfc28",
+   "usd": 0.43,
+   "cmc": 3,
+   "type": "Creature — Zombie Knight // Instant — Adventure",
+   "synergy": 0.41,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Vanquisher's Banner",
+   "id": "efa6944e-b5e2-4584-ae37-f5b59a8ec75e",
+   "usd": 5.03,
+   "cmc": 5,
+   "type": "Artifact",
+   "synergy": 0.4,
+   "inclusion": 0.42,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Guardian of Faith",
+   "id": "037739cd-e05c-4aae-9123-f924e420010c",
+   "usd": 0.69,
+   "cmc": 3,
+   "type": "Creature — Spirit Knight",
+   "synergy": 0.39,
+   "inclusion": 0.41,
+   "gameChanger": false,
+   "list": "Creatures"
+  }
+ ],
+ "combos": [],
+ "featured": null,
+ "printings": [
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Commander Masters",
+   "setCode": "cmm",
+   "released": "2023-08-04",
+   "artist": "Grzegorz Rutkowski",
+   "illustration": "56c432bd-c4ee-43a1-9920-17ea3d18e38a",
+   "usd": 0.28,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/cmm/336/aryel-knight-of-windgrace?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.jpg?1783915617",
+     "large": "https://cards.scryfall.io/large/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.jpg?1783915617",
+     "png": "https://cards.scryfall.io/png/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.png?1783915617",
+     "art": "https://cards.scryfall.io/art_crop/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.jpg?1783915617",
+     "border": "https://cards.scryfall.io/border_crop/front/2/1/216d7afe-3acf-4293-b474-8b27730cdefb.jpg?1783915617"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Aryel lidera um deck branco e preto (Orzhov) de Cavaleiros que vence com um exército de criaturas, acumulando artefatos e encantamentos. Também pode transformar o comandante num campeão imbatível.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Aryel custa 4 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Encha a mesa de criaturas, turno após turno. Cartas que brilham aqui: Knights' Charge, Knight Exemplar, Wintermoor Commander."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Fortaleça o exército inteiro de uma vez e ataque com tudo."
+   }
+  ],
+  "keyCards": [
+   "Knights' Charge",
+   "Knight Exemplar",
+   "Wintermoor Commander",
+   "Valiant Knight"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "protection",
+    "title": "Protege as próprias criaturas",
+    "text": "3 cartas deixam seu time difícil de destruir.",
+    "n": 3
+   },
+   {
+    "id": "tokens",
+    "title": "Gera muitas criaturas",
+    "text": "O próprio comandante faz isso, e mais 13 cartas da lista também. O campo enche rápido.",
+    "n": 17
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "wipe",
+    "title": "Quase não limpa a mesa",
+    "text": "Se um oponente dominar o campo, há poucas formas de recomeçar o jogo.",
+    "n": 0
+   },
+   {
+    "id": "ramp",
+    "title": "Pouca aceleração de mana",
+    "text": "Depende de baixar terrenos todo turno; uma mão com poucos terrenos atrasa tudo.",
+    "n": 2
+   }
+  ],
+  "roles": {
+   "draw": 7,
+   "removal": 8,
+   "wipe": 0,
+   "counter": 0,
+   "ramp": 2,
+   "tutor": 0,
+   "graveyard": 3,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 3,
+   "stax": 2,
+   "theft": 0,
+   "tokens": 17,
+   "lifegain": 6
+  },
+  "ability": {
+   "does": "Vigilância. Pagando 3, cria um cavaleiro 2/2. Virando cavaleiros, destrói uma criatura de poder até o número.",
+   "use": "Crie cavaleiros e use para remover criaturas."
+  }
+ }
+}

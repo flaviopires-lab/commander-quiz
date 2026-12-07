@@ -1,0 +1,945 @@
+{
+ "name": "Gogo, Master of Mimicry",
+ "slug": "gogo-master-of-mimicry",
+ "colors": [
+  "U"
+ ],
+ "universe": "final-fantasy",
+ "popularity": 3602,
+ "type": "Legendary Creature — Wizard",
+ "cmc": 3,
+ "img": {
+  "normal": "https://cards.scryfall.io/normal/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.jpg?1783906636",
+  "art": "https://cards.scryfall.io/art_crop/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.jpg?1783906636",
+  "small": "https://cards.scryfall.io/small/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.jpg?1783906636"
+ },
+ "complexity": 2,
+ "salt": null,
+ "budgetUSD": 77,
+ "strategies": {
+  "stompy": 1,
+  "mill": 0.29,
+  "control": 0.35,
+  "theft": 0.18,
+  "combo": 0.78,
+  "spells": 0.11
+ },
+ "motors": {
+  "draw": 0.11,
+  "landfall": 0.2,
+  "permanents": 0.36
+ },
+ "table": {
+  "engine": 1,
+  "reactive": 0.35
+ },
+ "tribes": {},
+ "topTags": [
+  "Ramp",
+  "Combo",
+  "Activated Abilities",
+  "Triggered Abilities",
+  "Artifacts",
+  "Control"
+ ],
+ "oracle": "{X}{X}, {T}: Copy target activated or triggered ability you control X times. You may choose new targets for the copies. This ability can't be copied and X can't be 0. (Mana abilities can't be targeted.)",
+ "manaCost": "{2}{U}",
+ "scryfall": "https://scryfall.com/card/fin/54/gogo-master-of-mimicry?utm_source=api",
+ "edhrec": "https://edhrec.com/commanders/gogo-master-of-mimicry",
+ "decksOnEdhrec": null,
+ "similar": [
+  "Tawnos, Urza's Apprentice",
+  "Veyran, Voice of Duality",
+  "Naban, Dean of Iteration",
+  "Kurkesh, Onakke Ancient",
+  "Ashnod the Uncaring",
+  "Rootha, Mercurial Artist"
+ ],
+ "budget": {
+  "cards": [
+   {
+    "name": "Aether Spellbomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "a54e8ce9-edd7-4ae7-9521-6fb6727cf63b"
+   },
+   {
+    "name": "Arcane Signet",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "d3778926-cf30-4124-aecf-9e6154f13366"
+   },
+   {
+    "name": "Hedron Archive",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 0.33,
+    "id": "713ceecc-a3b0-4734-87a8-c235923a8d92"
+   },
+   {
+    "name": "Insight Engine",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 3,
+    "usd": 1.33,
+    "id": "b826de8b-ed21-4e2b-b99a-e860c1cb876b"
+   },
+   {
+    "name": "Lightning Greaves",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 3.43,
+    "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78"
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.37,
+    "id": "091600ae-6578-4353-8e0f-d170f555bcd0"
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 0,
+    "usd": null,
+    "id": "f01703b6-b81f-4618-83cb-96aae2dab86f"
+   },
+   {
+    "name": "Surgical Skullbomb",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.23,
+    "id": "98c2b2af-739f-413c-8c36-da6f78df0acb"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.83,
+    "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6"
+   },
+   {
+    "name": "The Enigma Jewel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 1.29,
+    "id": "2e98970d-06a8-4c91-ba47-4a02c5b949f2"
+   },
+   {
+    "name": "The Millennium Calendar",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 3.83,
+    "id": "deabba7f-05ef-41cf-ae3a-d950d051cf1e"
+   },
+   {
+    "name": "The Water Crystal",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 3.62,
+    "id": "e0af8436-797b-4e1f-b21a-d8e93701c3c9"
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 1.95,
+    "id": "df44b703-e025-480d-9c7b-55873407bdf4"
+   },
+   {
+    "name": "Thran Dynamo",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 4,
+    "usd": 4.44,
+    "id": "7ce5f12e-fc02-42f8-a5ca-b523050d4650"
+   },
+   {
+    "name": "Waterbending Scroll",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 2,
+    "usd": 0.28,
+    "id": "50d0be73-a2c8-44a0-9178-9949f342f6f9"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "cat": "Artefatos",
+    "cmc": 1,
+    "usd": 0.36,
+    "id": "7ccf086d-6ea2-4222-a7c1-325c22587ed6"
+   },
+   {
+    "name": "Bant Panorama",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.35,
+    "id": "dc506497-4ecd-41d3-9042-f92f498251b0"
+   },
+   {
+    "name": "Escape Tunnel",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "5df90940-15ea-418c-8547-6c75d69ec6d3"
+   },
+   {
+    "name": "Esper Panorama",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.33,
+    "id": "b89070ab-4fe6-4919-b160-b32100fb4930"
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1abe7e3f-b19d-4b59-a6e6-b3233c414e43"
+   },
+   {
+    "name": "Fabled Passage",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "1661f505-a459-4fae-9fc0-d9e0ee9aaddb"
+   },
+   {
+    "name": "Island",
+    "qty": 26,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0,
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee"
+   },
+   {
+    "name": "Lonely Sandbar",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.31,
+    "id": "42f8591e-df30-49ec-962c-a75d32e6d9f5"
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.3,
+    "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8"
+   },
+   {
+    "name": "Promising Vein",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.28,
+    "id": "e9681a54-6413-4ff4-b6b1-ee4decb25bfa"
+   },
+   {
+    "name": "Reliquary Tower",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 2.67,
+    "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9"
+   },
+   {
+    "name": "Shire Terrace",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.29,
+    "id": "25932483-58cd-4ae5-82bf-ab455177d117"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": null,
+    "id": "5aa2c0c6-a04a-402d-a312-9b96f94b6bab"
+   },
+   {
+    "name": "Vibrant Cityscape",
+    "qty": 1,
+    "cat": "Terrenos",
+    "cmc": 0,
+    "usd": 0.32,
+    "id": "b5e7cdb4-7b4d-4c6c-b016-d6cd3f9a04f2"
+   },
+   {
+    "name": "Aether Channeler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.32,
+    "id": "d5859a42-5a82-47db-9f1d-ffe3f2b61a02"
+   },
+   {
+    "name": "Arcanis the Omnipotent",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 6,
+    "usd": 0.29,
+    "id": "9d31e3e3-f398-4c0e-a2c9-4c614a4d41de"
+   },
+   {
+    "name": "Artisan of Kozilek",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 9,
+    "usd": 0.49,
+    "id": "9312fada-fc31-46ac-b6a1-cfffd776856f"
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.21,
+    "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979"
+   },
+   {
+    "name": "Dreamscape Artist",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.19,
+    "id": "f244985e-7487-44db-bd69-47c781753f2e"
+   },
+   {
+    "name": "Guidelight Optimizer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.16,
+    "id": "e9fc07dd-05b1-49ed-a3ee-46c31b8e0a3d"
+   },
+   {
+    "name": "Ioreth of the Healing House",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.33,
+    "id": "03ab74cd-978a-49eb-9d38-bc8b472b3cef"
+   },
+   {
+    "name": "James, Wandering Dad",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.29,
+    "id": "31fed516-04e1-4453-b955-dfbd32bab2f3"
+   },
+   {
+    "name": "Kelpie Guide",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.36,
+    "id": "0112ebfb-55ad-401c-9dc5-ffd829f5b5bf"
+   },
+   {
+    "name": "Malcolm, Alluring Scoundrel",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.93,
+    "id": "19d6834d-afa3-4747-a62d-0654f4d9729f"
+   },
+   {
+    "name": "Marvin, Murderous Mimic",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "5b2495c8-76c1-4b5b-885e-8597013438c6"
+   },
+   {
+    "name": "Mulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.35,
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7"
+   },
+   {
+    "name": "Myojin of Cryptic Dreams",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 0,
+    "usd": null,
+    "id": "d5cf5673-0bd1-4cfb-a16e-3c547c7e720b"
+   },
+   {
+    "name": "Nulldrifter",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.97,
+    "id": "4d9f1bb8-c91b-40cd-a416-abbff0d65306"
+   },
+   {
+    "name": "Omen Hawker",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 1,
+    "usd": 0.33,
+    "id": "d0749c3c-e3f7-4c96-8c5b-4fd2401544c4"
+   },
+   {
+    "name": "Peregrine Drake",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 5,
+    "usd": 0.3,
+    "id": "611c8fa2-b53f-483b-9efa-759ac59dc30f"
+   },
+   {
+    "name": "Pit Automaton",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.21,
+    "id": "c72527ef-ac05-44c8-8c76-10532ce3da6e"
+   },
+   {
+    "name": "Roil Cartographer",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.24,
+    "id": "84317f9d-5a24-4f74-9c3e-0a8b5c15bb5f"
+   },
+   {
+    "name": "Sage of the Unknowable",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.1,
+    "id": "9f481ab3-ca6c-4a5c-aa32-d087464fc4da"
+   },
+   {
+    "name": "Samut, Tyrant of Naktamun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 2.27,
+    "id": "6d7d8fa7-ce69-4a8c-9af0-55571393a244"
+   },
+   {
+    "name": "Solemn Simulacrum",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 4,
+    "usd": 0.35,
+    "id": "daafd816-f7c1-4630-9e5c-a1e5db570a35"
+   },
+   {
+    "name": "Sphinx of the Second Sun",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 8,
+    "usd": 5.72,
+    "id": "be2d74cd-76fb-4bca-99b5-07749aef4d06"
+   },
+   {
+    "name": "Thought Monitor",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 7,
+    "usd": 0.41,
+    "id": "18a6ea89-417c-4ee0-a410-8a0067b92967"
+   },
+   {
+    "name": "Trinket Mage",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.59,
+    "id": "9a7800f7-95cd-4f5c-b054-4afad8924367"
+   },
+   {
+    "name": "Vizier of Tumbling Sands",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 3,
+    "usd": 0.31,
+    "id": "a9aef509-50f0-4848-87d5-3c169453186f"
+   },
+   {
+    "name": "Zenith Chronicler",
+    "qty": 1,
+    "cat": "Criaturas",
+    "cmc": 2,
+    "usd": 0.63,
+    "id": "1431fe83-7dc7-4c40-8d66-6525560e4323"
+   },
+   {
+    "name": "Extravagant Replication",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 0,
+    "usd": null,
+    "id": "9c4366ca-6114-429e-9bbb-456af91ccb79"
+   },
+   {
+    "name": "Imprisoned in the Moon",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 0.34,
+    "id": "0d150547-09f5-45ce-a825-89944b066bd4"
+   },
+   {
+    "name": "Mechanized Production",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 4,
+    "usd": 3.55,
+    "id": "eaf86997-68e8-4c37-99f1-db10ac08f54c"
+   },
+   {
+    "name": "Shadow of the Second Sun",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 6,
+    "usd": 1.01,
+    "id": "0da72736-574d-4d99-98ba-3a91c374cd10"
+   },
+   {
+    "name": "Training Grounds",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 1,
+    "usd": 7.61,
+    "id": "991c27ed-f53c-48c6-8c12-282f44b8d441"
+   },
+   {
+    "name": "Unstoppable Plan",
+    "qty": 1,
+    "cat": "Encantamentos",
+    "cmc": 3,
+    "usd": 2.2,
+    "id": "aaeb5981-7e6a-4ffd-bb02-4757b2e92f08"
+   },
+   {
+    "name": "Aetherize",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 4,
+    "usd": 0.49,
+    "id": "1e5530fc-0291-4a17-b048-c5d24e6f51d8"
+   },
+   {
+    "name": "An Offer You Can't Refuse",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 3.71,
+    "id": "a829747f-cf9b-4d81-ba66-9f0630ed4565"
+   },
+   {
+    "name": "Counterspell",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 3.88,
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8"
+   },
+   {
+    "name": "Dramatic Reversal",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 2,
+    "usd": 0.44,
+    "id": "2ad14406-4504-4951-83f0-82c298964d6c"
+   },
+   {
+    "name": "Flow of Knowledge",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 5,
+    "usd": 0.25,
+    "id": "5ea316f3-4a68-4cd4-a388-da9d0455d0a9"
+   },
+   {
+    "name": "Frantic Search",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.47,
+    "id": "4547db5f-f031-4dc1-8a61-532c9be4533a"
+   },
+   {
+    "name": "High Tide",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.38,
+    "id": "babd2248-5517-4b7b-a159-9a1f7b5583c8"
+   },
+   {
+    "name": "Mana Sculpt",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 3,
+    "usd": 0.89,
+    "id": "200c8e3d-c53b-40c7-a29a-fccc1281bfc6"
+   },
+   {
+    "name": "Pongify",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 0.94,
+    "id": "299aa687-97a4-4fdd-8e73-2069e20fae43"
+   },
+   {
+    "name": "Rapid Hybridization",
+    "qty": 1,
+    "cat": "Mágicas instantâneas",
+    "cmc": 1,
+    "usd": 1.15,
+    "id": "ccda5bda-5afd-4548-bd48-12c780bfa68b"
+   },
+   {
+    "name": "Consuming Tide",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.56,
+    "id": "5865f0f1-28a6-49ac-b61e-135845075d1f"
+   },
+   {
+    "name": "Curse of the Swine",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 2,
+    "usd": 0.3,
+    "id": "91eb9067-0bc7-4497-ba9c-c1ea41e5a379"
+   },
+   {
+    "name": "Relm's Sketching",
+    "qty": 1,
+    "cat": "Feitiços",
+    "cmc": 4,
+    "usd": 0.24,
+    "id": "6aedac12-3714-4a81-bd4d-1d2555c66f78"
+   }
+  ],
+  "curve": [
+   5,
+   11,
+   16,
+   12,
+   8,
+   3,
+   2,
+   4
+  ],
+  "typeCounts": {
+   "Artefatos": 16,
+   "Terrenos": 38,
+   "Criaturas": 26,
+   "Encantamentos": 6,
+   "Mágicas instantâneas": 10,
+   "Feitiços": 3
+  },
+  "usd": 77,
+  "priced": 66
+ },
+ "upgrades": [
+  {
+   "name": "Flooded Strand",
+   "id": "8f85e12c-196b-4459-b81f-0c9c854e9f57",
+   "usd": 16.86,
+   "cmc": 0,
+   "type": "Land",
+   "synergy": 0.4,
+   "inclusion": 0.48,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Prismatic Vista",
+   "id": "d936a994-e72b-4eaa-ac32-e32debc99b35",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.32,
+   "inclusion": 0.37,
+   "gameChanger": false,
+   "list": "Lands"
+  },
+  {
+   "name": "Aboleth Spawn",
+   "id": "51889b3f-082a-40e9-8be7-11f8c1a7a9a8",
+   "usd": 4.24,
+   "cmc": 3,
+   "type": "Creature — Fish Horror",
+   "synergy": 0.3,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Thousand-Year Elixir",
+   "id": "d8dab1c6-e82f-41b1-abd7-178dc265bf9d",
+   "usd": null,
+   "cmc": 0,
+   "type": "Card // Card",
+   "synergy": 0.28,
+   "inclusion": 0.32,
+   "gameChanger": false,
+   "list": "Utility Artifacts"
+  },
+  {
+   "name": "Aphetto Alchemist",
+   "id": "dfd2628f-63c4-4e19-83ea-26041650faab",
+   "usd": 7.86,
+   "cmc": 2,
+   "type": "Creature — Human Wizard",
+   "synergy": 0.26,
+   "inclusion": 0.29,
+   "gameChanger": false,
+   "list": "Creatures"
+  },
+  {
+   "name": "Benthic Anomaly",
+   "id": "08ff764d-2c0d-4599-a22a-6a64766dad3a",
+   "usd": 1.97,
+   "cmc": 7,
+   "type": "Creature — Eldrazi Serpent",
+   "synergy": 0.26,
+   "inclusion": 0.27,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  },
+  {
+   "name": "Teferi, Temporal Archmage",
+   "id": "368c6e60-804c-447c-bc2b-ac9dc4cab5e7",
+   "usd": 2.86,
+   "cmc": 6,
+   "type": "Legendary Planeswalker — Teferi",
+   "synergy": 0.22,
+   "inclusion": 0.23,
+   "gameChanger": false,
+   "list": "Planeswalkers"
+  },
+  {
+   "name": "Summon: Bahamut",
+   "id": "95318d85-4a08-47ac-a43d-ea83c0bea81c",
+   "usd": 27.74,
+   "cmc": 9,
+   "type": "Enchantment Creature — Saga Dragon",
+   "synergy": 0.21,
+   "inclusion": 0.23,
+   "gameChanger": false,
+   "list": "High Lift Cards"
+  }
+ ],
+ "combos": [
+  {
+   "cards": [
+    "Gogo, Master of Mimicry",
+    "Minamo, School at Water's Edge"
+   ],
+   "results": [
+    "Infinite copies of abilities you control on the stack",
+    "Infinite mana lands you control can produce",
+    "Infinite untap of legendary permanents"
+   ],
+   "id": "2821-6657--199"
+  },
+  {
+   "cards": [
+    "Gogo, Master of Mimicry",
+    "Unstoppable Plan"
+   ],
+   "results": [
+    "Infinite mana nonland permanents you control can produce",
+    "Infinite untap of nonland permanents you control",
+    "Infinite copies of abilities you control on the stack"
+   ],
+   "id": "6286-6657"
+  },
+  {
+   "cards": [
+    "Gogo, Master of Mimicry",
+    "Magosi, the Waterveil"
+   ],
+   "results": [
+    "Infinite turns",
+    "Lock"
+   ],
+   "id": "757-6657"
+  }
+ ],
+ "featured": {
+  "kind": "borderless",
+  "label": "Sem borda",
+  "img": {
+   "normal": "https://cards.scryfall.io/normal/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512",
+   "large": "https://cards.scryfall.io/large/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512",
+   "png": "https://cards.scryfall.io/png/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.png?1783906512",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512",
+   "border": "https://cards.scryfall.io/border_crop/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512"
+  },
+  "set": "Final Fantasy",
+  "artist": "Ryuichi Sakuma"
+ },
+ "printings": [
+  {
+   "kind": "borderless",
+   "label": "Sem borda",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Ryuichi Sakuma",
+   "illustration": "532b7030-5560-4139-baf3-144fa000c0a7",
+   "usd": 8.86,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/377/gogo-master-of-mimicry?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512",
+     "large": "https://cards.scryfall.io/large/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512",
+     "png": "https://cards.scryfall.io/png/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.png?1783906512",
+     "art": "https://cards.scryfall.io/art_crop/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512",
+     "border": "https://cards.scryfall.io/border_crop/front/0/5/054e180d-4e66-426d-adb5-a4fee94b6a67.jpg?1783906512"
+    }
+   ]
+  },
+  {
+   "kind": "extended",
+   "label": "Arte estendida",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Thea Dumitriu",
+   "illustration": "ebffb1c7-752e-42a4-bf0c-ecedba62f111",
+   "usd": 7.62,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/437/gogo-master-of-mimicry?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/5/9/59156e99-5514-4eb3-b976-bb6cfe354d12.jpg?1783906488",
+     "large": "https://cards.scryfall.io/large/front/5/9/59156e99-5514-4eb3-b976-bb6cfe354d12.jpg?1783906488",
+     "png": "https://cards.scryfall.io/png/front/5/9/59156e99-5514-4eb3-b976-bb6cfe354d12.png?1783906488",
+     "art": "https://cards.scryfall.io/art_crop/front/5/9/59156e99-5514-4eb3-b976-bb6cfe354d12.jpg?1783906488",
+     "border": "https://cards.scryfall.io/border_crop/front/5/9/59156e99-5514-4eb3-b976-bb6cfe354d12.jpg?1783906488"
+    }
+   ]
+  },
+  {
+   "kind": "normal",
+   "label": "Padrão",
+   "set": "Final Fantasy",
+   "setCode": "fin",
+   "released": "2025-06-13",
+   "artist": "Thea Dumitriu",
+   "illustration": "ebffb1c7-752e-42a4-bf0c-ecedba62f111",
+   "usd": 3.85,
+   "promo": false,
+   "scryfall": "https://scryfall.com/card/fin/54/gogo-master-of-mimicry?utm_source=api",
+   "img": [
+    {
+     "normal": "https://cards.scryfall.io/normal/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.jpg?1783906636",
+     "large": "https://cards.scryfall.io/large/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.jpg?1783906636",
+     "png": "https://cards.scryfall.io/png/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.png?1783906636",
+     "art": "https://cards.scryfall.io/art_crop/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.jpg?1783906636",
+     "border": "https://cards.scryfall.io/border_crop/front/c/c/cce4eb99-d960-4ab7-911a-bb4ea74d1775.jpg?1783906636"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "summary": "Gogo lidera um deck mono-azul que coloca em campo monstros que ninguém segura, acumulando artefatos e encantamentos. Também pode vencer de uma vez com um combo.",
+  "steps": [
+   {
+    "title": "Começo",
+    "text": "Gogo custa 3 de mana: entra cedo em campo e já começa a gerar vantagem."
+   },
+   {
+    "title": "Meio",
+    "text": "Acelere a mana e baixe criaturas enormes antes de todo mundo. Cartas que brilham aqui: Omen Hawker, Training Grounds, The Enigma Jewel."
+   },
+   {
+    "title": "Como fecha",
+    "text": "Passe por cima dos bloqueadores com os maiores corpos da mesa."
+   }
+  ],
+  "keyCards": [
+   "Omen Hawker",
+   "Training Grounds",
+   "The Enigma Jewel",
+   "The Millennium Calendar"
+  ],
+  "generated": true,
+  "strengths": [
+   {
+    "id": "ramp",
+    "title": "Acelera a mana",
+    "text": "16 cartas dão mana extra, pra jogar coisas grandes antes de todo mundo.",
+    "n": 16
+   },
+   {
+    "id": "draw",
+    "title": "Compra muitas cartas",
+    "text": "19 cartas da lista fazem você comprar mais cartas, então a mão raramente fica vazia.",
+    "n": 19
+   }
+  ],
+  "weaknesses": [
+   {
+    "id": "combo",
+    "title": "Plano frágil se o combo for respondido",
+    "text": "Se as peças forem removidas ou anuladas, vencer demora bem mais."
+   }
+  ],
+  "roles": {
+   "draw": 19,
+   "removal": 4,
+   "wipe": 0,
+   "counter": 3,
+   "ramp": 16,
+   "tutor": 1,
+   "graveyard": 1,
+   "selfmill": 0,
+   "extraTurn": 0,
+   "extraCombat": 0,
+   "protection": 0,
+   "stax": 0,
+   "theft": 0,
+   "tokens": 3,
+   "lifegain": 0
+  },
+  "ability": {
+   "does": "Pagando o dobro de X e virando, copia X vezes uma habilidade ativada ou disparada sua.",
+   "use": "Use criaturas com habilidades fortes. Gogo multiplica a melhor."
+  }
+ }
+}
